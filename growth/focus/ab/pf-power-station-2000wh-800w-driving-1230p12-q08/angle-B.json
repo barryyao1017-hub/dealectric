@@ -1,0 +1,334 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how long each 2 kWh kit takes to refill at the watts its station accepts: the Anker S2000 kit ChatGPT listed takes 400 W, not 800 W, so it needs about 5.0 hours, while an Elite 200 V2 logged 712 W arriving from BLUETTI's 800 W Charger 2, or about 2.9 hours.",
+ "standout": 3,
+ "standout_why": "Compared with EcoFlow's DELTA 2 Max page (opened), EcoFlow's DELTA 3 Max series and 800W charger listings (read as store data; the live pages returned HTTP 429) and Station Arena's alternator charger guide (opened; not among ChatGPT's results). The EcoFlow text gives ratings such as 1 kWh in 1.3 hours and has no measured watts and no Anker S2000 limit. Station Arena has hours for many stations, but says they are its own arithmetic at each charger's rating; it does not mention the S2000 or the 760 W in / 712 W out readings. Part of the finding is public elsewhere: Anker's Canadian page and an Anker answer at Best Buy give the 400 W limit.",
+ "decides": "It removes the Anker S2000 + alternator charger bundle, one of ChatGPT's three picks, because the station stops at 400 W. It keeps the DELTA 2 Max + 800 W charger, the BLUETTI Elite 200 V2 or Elite 200 mini + Charger 2, and the Anker C2000 Gen 2 + alternator charger. On sourced numbers the DELTA 2 Max kit leads on refill time and on cost per delivered Wh ($949 on Amazon today, about $0.53/Wh), but The Solar Lab's steady 800 W was measured on a DELTA Pro, and Amazon stock was not confirmed. The Elite 200 V2 + Charger 2 is the only kit here with a published reading of watts arriving at that exact station. That is one owner's app data, and The Solar Lab's two Charger 2 units never passed about 500 W. The Elite 200 mini + Charger 2 is the lighter BLUETTI choice, with no independent test found. The DELTA 3 Max + 500 W kit is the near miss at about 4.1 hours.",
+ "candidates": [
+  "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+  "BLUETTI Elite 200 V2 + Charger 2",
+  "BLUETTI Elite 200 mini + Charger 2",
+  "Anker SOLIX C2000 Gen 2 + Alternator Charger",
+  "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger (sold out)",
+  "Anker SOLIX S2000 + Alternator Charger (fails the 800 W line)",
+  "EcoFlow DELTA 3 Max + 500W Alternator Charger (just short)"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "Most the station accepts from the alternator charger",
+   "value": "400 W; 80% in 4.5 hours",
+   "source": "https://www.ankersolix.com/ca/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station (Anker Canada)",
+   "read": "2026-12-30",
+   "note": "Maker's figure: '400W Alternator Charger Input', 'Recharge to 80% in 4.5 Hours'. The US S2000 page opened today lists no alternator input."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Anker's own answer on the port limit",
+   "value": "400 W maximum at the XT60 input",
+   "source": "https://www.bestbuy.com/site/questions/anker-solix-s2000-portable-power-station-w-alternator-chargerpeak-3000w-battery-solar-generator-for-emrgency-home-backup-2010-wh-capacity/12833590/question/c8567b9c-1991-3fea-88a4-34b7825fef05",
+   "source_title": "Best Buy Q&A, answered by the Anker Team",
+   "read": "2026-12-30",
+   "note": "Quote: 'The S2000 XT60 input port supports up to 400W max.' US retailer page for the S2000 with alternator charger."
+  },
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "Driving hours to refill",
+   "value": "about 5.0 hours",
+   "source": "https://www.ankersolix.com/ca/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station (Anker Canada)",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,010 Wh / 400 W = 5.0 h, before losses or slowing near full. Capacity is from our record."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Watts drawn from the alternator and watts reaching the station",
+   "value": "760 W drawn, 712 W arriving (94%)",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations, Create A Van Life",
+   "read": "2026-12-30",
+   "note": "Jesse's own van, BLUETTI app readings on 2026-09-03, solar at 0 W; not a meter test. 712 / 760 = 0.937. The page does not label each reading as driving or parked, and does not name the van or its alternator size."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Driving hours to refill at the watts that arrived",
+   "value": "about 2.9 hours",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations, Create A Van Life",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,073.6 Wh / 712 W = 2.91 h, against 2.59 h at the 800 W rating. Assumes a steady rate to full."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Negative test",
+   "value": "about 500 W maximum from the alternator, on two units",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "BLUETTI Charger 2 Review: Too Good to Be True?",
+   "read": "2026-12-30",
+   "note": "The Solar Lab, tested in Canada with different vehicles and batteries. It could not install the software update BLUETTI says fixes this and did not recommend the charger. The article does not name the station used."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Driving hours to refill if it stops at 500 W",
+   "value": "about 4.1 hours",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "BLUETTI Charger 2 Review: Too Good to Be True?",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,073.6 Wh / 500 W = 4.15 h, before losses. Elite 200 mini: 2,009.6 / 500 = 4.02 h."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Second owner's alternator reading",
+   "value": "660-700 W, 53 A",
+   "source": "https://www.loveyourrv.com/bluetti-charger-2-dc-dc-power-station-charger-review/",
+   "source_title": "Bluetti Charger 2 DC-DC Power Station Charger Review, Love Your RV",
+   "read": "2026-12-30",
+   "note": "Ram 3500 diesel with the optional 220 A alternator, charging an Elite 100 V2 (a 1 kWh station). Alternator-side reading; the article does not say idle or driving."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Quiet setting",
+   "value": "250-300 W from the alternator",
+   "source": "https://www.loveyourrv.com/bluetti-charger-2-dc-dc-power-station-charger-review/",
+   "source_title": "Bluetti Charger 2 DC-DC Power Station Charger Review, Love Your RV",
+   "read": "2026-12-30",
+   "note": "Silent charging mode on a boat with an Elite 300 and B300K. At 275 W an Elite 200 V2 would need 2,073.6 / 275 = 7.5 h. Station Arena, citing owner reports, gives about 240 W with quiet mode on and about 750 W with it off."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + Charger 2",
+   "label": "Driving hours to refill",
+   "value": "about 2.5 hours at the 800 W rating; about 2.8 hours if it receives 712 W",
+   "source": "https://www.bluettipower.com/products/bluetti-charger-2-alternator-solar-charger",
+   "source_title": "BLUETTI Charger 2",
+   "read": "2026-12-30",
+   "note": "BLUETTI: up to 800 W from the alternator, up to 600 W from solar. Arithmetic: 2,009.6 / 800 = 2.51 h; 2,009.6 / 712 = 2.82 h. The 712 W was read on an Elite 200 V2, so the second figure is a projection."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Station input limit",
+   "value": "1,000 W, 12-60 V, 25 A",
+   "source": "https://stationarena.com/new-releases/bluetti-elite-mini",
+   "source_title": "BLUETTI Elite 200 mini and Elite 30 mini: Specs, Price, Release Date",
+   "read": "2026-12-30",
+   "note": "BLUETTI's figure as reported by Station Arena; high enough for an 800 W alternator feed. The page's '80% in 109 minutes' with Charger 2 is at up to 1,000 W, above the 800 W alternator rating, so do not print it as a driving time."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Independent test of the charger",
+   "value": "did not dip below 800 W",
+   "source": "https://www.thesolarlab.com/review/ecoflow-800w-alternator-charger-review",
+   "source_title": "EcoFlow 800W Alternator Charger Review: Worth It?",
+   "read": "2026-12-30",
+   "note": "The Solar Lab, Jeep Wrangler with headlights, A/C and stereo on. The station was a DELTA Pro, not a DELTA 2 Max."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Driving hours to refill",
+   "value": "about 2.6 hours",
+   "source": "https://www.ecoflow.com/us/delta-2-max-portable-power-station",
+   "source_title": "EcoFlow DELTA 2 Max",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,048 Wh / 800 W = 2.56 h, before losses. EcoFlow's page gives the 800 W rating and 1 kWh in 1.3 hours."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Reported draw on this exact station",
+   "value": "780-795 W",
+   "source": "https://batteryskills.com/ef-ecoflow-800w-alternator-charger-review/",
+   "source_title": "EF EcoFlow 800W Alternator Charger Review - Battery Skills",
+   "read": "2026-12-30",
+   "note": "Weak source: Bernard Ryan describes a two-week test in a 2022 SUV, but shows no logs, photos or meter, gives the capacity as 2,016 Wh, and his charge times conflict. Do not rest the pick on it."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 + Alternator Charger",
+   "label": "Maker's driving refill time and the average it implies",
+   "value": "800 W maximum; 100% in 3 hours, an average of about 683 W",
+   "source": "https://www.ankersolix.com/ca/products/c2000-gen2-alternator-charger",
+   "source_title": "Anker SOLIX C2000 Gen 2 + Alternator Charger (Anker Canada)",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,048 Wh / 3 h = 683 W. Input 11-60 V, 17 A maximum, 800 W. The same page gives 100 W and 23 hours from a car socket. Weight 18.9 kg (41.7 lb)."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max + 500W Alternator Charger",
+   "label": "Driving hours to refill (just short of the line)",
+   "value": "4.1 hours",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations: EcoFlow, BLUETTI, Anker",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 2,048 / 500 = 4.1 h, matching Station Arena."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Limit through an XT60 cable",
+   "value": "500 W maximum",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-xt60-output-cable-1m",
+   "source_title": "EcoFlow Alternator Charger XT60 Output Cable (1m)",
+   "read": "2026-12-30",
+   "note": "Read as EcoFlow store data through storecheck.py; the live page returned 429. The 800 W rate needs the XT150 battery-port cable."
+  },
+  {
+   "product": "general",
+   "label": "Why 800 W is the line",
+   "value": "about 21 hours from a 12 V socket at 96 W; 4.1 hours at 500 W; 2.6 hours at 800 W",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations: EcoFlow, BLUETTI, Anker",
+   "read": "2026-12-30",
+   "note": "Station Arena's arithmetic for 2,048 Wh at each rating: 2,048 / 96 = 21.3 h; 2,048 / 800 = 2.56 h."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator size needed for 800 W",
+   "value": "about 133 A or larger",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations: EcoFlow, BLUETTI, Anker",
+   "read": "2026-12-30",
+   "note": "BLUETTI's guidance as reported by Station Arena. It also reports one owner getting about 400 W on a 130 A alternator."
+  },
+  {
+   "product": "BLUETTI Charger 1",
+   "label": "Loss between vehicle battery and station",
+   "value": "567 W drawn for 500 W into the station (88%)",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations: EcoFlow, BLUETTI, Anker",
+   "read": "2026-12-30",
+   "note": "One Reddit owner's clamp meter, relayed by Station Arena; 500 / 567 = 0.88. This is Charger 1, not Charger 2."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Energy delivered in a discharge test",
+   "value": "1,910 Wh",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "Portable Power Meets Lab-Grade Reliability: BLUETTI Elite 200 V2 Review",
+   "read": "2026-12-30",
+   "note": "StorageReview, Dylan Dougherty, April 25, 2025; load not stated. 1,910 / 2,073.6 = 92%."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Energy delivered from the AC outlets",
+   "value": "1,800 Wh",
+   "source": "https://www.storagereview.com/review/ecoflow-delta-2-max-portable-power-station-review",
+   "source_title": "EcoFlow DELTA 2 Max Portable Power Station Review",
+   "read": "2026-12-30",
+   "note": "StorageReview, July 9, 2023, 350 W load. 1,800 / 2,048 = 88%."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Usable energy gained per hour of driving",
+   "value": "about 656 Wh",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "Portable Power Meets Lab-Grade Reliability: BLUETTI Elite 200 V2 Review",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 712 W x (1,910 / 2,073.6) = 656 Wh. Create A Van Life calculates 646 Wh using a 0.85 factor. Example: a load averaging 60 W uses 1,440 Wh a day, or 1,440 / 656 = 2.2 hours of driving."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Usable energy gained per hour of driving",
+   "value": "about 703 Wh",
+   "source": "https://www.storagereview.com/review/ecoflow-delta-2-max-portable-power-station-review",
+   "source_title": "EcoFlow DELTA 2 Max Portable Power Station Review",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 800 W x (1,800 / 2,048) = 703 Wh. Uses the 800 W rating, so it is not like for like with the BLUETTI figure, which uses 712 W read in an app."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Kit price and cost per delivered Wh",
+   "value": "$949.00; about $0.53 per delivered Wh",
+   "source": "https://www.amazon.com/dp/B0D1CN8MLS",
+   "source_title": "EF EcoFlow Delta 2 Max Portable Power Station with 800W Alternator Charger (Amazon)",
+   "read": "2026-12-30",
+   "note": "Price read twice with amzcheck.py; the tool gives no stock or ship date, and opening the page returned 503. 949 / 1,800 = $0.527. EcoFlow's own store lists this bundle at $1,199, sold out. Our record: ecoflow-delta-2-max-800w-alternator-charger."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Kit price and cost per delivered Wh",
+   "value": "$1,349.00 store price; about $0.71 per delivered Wh",
+   "source": "https://www.bluettipower.com/products/charger-2-elite-200-v2",
+   "source_title": "Elite 200 V2 + Charger 2",
+   "read": "2026-12-30",
+   "note": "1,349 / 1,910 = $0.706. At our record's $1,281.55 link price: 1,281.55 / 1,910 = $0.671. The station ships in late January for orders placed on or after Dec. 27."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + Charger 2",
+   "label": "Kit price and cost per rated Wh",
+   "value": "$1,249.00; about $0.62 per rated Wh",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-charger-2",
+   "source_title": "Elite 200 mini + Charger 2",
+   "read": "2026-12-30",
+   "note": "1,249 / 2,009.6 = $0.622. Rated capacity, so not comparable with the per-delivered-Wh figures. Orders placed on or after Dec. 13 start shipping Jan. 18."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 + Alternator Charger",
+   "label": "Kit price and cost per rated Wh",
+   "value": "$1,499.99; about $0.73 per rated Wh",
+   "source": "https://www.amazon.com/dp/B0FVFK7Z29",
+   "source_title": "Anker SOLIX C2000 Gen2 Portable Power Station & Alt Charger, 2048Wh, 2400W (Amazon)",
+   "read": "2026-12-30",
+   "note": "Price by amzcheck.py; stock not shown. 1,499.99 / 2,048 = $0.732. Anker is a program brand, so this is price context, not an Amazon row."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger",
+   "label": "Price and stock",
+   "value": "$1,499.00, sold out",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54718700027977",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station (2048Wh)",
+   "read": "2026-12-30",
+   "note": "Exact variant read with storecheck.py. EcoFlow says an adapter is required to connect the 800W charger to this station."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max + 500W Alternator Charger",
+   "label": "Price and stock",
+   "value": "$1,039.00, available",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54692162928713",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station (2048Wh)",
+   "read": "2026-12-30",
+   "note": "Exact variant read with storecheck.py; not the members-only variant."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini vs Elite 200 V2",
+   "label": "Rated Wh per lb",
+   "value": "48.5 Wh/lb vs 38.8 Wh/lb",
+   "source": "https://stationarena.com/versus/bluetti-elite-200-mini-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Elite 200 mini vs Elite 200 V2: Lift Less or Run More at Once?",
+   "read": "2026-12-30",
+   "note": "2,009.6 / 41.4 lb = 48.5; 2,073.6 / 53.4 lb = 38.8. Station only, without the charger."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Rated Wh per lb",
+   "value": "40.4 Wh/lb",
+   "source": "https://www.ecoflow.com/us/delta-2-max-portable-power-station",
+   "source_title": "EcoFlow DELTA 2 Max",
+   "read": "2026-12-30",
+   "note": "23 kg x 2.2046 = 50.7 lb; 2,048 / 50.7 = 40.4. Station only."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Rated Wh per lb",
+   "value": "49.1 Wh/lb",
+   "source": "https://www.ankersolix.com/ca/products/c2000-gen2-alternator-charger",
+   "source_title": "Anker SOLIX C2000 Gen 2 + Alternator Charger (Anker Canada)",
+   "read": "2026-12-30",
+   "note": "18.9 kg = 41.7 lb; 2,048 / 41.7 = 49.1. Station only."
+  }
+ ],
+ "unsourced": [
+  "An independent meter reading of the EcoFlow 800W charger into a DELTA 2 Max; The Solar Lab used a DELTA Pro, and Battery Skills shows no evidence for its figures.",
+  "An independent test of Charger 2 with the Elite 200 mini, or of the mini's delivered energy.",
+  "An independent driving test of the Anker alternator charger with the C2000 Gen 2.",
+  "Delivered energy for the C2000 Gen 2 from a tester's page I opened; search results showed a Best Batteries range that I did not open.",
+  "BLUETTI's rule for charging watts from alternator amps (amps x battery volts / 2). It appeared only in a search result quoting the Charger 2 manual. Two manual PDFs were too large to fetch, and the third could not be converted to text here.",
+  "The EcoFlow 800W charger's input amps from its manual; the PDF opened without readable text.",
+  "US price and stock at Anker's own store for the C2000 Gen 2 + alternator charger and S2000 + alternator charger bundles; the pages returned 404 or 429.",
+  "Stock and delivery dates for the Amazon kits; the DELTA 2 Max page returned 503 and the price tool does not report stock.",
+  "EcoFlow's live DELTA 3 Max and 800W charger pages (HTTP 429); their prices and product text were read as store data with storecheck.py.",
+  "How charging slows near full on any of these kits; every refill time here assumes a steady rate."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 103,
+  "cost_usd_list": 3.4177969000000012
+ }
+}

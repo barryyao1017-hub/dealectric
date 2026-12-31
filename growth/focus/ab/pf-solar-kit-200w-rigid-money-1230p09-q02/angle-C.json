@@ -1,0 +1,273 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got that I could read states which 200 W rigid panel fits which power station's solar port: the $119.99 HQST (22.4 V open-circuit) stays under the 28 V and 30 V limits that the Renogy panels (36.5 to 37.44 V) break, yet its 19.02 V working voltage holds it to about 156 W on an Anker SOLIX C1000 Gen 2. The HQST, Renogy and BougeRV product pages blocked reading, so check them before printing this as an absolute.",
+ "standout": 2,
+ "standout_why": "Read: ChatGPT's saved answer, Newpowa's 24 V page (specs, no controller or station pairing), Renogy's ShadowFlux landing page (only menus and truncated text came through), store-feed text for HQST and BougeRV ShadePower (no station pairing), OutdoorGearLab's JJN review and roundup (28.1 V Voc given, no station limits). ChatGPT quoted 19.02 V and 31.3 V but only asked what the panel would connect to; it never matched them to a port. Not scored 3 because the full HQST, Renogy and BougeRV product pages returned HTTP 429 or a title only, and a search summary (not opened) says Renogy's ShadowFlux page already recommends an MPPT controller. The station-by-station fit is the new part, not the MPPT advice.",
+ "decides": "It confirms a low-voltage panel as the value pick for most buyers and splits the rest by what they plug into. (1) Small stations with a 28 V or 30 V limit, or a 12 V battery on a PWM controller: HQST 200W N-Type. (2) Anker SOLIX C1000 Gen 2 with one panel: a higher-voltage panel. HQST is capped near 156 W, the JJN design OutdoorGearLab tested can pass at least about 180 W, and Renogy's 31 V panels can pass their full 200 W rating. (3) Two panels on a 60 V, 15 A port such as EcoFlow DELTA 3: HQST in series (44.8 V, 11.04 A) has wide cold margin; a JJN pair in series (56.2 V) can pass 60 V around or below freezing; a Renogy ShadowFlux pair must go in parallel. JJNSOLAR honestly wins the independently tested segment (182 W, OutdoorGearLab) and suits one panel on a 60 V station. It should not be recommended for BLUETTI Elite 30 V2, and is a tight fit on 30 V ports in cold weather.",
+ "candidates": [
+  "HQST 200W N-Type 16BB",
+  "HQST 200W N-Type Bifacial",
+  "JJNSOLAR 200W N-Type Bifacial",
+  "JJNSOLAR 215W N-Type Bifacial",
+  "Renogy 200W N-Type",
+  "Renogy ShadowFlux 200W",
+  "BougeRV 200W N-Type Bifacial (12V and 24V versions)",
+  "BougeRV 200W ShadePower",
+  "Newpowa 200W 24V",
+  "ECO-WORTHY 195W N-Type Bifacial (just short of 200 W)"
+ ],
+ "findings": [
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Electrical ratings",
+   "value": "Voc 22.4 V, Vmp 19.02 V, Isc 11.04 A, Imp 10.5 A (each ±3%); max series fuse 20 A; max system 600 V DC",
+   "source": "https://www.offgridbenchmark.com/solar-panels/reviews/hqst-200w-mono/",
+   "source_title": "HQST 200W N-Type Solar Panel Review 2026 (Off Grid Benchmark)",
+   "read": "2026-12-30",
+   "note": "Third-party page repeating HQST's published specs; it says it did not test the panel. HQST's own page returned HTTP 429."
+  },
+  {
+   "product": "HQST 200W N-Type Bifacial",
+   "label": "Electrical ratings and pairing",
+   "value": "Voc 22.4 V, Vmp 19.02 V, Isc 11.04 A, Imp 10.50 A, fuse 20 A; two in series = 44.8 V before cold correction",
+   "source": "https://solarpowerpicks.com/solar-panels/reviews/hqst-200w-bifacial-solar-panel/",
+   "source_title": "HQST 200W Bifacial Solar Panel Review: Mounting Decides",
+   "read": "2026-12-30",
+   "note": "Model HSP200N-64LT-US. The page also says an MC4 adapter alone does not establish that a power station is compatible."
+  },
+  {
+   "product": "JJNSOLAR 200W Bifacial",
+   "label": "Electrical ratings and tested output",
+   "value": "Voc 28.1 V, Isc 9.12 A; 182 W measured of 200 W claimed; MC4; 25.0 lb",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jjn-bifacial-200w",
+   "source_title": "JJN Bifacial 200W review (OutdoorGearLab)",
+   "read": "2026-12-30",
+   "note": "Sam Schild, July 13, 2026. The review does not name a revision and gives 23% cells and a $130 list price, so it does not prove the current N-type version was the one tested."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Maker's compatibility claim",
+   "value": "'Compatible with 12V/24V/48V battery systems and solar generators'",
+   "source": "https://www.jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "200W N-Type Bifacial Solar Panels (JJNSOLAR US store)",
+   "read": "2026-12-30",
+   "note": "Read through the store feed. The text states no voltage limit; at 28.1 V Voc the panel is over the 28 V window listed for BLUETTI's Elite 30 V2."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Store price",
+   "value": "$169.00 for 1, $316.00 for 2, in stock",
+   "source": "https://www.jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "200W N-Type Bifacial Solar Panels (JJNSOLAR US store)",
+   "read": "2026-12-30",
+   "note": "Price before our code."
+  },
+  {
+   "product": "JJNSOLAR 215W N-Type Bifacial",
+   "label": "Store price",
+   "value": "$185.00 for 1, $349.00 for 2, in stock",
+   "source": "https://www.jjnsolar.com/products/jjn-bifacial-200-watt-solar-panel",
+   "source_title": "215W N-Type Bifacial Solar Panels (JJNSOLAR US store)",
+   "read": "2026-12-30",
+   "note": "The store text gives no Voc or Vmp, so no station pairing should be printed for it yet."
+  },
+  {
+   "product": "Renogy 200W N-Type",
+   "label": "Electrical ratings",
+   "value": "Voc 37.44 V, Vmp 31.03 V, Imp 6.45 A; needs an MPPT controller rated for at least 40 V PV input",
+   "source": "https://stuffvsthings.com/p/renogy-200w-n-type-rigid-solar-panel/",
+   "source_title": "Renogy 200W N-Type Panel (2026): Output & Owner Reports",
+   "read": "2026-12-30",
+   "note": "Michael Ambrose, updated Dec 19, 2026, attributing the Voc to Renogy's datasheet. Renogy's product page returned HTTP 429."
+  },
+  {
+   "product": "Renogy ShadowFlux 200W",
+   "label": "Electrical ratings and controller",
+   "value": "Voc 36.5 V, Vmp 31.3 V, Isc 6.86 A, Imp 6.38 A, max fuse 15 A; sold as 12 V but requires an MPPT controller",
+   "source": "https://voltplan.app/components/renogy-shadowflux-200w-anti-shading-n-type-solar-panel-rsp200dc-asr",
+   "source_title": "Renogy ShadowFlux 200W (RSP200DC-ASR), VoltPlan",
+   "read": "2026-12-30",
+   "note": "Third party. It also says a controller limited to 50 V PV input takes one of these panels, not two in series."
+  },
+  {
+   "product": "BougeRV 200W N-Type Bifacial",
+   "label": "Two voltage versions at the same price",
+   "value": "12V version: Voc 28 V, Vmp 24.4 V, Imp 8.2 A, Isc 8.6 A. 24V version: Voc 36 V, Vmp 31.7 V, Imp 6.3 A, Isc 6.6 A (±5%)",
+   "source": "https://www.ilovervlife.com/boost-your-solar-power-bougerv-200w-16bb-solar-panels/",
+   "source_title": "Boost Your Solar Power: BougeRV 200W 16BB Solar Panels (I Love RV Life)",
+   "read": "2026-12-30",
+   "note": "The reviewer's multimeter read 26.85 V Voc and 187 W on the 12V version. With +5% tolerance that version could reach 29.4 V, so it is not a safe match for a 28 V port."
+  },
+  {
+   "product": "BougeRV 200W N-Type Bifacial",
+   "label": "Store price, either voltage",
+   "value": "$179.99 for 1, 12V or 24V version, both in stock",
+   "source": "https://www.bougerv.com/products/topcon-16bb-200-watt-solar-panel",
+   "source_title": "BougeRV N-Type 12V/24V 200 Watt Bifacial 16BB Solar Panel",
+   "read": "2026-12-30",
+   "note": "The buyer has to choose the voltage at checkout; the 24V version is listed first."
+  },
+  {
+   "product": "BougeRV 200W ShadePower",
+   "label": "Store price",
+   "value": "$209.99 for 1, in stock",
+   "source": "https://www.bougerv.com/products/200-watt-n-type-shade-power-rigid-solar-panel",
+   "source_title": "BougeRV 200W N-Type ShadePower Solar Panel",
+   "read": "2026-12-30",
+   "note": "ChatGPT showed $219.99. The page's electrical table could not be read today."
+  },
+  {
+   "product": "Newpowa 200W 24V",
+   "label": "Electrical ratings",
+   "value": "Voc 48.68 V, Vmp 41.48 V, Isc 5.15 A, Imp 4.84 A; Voc coefficient -0.36%/K; $199.50",
+   "source": "https://www.newpowa.com/new-200w-24v-monocrystalline-solar-panel/",
+   "source_title": "New 200W 24V Monocrystalline Solar Panel (Newpowa)",
+   "read": "2026-12-30",
+   "note": "Maker's page. One panel only on a 60 V port. The page text also mentions $229.99, so its prices conflict."
+  },
+  {
+   "product": "ECO-WORTHY 195W N-Type Bifacial",
+   "label": "Maker's ratings and price",
+   "value": "Vmp 20.2 V, Voc 21.2 V ±3%, Isc 11.60 A ±3%, max current 9.65 A, 23.15 lb; $130.00",
+   "source": "https://www.eco-worthy.com/products/eco-worthy-195w-n-type-18bb-bifacial-solar-panel-with-25-high-conversion-efficiency-ideal-for-rv-boat-roof-farm-home-off-grid-applications",
+   "source_title": "ECO-WORTHY 195W N-Type 18BB Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "195 W, so just short of the 200 W line. The listed Vmp is 95% of Voc, against 85% on the HQST, so the Voc looks like a listing error; confirm it before pairing the panel with a 28 V or 30 V port."
+  },
+  {
+   "product": "EcoFlow RIVER 3",
+   "label": "Solar port limit",
+   "value": "11-30 V, 8 A, 110 W max; panel output voltage must be less than 30 V 'to avoid product damage'",
+   "source": "https://manuals.ecoflow.com/us/product/river-3?lang=en_US",
+   "source_title": "EcoFlow RIVER 3 User Manual (US)",
+   "read": "2026-12-30",
+   "note": "HQST (22.4 V) fits. JJN (28.1 V) fits at 77 °F with a 6.8% margin. Renogy N-Type (37.44 V) and ShadowFlux (36.5 V) do not. The port takes 110 W at most, so half of any 200 W panel goes unused."
+  },
+  {
+   "product": "DJI Power 1000 and Power 500",
+   "label": "Rule for non-DJI panels",
+   "value": "Open-circuit voltage under 30 V; no panel over 200 W; 400 W total per MPPT module (300 W on Power 500)",
+   "source": "https://support.dji.com/help/content?customId=en-us03400009834&spaceId=34&re=US&lang=en",
+   "source_title": "DJI Support: using solar panels not officially recommended",
+   "read": "2026-12-30",
+   "note": "DJI's own exclusion. HQST and JJN 200W qualify; Renogy N-Type and ShadowFlux are out on voltage; JJN's 215 W panel is over the 200 W per-panel cap."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Solar port limit",
+   "value": "12-28 V, 10 A, 200 W max",
+   "source": "https://ryzzun.com/how-to-charge-bluetti-with-solar-panel/",
+   "source_title": "How to Charge a BLUETTI With a Solar Panel",
+   "read": "2026-12-30",
+   "note": "Third-party table. HQST (22.4 V) fits; JJN (28.1 V) is over by 0.1 V even before cold; both Renogy panels are well over. BLUETTI's own manual PDF downloaded but its text could not be read here."
+  },
+  {
+   "product": "EcoFlow DELTA 3",
+   "label": "Solar port limit",
+   "value": "11-60 V, 15 A, 500 W max; total panel Voc within 60 V and short-circuit current within 15 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Any one panel here fits. Pairs, our arithmetic: HQST in series 44.8 V and 11.04 A fits, in parallel 22.08 A does not. JJN in series 56.2 V fits only when warm, in parallel 18.24 A does not. ShadowFlux in parallel 36.5 V and 13.72 A fits, in series 73 V does not."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Solar port limit",
+   "value": "11-28 V at 8.2 A; 29-60 V at 14.5 A (600 W max)",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 product page",
+   "read": "2026-12-30",
+   "note": "Maker's spec line. The low-voltage band's 8.2 A cap is what limits 12 V-class 200 W panels."
+  },
+  {
+   "product": "HQST 200W N-Type on Anker SOLIX C1000 Gen 2",
+   "label": "Most one panel can deliver",
+   "value": "about 156 W",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 product page",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 19.02 V × 8.2 A = 156 W, using the HQST ratings above. Two in parallel stay in the same band, so the cap is still about 156 W. The panel's 10.5 A is over the 8.2 A limit."
+  },
+  {
+   "product": "JJNSOLAR 200W and Renogy 200W on Anker SOLIX C1000 Gen 2",
+   "label": "Most one panel can deliver",
+   "value": "JJN at least about 180 W; Renogy N-Type and ShadowFlux up to their full 200 W",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 product page",
+   "read": "2026-12-30",
+   "note": "Our arithmetic from rated figures. JJN: 200 W ÷ 9.12 A Isc = 21.9 V as the lowest possible Vmp, × 8.2 A = 180 W. Renogy: about 6.4 A at 31 V, under both current caps."
+  },
+  {
+   "product": "general",
+   "label": "Cold-weather limit for a JJN pair in series on a 60 V port",
+   "value": "Passes 60 V somewhere between about 43 °F and 28 °F",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jjn-bifacial-200w",
+   "source_title": "JJN Bifacial 200W review (OutdoorGearLab)",
+   "read": "2026-12-30",
+   "note": "Estimate. 2 × 28.1 = 56.2 V, so a 6.8% rise reaches 60 V. At Newpowa's published -0.36%/K that is 19 °C below 25 °C; at an assumed -0.25%/K it is 27 °C below. JJN's own coefficient was not found. The same math applies to one JJN panel on a 30 V port. An HQST pair at 44.8 V needs a 34% rise."
+  },
+  {
+   "product": "general",
+   "label": "200 W panel on a 12 V battery with a PWM controller",
+   "value": "HQST about 151 W; Renogy N-Type about 93 W; ShadowFlux about 92 W",
+   "source": "https://www.rvpartsgiant.com/blogs/blog/renogy-200w-shadowflux-solar-panel-guide",
+   "source_title": "Renogy ShadowFlux 200W: Full Specs, Size, Weight & Wiring (RV Parts Giant)",
+   "read": "2026-12-30",
+   "note": "The source says PWM pulls the panel down to battery voltage and 'wastes a large share of its output'. The watts are our estimate: rated Imp × 14.4 V charging voltage (10.5, 6.45 and 6.38 A)."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Store price",
+   "value": "$119.99 for 1, in stock; the 2-panel and 3-panel options are sold out",
+   "source": "https://hqsolarpower.com/products/hqst-200w-16bb-n-type-high-efficiency-monocrystalline-solar-panel",
+   "source_title": "HQST 200W N-Type Solar Panel (HQST US store)",
+   "read": "2026-12-30",
+   "note": "4 panels $457.98, in stock."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Amazon price",
+   "value": "$119.99",
+   "source": "https://www.amazon.com/dp/B0GJZZVNHV",
+   "source_title": "HQST 200W Solar Panel, N-Type, 16BB, up to 25.4% Efficiency, IP65",
+   "read": "2026-12-30",
+   "note": "ASIN B0GJZZVNHV, read with amzcheck. Same price as HQST's store. HQST is not on the program list, so the Amazon listing is a linkable row."
+  },
+  {
+   "product": "HQST 200W N-Type Bifacial",
+   "label": "Price, store and Amazon",
+   "value": "$129.99 at HQST; $145.03 on Amazon (ASIN B0GL88FCYB)",
+   "source": "https://hqsolarpower.com/products/hqst-compact-bifacial-200w-n-type-16bb-solar-panel-with-all-black-design",
+   "source_title": "HQST Bifacial 200W Compact N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Amazon price read with amzcheck the same day."
+  },
+  {
+   "product": "Renogy 200W N-Type and ShadowFlux",
+   "label": "Store price",
+   "value": "N-Type $179.99; ShadowFlux $239.99; both in stock",
+   "source": "https://www.renogy.com/products/200w-n-type-high-efficiency-solar-panel",
+   "source_title": "200W N-Type High Efficiency Solar Panel (Renogy US)",
+   "read": "2026-12-30",
+   "note": "Single panels."
+  }
+ ],
+ "unsourced": [
+  "Maker-page electrical tables for HQST, JJNSOLAR 200W and 215W, Renogy N-Type and ShadowFlux, and BougeRV ShadePower: the store pages returned HTTP 429 or a title only on repeated tries, so the panel ratings above come from named third-party pages. Re-read the maker pages before publishing.",
+  "Whether JJNSOLAR's current N-type 200 W has the 28.1 V Voc OutdoorGearLab lists. A search summary of JJN's own page says 28.1 V, 9.12 A, 23.4 V and 8.55 A, but the page was not opened, and another JJN 200 W kit on Amazon is summarized at 22.44 V.",
+  "JJNSOLAR and HQST temperature coefficients for Voc: looked on store pages, reviews and search; none found.",
+  "Voc and Vmp for JJNSOLAR's 215 W panel: not in the store text or any page opened.",
+  "Anker's C1000 Gen 2 manual wording on wiring. A search summary says panels 'must be connected in parallel' with Voc within 60 V and Isc within 15 A, but Anker's support page would not load; FitMyPower instead advises series. Do not recommend a two-panel wiring for this station until the manual is read.",
+  "BLUETTI's own text for the Elite 30 V2's 28 V limit: the manual PDF was fetched but no text could be extracted.",
+  "Jackery Explorer 1000 v2 limits (16-60 V, 10.5 A per port, 200 W per port) appear on a third-party guide (gridgetaway.com); Jackery's FAQ returned HTTP 403 and its manual PDF could not be read, so they are left out of the findings.",
+  "Renogy's own statement on PWM controllers for ShadowFlux: seen only in a search summary.",
+  "Amazon price for the ECO-WORTHY 195 W (B0FW4VWLJN) and JJN 215 W (B0HG931H1T): Amazon blocked the check."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 126,
+  "cost_usd_list": 3.971582199999999
+ }
+}

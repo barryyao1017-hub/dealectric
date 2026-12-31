@@ -1,0 +1,188 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got that we could open states that a power station's solar port has an amp limit as well as a volt limit: EcoFlow's DELTA 3 manual requires total Voc within 60 V and total Isc within 15 A 'to avoid product damage', so one 400 W-class rigid panel fits and a pair fails in series and in parallel.",
+ "standout": 2,
+ "standout_why": "Opened and compared: both A1 SolarStore Arizona listings (the Phoenix one at its clean URL, without the tracking suffix ChatGPT got), which give per-panel Voc but no Isc, amp-limit or station-matching text in the parts read. Also opened from the wider top results: solartap.com 'Best 400W Solar Panels (2026)', which covers cold Voc and PWM vs MPPT but lists no Isc and no station amp limit, and costofsolarpower.com, which has nothing on amps or volts. ChatGPT's own answer says only that 'maximum input voltage and amperage' matter, with no numbers. Not readable today: SanTan Solar's two pages and PDF (403), Home Depot (403), Renogy's US product page and powerfitshop (429). Scored 2, not 3, because those cited pages could not be checked. PWM vs MPPT is not new, since solartap already has it.",
+ "decides": "It favors a panel sold singly. On a 60 V / 15 A input the second panel of a pair cannot be used, so per-watt prices that need two panels (Renogy, sold from 2) or ten (A1's Sunpro 440 W) do not help that shopper. JJNSOLAR's 425 W is $349 for one before our code, against $499.99 for one BougeRV 400 W, so this supports it as the pick among the partner panels checked. It does not make it cheaper than SanTan's pickup panels as ChatGPT quoted them ($145 to $169); those win on price for an Arizona buyer who can collect. It also weakens ChatGPT's 'pay $24 more for the 455 W' advice for anyone on a 10 A input: Voc x 10 A caps the JA 455 W at 395 W and the Renogy 400 W at 394 W. For a 20 A station, a home inverter or a large MPPT controller the pair prices count again. JJNSOLAR's own Isc still has to be read on its page before the page says its panels fit a 15 A input.",
+ "candidates": [
+  "JJNSOLAR 425W N-Type Bifacial",
+  "JJNSOLAR 450W N-Type Bifacial",
+  "Renogy 400W N-Type Bifacial (RSP400DCT-108x2)",
+  "BougeRV 400W N-Type Rigid Bifacial",
+  "JA Solar 455W N-Type Bifacial (JAM54D40-455/LB)",
+  "Sunpro Power 440W TOPCon Bifacial (SPDG440-N108M10)",
+  "Alexus Solar 400W Mono (ALEX-400-B-54-S)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Station limit in the maker's words (EcoFlow DELTA 3, model EF-DL-H10-3)",
+   "value": "Total Voc 'within 60V' and 'the total Isc (short circuit current) is within 15A to avoid product damage'; solar input 11-60 V, 15 A, 500 W max",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Portable Power Station User Manual",
+   "read": "2026-12-30",
+   "note": "The manual limits Isc, which is higher than the operating current (Imp) many listings lead with."
+  },
+  {
+   "product": "general",
+   "label": "EcoFlow's worked example with two 400 W rigid panels",
+   "value": "Neither wiring can be used: series gives 74.2 V x 12.9 A = about 957 W; parallel gives 37.1 V at 25.8 A, over the 15 A limit",
+   "source": "https://www.ecoflow.com/ph/support/faq?page=29",
+   "source_title": "EcoFlow Support FAQ: How many solar panels can be used with EcoFlow DELTA 3 or DELTA 3 Plus, and what is the solar charging power?",
+   "read": "2026-12-30",
+   "note": "Philippine edition of EcoFlow's support site; the US page 29 shows other entries. EcoFlow rejects series on the 500 W limit; 74.2 V is also over the 60 V range. It says: 'All three conditions must be met; exceeding any one of them means the solar panels cannot be used.' The same entry says a station with overcurrent protection limits input to its maximum current, so do not write that a pair always causes damage."
+  },
+  {
+   "product": "general",
+   "label": "Amp limit that steps with voltage (Anker SOLIX C1000 Gen 2)",
+   "value": "11-28 V at 8.2 A; 29-60 V at 14.5 A; 600 W max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2",
+   "read": "2026-12-30",
+   "note": "400 W-class rigid panels run at about 31 to 34 V, inside the higher band at rated conditions."
+  },
+  {
+   "product": "general",
+   "label": "10 A station limit (BLUETTI AC180)",
+   "value": "12-60 V, 10 A max, 500 W max; open-circuit voltage over 60 V 'will damage the device' and 'It's not covered in the warranty'",
+   "source": "https://www.manualslib.com/manual/3270655/Bluetti-Ac180.html",
+   "source_title": "BLUETTI AC180 User Manual (ManualsLib copy)",
+   "read": "2026-12-30",
+   "note": "Third-party host of BLUETTI's manual."
+  },
+  {
+   "product": "general",
+   "label": "20 A station limit (BLUETTI Elite 100 V2)",
+   "value": "1,000 W max, 12-60 V, 20 A max",
+   "source": "https://www.bluettipower.com/products/elite-100-v2",
+   "source_title": "BLUETTI Elite 100 V2",
+   "read": "2026-12-30",
+   "note": "Two Renogy 400 W panels in parallel run at 2 x 11.76 = 23.5 A, so a 20 A input would hold back some of a pair in full sun. Our arithmetic; the page does not say whether exceeding 20 A is allowed."
+  },
+  {
+   "product": "JA Solar 455W N-Type Bifacial (JAM54D40-455/LB)",
+   "label": "Voc / Vmp / Isc / Imp",
+   "value": "39.50 V / 33.00 V / 14.56 A / 13.79 A",
+   "source": "https://solartechonline.com/blog/ja-solar-450w-complete-guide/",
+   "source_title": "JA Solar 450W Complete Guide",
+   "read": "2026-12-30",
+   "note": "The article's summary of JA's datasheet, not the datasheet itself. SanTan's listing was not readable, so its exact JA model code is an assumption. On a 10 A input the ceiling is Voc x 10 A = 395 W, and about 330 W at the rated operating voltage. Under 15 A Isc, so one panel fits a DELTA 3."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial (RSP400DCT-108x2)",
+   "label": "Voc / Vmp / Isc / Imp",
+   "value": "39.42 V / 34.0 V / 13.06 A / 11.76 A",
+   "source": "https://www.mygenerator.com.au/product/renogy-2x-400w-monocrystalline-bifacial-solar-panel",
+   "source_title": "Renogy 2x 400W Monocrystalline Bifacial Solar Panel (My Generator)",
+   "read": "2026-12-30",
+   "note": "Dealer page with the same model code; Renogy's US page answered 429 today. One panel fits 60 V / 15 A. On a 10 A input the ceiling is 394 W, and about 340 W at the rated operating voltage. Two in series are 78.8 V, over 60 V; two in parallel are 26.1 A Isc, over 15 A."
+  },
+  {
+   "product": "Sunpro Power 440W TOPCon Bifacial (SPDG440-N108M10)",
+   "label": "Voc / Vmp / Isc / Imp, Voc temperature coefficient",
+   "value": "38.53 V / 32.09 V / 14.43 A / 13.72 A; -0.25%/°C",
+   "source": "https://solarproof.com.au/products/SPDG440-N108M10.php",
+   "source_title": "SPDG440-N108M10 Solar Panel (Solar Proof)",
+   "read": "2026-12-30",
+   "note": "Database page that says to verify with the manufacturer; A1's page confirms Voc 38.53 V. Cold check: 38.53 x (1 + 0.0025 x 45) = 42.9 V at -20 °C, so one panel stays under 60 V in deep cold."
+  },
+  {
+   "product": "Sunpro Power 440W TOPCon Bifacial (SPDG440-N108M10)",
+   "label": "The $145.20 price ChatGPT quoted has a 10-panel minimum",
+   "value": "$145.20 each, 'Minimum order – 10 panels' ($1,452 for ten before delivery)",
+   "source": "https://a1solarstore.com/sunpro-power-440w-solar-panel-108-cell-topcon-bifacial-all-black-spdg440-n108m10-clearance.html",
+   "source_title": "Sunpro Power 440W Solar Panel SPDG440-N108M10, clearance (A1 SolarStore)",
+   "read": "2026-12-30",
+   "note": "ChatGPT called it 'Best price per watt on this shortlist' without the minimum. Delivery is unclear: the page lists LTL curbside as free, says 'Check fee at Checkout', and its FAQ gives a standard $250 for up to 11 panels. Do not state a delivered price."
+  },
+  {
+   "product": "Alexus Solar 400W Mono (ALEX-400-B-54-S)",
+   "label": "Voc, and stock at A1 SolarStore",
+   "value": "37.21 V; out of stock at A1 SolarStore",
+   "source": "https://a1solarstore.com/alexus-solar-400w-solar-panel-108-cell-perc-all-black-alex-400-b-54-s.html",
+   "source_title": "Alexus Solar 400W Solar Panel 108 Cell PERC All Black (A1 SolarStore)",
+   "read": "2026-12-30",
+   "note": "A1's stock only. SanTan's $145 listing could not be opened, so its price and stock are unchecked."
+  },
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Price by pack",
+   "value": "$349 for 1; $650 for 2; $960 for 3; $1,280 for 4; all available",
+   "source": "https://jjnsolar.com/products/400w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "425W N-Type Bifacial Solar Panels (JJNSOLAR)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; store prices before code DEALECTRIC6. $0.82 a watt for one, $0.76 as a pair. The existing record's pack prices ($569 / $849 / $1,124, seen 2026-12-23) are out of date."
+  },
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Electrical figures from a third-party page",
+   "value": "Maximum voltage 38 V; output voltage 31.05 V; amperage capacity 13.78 A",
+   "source": "https://ecogardenhouse.com/jjn-425w-bifacial-solar-panel-review/",
+   "source_title": "JJN 425W Bifacial Solar Panel Review 2026 (ecogardenhouse.com)",
+   "read": "2026-12-30",
+   "note": "Published 2026-12-12, byline 'Editor In Chief', no measurements. The page does not label the figures as Voc, Vmp or Isc and gives an odd model code (AMC-400-SSP-1). A weak source: confirm on JJNSOLAR's own page before printing."
+  },
+  {
+   "product": "JJNSOLAR 450W N-Type Bifacial",
+   "label": "Smallest pack sold",
+   "value": "$699 for 2; $1,340 for 4; the 6- and 8-packs are unavailable; no single-panel option",
+   "source": "https://jjnsolar.com/products/425w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "450W N-Type Bifacial Solar Panels UL Certified (JJNSOLAR)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. The URL slug says 425w but the listing is the 450 W panel."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial",
+   "label": "Smallest pack sold",
+   "value": "$659.99 for 2; $1,293.99 for 4; $1,880.99 for 6; no single-panel option",
+   "source": "https://www.renogy.com/products/400w-n-type-bifacial-solar-panel",
+   "source_title": "400W N-Type Bifacial Solar Panel (Renogy US)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. $0.82 a watt only if both panels can be used."
+  },
+  {
+   "product": "BougeRV 400W N-Type Rigid Bifacial",
+   "label": "Price for one",
+   "value": "$499.99 for 1",
+   "source": "https://www.bougerv.com/products/bougerv-400-watt-16bb-mono-solar-panel",
+   "source_title": "BougeRV 400 Watt N-Type Rigid Bifacial 16BB Mono Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. $1.25 a watt."
+  },
+  {
+   "product": "general",
+   "label": "Why these panels need an MPPT controller on a 12 V battery",
+   "value": "60-cell modules with a Vmp of about 30 V 'are simply not suitable with PWM controllers'",
+   "source": "https://www.morningstarcorp.com/faq/what-are-the-different-types-of-solar-charge-controllers/",
+   "source_title": "What are the different types of solar charge controllers? (Morningstar)",
+   "read": "2026-12-30",
+   "note": "The candidates here are 108-half-cell panels at about 31 to 34 V Vmp, the same voltage class. Secondary point: solartap.com already covers it."
+  },
+  {
+   "product": "general",
+   "label": "What a PWM controller does to panel voltage",
+   "value": "'The result is that the voltage of the array will be pulled down to near that of the battery.'",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Which solar charge controller: PWM or MPPT? (Victron Energy)",
+   "read": "2026-12-30",
+   "note": "Supports the Morningstar point."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 450W Isc, the most important open check. A search extract of JJNSOLAR's own page showed Voc 35.77 V, Isc 15.83 A, Vmp 29.89 V, Imp 15.06 A, but the page answered 429 on every try, including retries after longer waits, so it is not a finding. If confirmed, one 450 W panel alone exceeds the DELTA 3 manual's 15 A Isc limit, which would raise this angle to standout 3 and put the 425 W ahead of the 450 W for those stations.",
+  "JJNSOLAR 425W Voc, Isc and Vmp on the maker's page. Search extract only: 38.59 V, 13.81 A, 32.15 V; another JJNSOLAR page reportedly says 37 V. The page answered 429 on every try.",
+  "BougeRV 400W electrical figures on the maker's page. Search extract only: Voc 39.7 V, Vmp 33.16 V, Imp 12.36 A, no Isc. Page answered 429.",
+  "Renogy 400W temperature coefficients: Renogy's US page answered 429, and the text of its datasheet PDF could not be extracted here.",
+  "SanTan Solar's current prices, stock, pickup terms and exact JA Solar model code: both cited pages and the PDF returned 403. The $145 and $169 figures are ChatGPT's.",
+  "BLUETTI holding current to about 8 A below roughly 30 V: seen only in search extracts of BLUETTI community threads, which now redirect to a new forum that did not load.",
+  "A 15 A Isc limit in Anker's C1000 Gen 2 manual: seen only in search extracts of manual copies that could not be opened or read.",
+  "Measured output for any of these panels: none turned up in the pages opened; no dedicated search was made for each model."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 5.032551399999998
+ }
+}

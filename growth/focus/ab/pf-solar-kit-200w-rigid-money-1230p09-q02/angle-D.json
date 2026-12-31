@@ -1,0 +1,167 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got, as far as I could read them, states that the panel's open-circuit voltage decides which charger can take it: OutdoorGearLab lists its 182 W JJN panel at 28.1 V, above the 25 V limit Renogy gives for its Wanderer Li 30A PWM controller, while the HQST panel is listed at 22.4 V.",
+ "standout": 2,
+ "standout_why": "Compared with ChatGPT's answer and the results it got. ChatGPT mentions operating volts (19.02 V HQST, 31.3 V ShadowFlux) and says voltage could change the value, but names no limit, no controller type and no panel that fails. The Newpowa 24V page, read in full, gives Voc 48.68 V and 'Nominal 24V DC' and never mentions PWM. The JJNSOLAR, HQST and BougeRV store descriptions I could read give no controller limit, and JJNSOLAR's says only 'Compatible with 12V/24V/48V battery systems'. The Renogy description field came back empty. Not a 3 because the spec tables and FAQs on the HQST, Renogy and BougeRV product pages returned HTTP 429 on every try, so they may carry controller advice I did not see. Re-read those three pages before printing 'no rival says this'. The remaining results were not opened.",
+ "decides": "It splits the pick by charger. With an MPPT controller or a power station whose solar input accepts more than about 30 V, the JJNSOLAR 200W bifacial stays the value pick on OutdoorGearLab's 182 W, the best measured output in its table. With a cheap 12 V PWM controller such as the Wanderer Li 30A (25 V limit), or a small station that stops at 28 V such as the BLUETTI Elite 30 V2, a panel at 28.1 V open-circuit is over the limit before cold raises it further. There a panel of about 22 V, such as the HQST 200W at $119.99, is the right buy. Even where a PWM controller tolerates the voltage, it passes the panel's amps at battery voltage, so extra panel volts are lost. Caution: the 28.1 V figure is for the unit OutdoorGearLab tested, which it describes as 23% cells and does not call N-type. Confirm the current N-type panel's Voc on JJNSOLAR's page before printing it for that model.",
+ "candidates": [
+  "JJNSOLAR 200W N-Type Bifacial",
+  "HQST 200W N-Type 16BB",
+  "ECO-WORTHY 195W N-Type 18BB Bifacial (just short of 200 W)",
+  "Newpowa 200W 24V",
+  "Renogy 200W N-Type Bifacial"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What a PWM controller does to the panel",
+   "value": "\"The PWM controller is in essence a switch that connects a solar array to a battery. The result is that the voltage of the array will be pulled down to near that of the battery.\"",
+   "source": "https://www.victronenergy.com/blog/2014/7/21/which-solar-charge-controller-pwm-or-mppt",
+   "source_title": "Victron Energy: Which solar charge controller: PWM or MPPT?",
+   "read": "2026-12-30",
+   "note": "Maker's own words. The page also says that to fully exploit an MPPT controller \"the array voltage should be substantially higher than the battery voltage.\""
+  },
+  {
+   "product": "general",
+   "label": "Maximum solar voltage on Morningstar PWM controllers, 12 V battery",
+   "value": "30 V",
+   "source": "https://www.morningstarcorp.com/support/support-faqs/",
+   "source_title": "Morningstar Support FAQs",
+   "read": "2026-12-30",
+   "note": "\"The maximum solar input voltage rating for a 12V Battery System is 30V, which equates to using a 36 cell solar panel.\" For a 72-cell panel on a 12 V battery it says: \"The solar panel will operate too far off its power point (very inefficient).\" The page also says damage from an array above 30 Voc on a 12 V system is not covered by warranty (paraphrased by the page reader)."
+  },
+  {
+   "product": "Renogy Wanderer Li 30A PWM charge controller",
+   "label": "Maximum solar voltage and power",
+   "value": "25 V, 400 W on a 12 V battery",
+   "source": "https://jp.renogy.com/pages/wanderer-li-30a-pwm-charge-controller-faq",
+   "source_title": "Renogy: Wanderer Li 30A PWM Charge Controller FAQ",
+   "read": "2026-12-30",
+   "note": "\"The maximum solar voltage that can be connected is 25 V and the maximum solar power is 400W for 12V.\" This is Renogy's Japan site; the US product page returned HTTP 429. A copy of the spec sheet at https://sites.google.com/view/renogy-30a-pwm-controller/home also reads \"Max. PV Input Voltage: 25 VDC\"."
+  },
+  {
+   "product": "Renogy Wanderer Li 30A PWM charge controller",
+   "label": "Price",
+   "value": "$32.99",
+   "source": "https://www.renogy.com/products/wanderer-li-30a-pwm-charge-controller",
+   "source_title": "Renogy US store: Wanderer Li 30A PWM Charge Controller",
+   "read": "2026-12-30",
+   "note": "Read with the store checker; in stock."
+  },
+  {
+   "product": "Renogy 200W 12V Starter Solar Panel Kit",
+   "label": "Controller in the kit",
+   "value": "Wanderer Li 30A PWM",
+   "source": "https://www.renogy.com/products/200-watt-12-volt-solar-starter-kit",
+   "source_title": "Renogy US store: 200W 12V Starter Solar Panel Kit",
+   "read": "2026-12-30",
+   "note": "Store price $229.99. Renogy says to expand the kit to 400 W with \"more of the same solar panels\". A panel at 28.1 V open-circuit is over this controller's 25 V limit, so it is not an add-on for this kit."
+  },
+  {
+   "product": "JJN Bifacial 200W (unit OutdoorGearLab tested)",
+   "label": "Open-circuit voltage and short-circuit current",
+   "value": "28.1 V, 9.12 A",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab: JJN Bifacial 200W Review",
+   "read": "2026-12-30",
+   "note": "Listed spec, not a measurement. 28.1 V is 3.1 V over the Wanderer's 25 V limit and 0.1 V over a 28 V station input. The review calls the panel \"rated for both 12V and 24V systems\" and does not warn about controller limits. It describes 23% cells and does not say N-type, so it may predate the current version."
+  },
+  {
+   "product": "JJN Bifacial 200W (unit OutdoorGearLab tested)",
+   "label": "Measured output",
+   "value": "182 W of a claimed 200 W",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-portable-solar-panel",
+   "source_title": "OutdoorGearLab: Best Portable Solar Panels",
+   "read": "2026-12-30",
+   "note": "Panels charged a Jackery 1000 power station (1,070 Wh) for two hours on a clear day at 6,300 ft and 55 to 65°F. The figure was not taken on a PWM controller, so it does not carry over to one."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Maker's compatibility wording and price",
+   "value": "\"Compatible with 12V/24V/48V battery systems and solar generators\"; $169.00",
+   "source": "https://jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "JJNSOLAR US store: 200W N-Type Bifacial Solar Panels",
+   "read": "2026-12-30",
+   "note": "Single-panel variant 200Wx1, in stock, read with the store checker. The store description names no controller type and no voltage limit."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Voltage and current",
+   "value": "Voc 22.4 V, Vmp 19.02 V, Imp 10.50 A, Isc 11.04 A",
+   "source": "https://www.offgridbenchmark.com/solar-panels/reviews/hqst-200w-mono/",
+   "source_title": "Off Grid Benchmark: HQST 200W N-Type Solar Panel Review 2026",
+   "read": "2026-12-30",
+   "note": "Off Grid Benchmark says it did not test the panel and took the figures from HQST's product page. SolarPowerPicks lists the same four figures for the bifacial version. At 22.4 V it sits 2.6 V under the Wanderer's 25 V limit."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Price",
+   "value": "$119.99",
+   "source": "https://hqsolarpower.com/products/hqst-200w-16bb-n-type-high-efficiency-monocrystalline-solar-panel",
+   "source_title": "HQST store: 200W N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "One panel, in stock, compare-at price $159.99. Read with the store checker."
+  },
+  {
+   "product": "ECO-WORTHY 195W N-Type 18BB Bifacial",
+   "label": "Voltage, current and price",
+   "value": "Voc 21.2 V ±3%, Vmp 20.2 V, Isc 11.60 A ±3%, Imp 9.65 A; $130.00",
+   "source": "https://www.eco-worthy.com/products/eco-worthy-195w-n-type-18bb-bifacial-solar-panel-with-25-high-conversion-efficiency-ideal-for-rv-boat-roof-farm-home-off-grid-applications",
+   "source_title": "ECO-WORTHY US store: 195W N-Type 18BB Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "Maker's claims, read with the store checker. Rated 195 W, so just short of the 200 W line. Its voltage suits a 25 V PWM controller."
+  },
+  {
+   "product": "Newpowa 200W 24V",
+   "label": "Voltage, current and price",
+   "value": "Voc 48.68 V, Vmp 41.48 V, Imp 4.84 A, Isc 5.15 A; $199.50",
+   "source": "https://www.newpowa.com/new-200w-24v-monocrystalline-solar-panel/",
+   "source_title": "Newpowa: New 200W 24V Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "One of ChatGPT's results. Labelled \"Nominal 24V DC\"; the page never mentions PWM. Its Voc is over both the 25 V Wanderer limit and Morningstar's 30 V limit for a 12 V battery."
+  },
+  {
+   "product": "Renogy 200W N-Type Bifacial",
+   "label": "Open-circuit voltage",
+   "value": "29.6 V (Vmp 25 V, Imp 8 A)",
+   "source": "https://computingforgeeks.com/best-solar-panel-power-station/",
+   "source_title": "ComputingForGeeks: Best Solar Panel for a Power Station",
+   "read": "2026-12-30",
+   "note": "ComputingForGeeks quotes Renogy's rating and marks the panel \"No, Voc over 28V\" for the Anker SOLIX C300 DC and BLUETTI Elite 30 V2. This page was not among ChatGPT's results, but it already makes the 28 V point for that panel."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Solar input window",
+   "value": "12-28 V, 10 A, 200 W",
+   "source": "https://computingforgeeks.com/best-solar-panel-power-station/",
+   "source_title": "ComputingForGeeks: Best Solar Panel for a Power Station",
+   "read": "2026-12-30",
+   "note": "The same table lists the Anker SOLIX C300 DC at 11-28 V, 100 W. The page says these stations \"stop at 28V, so they want a single 100W-class panel and nothing in series.\""
+  },
+  {
+   "product": "general",
+   "label": "Most a PWM controller could pass into a 12 V battery from each panel (our arithmetic)",
+   "value": "HQST about 149 W, JJN about 123 W, Newpowa 24V about 70 W",
+   "source": "https://www.victronenergy.com/blog/2014/7/21/which-solar-charge-controller-pwm-or-mppt",
+   "source_title": "Victron Energy: Which solar charge controller: PWM or MPPT?",
+   "read": "2026-12-30",
+   "note": "Calculated, not measured. Short-circuit amps x an assumed 13.5 V charging voltage: 11.04 x 13.5 = 149; 9.12 x 13.5 = 123; 5.15 x 13.5 = 70. These are ceilings, because working current is a little lower. They ignore the voltage limits above, which rule out the JJN and Newpowa on a 25 V controller."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR's own voltage table for the current N-type 200W and the 215W. Search summaries gave 28.1 V Voc, 23.4 V Vmp, 9.12 A Isc and 8.55 A Imp for the 200W, but jjnsolar.com returned HTTP 429 and the Amazon and eBay listings returned 503 and 403.",
+  "Spec tables and any controller advice on the HQST, Renogy and BougeRV product pages: HTTP 429 on every attempt. HQST volts therefore come from reviewers quoting HQST. Search summaries also showed other HQST Vmp figures (19.2 V and 21.08 V).",
+  "BougeRV ShadePower volts: our record lists 36.4 V open-circuit, but I could not open BougeRV's page to re-read it.",
+  "BLUETTI's own manual wording on the 28 V limit. Search summaries quote \"Do not use solar panels with open circuit voltage higher than 28V\", but the PDF could not be read here and the HTML copies returned 403.",
+  "Renogy Voyager 20A PWM limit on a 12 V battery: Renogy's FAQ says 15 V-55 V, while search summaries of its product page and manual say 25 V. Left out because they conflict.",
+  "A measured test of any of these 200 W panels on a PWM controller against an MPPT controller.",
+  "Victron's worked PWM and MPPT power figures: the white paper PDF downloaded but its text could not be extracted here."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 122,
+  "cost_usd_list": 3.7759082
+ }
+}

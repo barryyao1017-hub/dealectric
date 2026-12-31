@@ -1,0 +1,376 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got states that the Anker S2000 bundle it recommended accepts only 400 W from its 800 W alternator charger (Anker's own Best Buy answer), or that the pairing with a published reading, BLUETTI's Elite 200 V2 + Charger 2, put 712 W into the station.",
+ "standout": 3,
+ "standout_why": "Compared against the EcoFlow US pages ChatGPT cited and the strongest outside rival, Station Arena's alternator-charger guide (2026-12-21). The EcoFlow DELTA 3 Max and 800W charger pages were read through the store product feed only, because the rendered pages returned HTTP 429. The feed text covers EcoFlow only and gives no reading taken at the station. Station Arena lists rated watts and arithmetic hours, does not mention the S2000 and cites no measured alternator watts. EcoFlow's DELTA 3 Max 500 W limit is weaker as a gap: Station Arena already pairs that station with the 500 W charger, and the unread part of EcoFlow's pages may state it.",
+ "decides": "It removes ChatGPT's Anker S2000 pick (400 W) and the in-stock EcoFlow DELTA 3 Max (500 W). The DELTA 3 Max Plus is out today because the station, its 800 W bundle and the separately sold adapter all show sold out at EcoFlow US. That leaves two BLUETTI Charger 2 bundles orderable from the maker as one kit. Elite 200 V2 + Charger 2 ($1,349) is the evidence-backed pick: 712 W read at the station, 2,600 W output. Elite 200 mini + Charger 2 ($1,249) wins on price and weight (41.4 lb against 53.4 lb), but I found no alternator reading for it and it runs only 1,500 W. Anker C2000 Gen 2 is the third 800 W-rated choice, but Anker's charger is sold out at Anker and the station ships in 5 to 13 weeks. The Solar Lab caveat needs softening: its 500 W ceiling was found in Canada, and it says US users do not seem to have the issue.",
+ "candidates": [
+  "BLUETTI Elite 200 V2 + Charger 2",
+  "BLUETTI Elite 200 mini + Charger 2",
+  "Anker SOLIX C2000 Gen 2 + 800W Alternator Charger",
+  "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger",
+  "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+  "EcoFlow DELTA 3 Max + 500W Alternator Charger",
+  "Anker SOLIX S2000 + 800W Alternator Charger",
+  "OUPES Mega 2 V2 + 800W Alternator Charger",
+  "DJI Power 2000 + 1kW Super Fast Car Charger",
+  "BLUETTI AC200L + Charger 2",
+  "BLUETTI Apex 200 + Charger 2",
+  "BLUETTI FridgePower + Charger 2 + DC Hub",
+  "Jackery Explorer 2000 v2 + DC-DC Alternator Charger",
+  "Jackery HomePower 2000 Plus v2"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX S2000 + 800W Alternator Charger",
+   "label": "Why it loses: real input limit",
+   "value": "400 W max",
+   "source": "https://www.bestbuy.com/site/questions/anker-solix-s2000-portable-power-station-w-alternator-chargerpeak-3000w-battery-solar-generator-for-emrgency-home-backup-2010-wh-capacity/12833590/question/c8567b9c-1991-3fea-88a4-34b7825fef05",
+   "source_title": "Best Buy Q&A, Anker SOLIX S2000 w/ Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Answer posted by 'Anker Team', shown as 4 months ago: 'The S2000 XT60 input port supports up to 400W max.' Arithmetic: 2,010 Wh / 400 W = about 5.0 hours before losses, twice what ChatGPT's 800 W table implies."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "DC input spec, maker's page",
+   "value": "11-28 V 8.2 A; 28-60 V 12.5 A; 400 W max",
+   "source": "https://www.ankersolix.com/s2000",
+   "source_title": "Anker SOLIX S2000",
+   "read": "2026-12-30",
+   "note": "Listed as 'MPPT Input'. Agrees with the Anker Team answer. The page does not mention the alternator charger."
+  },
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "Retailer that states the limit",
+   "value": "Up to 400 W from the vehicle; $1,069.99, unavailable",
+   "source": "https://ecosolarkits.com/products/anker-solix-s2000-alternator-charger",
+   "source_title": "Anker SOLIX S2000 + Alternator Charger | 400W In-Vehicle Charging",
+   "read": "2026-12-30",
+   "note": "Read through the store product feed. Third source for 400 W."
+  },
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "Stock at Anker US",
+   "value": "Sold out",
+   "source": "https://www.ankersolix.com/products/s2000-alternator-charger",
+   "source_title": "Anker SOLIX S2000 + Alternator Charger - Anker SOLIX US",
+   "read": "2026-12-30",
+   "note": "No price rendered on the page I read. The Lowe's bundle ChatGPT showed at $1,048.99 returned HTTP 403, so that price is not re-read."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Station price, weight and shipping",
+   "value": "$749.99; 35.7 lb; orders from Dec 28 ship in 6-8 weeks",
+   "source": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Station only. The lightest 2 kWh station in this set, but short of 800 W."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Measured alternator charging",
+   "value": "760 W drawn from the alternator, 712 W reaching the station",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create A Van Life)",
+   "read": "2026-12-30",
+   "note": "Author Jesse, own van, readings dated 2026-09-03 from the BLUETTI app, not an external meter. All five readings were 758-760 W at the alternator. The page does not give the alternator rating or tie each reading to driving. Affiliate links; byline says no paid placements. Arithmetic: 2,073.6 Wh / 712 W = about 2.9 hours, ignoring any slowdown near full."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Maker's price",
+   "value": "$1,349.00, available to order",
+   "source": "https://www.bluettipower.com/products/charger-2-elite-200-v2",
+   "source_title": "Elite 200 V2 + Charger 2 | BLUETTI US",
+   "read": "2026-12-30",
+   "note": "Listed on Dealectric as bluetti-elite-200-v2-charger-2-bundle; the job's record gives $1,281.55 with code DEALECTRIC (cart test 2026-12-29)."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Ship date",
+   "value": "Late January for Elite 200 V2 orders placed on or after Dec 27 (PST)",
+   "source": "https://www.bluettipower.com/products/charger-2-elite-200-v2",
+   "source_title": "Elite 200 V2 + Charger 2 | BLUETTI US",
+   "read": "2026-12-30",
+   "note": "The page gives no separate date for Charger 2."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Weight, DC input and delivered energy",
+   "value": "53.4 lb; 1,000 W max, 12-60 V, 20 A; 1.91 kWh delivered in test",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "StorageReview: BLUETTI Elite 200 V2 review",
+   "read": "2026-12-30",
+   "note": "Published 2025-04-25. Test load for the 1.91 kWh discharge is not stated. Where it loses: 12 lb heavier and $100 more than the Elite 200 mini kit."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + Charger 2",
+   "label": "Maker's price and ship date",
+   "value": "$1,249.00; orders from Dec 13 (PST) ship starting Jan 18, in order of purchase",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-charger-2",
+   "source_title": "Elite 200 mini + Charger 2 | BLUETTI US",
+   "read": "2026-12-30",
+   "note": "Lowest-priced kit I read that is sold as one bundle, is rated 800 W from the alternator and can be ordered today. Separately: $849 + $449 = $1,298. No Dealectric record yet."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Weight and DC input",
+   "value": "41.4 lb; up to 1,000 W, 12-60 V, 25 A, XT60",
+   "source": "https://stationarena.com/versus/bluetti-elite-200-mini-vs-dji-power-2000",
+   "source_title": "Station Arena: Elite 200 mini vs DJI Power 2000",
+   "read": "2026-12-30",
+   "note": "Tyson's Gear Lab gives the same input limits. The port has room for Charger 2's 800 W. Where it loses: 1,500 W output, and I found no published alternator reading for it."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + Charger 2",
+   "label": "Calculated driving time",
+   "value": "2.5 hours",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Station Arena: Twenty-One Hours on the Car Socket, Under Three on the Alternator",
+   "read": "2026-12-30",
+   "note": "Arithmetic from the rated 800 W, not a test. Article dated 2026-12-21."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Second measured reading, US-market blog",
+   "value": "660-700 W from the alternator",
+   "source": "https://www.loveyourrv.com/bluetti-charger-2-dc-dc-power-station-charger-review/",
+   "source_title": "Love Your RV: BLUETTI Charger 2 review",
+   "read": "2026-12-30",
+   "note": "Ram 3500 with a 220 A alternator, feeding an Elite 100 V2 (1 kWh), engine running. The same review reports 800 W alternator plus 600 W solar with a B300K battery, but also 'up to 500 watts' underway and 250-300 W on an older boat engine. Affiliate links; BLUETTI supplied a battery."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Contrary test",
+   "value": "Never above 500 W on two units",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "The Solar Lab: BLUETTI Charger 2 Review",
+   "read": "2026-12-30",
+   "note": "Tested in Canada. 'People in the United States don't seem to have the same issue.' BLUETTI told them a software update fixes it, but neither unit would accept it. They do not recommend buying it. At 500 W a 2,073.6 Wh station needs about 4.1 hours."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator size for 800 W",
+   "value": "133 A or more on 12 V",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Station Arena: Twenty-One Hours on the Car Socket, Under Three on the Alternator",
+   "read": "2026-12-30",
+   "note": "Station Arena's report of BLUETTI's requirement; not re-read in BLUETTI's manual. It adds that owners report about 400 W on a 130 A alternator."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max + 500W Alternator Charger",
+   "label": "Price",
+   "value": "$1,039.00, available",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54692162928713",
+   "source_title": "EcoFlow DELTA 3 Max Series (2048Wh)",
+   "read": "2026-12-30",
+   "note": "Public variant 54692162928713. The members-only variant of the same pairing with a free bag shows $1,094. The best-value kit just short of the line."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Why it loses: needs the XT60 cable, which caps at 500 W",
+   "value": "500 W max",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-xt60-output-cable-1m",
+   "source_title": "EcoFlow Alternator Charger XT60 Output Cable (1m)",
+   "read": "2026-12-30",
+   "note": "EcoFlow: with this cable the charger 'offers a maximum output power of 500W'. The DELTA 3 Max manual (manuals.ecoflow.com/us/product/delta-3-max) tells owners to use this cable. EcoFlow South Africa rates the same station at 4.4 hours even with a 1,000 W charger. Station Arena gives 4.1 hours at 500 W."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger",
+   "label": "Price and stock",
+   "value": "$1,499.00, sold out",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-max-plus-portable-power-station-2048wh",
+   "source_title": "EcoFlow DELTA 3 Max Plus Portable Power Station (2048Wh)",
+   "read": "2026-12-30",
+   "note": "Every variant is unavailable, including the $1,199 station alone. EcoFlow: 'Available to Order Again in Early January.' Rated 3,000 W. Recheck in January."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus",
+   "label": "Extra part needed for 800 W",
+   "value": "DELTA Smart Adapter, $69.00, sold out",
+   "source": "https://us.ecoflow.com/products/delta-pro-to-smart-generator-adapter",
+   "source_title": "EcoFlow DELTA Smart Adapter",
+   "read": "2026-12-30",
+   "note": "Formerly the DELTA Pro to Smart Generator Adapter, which EcoFlow's 800W charger page says the Max Plus requires. The Max Plus + 800W bundle page says the adapter is included and ships separately, so this blocks buyers adding the charger later."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Price and stock at EcoFlow US",
+   "value": "$1,199.00, sold out",
+   "source": "https://us.ecoflow.com/products/800w-alternator-charger",
+   "source_title": "EcoFlow 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "ChatGPT's first pick. The page names the stations that need the adapter, and the DELTA 2 Max is not among them. It loses on availability: no US maker bundle today."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Reported charging draw",
+   "value": "780-795 W",
+   "source": "https://batteryskills.com/ef-ecoflow-800w-alternator-charger-review/",
+   "source_title": "Battery Skills: EcoFlow 800W Alternator Charger review",
+   "read": "2026-12-30",
+   "note": "Weak source: Bernard Ryan reports it on a 2022 SUV, but the page has no photos or logs, carries conflicting dates and charge times, and is affiliate-funded. Use only with that caveat."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Charger price",
+   "value": "$269.00 at EcoFlow US, available; $259.00 on Amazon",
+   "source": "https://us.ecoflow.com/products/800w-alternator-charger",
+   "source_title": "EcoFlow 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Amazon price read the same day on ASIN B0DSBZVPS6."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Measured output",
+   "value": "800 W, held with accessories on",
+   "source": "https://www.thesolarlab.com/review/ecoflow-800w-alternator-charger-review",
+   "source_title": "The Solar Lab: EcoFlow 800W Alternator Charger Review",
+   "read": "2026-12-30",
+   "note": "Jeep Wrangler feeding a 3.6 kWh DELTA Pro, not a 2 kWh station."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 + 800W Alternator Charger",
+   "label": "Rated driving recharge",
+   "value": "800 W, 100% in about 3 hours",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2",
+   "read": "2026-12-30",
+   "note": "Anker's claim. Same page: 2,400 W output, 41.7 lb, and orders from Dec 24 ship within 5-13 weeks. I found no independent alternator reading."
+  },
+  {
+   "product": "Anker SOLIX 800W Alternator Charger",
+   "label": "Stock at Anker US",
+   "value": "Sold out",
+   "source": "https://www.ankersolix.com/products/alternator-charger",
+   "source_title": "Anker SOLIX Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Why the C2000 Gen 2 route loses today: the maker cannot supply the part that makes it 800 W."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 + Alternator Charger",
+   "label": "Amazon bundle price",
+   "value": "$1,499.99",
+   "source": "https://www.amazon.com/dp/B0FVFK7Z29",
+   "source_title": "Anker SOLIX C2000 Gen2 Portable Power Station & Alt Charger, 2048Wh, 2400W",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck. Bought apart on Amazon: station $949.98 (B0FVFGL38H) + charger $419.99 (B0GQ2PFNQ5) = $1,369.97. Anker is a program brand, so this is price context only, never an Amazon row."
+  },
+  {
+   "product": "OUPES Mega 2 V2 + 800W Alternator Charger",
+   "label": "Price and stock",
+   "value": "Bundle $899.00, sold out; charger alone $250.00, available",
+   "source": "https://oupes.com/products/oupes-800w-alternator-charger",
+   "source_title": "(End of Life) OUPES 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "OUPES titles the charger 'End of Life'. That and the sold-out bundle are why it loses."
+  },
+  {
+   "product": "OUPES Mega 2 V2",
+   "label": "Station price and claimed driving recharge",
+   "value": "$1,599.00; 2.5 hours with the 800 W charger",
+   "source": "https://oupes.com/products/oupes-mega-2-v2-home-backup-portable-power-station-2500w-2048wh",
+   "source_title": "OUPES Mega 2 V2 | 2500W, 2048Wh",
+   "read": "2026-12-30",
+   "note": "Store feed price before any code. 2,048 Wh, 2,500 W; the time is OUPES's claim."
+  },
+  {
+   "product": "DJI Power 2000",
+   "label": "Price and stock",
+   "value": "$899.99 on Amazon; $799.99 and sold out at djiusa.com",
+   "source": "https://www.amazon.com/dp/B0FBRD1B8C",
+   "source_title": "DJI Power 2000 Portable Power Station, 2048Wh",
+   "read": "2026-12-30",
+   "note": "djiusa.com read the same day: https://www.djiusa.com/products/dji-power-2000"
+  },
+  {
+   "product": "DJI Power 1kW Super Fast Car Charger",
+   "label": "Why it loses",
+   "value": "Rated 1,000 W but factory-set to 500 W; Station Arena says it is not on sale in the US",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Station Arena: Twenty-One Hours on the Car Socket, Under Three on the Alternator",
+   "read": "2026-12-30",
+   "note": "The 500 W factory setting and the dongle needed for 1,000 W are from Notebookcheck (2024-12-30): https://www.notebookcheck.net/DJI-launches-1kW-power-super-fast-car-charger-for-its-power-stations.938888.0.html. My Amazon search showed only a 'compatible with DJI' charger."
+  },
+  {
+   "product": "BLUETTI AC200L",
+   "label": "Price and stock",
+   "value": "$899.00, sold out",
+   "source": "https://www.bluettipower.com/products/ac200l-portable-power-station",
+   "source_title": "BLUETTI AC200L | 2,400W, 2,048Wh",
+   "read": "2026-12-30",
+   "note": "Tyson's Gear Lab lists it at 800 W on Charger 2, but it cannot be bought from BLUETTI US today."
+  },
+  {
+   "product": "BLUETTI Apex 200 + Charger 2",
+   "label": "Price",
+   "value": "$1,799.00",
+   "source": "https://www.bluettipower.com/products/apex-200-charger-2",
+   "source_title": "Apex 200 + Charger 2 | BLUETTI US",
+   "read": "2026-12-30",
+   "note": "2,560 Wh, 3,200 W. It meets 800 W but costs $450 more than the Elite 200 V2 kit, and the job's record lists it as a pre-order for early March 2027. Wins only for a shopper who needs 3,200 W."
+  },
+  {
+   "product": "BLUETTI FridgePower + Charger 2 + DC Hub",
+   "label": "Price",
+   "value": "$1,699.00",
+   "source": "https://www.bluettipower.com/products/fridgepower-charger-2-dc-power-hub",
+   "source_title": "FridgePower + Charger 2 + DC Hub | BLUETTI US",
+   "read": "2026-12-30",
+   "note": "2,016 Wh, 1,800 W. Loses on price and on the late March 2027 ship date in the job's record."
+  },
+  {
+   "product": "Jackery Explorer 2000 v2 + DC-DC Alternator Charger",
+   "label": "Price and why it loses",
+   "value": "$999.00 + $269.00 = $1,268.00; charger rated 600 W",
+   "source": "https://www.jackery.com/products/jackery-dc-dc-alternator-charger",
+   "source_title": "Jackery DC-DC Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Station price from jackery.com/products/jackery-explorer-2000-v2-portable-power-station: 2,042 Wh, 2,200 W, 39.5 lb, in stock. Station Arena says three of the six compatible Explorers take only 400 W."
+  },
+  {
+   "product": "Jackery HomePower 2000 Plus v2",
+   "label": "Price and why it loses",
+   "value": "$1,199.00, pre-order, ships by Jan 18",
+   "source": "https://www.jackery.com/products/jackery-homepower-2000-plus-v2",
+   "source_title": "Jackery HomePower 2000 Plus v2",
+   "read": "2026-12-30",
+   "note": "2,048 Wh, 2,400 W. Jackery's only alternator charger in its store search is rated 600 W."
+  },
+  {
+   "product": "general",
+   "label": "Other brands' chargers below 800 W",
+   "value": "FOSSiBOT FAC580 580 W, $199; Dabbsson Charger S 560 W, $209; Pecron DC1242-500 500 W, $149",
+   "source": "https://us.fossibot.com/products/fossibot-fac580",
+   "source_title": "FOSSiBOT FAC580 DC-DC Battery Charger",
+   "read": "2026-12-30",
+   "note": "Others read the same day: https://www.dabbsson.com/products/chargers and https://www.pecron.com/products/pecron-500w-car-charger-dc1242-500-for-car-rv-van. The highest rating each store's search returned, so their 2 kWh stations miss the line."
+  },
+  {
+   "product": "general",
+   "label": "Why 800 W is the line",
+   "value": "About 21 hours from a 12 V socket against 2.6 hours at 800 W",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Station Arena: Twenty-One Hours on the Car Socket, Under Three on the Alternator",
+   "read": "2026-12-30",
+   "note": "Station Arena's arithmetic for a 2 kWh station, with the socket at about 96 W. By Wenny Zheng, 2026-12-21."
+  }
+ ],
+ "unsourced": [
+  "Home Depot's $1,049 price for the EcoFlow DELTA 2 Max: both listings returned HTTP 403. EcoFlow's US store feed had no standalone DELTA 2 Max page at the addresses I tried, so I could not confirm any US seller has it new today.",
+  "Lowe's $1,048.99 price and stock for the Anker S2000 + 800W charger bundle: HTTP 403.",
+  "EcoFlow's rendered US pages (FAQ, compatibility table, DELTA 2 Max hours): HTTP 429 on almost every try. Before publishing, check whether they already state the DELTA 3 Max 500 W limit.",
+  "BLUETTI's own wording of the 133 A alternator requirement: the Charger 2 manual PDF was too large to open and BLUETTI's FAQ answers did not render. Only Station Arena is cited.",
+  "An alternator reading for the Elite 200 mini or the Anker C2000 Gen 2 from a named tester: none turned up in searches.",
+  "Anker's store price for the C2000 Gen 2 (the page rendered no price) and for the 800 W charger (sold out, no price shown). The job's record has the station at $999.99, read 2026-12-30.",
+  "OUPES Mega 2 V2 sale price of $699 with code M2V699 and a Jan 31, 2027 ship date: seen only in search summaries; the OUPES page returned HTTP 429.",
+  "DJI's US store price, and a DJI-made 1 kW car charger on sale in the US: the store page returned HTTP 429 and the charger address I tried returned 404.",
+  "Alternator chargers from Growatt, ALLWEI and Goal Zero: their stores were not searched. ALLPOWERS' store search returned only a cigarette-lighter cable."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 144,
+  "cost_usd_list": 4.241743499999999
+ }
+}

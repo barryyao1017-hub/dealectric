@@ -1,0 +1,324 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the Anker SOLIX S2000 + 800 W alternator charger bundle it recommended charges at only 400 W, because the S2000's input is capped there (Anker: 80% in 4.5 hours), or that BLUETTI's 800 W is what Charger 2 draws from the alternator, with one owner's app showing 712 W reaching an Elite 200 V2.",
+ "standout": 3,
+ "standout_why": "Compared against ChatGPT's results and its answer. All its cited results are EcoFlow pages. I read the DELTA 2 Max page in full; it gives 800 W and 2.6 hours. For the DELTA 3 Max series and the 800W charger I read only the store-feed text and variants, because the live pages returned HTTP 429 or came back truncated. That text covers EcoFlow only and says the DELTA 3 Max Plus needs an adapter; it has no XT60 cap, no Anker or BLUETTI figure and no drawn-versus-delivered comparison. EcoFlow does state the 500 W XT60 cap, but on a separate cable page ChatGPT did not get. ChatGPT's answer listed the Anker S2000 bundle under 'Best power stations for 800W driving recharge', which Anker's own figures contradict. Outside ChatGPT's results, Station Arena (published 2026-12-21) already has the EcoFlow 500 W XT60 limit and the 133 A BLUETTI alternator figure, but it does not mention the S2000.",
+ "decides": "It removes one of ChatGPT's three picks: the S2000 is a 400 W station, about 5 hours by arithmetic. It also removes the plain DELTA 3 Max, which is 500 W by XT60 with no 800 W connection listed. Stations that meet the line as rated: EcoFlow DELTA 2 Max through its extra-battery port (XT150), DELTA 3 Max Plus with the Smart Generator Adapter (bundle sold out), Anker SOLIX C2000 Gen 2, BLUETTI Elite 200 V2 and Elite 200 mini with Charger 2. On charging speed alone the DELTA 2 Max has the best support: The Solar Lab saw 800 W from this EcoFlow charger, though on a DELTA Pro. The Elite 200 V2 + Charger 2 is the linkable pick with a named owner's reading on that station (760 W drawn, 712 W arriving, about 2.9 hours by arithmetic). It must carry the warning that The Solar Lab's two Charger 2 units never passed about 500 W. The Elite 200 V2 and Elite 200 mini also carry twice the DELTA 2 Max's cycle rating to the same 80% endpoint (6,000 against 3,000).",
+ "candidates": [
+  "BLUETTI Elite 200 V2 + Charger 2",
+  "BLUETTI Elite 200 mini + Charger 2",
+  "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+  "Anker SOLIX C2000 Gen 2 + Alternator Charger",
+  "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger",
+  "EcoFlow DELTA 3 Max + 500W Alternator Charger (left out: 500 W)",
+  "Anker SOLIX S2000 + Alternator Charger (left out: 400 W)"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Alternator charging input, maker's figure",
+   "value": "400 W; 80% in 4.5 hours",
+   "source": "https://www.ankersolix.com/ca/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station (Anker SOLIX Canada)",
+   "read": "2026-12-30",
+   "note": "Page text: '400W Alternator Charger Input' and 'Recharge to 80% in 4.5 Hours'. This is Anker's Canadian store; the US product page does not mention alternator charging. Arithmetic: 2,010 Wh / 400 W = 5.0 h before taper; 80% of 2,010 Wh in 4.5 h averages about 357 W."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "MPPT input limit, US site",
+   "value": "11-28 V at 8.2 A; 28-60 V at 12.5 A max; 400 W max",
+   "source": "https://www.ankersolix.com/s2000",
+   "source_title": "Anker SOLIX S2000 (US)",
+   "read": "2026-12-30",
+   "note": "US first-party support for the 400 W cap. The page lists an XT60i input port but does not itself tie this line to the alternator charger."
+  },
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "Why an 800 W charger gives 400 W here",
+   "value": "Charger can supply up to 800 W; the S2000's XT60 input caps it at 400 W",
+   "source": "https://www.bestbuy.com/site/questions/anker-solix-s2000-portable-power-station-w-alternator-chargerpeak-3000w-battery-solar-generator-for-emrgency-home-backup-2010-wh-capacity/12833590/question/c8567b9c-1991-3fea-88a4-34b7825fef05",
+   "source_title": "Best Buy Q&A: What is the Anker alternator charger?",
+   "read": "2026-12-30",
+   "note": "Answered by 'Anker Team', shown as 4 months ago. It also says the S2000 cannot reverse-charge the vehicle."
+  },
+  {
+   "product": "Anker SOLIX S2000 + Alternator Charger",
+   "label": "US bundle stock",
+   "value": "Sold out",
+   "source": "https://www.ankersolix.com/products/s2000-alternator-charger",
+   "source_title": "Anker SOLIX S2000 + Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Price did not load."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "US price, station only",
+   "value": "$749.99; orders from Dec 28 ship within 6-8 weeks",
+   "source": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station (US)",
+   "read": "2026-12-30",
+   "note": "No alternator charger included."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "What BLUETTI's 800 W measures",
+   "value": "Draws up to 800 W from the alternator (the vehicle side)",
+   "source": "https://www.bluettipower.com/products/bluetti-charger-2-alternator-solar-charger",
+   "source_title": "BLUETTI Charger 2 (US store)",
+   "read": "2026-12-30",
+   "note": "FAQ: 'Charger 2 can draw up to 800 W from the alternator and up to 600 W from solar.' Charger alone $449."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Rated vehicle-side current",
+   "value": "800 W max: 62.5 A at 12.8 V, 31.3 A at 25.6 V",
+   "source": "https://tysonsgearlab.com/bluetti/charger-2/",
+   "source_title": "BLUETTI Charger 2 Review (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Spec list for the ALT port. Arithmetic: 12.8 V x 62.5 A = 800 W, which puts the rating on the vehicle side. Station output (CHG) is rated 12-56 V, 24 A, 1,200 W max with solar added."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Drawn versus delivered, one owner's app readings",
+   "value": "760 W from the alternator, 712 W reaching the station, no solar",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create a Van Life, by Jesse)",
+   "read": "2026-12-30",
+   "note": "BLUETTI app readings on 2026-09-03 in the author's own van, not a meter; vehicle not named beside the readings. Arithmetic: 712 / 760 = about 94%; 2,073.6 Wh / 712 W = about 2.9 h, against 2.6 h at a flat 800 W, before taper."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Contrary test result",
+   "value": "No more than about 500 W from the alternator on two units",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "BLUETTI Charger 2 Review: Too Good to Be True? (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "Tested in Canada in several vehicles and on loose 12 V batteries. BLUETTI said a software update fixes it; neither unit accepted the update. The Solar Lab says people in the United States don't seem to have the same issue, and it does not recommend buying on its own experience. Arithmetic: 2,073.6 Wh / 500 W = about 4.1 h."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Charger 2 rate listed for this station",
+   "value": "800 W from the alternator; 1,000 W with solar",
+   "source": "https://tysonsgearlab.com/bluetti/charger-2/compatibility/",
+   "source_title": "BLUETTI Charger 2 Compatibility (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "A rating table, not a measurement. Page updated 2026-06-24."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Charger 2 rate listed for this station",
+   "value": "Up to 800 W from the alternator; up to 1,000 W with solar",
+   "source": "https://tysonsgearlab.com/bluetti/elite-200-mini/",
+   "source_title": "BLUETTI Elite 200 Mini Review (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Updated 2026-12-08; no test described. Arithmetic: 2,009.6 Wh / 800 W = 2.5 h. If the mini received the 712 W seen on the V2, 2.8 h; nobody I read measured the mini."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 and Elite 200 mini",
+   "label": "DC input port limits",
+   "value": "V2: 12-60 V, 20 A, 1,000 W. mini: 12-60 V, 25 A, 1,000 W",
+   "source": "https://stationarena.com/versus/bluetti-elite-200-mini-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Elite 200 mini vs Elite 200 V2 (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Both ports are rated above 800 W, unlike the S2000's 400 W. Arithmetic: 800 W needs at least 40 V on the V2 and 32 V on the mini."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "What EcoFlow's 800 W measures",
+   "value": "800 W max is the output to the station (40-60 V); vehicle side 11-31 V, 76 A max",
+   "source": "https://tysonsgearlab.com/ecoflow/alternator-chargers/800w-500w/",
+   "source_title": "EcoFlow Alternator Chargers: 500W & 800W Models (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Charge Mode spec list. The rating sits on the station side, the opposite of BLUETTI's. In a 24 V station setting it is 360 W max."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Independent reading",
+   "value": "Hit 800 W almost instantly and did not dip below it with vehicle loads on",
+   "source": "https://www.thesolarlab.com/review/ecoflow-800w-alternator-charger-review",
+   "source_title": "EcoFlow 800W Alternator Charger Review (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "Jeep Wrangler with an EcoFlow DELTA Pro, not a 2 kWh station. The article does not say which display or meter was read."
+  },
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Cap when connected by XT60",
+   "value": "500 W maximum",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-xt60-output-cable-1m",
+   "source_title": "EcoFlow Alternator Charger XT60 Output Cable (1m)",
+   "read": "2026-12-30",
+   "note": "EcoFlow store text: 'offers a maximum output power of 500W (subject to the ratings of the XT60 input port)'. Cable $79. Read through the store feed."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max, DELTA 3 Max, DELTA 3 Max Plus",
+   "label": "Rate from the 800W charger by station and cable",
+   "value": "DELTA 2 Max: 500 W by XT60, 800 W by XT150. DELTA 3 Max: 500 W by XT60 only. DELTA 3 Max Plus: 500 W by XT60, 800 W by XT150 with the Smart Generator Adapter",
+   "source": "https://tysonsgearlab.com/ecoflow/alternator-chargers/800w-500w/compatibility/",
+   "source_title": "EcoFlow Alternator Charger Power Station Compatibility Guide (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Updated 2026-11-06. The page says all compatibility data was confirmed with EcoFlow support."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Maker's driving recharge time",
+   "value": "2.6 hours to full with the 800 W alternator charger",
+   "source": "https://www.ecoflow.com/us/delta-2-max-portable-power-station",
+   "source_title": "EcoFlow DELTA 2 Max (EcoFlow US)",
+   "read": "2026-12-30",
+   "note": "Cited by ChatGPT. Arithmetic: 2,048 Wh / 800 W = 2.56 h, so EcoFlow's time assumes 800 W arriving with no taper."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Price and stock at EcoFlow US",
+   "value": "Bundle $1,199, sold out; charger alone $269, in stock",
+   "source": "https://us.ecoflow.com/products/800w-alternator-charger",
+   "source_title": "EcoFlow 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Variant prices from the store feed."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max + 800W Alternator Charger",
+   "label": "Amazon price",
+   "value": "$949.00",
+   "source": "https://www.amazon.com/dp/B0D1CN8MLS",
+   "source_title": "EF EcoFlow Delta 2 Max Portable Power Station with 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck.py on ASIN B0D1CN8MLS; stock and ship date were not read. Check the buy box before quoting."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus + 800W Alternator Charger",
+   "label": "Price and stock",
+   "value": "$1,499, sold out",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station",
+   "read": "2026-12-30",
+   "note": "The same page says an adapter is required to connect the 800W charger to the DELTA 3 Max Plus."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max + 500W Alternator Charger",
+   "label": "Price of the just-short option",
+   "value": "$1,039, in stock",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Variant 54692162928713. Arithmetic: 2,048 Wh / 500 W = about 4.1 h. The DELTA 3 Max + 500W charger option on EcoFlow's 500W charger page is $1,199."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Alternator input and time",
+   "value": "800 W max; full in 3 hours",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 (US)",
+   "read": "2026-12-30",
+   "note": "XT-60i input is 11-60 V, 17 A max, 800 W. Arithmetic: 2,048 Wh in 3 h averages about 683 W, and 800 W at 17 A needs about 47 V. Orders from Dec 24 ship in 5-13 weeks. I found no independent reading for this pairing."
+  },
+  {
+   "product": "Anker SOLIX Alternator Charger",
+   "label": "Anker's two times for a 2 kWh station; stock",
+   "value": "3 hours in the product text, 2.6 hours in the FAQ; sold out",
+   "source": "https://www.ankersolix.com/products/alternator-charger",
+   "source_title": "Anker SOLIX Alternator Charger (US)",
+   "read": "2026-12-30",
+   "note": "The two times conflict on the same page. Neither applies to the S2000, which Anker rates at 400 W input."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + Charger 2",
+   "label": "Price and ship date",
+   "value": "$1,349; the Elite 200 V2 is expected to ship in late January for orders from Dec 27",
+   "source": "https://www.bluettipower.com/products/charger-2-elite-200-v2",
+   "source_title": "Elite 200 V2 + Charger 2 (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "Store price before our code."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + Charger 2",
+   "label": "Price and ship date",
+   "value": "$1,249; orders from Dec 13 ship starting Jan 18",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-charger-2",
+   "source_title": "Elite 200 mini + Charger 2 (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "Store price before our code."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator size for 800 W",
+   "value": "133 A or more on a 12 V vehicle",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Station Arena reporting BLUETTI's requirement, published 2026-12-21. It adds that owners run about 400 W on a 130 A alternator."
+  },
+  {
+   "product": "general",
+   "label": "Why 800 W is the breakpoint",
+   "value": "About 21 hours for 2 kWh from a 12 V socket, about 2.6 hours at 800 W",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Station Arena's arithmetic from a 96 W socket draw and an 800 W rating, not a test."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Cycle life, same endpoint",
+   "value": "3,000 cycles to 80%",
+   "source": "https://www.ecoflow.com/us/delta-2-max-portable-power-station",
+   "source_title": "EcoFlow DELTA 2 Max (EcoFlow US)",
+   "read": "2026-12-30",
+   "note": "Comparable with the rows below because all are stated to 80%."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Cycle life, same endpoint",
+   "value": "4,000 cycles to 80%",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 (US)",
+   "read": "2026-12-30",
+   "note": "Maker's rating."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Cycle life, same endpoint",
+   "value": "6,000+ cycles with at least 80% retained",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 200 mini (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "Maker's rating."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Cycle life, same endpoint",
+   "value": "6,000 cycles to about 80%",
+   "source": "https://stationarena.com/versus/bluetti-elite-200-mini-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Elite 200 mini vs Elite 200 V2 (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Station Arena says both stations carry the same 6,000-cycle rating."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Cycle life: the 10,000 headline has a lower endpoint",
+   "value": "6,000 cycles to 80%; 10,000 cycles to 60%",
+   "source": "https://www.ankersolix.com/s2000",
+   "source_title": "Anker SOLIX S2000 (US)",
+   "read": "2026-12-30",
+   "note": "Use 6,000 when comparing with the other rows."
+  }
+ ],
+ "unsourced": [
+  "An independent watt reading of the EcoFlow 800W charger on a DELTA 2 Max or DELTA 3 Max Plus; the only reading I found is The Solar Lab's on a DELTA Pro.",
+  "An independent watt reading of the Anker alternator charger on the C2000 Gen 2.",
+  "An independent watt reading of Charger 2 on the Elite 200 mini.",
+  "The live spec sections of EcoFlow's US 800W charger and DELTA 3 Max pages (HTTP 429 or truncated); I used EcoFlow's store feed and Tyson's Gear Lab instead.",
+  "Whether Anker's 800 W is a vehicle-side or station-side rating: the manual PDF and manuals.plus copy returned 403, so the C2000 Gen 2 figure is the station's input limit only.",
+  "The Charger 2 manual's own spec table: the PDFs were over the fetch size limit or came back without readable text, so the volts and amps are from Tyson's Gear Lab and the 'draws' wording is from BLUETTI's US page.",
+  "The 133 A alternator requirement in BLUETTI's own words; read only at Station Arena.",
+  "The software version that fixes the 500 W ceiling on Charger 2, and confirmation that US units receive it.",
+  "Lowe's wording and price for the S2000 bundle ChatGPT showed; the Lowe's address I tried returned 403."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 133,
+  "cost_usd_list": 3.6759096999999996
+ }
+}
