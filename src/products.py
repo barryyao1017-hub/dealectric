@@ -20026,6 +20026,23 @@ PRODUCTS = [
  "ship_notes": ['Single 200 W panel shown as available on renogy.com on 2026-12-31.'],
  "caveats": ["Charged Reviews and Best Batteries list a 5-year product warranty, while Renogy's store text says 10 years. Confirm it with Renogy before buying.", 'A wide shadow still cuts output sharply: Best Batteries reports a pair falling to about 35 W, from more than 300 W in full sun.']},
 
+{"slug": 'creality-k2-plus-combo-flash-sale',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality K2 Plus Combo 3D Printer with one CFS, flash-sale listing, 350 × 350 × 350 mm, 60 °C active chamber heating',
+ "model": 'K2 Plus Combo (K2 Plus + CFS*1), flash-sale listing',
+ "url": 'https://store.creality.com/products/creality-k2-plus-combo-3d-printer-1?variant=51996603777389',
+ "price": 1044.0,
+ "verified": '2026-12-31',
+ "specs": [('Option to select', 'K2 Plus Combo (K2 Plus + CFS*1)'), ('Build volume', '350 × 350 × 350 mm'), ('Chamber heating', 'Active, up to 60 °C (Creality)'), ('Color feeder', 'One CFS with four spool slots; Creality supports up to four CFS units for 16 colors'), ('Printer size and weight', '495 × 515 × 640 mm, 35 kg (Creality)')],
+ "warranty": "Up to 12 months, per Creality's product page",
+ "returns": "14-day return and refund, per Creality's product page",
+ "summary": "The K2 Plus printer with one CFS color feeder, sold on Creality's US flash-sale listing for less than on its regular Combo listing.",
+ "fit": 'Shoppers who want the K2 Plus with one CFS and would rather start from the lower no-code price than depend on a coupon.',
+ "ship_notes": ["Available at Creality's US store (read 2026-12-31)", 'Creality shows estimated shipping Dec 29 - Dec 31 (read 2026-12-31)', 'Creality ships to the 48 contiguous states only'],
+ "caveats": ['Creality names the K2 Plus Combo among products that may not be eligible for coupons, so check that the total drops before paying.', "This is the same kit as the regular K2 Plus Combo listing. The flash-sale page shows no end date, and Creality's Christmas sale is dated December 1-31, 2026.", 'The same page also sells the K2 Plus without the CFS, so confirm the Combo option before adding it to the cart.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
