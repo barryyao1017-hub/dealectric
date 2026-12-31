@@ -118,7 +118,7 @@
  },
  "tenergy-t320-300wh-power-station": {
   "status": "unknown",
-  "evidence": "Browser: bot check (“Just a moment...”) or blank page; direct request HTTP 403. Product, US view, price and cart could not be verified.",
+  "evidence": "'Just a moment... Performing security verification ... This website uses a security service to protect against malicious bots.' (bot check, Ray ID a727f5172c87812d)",
   "how": "haiku-agent"
  },
  "bluetti-elite-200-v2": {
@@ -1631,9 +1631,12 @@
   }
  },
  "zowietek-zowierec-4k-hdmi-video-recorder": {
-  "status": "unknown",
-  "evidence": "Page: “Checking your browser before accessing zowietek.com” (bot check).",
-  "how": "haiku-agent"
+  "status": "now",
+  "price": 199.0,
+  "evidence": "Product page: '$199 10% OFF IN CART. Discount automatically applied to eligible items in your cart. No coupon code required. Offer ends December 31, 2026.' Cart: 'Subtotal $199 ... Shipment ... Worry-free purchase $3.98 ... Total $202.98'. The $3.98 Worry-Free Delivery line is a protection add-on, not the item, so cart_total is the $199 item subtotal. The 10% did not apply in the cart. Cart emptied after the read.",
+  "how": "haiku-agent",
+  "list_price": null,
+  "auto": null
  },
  "zowietek-zowiebox-4k-hdmi-ndi-encoder-decoder": {
   "status": "now",
@@ -4756,8 +4759,9 @@
  },
  "eviqo-evipower-gen-2-j1772-48a": {
   "status": "unknown",
-  "evidence": "Page: blank or did not render; live product and cart could not be read.",
-  "how": "haiku-agent"
+  "evidence": "Landing page title 'EVIQO Level 2 Smart EV Charger | Award-Winning Home Charging'; product path: 'Page not found'. No buy box or price shown, so no cart step.",
+  "how": "haiku-agent",
+  "store_identity": "not_a_product_page: The product URL lands on the homepage (https://eviqo.io/?variant=48026376339769). The bare product path /products/eviqo_level2_ev_charger returns 404 'Page not found'."
  },
  "lectron-explorer-portable-12-40a-nacs": {
   "status": "unknown",
@@ -5871,9 +5875,16 @@
    "first_order": false
   },
   "_haiku": {
-   "status": "unknown",
-   "evidence": ".js: “GR156BF | 120hz Steam Deck External Gaming Monitor 15.6 Inches Portable Gaming Second Screen”, “Touch”, price 26999, compare_at_price 39999, available true. Rendered page was incomplete; cart retry failed with ERR_TUNNEL_CONNECTION_FAILED.",
-   "how": "haiku-agent"
+   "status": "now",
+   "price": 269.99,
+   "evidence": "/products/battery-portable-monitor-15-6-touch-screen.js (Touch): price 26999, compare_at_price 39999, available true. Buy box: '$269.99$399.99'. /cart.js after /cart/add.js: discounts [{title: SPECIAL20, amount 5399}], total_price 21600. SPECIAL20 is not printed on the page. Line removed; cart item_count 0. First-order status not shown.",
+   "how": "haiku-agent",
+   "list_price": 399.99,
+   "auto": {
+    "label": "SPECIAL20",
+    "total": 216.0,
+    "first_order": false
+   }
   }
  },
  "arenti-pet-3t": {
@@ -5996,9 +6007,12 @@
   "how": "haiku-agent"
  },
  "litime-12v-460ah-group-8d": {
-  "status": "unknown",
-  "evidence": "Page failed to load: browser reported \"The proxy server couldn’t establish a secure connection\" (ERR_TUNNEL_CONNECTION_FAILED); product and cart could not be read.",
-  "how": "haiku-agent"
+  "status": "now",
+  "price": 1079.99,
+  "evidence": "/products/12v-460ah-lithium-battery.js (1 Pack): price 107999, compare_at_price 159999, available true. Buy box: '$1,079.99 $1,599.99 32 % OFF'; 'Hurry—Only 12 Left in Stock!'. /cart.js after /cart/add.js: 1 line, price 107999, discounts []. Line removed; cart item_count 0. A bot check ('Just a moment...', 'Verifying your connection') appeared on earlier loads and blocked the .js and cart calls; the cart step ran after a later load.",
+  "how": "haiku-agent",
+  "list_price": 1599.99,
+  "auto": null
  },
  "power-queen-12v-460ah-plus": {
   "status": "unknown",
@@ -9918,9 +9932,12 @@
   "how": "haiku-agent"
  },
  "reolink-go-pt-ultra-also-sold-as-go-series-g440": {
-  "status": "unknown",
-  "evidence": "Page: request timed out or rendered blank; cart and US view could not be read.",
-  "how": "haiku-agent"
+  "status": "now",
+  "price": 188.99,
+  "evidence": "Buy box: 'Current Selection / 1 Camera (White) + 1 Solar Panel 2 (White) + SIM Card / US $188.99 US $41.00 OFF / US $229.99'. Cart: 'Subtotal US $188.99 ... Current Total US $188.99'. The coupon line appears on the empty cart page only and was not applied to the cart; first-order status not shown (checkout not started).",
+  "how": "haiku-agent",
+  "list_price": 229.99,
+  "auto": null
  },
  "reolink-go-pt-plus-also-sold-as-go-series-g430": {
   "status": "unknown",
@@ -9971,9 +9988,12 @@
   "auto": null
  },
  "bose-quietcomfort-ultra-headphones-2nd-gen": {
-  "status": "unknown",
-  "evidence": "Page: request timed out or rendered blank; cart and US view could not be read.",
-  "how": "haiku-agent"
+  "status": "now",
+  "price": 369.0,
+  "evidence": "Buy box: 'Current Price is: $369.00 Original Price is: $449.00 Save $80 when you purchase by January 3, 2027.' Cart at qty 1: 'Subtotal $369.00 ... Standard shipping Free ... Total $369.00 ... You are saving a total $80.00' (the $80 is the same gap as list vs price). The ID.me verification discount (cart minimum $199) needs verification and was not taken. The protection-plan step was declined and nothing was added.",
+  "how": "haiku-agent",
+  "list_price": 449.0,
+  "auto": null
  },
  "yaber-t2-plus-gtv": {
   "status": "unknown",
