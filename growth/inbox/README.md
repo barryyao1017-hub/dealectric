@@ -32,7 +32,7 @@ a code on Awin and send no mail (AlorAir's DEALECTRIC23, 12-25), so read the joi
 `itemsPerPage` says (544 vouchers, 55 pages on 12-28): fetch four pages at a time from an Awin tab. Two uses beyond our own
 codes (12-28): a public code for a product we list that beats what we show (BougeRV DEC10, INIU P63EXTRA20), and an end date
 on one of our codes that differs from `expires` in `src/coupons.json` (AGM promised a long-term code, Awin still said
-December 31). Run at most two Agent Chrome lanes at once: more fill the relay's ~32 connections and every fetch fails.
+December 31). Run at most two Agent Chrome lanes at once: with more, fetches fail.
 
 Skip: newsletters and promotions, sale alerts from our own Worker, Barry's `[wakeup]` notices, sign-in codes (agent-vault
 reads those itself), job or personal mail.

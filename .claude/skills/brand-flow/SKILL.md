@@ -29,5 +29,4 @@ Written up in `growth/brandflow/README.md`. Read it before acting. In short:
   `src/links.json`. When `src/links.json` changed, build under the repo lock and commit `docs/` and `worker/src/` with it.
 - Browser work is in minimized background windows of the Agent Chrome (`codesweep.Tab`); sign-ins through agent-vault.
 - Awin and Impact are applied to when the terms judge finds the program's own terms ordinary (Barry 12-20); held ones
-  go to Barry with the flags. While the US-exit relay is on, both sign in through a relay-bypass browser context
-  (README "Sign-ins and the relay"); never change the relay for it.
+  go to Barry with the flags. Sign-ins: README "Sign-ins".

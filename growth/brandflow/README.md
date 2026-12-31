@@ -77,28 +77,18 @@ Mail to brands follows the inbox rules: `tools/mailsend.py`, sourced addresses o
 | CJ | yes | yes | `advertiserSearch.json`; join URL applies at once when there are no special terms |
 | Rakuten | yes | yes | `POST /api/search` (cursor), `POST /api/partnerships/<mid>` |
 | Awin | yes | yes, when the terms judge finds the program's terms ordinary (Barry 12-20) | `merchant-directory/xhr-directory/` with US and eight electronics sectors as GET parameters; each brand's website and description from its profile page (new brands only). The endpoint saves its parameters as the account's directory filter, so the pull puts the earlier filter back. Join modal: promotional space dealectric.com, a one-line note (`apply.NOTE`), "accepted" ticked |
-| Impact | yes | yes, when the terms judge finds the brand's contract ordinary (Barry 12-20); clicking Apply accepts the contract | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`), in a relay-bypass context. Contract read at `marketplace-bulk-apply-flow.ihtml?c=<eid>`; `PRE_QUALIFIED` brands approve at once |
+| Impact | yes | yes, when the terms judge finds the brand's contract ordinary (Barry 12-20); clicking Apply accepts the contract | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`). Contract read at `marketplace-bulk-apply-flow.ihtml?c=<eid>`; `PRE_QUALIFIED` brands approve at once |
 | GoAffPro, Partnerize, in-house | no | no | not started. Their `links.json` programs are in the pipeline since 12-25, only as `has_code`, `renew`, `match_follow_up` or `needs_records`, never as ask or follow up (portal-form asks are in no log, so a blind ask could repeat one) |
 
 Adding a network: a `pull_<net>` in `supply.py` returning rows in the common shape, an `apply_<net>` in `apply.py`
 with its own standard-terms test, and a line here.
 
-## Sign-ins and the relay (Japan trip, until the relay is removed)
+## Sign-ins
 
-The Agent Chrome sends everything through the US-exit relay (`tools/usproxy`). Two hosts fail that way: `id.awin.com`
-never answers through it, and `app.impact.com` puts a Cloudflare bot check in front of a proxy address. Neither needs
-the relay changed (Barry 12-20: the store check uses it and must not be disturbed):
-
-- A browser context with its own proxy rule does it: `Target.createBrowserContext(proxyServer=<relay>,
-  proxyBypassList=<hosts>)`. `supply.bypass_tab` does this for Impact on every pull, copying the impact.com cookies in
-  from the main profile and back out, and is an ordinary tab once the relay is off.
-- **Awin sign-in:** open `https://ui.awin.com/idp/us/` in a context with `proxyBypassList="id.awin.com"`, agent-vault
-  `login` (awin.com), then copy the awin.com cookies to the main profile (`supply._copy_cookies("awin", ctx, None)`).
-  `ui.awin.com` itself works through the relay, so reads need no bypass.
-- **Impact sign-in:** in a context with `IMPACT_HOSTS` bypassed, copy the main profile's google.com cookies in, open
-  `app.impact.com/login.user`, "Sign in with Google", choose barrryyao@gmail.com, Continue; then copy the impact.com
-  cookies to the main profile.
-- A bot check that still shows off the proxy is Barry's.
+- **Awin:** open `https://ui.awin.com/idp/us/` in the Agent Chrome, then agent-vault `login` (awin.com).
+- **Impact:** open `app.impact.com/login.user`, "Sign in with Google", choose barrryyao@gmail.com, Continue. Its session
+  lapses in under an hour, so `supply._impact_signin` does this by itself on every pull, application and message.
+- A bot check is Barry's.
 
 ## Open with Barry
 

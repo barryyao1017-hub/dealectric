@@ -38,39 +38,6 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
 
-## US exit while the Mac is abroad (`tools/usproxy`, Barry, since 2026-12-12; TEMPORARY, remove on return 12-31, DLC-447)
-
-Removal on return: `python3.12 tools/usproxy/ctl.py uninstall`, then delete `tools/usproxy/`, the two `usproxy` lines in
-`tools/codesweep.py` and this section (DLC-447 has the full checklist).
-
-From 12-10 the Mac was in Tokyo and ugreen, torras, esr, wuben, blackview, bambulab and others sent Agent Chrome to
-their JP shops (JPY prices, JP carts; `nonus.py` quarantines those reads). Since 12-12 the stores are read from a US
-address: one dedicated IPRoyal ISP proxy (Phoenix, AZ; order #91379995, auto-renew **off**, expires 2027-01-11 10:05
-JST; keychain item `iproyal-isp-proxy`, account barrryyao@gmail.com via Google sign-in).
-
-- `relay.py` (launchd `com.jiayiyao.dealectric.usproxy`, log `dealectric-usproxy.log`) listens on 127.0.0.1:8899 and
-  sends everything through the proxy, Google, YouTube and Claude included (Barry 12-12: Agent Chrome is fully US when
-  he uses it too); only loopback is direct. It fails closed: with the proxy down, a read fails instead of landing on a
-  JP shop.
-- Agent Chrome uses it through `--proxy-server` in agent-vault's `chrome_args`, so every launch picks it up; the
-  plain-HTTP cart checks (`codecheck.py`, `shopperread.py`) pick it up through `usproxy.apply()` in `codesweep.py`.
-- **Load on the proxy (12-19, after IPRoyal's "nearing the usage thresholds" alert of 12-18).** Two leaks were cut.
-  First, `apply()` set `HTTPS_PROXY` for the store check's whole process tree, so the Claude and Codex agents'
-  model traffic (api.anthropic.com, the Codex backend on chatgpt.com, api.openai.com) went through the proxy as well.
-  `NO_PROXY` now sends those hosts direct, while Agent Chrome, which uses `--proxy-server`, still exits in the US.
-  Second, the relay refuses 41 hosts with a 403 before any tunnel opens: ad and analytics pixels, Instafeed and Loox
-  widgets, Shopify's telemetry endpoints and Chrome's background beacons (`BLOCK` in `relay.py`). Never list a
-  network's tracking, a store's own domain or a discount-popup tool there. Every 15 minutes the log shows a `stats`
-  line with upstream tunnels and blocked requests per host.
-- `python3.12 tools/usproxy/ctl.py status|on|off|restart`. `restart` relaunches Agent Chrome and refuses while a
-  routine script runs. Switch **off** when the Mac is back in the US or the order expires (a lapsed proxy fails every
-  read), then restart Agent Chrome.
-- Switching on also needed the profile to forget Japan: the redirecting stores' cookies expired and the HTTP cache
-  cleared (a cached redirect kept us.ugreen.com on ugreen.jp).
-- Checked 12-12: the same five product pages landed on JP shops in JPY direct and on the US stores in USD through the
-  relay. The IP is registered to a hosting network (ip-api `hosting: true`, Scamalytics fraud score 0), so watch for
-  more bot challenges than from a home line.
-
 ## Agent reads and code audit (Barry, 2026-12-06)
 
 **Why.** The script reader parses each store its own way, and its misses were one-offs that kept coming back: an

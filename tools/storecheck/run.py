@@ -629,7 +629,7 @@ def cmd_settle(argv: list[str]) -> int:
     log("classifying the reads (reusing the check stage's status-script.json when it is newer than the reads)")
     sel_s = {p["slug"] for p in sel}
     statuses = {k: v for k, v in J.script_status(d.day).items() if k in sel_s}
-    # 12-11 (Mac in Tokyo): a read that landed on a non-US store, or priced in another currency, records nothing; the
+    # 12-11: a read that landed on a non-US store, or priced in another currency, records nothing; the
     # cart answers of a store that sent us to its non-US shop count as unanswered (tools/storecheck/nonus.py).
     nonus_q, nonus_hosts = NU.quarantine(reads, by, AR.load_status(d.day))
     for s_ in nonus_q:

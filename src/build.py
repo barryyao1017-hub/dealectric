@@ -300,7 +300,7 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        # checked 2026-12-24 the same way (inbox run): rexing.com and jjnsolar.com and wosports.com land on
                        # the product page with awc kept and the discount_code cookie set
                        "rexing.com", "jjnsolar.com", "wosports.com",
-                       # checked 2026-12-25 (inbox run, curl through the US exit): www.autelpilot.com with DEALECTRIC5, 302 to
+                       # checked 2026-12-25 (inbox run, curl): www.autelpilot.com with DEALECTRIC5, 302 to
                        # the product page with awc kept and the discount_code cookie set. store.autelenergy.com passes too
                        # but drops ?variant=, so its records use the filled-cart landing (cart_variant).
                        # anyking.com with S13AWIN30 passes the same check (2026-12-25).

@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
 import classify  # noqa: E402
 import clusters as K  # noqa: E402
-from supply import _get, _tab, bypass_tab, IMPACT_HOSTS, _impact_signin  # noqa: E402
+from supply import _get, _tab, open_tab, _impact_signin  # noqa: E402
 import hashlib  # noqa: E402
 import re  # noqa: E402
 
@@ -282,7 +282,7 @@ def apply_awin(rows: list[dict], read_terms: bool = True) -> list[dict]:
     try:
         time.sleep(14)
         if "merchant-directory" not in (t.eval("location.pathname") or ""):
-            raise RuntimeError("Awin is signed out in the Agent Chrome (README 'Sign-ins and the relay')")
+            raise RuntimeError("Awin is signed out in the Agent Chrome (README 'Sign-ins')")
         for r in rows:
             res = {"day": C.today(), "k": r["k"], "net": "awin", "name": r["name"], "clusters": r["clusters"], "was": r["status"]}
             try:
@@ -376,11 +376,10 @@ def apply_impact(rows: list[dict], read_terms: bool = True) -> list[dict]:
 def _apply_impact_one(r: dict) -> list[dict]:
     rows = [r]
     out = []
-    bt = bypass_tab(MARKET, IMPACT_HOSTS, "impact.com")
-    with bt as t:
+    with open_tab(MARKET) as t:
         time.sleep(14)
-        if "marketplace" not in (t.eval("location.pathname") or "") and not (_impact_signin(t, bt.ctx) and (t.eval(f'location.href="{MARKET}"') or True)):
-            raise RuntimeError("Impact is signed out (README 'Sign-ins and the relay')")
+        if "marketplace" not in (t.eval("location.pathname") or "") and not (_impact_signin(t) and (t.eval(f'location.href="{MARKET}"') or True)):
+            raise RuntimeError("Impact is signed out (README 'Sign-ins')")
         time.sleep(12)
         def ev(js, to=90):
             v = t.call("Runtime.evaluate", _timeout=to, returnByValue=True, awaitPromise=True, expression=js)

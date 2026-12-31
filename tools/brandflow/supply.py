@@ -15,6 +15,7 @@ Awin and Impact are read but not applied to yet (README "Networks").
 from __future__ import annotations
 
 import argparse
+import contextlib
 import json
 import sys
 import time
@@ -188,7 +189,7 @@ def pull_awin() -> dict:
     prev = {r["id"]: r for r in (C.jload(C.SUPPLY / "awin.json") or {}).get("rows", [])}
     t = _tab(f"https://ui.awin.com/awin/affiliate/{AWIN_PUB}/merchant-directory/index/tab/notJoined/page/1")
     try:
-        for _ in range(12):     # the directory is slow through the relay: wait for its filter panel, up to a minute
+        for _ in range(12):     # the directory can be slow: wait for its filter panel, up to a minute
             time.sleep(5)
             try:
                 if t.eval("!!document.querySelector('#refineSector')"):
@@ -196,7 +197,7 @@ def pull_awin() -> dict:
             except Exception:
                 pass
         if "merchant-directory" not in (t.eval("location.pathname") or ""):
-            return {"error": "Awin is signed out in the Agent Chrome (sign in through a relay-bypass context: README 'Awin sign-in')"}
+            return {"error": "Awin is signed out in the Agent Chrome (README 'Sign-ins')"}
         known = [i for i, r in prev.items() if r.get("url")]
         js = AWIN_JS % {"pub": AWIN_PUB, "us": AWIN_US, "sectors": json.dumps(list(AWIN_SECTORS)), "cap": AWIN_ENRICH_CAP,
                         "need": "[]"}
@@ -233,9 +234,7 @@ def pull_awin() -> dict:
 
 
 # ---- Impact ------------------------------------------------------------------------------------------------------------
-# app.impact.com answers a proxy address with a Cloudflare bot check (12-19), and off the proxy with its normal page
-# (12-20). While the US-exit relay is on, Impact is read in a browser context of its own that skips the relay for
-# impact.com; the session cookies are kept in the main profile and copied in and out (README "Sign-ins and the relay").
+# Read in an ordinary background tab; its session lapses in under an hour, so the pull signs back in (README "Sign-ins").
 IMPACT_CATEGORIES = "39,38,40,42"   # Consumer Electronics, Computers, Accessories & Peripherals, Gaming (ids read 12-20)
 IMPACT_TABLE = "t4892"              # the Marketplace table's id; the listing answers empty without it
 IMPACT_STATE = {"NOT_APPLIED": "open", "ACTIVE": "joined", "JOINED": "joined", "PENDING": "pending", "APPLIED": "pending",
@@ -256,63 +255,20 @@ for(let p=1;p<60;p++){
 return JSON.stringify({rows,total})})()"""
 
 
-def _relay_on() -> bool:
+@contextlib.contextmanager
+def open_tab(url: str):
+    """A background tab that closes itself when the block ends."""
+    t = _tab(url)
     try:
-        import usproxy
-        return bool(usproxy.is_on())
-    except Exception:
-        return False
-
-
-def _copy_cookies(domain: str, src: str | None, dst: str | None) -> int:
-    from codesweep import browser_call
-    ck = [c for c in browser_call("Storage.getCookies", **({"browserContextId": src} if src else {}))["cookies"] if domain in c["domain"]]
-    keep = ("name", "value", "domain", "path", "secure", "httpOnly", "sameSite", "expires")
-    if ck:
-        browser_call("Storage.setCookies", **({"browserContextId": dst} if dst else {}),
-                     cookies=[{k: c[k] for k in keep if k in c and not (k == "expires" and c[k] < 0)} for c in ck])
-    return len(ck)
-
-
-class bypass_tab:
-    """A tab for a site that must not go through the US-exit relay. With the relay on: a browser context that uses the
-    relay for everything but `hosts`, seeded with the main profile's cookies for `domain`; on exit the cookies go back
-    to the main profile (so the session survives) and the context is disposed. With the relay off: an ordinary tab."""
-
-    def __init__(self, url: str, hosts: str, domain: str):
-        self.url, self.hosts, self.domain, self.ctx, self.tab = url, hosts, domain, None, None
-
-    def __enter__(self):
-        from codesweep import Tab, browser_call
-        if _relay_on():
-            import usproxy
-            self.ctx = browser_call("Target.createBrowserContext", proxyServer=usproxy.RELAY, proxyBypassList=self.hosts,
-                                    disposeOnDetach=False)["browserContextId"]
-            _copy_cookies(self.domain, None, self.ctx)
-        self.tab = Tab(self.url, context=self.ctx) if self.ctx else Tab(self.url)
-        return self.tab
-
-    def __exit__(self, *exc):
-        from codesweep import browser_call
-        try:
-            if self.ctx:
-                _copy_cookies(self.domain, self.ctx, None)
-        finally:
-            try:
-                self.tab.close()
-            finally:
-                if self.ctx:
-                    try:
-                        browser_call("Target.disposeBrowserContext", browserContextId=self.ctx)
-                    except Exception:
-                        pass
-        return False
+        yield t
+    finally:
+        t.close()
 
 
 IMPACT_GOOGLE = "barrryyao@gmail.com"   # CLAUDE.md "Logins": this Google account signs in without asking
 
 
-def _impact_signin(t, ctx) -> bool:
+def _impact_signin(t) -> bool:
     """Impact drops its session after under an hour idle. Sign back in with Google (never a password: if Google asks
     for one, or a bot check shows, this gives up and the pull reports signed out)."""
     def ev(js):
@@ -324,8 +280,6 @@ def _impact_signin(t, ctx) -> bool:
         return ev("(()=>{const b=%s;if(b)b.click();return !!b})()" % (
             f"document.querySelector('[data-identifier=\"{ident}\"]')" if ident else
             f"[...document.querySelectorAll('button,a')].find(e=>(e.innerText||'').trim()=={json.dumps(text)})"))
-    if ctx:
-        _copy_cookies("google.com", None, ctx)
     if "login" not in (ev("location.pathname") or ""):
         ev('location.href="https://app.impact.com/login.user"')
         time.sleep(10)
@@ -345,22 +299,17 @@ def _impact_signin(t, ctx) -> bool:
     return False
 
 
-IMPACT_HOSTS = "*.impact.com,impact.com,challenges.cloudflare.com"
-
-
 def pull_impact() -> dict:
-    bt = bypass_tab("https://app.impact.com/secure/mediapartner/marketplace/new-campaign-marketplace-flow.ihtml", IMPACT_HOSTS,
-                    "impact.com")
-    with bt as t:
+    with open_tab("https://app.impact.com/secure/mediapartner/marketplace/new-campaign-marketplace-flow.ihtml") as t:
         time.sleep(14)
         where = t.eval("location.pathname + ' | ' + document.title") or ""
-        if "marketplace" not in where and "login" in where and _impact_signin(t, bt.ctx):
+        if "marketplace" not in where and "login" in where and _impact_signin(t):
             t.eval('location.href="https://app.impact.com/secure/mediapartner/marketplace/new-campaign-marketplace-flow.ihtml"')
             time.sleep(14)
             where = t.eval("location.pathname + ' | ' + document.title") or ""
         if "marketplace" not in where:
             return {"error": f"Impact is signed out or behind a check in the Agent Chrome ({where[:80]}); sign in as README "
-                             "'Sign-ins and the relay' says"}
+                             "'Sign-ins' says"}
         d = json.loads(t.call("Runtime.evaluate", _timeout=600, expression=IMPACT_JS % {"cats": IMPACT_CATEGORIES.replace(",", "%2C"),
                                                                                          "table": IMPACT_TABLE},
                               returnByValue=True, awaitPromise=True)["result"]["value"])

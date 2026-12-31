@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.12
-"""Non-US answers are not facts for US pages (Barry 2026-12-11, the Mac in Tokyo).
+"""Non-US answers are not facts for US pages (Barry 2026-12-11).
 
 When the Agent Chrome's connection is outside the US, some stores send it to their local shop (us.store.bambulab.com ->
 jp.store.bambulab.com, us.ugreen.com -> ugreen.jp, torraslife.com -> torras.co.jp, ...) or price the US domain in the

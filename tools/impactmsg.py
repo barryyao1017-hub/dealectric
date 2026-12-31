@@ -15,8 +15,8 @@ panel on Active Contracts looks the same but only creates an empty channel and n
 so the body file is plain text with the sign-off written out. Our application notes (tools/brandflow/apply.py) show in
 the same Inbox as the first message of each brand's thread.
 Every send is logged to growth/inbox/sent.jsonl with "channel": "impact", like tools/mailsend.py's mail, so the
-inbox routine and tools/brandflow/approvals.py see the ask. Runs in the Agent Chrome through a relay-bypass context
-while the US-exit relay is on (growth/brandflow/README.md "Sign-ins and the relay").
+inbox routine and tools/brandflow/approvals.py see the ask. Runs in the Agent Chrome
+(growth/brandflow/README.md "Sign-ins").
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "brandflow"))
 sys.path.insert(0, str(ROOT / "tools"))
-from supply import bypass_tab, IMPACT_HOSTS, _impact_signin  # noqa: E402
+from supply import _impact_signin, _tab  # noqa: E402
 
 PAGE = "https://app.impact.com/secure/mediapartner/fr/impact-message.ihtml?route=/inbox"   # the partner Inbox
 SENT = ROOT / "growth" / "inbox" / "sent.jsonl"
@@ -46,21 +46,21 @@ const setVal=(el,v)=>{const proto=el.tagName=="TEXTAREA"?HTMLTextAreaElement.pro
 
 
 class _Session:
-    """A relay-bypass tab on Active Contracts, signed in; ev() runs page JS with the helpers loaded."""
+    """A background tab on the partner Inbox, signed in; ev() runs page JS with the helpers loaded."""
 
     def __enter__(self):
-        self.bt = bypass_tab(PAGE, IMPACT_HOSTS, "impact.com")
-        self.t = self.bt.__enter__()
+        self.t = _tab(PAGE)
         time.sleep(14)
         if "login" in (self.t.eval("location.pathname") or ""):
-            if not _impact_signin(self.t, self.bt.ctx):
+            if not _impact_signin(self.t):
                 raise RuntimeError("Impact is signed out and Google sign-in did not complete")
             self.t.eval(f"location.href={json.dumps(PAGE)}")
             time.sleep(14)
         return self
 
     def __exit__(self, *exc):
-        return self.bt.__exit__(*exc)
+        self.t.close()
+        return False
 
     def ev(self, js: str, timeout: int = 120) -> dict:
         r = self.t.call("Runtime.evaluate", _timeout=timeout, returnByValue=True, awaitPromise=True,
