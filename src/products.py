@@ -19278,6 +19278,24 @@ PRODUCTS = [
  "ship_notes": ["Nature's Generator's separate listing for the 30A Automatic Transfer Switch says orders are expected to ship around early February 2027. The kit's product description gives no ship date, so ask the store when the switch will ship before ordering (read 2026-12-30).", 'Orders placed Monday–Thursday typically ship within 24 hours, and Friday–Sunday orders the next business day. Delivery in the contiguous US takes 5–8 business days by ground or 6–12 by freight (read 2026-12-30).', 'Large or heavy products may go by freight, which is curbside delivery only; carrying the item indoors is not included (read 2026-12-30).', 'Free shipping excludes Alaska, Hawaii, Puerto Rico and US territories; Alaska and Hawaii buyers need to contact the store for options (read 2026-12-30).'],
  "caveats": ['The kit costs about the same as its parts: the L6000 is $2,399.99 and the 30A automatic switch $399.99 on the same store (read 2026-12-30).', "The store's Year-End Clearance, which lists this kit at $2,799.99, runs through December 31, 2026.", "Nature's Generator says a licensed electrician must install the automatic switch; the listing does not mention installation as part of the price.", "The automatic switch's listing names an inlet and cord but no circuit breakers, so confirm what is needed with the electrician. The 12-circuit manual switch comes with breakers pre-installed.", 'Backup power through the switch is limited to 30 A.', "Automatic backup relies on the station's Automatic Eco Mode, which has to be turned on by holding the AC button for 10 seconds while the station is charging.", 'The manual says the station is not intended as a UPS for medical equipment, data servers or workstations.', 'On the included 120 V cord, the station passes through at most 1,800 W while recharging. Raising that to 6,000 W, or charging at 3,600 W, takes the $129.99 Super Charging Cable and a 240 V NEMA 14-50R outlet.', 'The manual allows indoor use only and asks for 20 inches of clearance on all sides.', 'Power Pods, solar panels, the wind turbine and its adapter, the car charger and the two-unit combiner are sold separately.']},
 
+{"slug": 'ecoflow-delta-3-max-500w-alternator-charger-bundle',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "asin": None,
+ "category": 'power-station',
+ "name": 'EcoFlow DELTA 3 Max + 500 W Alternator Charger Bundle (2,048 Wh, 2,400 W)',
+ "model": 'DELTA 3 Max + 500W Alternator Charger',
+ "url": 'https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54692162928713',
+ "price": 1039.0,
+ "verified": '2026-12-30',
+ "specs": [('Battery', '2,048 Wh LFP; no extra battery port (BackupPowerHub)'), ('AC output', '2,400 W continuous, 4,800 W surge'), ('Included alternator charger', 'EcoFlow 500W Alternator Charger with XT60 cable'), ('Alternator charging', "500 W maximum through the XT60 port, with EcoFlow's 500W or 800W charger"), ('Driving recharge', 'About 5-6 hours to full (EcoFlow)'), ('Solar input', '500 W maximum, 11-60 V, 13 A, on one XT60i port'), ('Weight', '44.8 lb (20.3 kg), station only')],
+ "warranty": 'Station: 3 years, plus 2 more when registered in the EcoFlow app. 500W Alternator Charger: 2 years.',
+ "returns": '30 days from delivery, US orders. The buyer pays return shipping and a transaction fee (2.6% credit card, 3.6% PayPal).',
+ "summary": "A 2,048 Wh station bundled with the alternator charger that matches its 500 W XT60 limit. The cable it needs is in the charger's box.",
+ "fit": 'Drivers who want a 2 kWh EcoFlow station refilled over a long driving day and do not need 800 W charging or extra batteries.',
+ "ship_notes": ["EcoFlow's US store data showed this kit available on 2026-12-30, with no ship-date notice in the listing text."],
+ "caveats": ["Alternator charging stops at 500 W, even with EcoFlow's 800W charger.", 'The XT60 cable allows charging only: no reverse charging or vehicle battery maintenance.', 'Solar and car charging share one XT60i port.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
