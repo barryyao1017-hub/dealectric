@@ -19472,6 +19472,24 @@ PRODUCTS = [
  "ship_notes": ['In stock at rexing.com on 2026-12-30'],
  "caveats": ['The 170°F figure is printed on a Best Buy listing image; the store description gives no degree figure.', 'GPS and parking power are separate purchases.']},
 
+{"slug": 'vantrue-nexus-4-pro',
+ "brand": 'Vantrue',
+ "program": 'awin:vantrue',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'Vantrue Nexus 4 Pro (N4 Pro) 3-Channel Dash Cam, 4K front + 1080p cabin + 1080p rear',
+ "model": 'Nexus 4 Pro (N4 Pro)',
+ "url": 'https://www.vantrue.com/products/n4-pro',
+ "price": 349.99,
+ "verified": '2026-12-30',
+ "specs": [('Channels', '3: front, cabin, rear'), ('Recording with all three cameras', '2160p front + 1080p cabin + 1080p rear at 30 fps (Vantrue comparison chart)'), ('Working temperature', '-20 to 60 °C (-4 to 140 °F) (Vantrue comparison chart)'), ('Heat test', "Stayed on until about 195°F in Safe Drive Solutions' oven, but its adhesive mount failed (2024)"), ('Power backup', 'Supercapacitor (Vantrue comparison chart)'), ('Storage', 'microSD up to 512 GB (Vantrue)'), ('Wi-Fi', '5 GHz (Vantrue store page)')],
+ "warranty": "12 months from the order date; registering the camera on Vantrue's site can add up to 12 more months",
+ "returns": '30 days, unused and in the original packaging; the buyer pays return shipping unless the item has a quality defect',
+ "summary": "A three-camera kit that records the road ahead in 4K and the cabin and rear road in 1080p at the same time. In Safe Drive Solutions' oven test it stayed on until about 195°F, but its adhesive mount failed.",
+ "fit": 'Drivers who want the cabin filmed as well as the road and who can take the camera down, or shade it, when the car is parked in strong sun.',
+ "ship_notes": ["Available at Vantrue's store on 2026-12-30", 'Vantrue says orders usually ship within 1 business day and arrive in about 3-5 business days; its shipping page warned of holiday delays on 2026-12-30'],
+ "caveats": ["The adhesive mount failed during Safe Drive Solutions' oven test", "GearLab's Kyle Hameister saw the screen switch itself off from heat during a 15-minute parking stop", "Vantrue's chart rates it to 140°F, tied with the Thinkware U3000 for the lowest maker's limit among the cameras compared in the heat test"]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
