@@ -19296,6 +19296,24 @@ PRODUCTS = [
  "ship_notes": ["EcoFlow's US store data showed this kit available on 2026-12-30, with no ship-date notice in the listing text."],
  "caveats": ["Alternator charging stops at 500 W, even with EcoFlow's 800W charger.", 'The XT60 cable allows charging only: no reverse charging or vehicle battery maintenance.', 'Solar and car charging share one XT60i port.']},
 
+{"slug": 'acopower-plk-100w-portable-solar-panel-kit-20a-charge-controller',
+ "brand": 'ACOPOWER',
+ "program": 'goaffpro:acopower',
+ "asin": None,
+ "category": 'solar-kit',
+ "name": 'ACOPOWER PLK 100W Portable Solar Panel Kit, Lightweight, 20A Charge Controller',
+ "model": 'PLK 100W Portable Solar Panel Kit, 20A Charge Controller',
+ "url": 'https://www.acopower.com/products/acopower-plk-portable-solar-panel-kit-100w-200w?variant=46075660173564',
+ "price": 229.0,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', '100 W (ACOPOWER manual)'), ('Charge controller', 'ProteusX 20 A PWM, included'), ('Battery types', 'Lead crystal, lithium-ion, LiFePO4, LTO, gel, AGM, WET and calcium'), ('Factory battery setting', 'AGM; hold BATTERY TYPE for 3 seconds to change it'), ('LiFePO4 charging', '14.4 V absorption, no float, recharges from 13.4 V (12 V system)'), ('Working voltage and current', '19.8 V, 5.05 A'), ('Open-circuit voltage / short-circuit current', '23.4 V / 5.35 A'), ('Weight', '5.5 kg (12.1 lb) net'), ('Module size', '615 × 515 × 50 mm')],
+ "warranty": 'Portable panels: 18 months on workmanship and 25 years at 85% output. Charge controllers: 1 year (ACOPOWER).',
+ "returns": "30 days from the original shipment date, with an RMA number. The buyer pays return shipping when there is no quality problem, and ACOPOWER's return page lists a 10% restocking fee on refunds.",
+ "summary": "A 100 W folding suitcase with the same ProteusX 20 A controller as ACOPOWER's heavier foldable kit, at a listed 12.1 lb.",
+ "fit": 'For someone who carries the panel often and charges a 12 V battery, including LiFePO4 once the controller is switched from its AGM factory setting.',
+ "ship_notes": ["The 100W version with charge controller showed as available at ACOPOWER's US store on 2026-12-30."],
+ "caveats": ['The controller ships set to AGM, so a LiFePO4 owner must change the battery type before charging.', 'The store page sells 100W and 200W versions; choose 100W (Charge Controller included).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
