@@ -10,60 +10,6 @@
  ],
  "products": [
   {
-   "slug": "bluetti-elite-200-mini-500w-solar-kit",
-   "brand": "BLUETTI",
-   "program": "awin:bluetti_us",
-   "category": "solar-kit",
-   "name": "BLUETTI Elite 200 mini + 500 W Solar Panel Kit (2,009.6 Wh, 1,500 W)",
-   "model": "Elite 200 mini + 500W",
-   "url": "https://www.bluettipower.com/products/elite-200-mini-500w",
-   "price": 1649.0,
-   "verified": "2026-12-30",
-   "specs": [
-    [
-     "US variant",
-     "51406435713243"
-    ],
-    [
-     "Battery",
-     "2,009.6 Wh LiFePO4; 6,000+ cycles with at least 80% capacity retained (BLUETTI)"
-    ],
-    [
-     "AC output",
-     "1,500 W total"
-    ],
-    [
-     "Panel",
-     "1× BLUETTI SORA 500, 500 W folding (49.1 V open-circuit, 13.31 A short-circuit, 28.4 lb)"
-    ],
-    [
-     "Solar input",
-     "1,000 W max, 12–60 V, 25 A, XT60 (Tyson's Gear Lab)"
-    ],
-    [
-     "Solar recharge with this kit",
-     "About 5.4 hours of good sun (our estimate, at 75% of the panel's rating)"
-    ],
-    [
-     "Station weight",
-     "41.45 lb (18.8 kg)"
-    ]
-   ],
-   "warranty": "BLUETTI's policy gives power stations 24 to 72 months depending on the model, and solar panels 12 months",
-   "returns": "30 days; BLUETTI asks for items complete, unused and in the original package, and the buyer generally pays return shipping",
-   "summary": "A 2,009.6 Wh station with one 500 W folding panel. The panel's 13.31 A and 49.1 V sit inside the station's 25 A and 60 V solar limits.",
-   "fit": "For someone who wants a full 2,000 Wh and one large folding panel, with loads that stay under 1,500 W.",
-   "ship_notes": [
-    "Station orders placed on or after December 13 ship starting January 18, 2027, in order of purchase (BLUETTI, read 2026-12-30)",
-    "The 500 W panel ships from January 20, 2027, so the kit is complete when the panel arrives (read 2026-12-30)"
-   ],
-   "caveats": [
-    "AC output is 1,500 W, lower than the 2,400 to 2,600 W of several other 2 kWh stations",
-    "The 60 V limit means two of these panels must never be wired in series",
-    "BLUETTI's box list for the station shows no solar cable; Impulse Gamer lists an MC4 to XT60 cable in the panel's box, so check for it on arrival"
-   ]
-  },
-  {
    "slug": "ecoflow-delta-3-max-500w-solar-kit",
    "brand": "EcoFlow",
    "program": "impact:ecoflow",
@@ -253,6 +199,10 @@
     "https://tysonsgearlab.com/bluetti/elite-200-mini/"
    ],
    [
+    "BLUETTI Elite 200 mini + 500W kit at BLUETTI's US store: $1,649.00, variant 51406435713243, in stock (store check, read 2026-12-30)",
+    "https://www.bluettipower.com/products/elite-200-mini-500w"
+   ],
+   [
     "EcoFlow 125 W panel: 50 V Voc, 3.2 A Isc, 3.4 A with bifacial gain (read 2026-12-30)",
     "https://www.ecoflow.com/ca/125w-bifacial-modular-solar-panel"
    ],
@@ -276,5 +226,25 @@
  ],
  "query": "Can I use a 500 W or 600 W solar panel on the Anker SOLIX S2000 or EcoFlow DELTA 3 Max?",
  "verified_changes": 1,
- "verified_removed": 0
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product bluetti-elite-200-mini-500w-solar-kit already exists"
+  ],
+  "log": [
+   "Removed the product record for bluetti-elite-200-mini-500w-solar-kit from `products`, because the checker reports that slug already exists in the site's product database. The table row, the {price:...} and {buy:...} tokens, and the mention in the answer are unchanged and now resolve against the existing record, the same way the draft's rows for bluetti-elite-200-v2 and bluetti-elite-300-500w-solar-kit already do.",
+   "Re-checked the kit at BLUETTI's US store today with tools/storecheck.py: https://www.bluettipower.com/products/elite-200-mini-500w, variant 51406435713243, $1,649.00, in stock (read 2026-12-30). This matches the price the draft carried, and I added the store page to the page's sources since the comparison table and the situations table quote this kit's price. No other price or spec was touched.",
+   "Could not read the repo's existing product record to compare its fields: the sandbox blocked ls, grep and Python reads of /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30. If the existing record carries an older price than $1,649.00, it needs a separate price-refresh job; nothing in this draft overrides it."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-30",
+  "pass": true,
+  "g": 1436
+ }
 }

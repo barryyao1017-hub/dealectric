@@ -18871,6 +18871,23 @@ PRODUCTS = [
  "ship_notes": ['Orders placed on or after December 28 ship within 6 to 8 weeks (Anker SOLIX, read 2026-12-30).', '$1,299.99 is the price of the S2000 + 400W Bifacial Solar Panel bundle; the page also sells the station alone, so select the bundle.'],
  "caveats": ['The solar port stops at 400 W, so a larger panel will not shorten the charge.', "Solar Gen Advisor lists the PS400 Bifacial at 57.6 V open-circuit against the station's 60 V limit, and Station Arena advises against the pairing because cold mornings raise panel voltage."]},
 
+{"slug": 'ecoflow-delta-3-max-500w-solar-kit',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'solar-kit',
+ "name": 'EcoFlow DELTA 3 Max + 500 W Solar Kit (4 × 125 W rigid panels, 2,048 Wh, 2,400 W)',
+ "model": 'DELTA 3 Max Solar Generator, With 500W Solar Kit',
+ "url": 'https://us.ecoflow.com/products/ecoflow-delta-3-max-solar-generator?variant=55486804099145',
+ "price": 1689.0,
+ "verified": '2026-12-30',
+ "specs": [('US variant', '55486804099145'), ('Battery', '2,048 Wh LFP'), ('AC output', '2,400 W, 4,800 W surge'), ('Panels', '4 × 125 W rigid panels (50 V open-circuit and 3.2 A short-circuit each)'), ('Solar input', "500 W max, 11–60 V, 13 A, XT60i (EcoFlow's US manual)"), ('Solar recharge with this kit', 'About 5 to 6 hours (EcoFlow); about 5.5 hours of good sun by our estimate'), ('Station weight', '20.3 kg (44.8 lb)')],
+ "warranty": '3-year standard warranty plus a 2-year extension with EcoFlow app registration',
+ "returns": '30 days from receipt in the original packing; EcoFlow charges return shipping and a transaction fee',
+ "summary": "The DELTA 3 Max with EcoFlow's own 500 W panel set. Four 125 W panels in parallel come to 12.8 A, inside the 13 A limit in the station's manual.",
+ "fit": 'For someone set on the DELTA 3 Max who wants its full 500 W of solar and can place four rigid panels.',
+ "ship_notes": ["In stock at EcoFlow's US store (read 2026-12-30)"],
+ "caveats": ['The 500 W comes from four rigid panels, not one folding panel', "Reflected light can lift the four panels to 13.6 A by EcoFlow's bifacial rating, just over the 13 A in the station's manual", 'The 500 W solar ceiling leaves no room for more panels']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
