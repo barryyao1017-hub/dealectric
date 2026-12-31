@@ -8,66 +8,7 @@
   "Add a second 100 watt solar panel before you upgrade a PWM solar charge controller to MPPT",
   "An HQST 100W puts about 64 W more into a 12 V battery; MPPT adds 36 W at most"
  ],
- "products": [
-  {
-   "slug": "jjnsolar-100w-p-type-solar-panel",
-   "brand": "JJNSOLAR",
-   "program": "awin:jjnsolar",
-   "asin": null,
-   "category": "solar-panel",
-   "name": "JJNSOLAR 100W P-Type Solar Panel (single panel)",
-   "model": "100W P-Type, 100Wx1",
-   "url": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs",
-   "price": 75.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W (JJNSOLAR)"
-    ],
-    [
-     "Cells",
-     "P-type, half-cut; 23% efficiency claimed (JJNSOLAR)"
-    ],
-    [
-     "Working voltage / current (Vmp / Imp)",
-     "17.5 V / 5.7 A (GearRanking)"
-    ],
-    [
-     "Open-circuit voltage (Voc)",
-     "20.8 V (GearRanking)"
-    ],
-    [
-     "Short-circuit current (Isc)",
-     "6.4 A (GearRanking)"
-    ],
-    [
-     "Whole-panel efficiency",
-     "17.9% (GearRanking, rated power over panel area)"
-    ],
-    [
-     "Size and weight",
-     "38.2 x 22.7 x 1.2 in, 13.4 lb (GearRanking)"
-    ],
-    [
-     "Protection",
-     "IP68 (JJNSOLAR)"
-    ]
-   ],
-   "warranty": "30-year performance warranty (JJNSOLAR); 5 years on workmanship (GearRanking)",
-   "returns": "30 days from delivery, unused and in original packaging, with an RMA number. Change-of-mind returns carry a 10% restocking fee and the buyer pays return shipping (JJNSOLAR's refund policy, read 2026-12-31).",
-   "summary": "A 100 W rigid panel with a low 17.5 V working voltage and a high 5.7 A working current, which suits a basic 12 V PWM charge controller.",
-   "fit": "Best as a second panel on a 12 V PWM system, including controllers with a 25 V panel limit. It gains the least from an MPPT controller.",
-   "ship_notes": [
-    "Single panel in stock at JJNSOLAR's store; the 2, 3 and 4 packs were sold out (read 2026-12-31).",
-    "JJNSOLAR processes orders within 1 business day and lists a typical delivery time of 4 to 8 business days (read 2026-12-31)."
-   ],
-   "caveats": [
-    "The volts and amps come from GearRanking's table for JJN's 23% half-cut 100 W panel, which we matched to this listing by cell type, efficiency and warranty. Read the label on the back of the panel before wiring it.",
-    "At 38.2 in long, it is about 6 in longer than the HQST 100W."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "Second 100 Watt Solar Panel or MPPT Upgrade From PWM?",
   "h1": "Should I add a second 100 watt solar panel or upgrade my PWM controller to MPPT?",
@@ -218,24 +159,38 @@
  },
  "unsourced": [
   "JJNSOLAR 100W N-Type ($79.00, single panel in stock, read 2026-12-31): its product page returned HTTP 429 on every try, so no volts or amps were read. It has no row and no record here.",
-  "JJNSOLAR 100W P-Type volts and amps from JJNSOLAR's own page: HTTP 429. GearRanking's table is used, and the match is explained in the record.",
-  "DEALECTRIC6 on the JJNSOLAR 100W P-Type: no cart test was run, so the record carries no code.",
+  "JJNSOLAR 100W P-Type volts and amps from JJNSOLAR's own page: HTTP 429. GearRanking's table is used for the row cells; the match to the JJNSOLAR listing is by cell type, efficiency and warranty.",
   "Rover 2 limits from Renogy's own US pages: the product page returned HTTP 429 and the manual PDF was too large to open. An Australian retailer's spec list is used.",
   "ECO-WORTHY single-panel volts: Off Grid Ninja lists 22.7 V open-circuit, while ECO-WORTHY's kit listing gives 24.5 V. The table uses the maker's kit listing and says so.",
   "Callsun and HQST dispatch notices: both product pages returned HTTP 429. The store data shows both as available.",
-  "Footprint Hero's PWM and MPPT test on a 100 W panel: HTTP 402, so it is not used.",
-  "Existing site records could not be searched for a JJNSOLAR 100W entry, because access to the repository was blocked. The supplied product list shows none."
+  "Footprint Hero's PWM and MPPT test on a 100 W panel: HTTP 402, so it is not used."
  ],
  "new_page": true,
  "searched_as": [
   "Victron MPPT vs PWM solar charge controller 10 30 percent temperature panel voltage Morningstar"
  ],
  "query": "Should I add a second 100 watt solar panel or upgrade my PWM controller to MPPT?",
- "verified_changes": 1,
+ "verified_changes": 0,
  "verified_removed": 0,
  "program_rows": [],
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product jjnsolar-100w-p-type-solar-panel already exists"
+  ],
+  "log": [
+   "Removed the new product record for jjnsolar-100w-p-type-solar-panel from products, because the check reports that slug already exists on the site. The page row and the price and buy tokens for that slug now resolve against the existing record. Repository access was blocked from this job (search and script execution in the repo were refused), so the existing record was not read; no page figure was changed.",
+   "Set verified_changes to 0, since the draft no longer adds or changes a product record.",
+   "Dropped two unsourced notes that only described the removed record (the DEALECTRIC6 cart-test note, and the note that existing records could not be searched, which the check has now answered), and reworded the GearRanking volts note so it no longer points at a record in this draft.",
+   "Kept the JJNSOLAR sources (jjnsolar.com listing, read 2026-12-31, and GearRanking's JJN 100W table) because the row cells for 20.8 V, 5.7 A, 6.4 A and the 74 W figure still rely on them."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1517
+ }
 }
