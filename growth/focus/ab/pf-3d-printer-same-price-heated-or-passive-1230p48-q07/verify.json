@@ -1,0 +1,221 @@
+{
+ "draft": {
+  "status": "ok",
+  "reason": "Not a skip. Limits on what could be read on 2026-12-31: Bambu Lab's store and wiki returned HTTP 402, so its printer specs come from BambuHub and the P2S price cross-check ($449) from Tinker Signal. The Bambu PC and Prusament PC Blend data sheets could not be read as text, so Bambu's own PC chamber range is left off the page. QIDI's store check returned 404 for the Q3D, so its price rests on the site record. FauxHammer does not name the brand of the clear PC that lifted.",
+  "angle": "D",
+  "why_angle": "The cited pages give Polymaker's 70 to 100 °C table range, but the answer built on them never states Polymaker's separate 'minimum 60 °C, actively heated' advice, and it names no printer. This page sets that 60 °C line against measured P2S chamber temperatures (46 to 54 °C), a measured 65 °C in the Q2, and FauxHammer's PC print that lifted at the corners on the P2S.",
+  "slug": "passive-enclosure-50c-or-heated-chamber-for-polycarbonate",
+  "must": [
+   "The QIDI Q2 heats to 65 °C",
+   "Polymaker highly recommends at least 60 °C"
+  ],
+  "products": [],
+  "page": {
+   "title": "Is a Passive Enclosure at 50 °C Enough for Polycarbonate, or Do You Need a Heated Chamber?",
+   "h1": "Is a passive enclosure that reaches 50 °C enough for polycarbonate, or do I need a heated chamber?",
+   "desc": "50 °C is enough for small parts in an easy PC blend. Polymaker highly recommends a heated chamber of at least 60 °C for its PC. See which 3D printers reach it.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> A passive enclosure at 50 °C is enough for small polycarbonate parts in Prusament PC Blend. For Polymaker PolyMax PC, get a heated chamber: Polymaker highly recommends at least 60 °C. The QIDI Q2 heats to 65 °C; the Bambu Lab P2S has measured 46 to 54 °C from its bed alone.</p>",
+   "columns": [
+    [
+     "chamber",
+     "Chamber temperature"
+    ],
+    [
+     "pc60",
+     "Against Polymaker's 60 °C minimum for PC"
+    ],
+    [
+     "nozzle",
+     "Max nozzle"
+    ],
+    [
+     "bed",
+     "Max bed"
+    ],
+    [
+     "build",
+     "Build volume"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "qidi-q2",
+     "model": "Q2",
+     "cells": {
+      "chamber": "Active heater, rated to 65 °C; Fahrradblog's thermometer read 65 °C after about 12 minutes",
+      "pc60": "Clears it by 5 °C",
+      "nozzle": "370 °C",
+      "bed": "120 °C",
+      "build": "270 × 270 × 256 mm"
+     }
+    },
+    {
+     "slug": "bambu-lab-p2s",
+     "model": "P2S",
+     "cells": {
+      "chamber": "Passive, warmed by the bed: 46 °C (Call-3D), 50.3 and 54.1 °C (CNC Kitchen)",
+      "pc60": "6 to 14 °C short",
+      "nozzle": "300 °C",
+      "bed": "110 °C",
+      "build": "256 × 256 × 256 mm"
+     }
+    },
+    {
+     "slug": "qidi-q3d",
+     "model": "Q3D",
+     "cells": {
+      "chamber": "Active heater, rated to 70 °C",
+      "pc60": "Clears it by 10 °C",
+      "nozzle": "350 °C",
+      "bed": "120 °C",
+      "build": "260 × 260 × 260 mm (main nozzle)"
+     }
+    },
+    {
+     "slug": "bambu-lab-x2d",
+     "model": "X2D",
+     "cells": {
+      "chamber": "Active heater, 65 °C (BambuHub)",
+      "pc60": "Clears it by 5 °C",
+      "nozzle": "300 °C",
+      "bed": "120 °C",
+      "build": "256 × 256 × 260 mm (main nozzle)"
+     }
+    },
+    {
+     "slug": "creality-k2-pro",
+     "model": "K2 Pro",
+     "cells": {
+      "chamber": "Active heater, rated to 60 °C",
+      "pc60": "Meets it with no margin",
+      "nozzle": "300 °C",
+      "bed": "110 °C",
+      "build": "300 × 300 × 300 mm"
+     }
+    },
+    {
+     "slug": "qidi-plus5",
+     "model": "Plus5",
+     "cells": {
+      "chamber": "Active heater, rated to 65 °C",
+      "pc60": "Clears it by 5 °C",
+      "nozzle": "370 °C",
+      "bed": "120 °C",
+      "build": "320 × 320 × 300 mm"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>The filament on the spool decides this more than the word \"polycarbonate\". Some PC is blended to print easily. Other PC wants more heat than a bed can supply.</p><ul><li><strong>The gap to 60 °C.</strong> The highest P2S reading here is 54.1 °C, and 60 − 54.1 = 5.9 °C short. The lowest is 46 °C, and 60 − 46 = 14 °C short. CNC Kitchen's review ties about 50 °C or more to a 100 to 110 °C bed. Call-3D's bed was at 90 °C.</li><li><strong>The margin on the Q2.</strong> 65 − 60 = 5 °C over Polymaker's minimum. QIDI's own slicer preset for generic PC sets the chamber to 60 °C and the bed to 110 °C.</li><li><strong>What heat adds to an easy blend.</strong> CNC Kitchen printed Prusament PC Blend upright on a QIDI X-Max 3. Layer strength was 65% of a flat-printed part in the open, 72% in a bed-warmed chamber and 77% at 65 °C. The heater added 77 − 72 = 5 points. QIDI sponsored that test.</li></ul><table><thead><tr><th>What you want to print</th><th>Is 50 °C enough?</th><th>What fits</th></tr></thead><tbody><tr><td>Small parts in Prusament PC Blend</td><td>Yes</td><td>The enclosure you own, or the P2S</td></tr><tr><td>Polymaker PolyLite PC or PolyMax PC</td><td>Below the maker's 60 °C minimum</td><td>Q2, or Plus5 for bigger parts</td></tr><tr><td>Large, dense PC parts</td><td>No. Polymaker says these require a heated chamber</td><td>Q2, Plus5 or Q3D</td></tr><tr><td>Polymaker PC-ABS or PC-PBT</td><td>No. They need 90 to 105 °C and 100 to 115 °C</td><td>None of the printers above</td></tr></tbody></table><p>The Q2 is the pick for regular PC printing. It costs {after:qidi-q2} through our link, against {price:bambu-lab-p2s} for the P2S. {buy:qidi-q2}</p><p>Choose the P2S if you mostly print PLA and PETG and only sometimes make a small part in a PC blend. {buy:bambu-lab-p2s}</p><h2>Why 60 °C is the line for polycarbonate</h2><p>Polycarbonate shrinks as it cools, and a cool chamber lets the upper layers pull the corners off the bed. Polymaker's pages for PolyLite PC and PolyMax PC both say an actively heated chamber is highly recommended, with a minimum of 60 °C. The settings table on the same pages goes further and lists 70 to 100 °C. The Q2 clears the minimum but stops 5 °C short of that range. The Q3D, rated to 70 °C, only touches the bottom of it.</p><p>Printed results point the same way:</p><ul><li><strong>P2S, about 50 °C.</strong> FauxHammer got the chamber to around 50 °C from bed heat alone. A clear PC filament printed \"only half-successfully\", with corner lift and poor bed adhesion as the main problem. The review does not name the filament brand. ABS and ASA both printed very well.</li><li><strong>Q2, 65 °C.</strong> 3DWork reports PC parts with good layer adhesion and no warping after several weeks of use. It rates PC \"very good, requires tuning\". QIDI supplied that printer.</li><li><strong>Lab test.</strong> A 2020 study printed Ultimaker polycarbonate in chambers from 30 to 90 °C. Going from 30 to 90 °C cut warping curvature by 50%. The strength change was not statistically significant, so flat parts are the main reason to pay for heat.</li></ul><p>QIDI's own guide asks for 50 to 70 °C for PC and calls active heat \"close to mandatory for anything large\". QIDI sells heated printers, so give Polymaker's advice more weight.</p><h3>If you already own a 50 °C enclosure</h3><ol><li>Start with a PC blend made for easier printing. Prusa calls its PC Blend easy to print compared with other polycarbonates.</li><li>Keep parts small. Prusa says polycarbonate is not suited to large objects that cover the whole sheet. It also says rounded edges warp less than sharp ones.</li><li>Warm the box first. Polymaker suggests holding the bed at 105 °C for 10 to 15 minutes before the print starts.</li><li>Anneal Polymaker PC at 90 °C for 2 hours, straight from the printer and before it cools. Polymaker asks for this especially when the chamber is below 90 °C, so it applies to every printer in the table.</li></ol><h2>Not recommended</h2><p><strong>The P2S for large parts in Polymaker PC.</strong> PC is on Bambu's filament list for it, according to BambuHub. But its chamber is passive, and Bambu Studio greys out the chamber temperature setting for printers without a heater, as Bambu forum member lkraus explains. The same guide says a heated chamber reduces warping on large PC parts.</p><p><strong>The K2 Pro bought mainly for PC.</strong> Its 60 °C limit meets Polymaker's minimum with nothing to spare. The filament list on Creality's store page does not name PC.</p><p>The Q3D has the hottest chamber here, but it is a pre-order with a March 25, 2027 ship date (store read 2026-12-28). {buy:qidi-q3d}</p><p>Dealectric does not test printers. The temperatures and print results above belong to the makers and testers named beside them. A maker's rated maximum is not the same as a measured chamber temperature.</p>",
+   "sources": [
+    [
+     "Polymaker PolyMax PC: actively heated chamber and a 60 °C minimum highly recommended, 70 to 100 °C in the settings table, bed preheat, annealing at 90 °C for 2 hours (read 2026-12-31)",
+     "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/polycarbonate/polymax-tm-pc"
+    ],
+    [
+     "Polymaker PolyLite PC: same 60 °C minimum; large, dense parts require a heated chamber (read 2026-12-31)",
+     "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/polycarbonate/polylite-tm-pc"
+    ],
+    [
+     "Polymaker polycarbonate range: PC-ABS needs 90 to 105 °C, PC-PBT 100 to 115 °C (read 2026-12-31)",
+     "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/polycarbonate"
+    ],
+    [
+     "QIDI Q2 specifications: 65 °C chamber heating, 370 °C nozzle, 120 °C bed, 270 × 270 × 256 mm (read 2026-12-31)",
+     "https://us.qidi3d.com/pages/qidi-q2-techspecs"
+    ],
+    [
+     "Fahrradblog, QIDI Q2 Combo test: 65 °C after about 12 minutes on a separate thermometer (read 2026-12-31)",
+     "https://fahrradblog.de/testberichte/elektronik/qidi-q2-combo-test/"
+    ],
+    [
+     "CNC Kitchen, P2S review: 54.1 and 50.3 °C inside the chamber, about 50 °C or more with the bed at 100 to 110 °C (read 2026-12-31)",
+     "https://www.cnckitchen.com/blog/bambu-lab-p2s-review"
+    ],
+    [
+     "Call-3D: P2S chamber at 46 °C during an ABS test with the bed at 90 °C (read 2026-12-31)",
+     "https://www.call-3d.com/blogs/upgrades/p2s-vs-p3c-chamber-temperature"
+    ],
+    [
+     "FauxHammer, P2S review: chamber around 50 °C, clear PC with corner lift, ABS and ASA good (read 2026-12-31)",
+     "https://www.fauxhammer.com/reviews/bambu-p2s-review-the-most-boring-printer-you-might-actually-want-to-buy/"
+    ],
+    [
+     "CNC Kitchen, heated chamber test: PC Blend at 65%, 72% and 77% of the flat reference, sponsored by QIDI (read 2026-12-31)",
+     "https://www.cnckitchen.com/blog/does-a-heated-chamber-make-your-3d-prints-stronger"
+    ],
+    [
+     "Polycarbonate study, 30 to 90 °C chamber: 50% less curvature, no significant strength change (read 2026-12-31)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579282/"
+    ],
+    [
+     "3DWork, QIDI Q2 review: PC parts without warping, tuning needed, printer supplied by QIDI (read 2026-12-31)",
+     "https://3dwork.io/en/qidi-q2-review/"
+    ],
+    [
+     "Prusa Knowledge Base: PC Blend is easier than other polycarbonates, PC is not suited to objects covering the whole sheet (read 2026-12-31)",
+     "https://help.prusa3d.com/article/polycarbonate-pc_165812"
+    ],
+    [
+     "BambuHub, P2S: passive chamber, 300 °C nozzle, 110 °C bed, PC on the filament list; its X2D page gives 65 °C active heat (read 2026-12-31)",
+     "https://bambuhub.net/printers/p2s"
+    ],
+    [
+     "Creality K2 Pro: 60 °C chamber, 300 °C nozzle, 110 °C bed, store filament list (read 2026-12-31)",
+     "https://store.creality.com/products/k2-pro-combo-3d-printer"
+    ],
+    [
+     "QIDI Q3D tech specs: 70 °C chamber heating, 350 °C print head, 120 °C bed, 260 × 260 × 260 mm main nozzle (read 2026-12-31)",
+     "https://us.qidi3d.com/pages/qidi-q3d-techspecs"
+    ],
+    [
+     "QIDI Plus5 tech specs: 65 °C chamber heating, 370 °C print head, 120 °C bed, 320 × 320 × 300 mm (read 2026-12-31)",
+     "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+    ],
+    [
+     "QIDI, ABS/ASA/PC printing tips: PC chamber 50 to 70 °C, active heat \"close to mandatory for anything large\" (read 2026-12-31)",
+     "https://qidi3d.com/blogs/news/11-tips-for-successfully-3d-printing-with-abs-asa-and-pc"
+    ],
+    [
+     "QIDI Studio Generic PC @Q2 filament profile: chamber_temperatures 60, hot_plate_temp 110 (read 2026-12-31)",
+     "https://github.com/QIDITECH/QIDIStudio/blob/main/resources/profiles/Q%20Series/filament/Generic/Generic%20PC%20%40Q2.json"
+    ],
+    [
+     "Bambu Lab forum, reply by lkraus: only printers with a chamber heater wait for chamber temperature; the Studio option is greyed out for the others (read 2026-12-31)",
+     "https://forum.bambulab.com/t/my-p2s-started-printing-before-reachin-the-right-chamber-temperature/255801"
+    ]
+   ]
+  }
+ },
+ "checked": 74,
+ "changed": [
+  {
+   "where": "page.after, 'Not recommended' P2S paragraph",
+   "was": "But its chamber is passive, and Bambu Studio's printer file does not let you edit the chamber temperature.",
+   "now": "But its chamber is passive, and Bambu Studio greys out the chamber temperature setting for printers without a heater, as Bambu forum member lkraus explains.",
+   "why": "No listed source held the 'printer file' claim and Bambu's wiki (P2S FAQ, Studio chamber-temperature page) returned HTTP 402. The Bambu forum reply by lkraus, read 2026-12-31, says only printers with a chamber heater (X1E, X2D, H2x) wait for chamber temperature and the Studio option is greyed out for all others. The sentence now says what that source says and names it; the source was added."
+  },
+  {
+   "where": "page.sources",
+   "was": "14 entries",
+   "now": "19 entries",
+   "why": "Added pages opened on 2026-12-31 that back figures which had no source in the list: QIDI Q3D tech specs and QIDI Plus5 tech specs (row cells), QIDI's ABS/ASA/PC tips post (50 to 70 °C and 'close to mandatory for anything large'), the QIDI Studio Generic PC @Q2 profile (chamber_temperatures 60, hot_plate_temp 110), and the Bambu forum reply used for the Studio claim."
+  }
+ ],
+ "removed": [],
+ "log": [
+  "Verified against the named page, read 2026-12-31: Polymaker PolyMax PC and PolyLite PC ('Actively heated chamber highly recommended. Minimum 60˚C chamber temp highly recommended', table 'Needed (70-100˚C)', bed 105 °C for 10 to 15 minutes, anneal 90 °C for 2 h right when the print finishes, 'especially if you do not have an heated chamber of 90˚C+', 'Large, dense parts will require a heated chamber'); Polymaker PC range page (PC-ABS 90 to 105 °C, PC-PBT 100 to 115 °C); QIDI Q2 techspecs (up to 65 °C, ≤370 °C, ≤120 °C, 270×270×256); Fahrradblog ('65 Grad werden laut separatem Thermometer nach rund 12 Minuten erreicht'); CNC Kitchen P2S review (54.1 and 50.3 °C; 'around 50 °C or more when the bed is at 100–110 °C'); Call-3D (46 °C during ABS with bed 90 °C); FauxHammer (around 50 °C from radiant bed heat alone, clear PC 'only half-successfully', corner lift and bed adhesion, no brand named, ABS excellent, ASA similarly well); CNC Kitchen heated chamber test (QIDI X-Max 3, Prusament PC Blend 65% open, 72% passive, 77% at set 65 °C, sponsored by QIDI); PMC7579282 (2020, Ultimaker PC, 30/50/70/90 °C, 50% curvature reduction, strength changes not statistically significant); 3DWork (PC 'good layer adhesion and no warping', 'Very good, requires tuning', 'several weeks of intensive use', QIDI provided the printer); Prusa KB (PC Blend easy compared to other polycarbonates, not suitable for large objects covering the whole sheet, round edges warp less); BambuHub P2S (passive about 50 °C, 300 °C, 110 °C, 256×256×256, Bambu lists PC, 'the H2S's heated chamber reduces warping on large PC parts') and BambuHub X2D (Active 65 °C, 300 °C, 120 °C, 256×256×260 main nozzle); Creality K2 Pro store page (≤60 °C, ≤300 °C, ≤110 °C, 300×300×300, filament list PLA/PETG/PET/ABS/ASA/PLA-CF/PA-CF/PPA-CF without PC); QIDI Q3D techspecs (up to 70 °C, ≤350 °C, ≤120 °C, 260×260×260 main nozzle, 240×260×255 dual); QIDI Plus5 techspecs (up to 65 °C, ≤370 °C, ≤120 °C, 320×320×300); QIDI tips post ('actively heated chamber holding 50–70 °C', 'close to mandatory for anything large'); QIDI Studio Generic PC @Q2 JSON (chamber_temperatures [\"60\"], hot_plate_temp [\"110\"]). Arithmetic cells 5.9, 14, 5, 10, 5 and 'no margin' recomputed and correct.",
+  "Not re-read: Q3D 'March 25, 2027 ship date (store read 2026-12-28)'. us.qidi3d.com, qidi3d.com, ca.qidi3d.com and eu.qidi3d.com product pages returned HTTP 429 on every attempt today; the storecheck product read of us.qidi3d.com/products/q3d loaded but its description carries no ship date (it shows the $30 refundable deposit pre-order, $599 regular, $529 total). Makers101 (dated Nov 17, 2026) quotes QIDI as estimating about three months after full payment with no guaranteed date; that is older than the Dec 28 store read and does not contradict it. Figure kept as recorded.",
+  "Not re-read: Bambu wiki P2S FAQ and Bambu Studio chamber-temperature page returned HTTP 402. The Studio claim was re-sourced to the Bambu forum reply by lkraus (see changed).",
+  "Prices: the page carries only {after:qidi-q2}, {price:bambu-lab-p2s} and {buy:...} placeholders filled from Dealectric's records, so no price cell was changed. Store reads today for reference: QIDI Q2 $449.00 (compare-at $848.00) on us.qidi3d.com via storecheck; Q3D pre-order $30 deposit, $599 regular price variant unavailable; Bambu US store P2S returned HTTP 404 through storecheck on both us.store.bambulab.com and store.bambulab.com, so no P2S price was re-read.",
+  "FauxHammer: the review body sits in the first 100k characters and was read; the second 100k is navigation and comments with no PC or chamber text.",
+  "The 'reason' field still says QIDI's store check returned 404 for the Q3D; today the storecheck loaded it. Left as written because it is the research agents' status note, not a page figure.",
+  "No file was written to the job folder: the Bash tool rejected heredocs containing the draft's braces and quotes, so the corrected draft is returned only in this message."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 74,
+  "cost_usd_list": 3.9837865499999996
+ }
+}

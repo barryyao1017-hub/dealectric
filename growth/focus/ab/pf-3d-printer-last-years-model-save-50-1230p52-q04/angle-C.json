@@ -1,0 +1,219 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that QIDI's Polar Cooler, the $199 add-on that chills the filament path so PLA can print with chamber heat on, is sold for the Plus5, Max4 and Q2 but not for last year's Plus4.",
+ "standout": 2,
+ "standout_why": "Compared against the four results whose text I could read. (1) qidi3d.com Plus 5 vs Plus 4 (cited) mentions the Polar Cooler once, as a 45 °C PLA limit, and never says whether it fits the Plus 4. It also says nothing about nozzle, hot end or plate interchange. (2) The qidi3d.com Plus 4 review does not mention the cooler. (3) The qidi3d.com 2026 comparison does not mention it in the text I got, which was cut off for length. (4) goodprints3d.com does not mention it. These pages already state that a Plus4 QIDI Box needs a different hub and signal cable on the Plus5, so that point alone is not new. New against all four: the cooler exclusion, the nozzle and hot-end non-interchange, and today's US spare-part stock by model. Not read: Yahoo Tech (cited, HTTP 403), the Reddit thread (cited, blocked), the second Reddit thread (blocked), both Tom's Hardware reviews (only the title loaded) and the YouTube guide (not opened). The gap is therefore checked against four of the ten results, and only one of the three cited ones.",
+ "decides": "It supports paying the $50 more for the Plus5 rather than deciding the pick alone. The cheaper Plus4 is left out of QIDI's current cooler, and its nozzles and hot end do not carry over to a Plus5 or Q2. The Plus4 stays sensible for someone who already owns Plus4 nozzles, hot ends or a Plus4 Box. One point runs against the Plus5: on 2026-12-31 QIDI's US store had Plus4 nozzles and hot ends available, while the Plus5 hot end and the shared Plus5/Q2 nozzles were sold out. A page should not claim that Plus4 parts are already gone.",
+ "candidates": [
+  "QIDI Plus5",
+  "QIDI Plus4",
+  "QIDI Q2"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus5",
+   "label": "Polar Cooler compatibility",
+   "value": "Compatible: QIDI lists the cooler for PLUS5/Q2/Max4",
+   "source": "https://qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler (QIDI main store)",
+   "read": "2026-12-31",
+   "note": "Page line: 'Compatible 3D Printer: PLUS5/Q2/Max4'."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Polar Cooler compatibility",
+   "value": "Not on QIDI's list. The US store's only fit options are 'PLUS5/MAX4/Q2 / In Stock' and 'PLUS5/MAX4/Q2 / Pre-order'",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. QIDI's store excludes the Plus4 by omission; I found no QIDI store sentence saying 'not compatible with Plus4'. The explicit exclusion is in the next finding."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Polar Cooler, explicit exclusion",
+   "value": "'NOT compatible with X-Max 3, X-Plus 3, X-Smart 3, X2 series, Q1-Pro, Plus 4'. The cooler needs a dedicated extruder cooler port and firmware support",
+   "source": "https://www.qiditech3dprinter.com/en-us/blogs/news/qidi-polar-cooler-installation-setup-review-2026-complete-deep-dive-guide",
+   "source_title": "QIDI Polar Cooler Installation, Setup & Review (2026)",
+   "read": "2026-12-31",
+   "note": "QIDI-branded site; its footer names Shenzhen Dingdangchuang Technology Co., Ltd., and I could not establish whether it is QIDI's own. The article names only the Max 4, Q2 and Q2C as compatible, while QIDI's store also lists the Plus5. Use QIDI's store for the Plus5."
+  },
+  {
+   "product": "general",
+   "label": "Polar Cooler independent retailer check",
+   "value": "Compatible with QIDI Tech Max4, Q2 and Plus5; no Plus4",
+   "source": "https://www.3djake.com/qidi-tech/extruder-cooler",
+   "source_title": "QIDI Tech Polar Cooler, 3DJake International",
+   "read": "2026-12-31",
+   "note": "Retailer list; matches QIDI's store."
+  },
+  {
+   "product": "general",
+   "label": "Polar Cooler price and PLA limit",
+   "value": "$199.00; 5-10 °C air outlet; chamber max 45 °C for PLA",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Maker's figures. QIDI also claims chamber heating plus the cooler stops large PLA parts warping at the edges; that is QIDI's claim, not a test."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Printer and Polar Cooler bundle price",
+   "value": "$799.00 for the bundle, against $699.00 + $199.00 = $898.00 bought separately, $99.00 less",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Variant 'Plus5 / Polar Cooler Bundle'. Store prices before any code. The job brief records Jan 28, 2027 as the cooler's ship date in the Plus5 Combo bundle; I did not re-read a ship date for this variant."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Price and variants",
+   "value": "$649.00 with one spool; $799.00 Combo with one spool; no Polar Cooler bundle offered",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Both variants available. $50.00 less than the Plus5 at $699.00, and the Combo is $50.00 less than the Plus5 Combo at $849.00. Store prices before any code."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Hot end fit",
+   "value": "'compatible only with the Plus4, not other models'",
+   "source": "https://qidi3d.com/blogs/print-lab/qidi-replacement-hotend-compatibility",
+   "source_title": "Finding the Correct Replacement Hotend for a QIDI Printer",
+   "read": "2026-12-31",
+   "note": "QIDI article dated Dec 04, 2026. It adds that the hardware revision is not specified."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Nozzle fit",
+   "value": "Takes the shared Plus5/Q2/Q2C nozzle; Plus4 and Max4 nozzles are not interchangeable with it",
+   "source": "https://www.3dprinterworld.com/qidi-plus5-review/",
+   "source_title": "QIDI Plus5 Review, Owen Marsh, 3D Printer World",
+   "read": "2026-12-31",
+   "note": "Marsh attributes this to QIDI. QIDI's US store titles the variants 'PLUS5/Q2/Q2C'. Page marked verified September 7, 2026."
+  },
+  {
+   "product": "general",
+   "label": "Why Plus4 nozzles do not swap",
+   "value": "The Q2/Plus5/Q2C nozzle is 'not compatible with QIDI MAX4 or Plus4', because hot-end design and nozzle length differ",
+   "source": "https://filament2print.com/en/nozzles/4944-bimetallic-tungsten-carbide-nozzle-qidi-q2-plus5.html",
+   "source_title": "Bimetallic Tungsten Carbide Nozzle for QIDI Q2 and Plus5, Filament2Print",
+   "read": "2026-12-31",
+   "note": "Retailer statement. 3DJake's broad Plus5 part listings name many printers and conflict with QIDI, so do not use them for fit."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Nozzle stock at QIDI US",
+   "value": "In stock: bimetal 2-pack $29.99 in 0.2, 0.4, 0.6 and 0.8 mm",
+   "source": "https://us.qidi3d.com/products/plus-4-bimetal-nozzles-2pcs",
+   "source_title": "Plus4 Bimetal Nozzles (2pcs) (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "All four sizes flagged available by storecheck.py. Stock changes daily; recheck before publishing."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Hot end stock at QIDI US",
+   "value": "In stock, $44.99",
+   "source": "https://us.qidi3d.com/products/plus4-bimetal-hot-end",
+   "source_title": "Plus4 Bimetal Nozzle hotend (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Flagged available by storecheck.py."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Nozzle stock at QIDI US",
+   "value": "Sold out in all sizes: bimetal 2-pack $29.99",
+   "source": "https://us.qidi3d.com/products/q2-bimetal-nozzles2pc",
+   "source_title": "PLUS5/Q2 Bimetal Nozzles (2pcs) (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "0.2, 0.4, 0.6 and 0.8 mm all unavailable. The $59.99 tungsten carbide version was also sold out in 0.4, 0.6 and 0.8 mm at https://us.qidi3d.com/products/q2-tungsten-carbide-bimetal-nozzle-1pc. Dealectric lists that nozzle as qidi-plus5-q2-tungsten-carbide-bimetal-nozzle, so check that record's stock."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Hot end stock at QIDI US",
+   "value": "Sold out, $39.99",
+   "source": "https://us.qidi3d.com/products/plus5-bimetal-hot-end",
+   "source_title": "Plus5 Bimetal hot end (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Single variant, unavailable."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Replacement chamber heater wait",
+   "value": "$39.99; page says local US stock is expected in 2-3 months",
+   "source": "https://us.qidi3d.com/products/plus4-chamber-heater",
+   "source_title": "Plus4 Chamber heater + fan (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Orderable, but QIDI's note offers shipping from China, with the buyer handling customs, for anyone who wants it sooner. The note is undated."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Moving a QIDI Box to a Plus5 later",
+   "value": "A Plus4 or Q2 Box needs the QIDI BOX Hub and Signal Cable for the PLUS5; a Max4 Box works directly",
+   "source": "https://qidi3d.com/pages/qidi-plus5-faq",
+   "source_title": "QIDI Plus5 FAQ",
+   "read": "2026-12-31",
+   "note": "Already stated by the cited rival page."
+  },
+  {
+   "product": "general",
+   "label": "Box adapter kit cost and stock",
+   "value": "PLUS5/MAX4 kit $40.99, PLUS4 kit $64.99, Q2 kit $64.99; all sold out",
+   "source": "https://us.qidi3d.com/products/qidi-box-adapter-kit",
+   "source_title": "QIDI BOX Adapter Kit (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Moving a Plus4 Box to a Plus5 costs $40.99, which uses up $40.99 of the $50.00 saved. QIDI says a new standalone Box already includes the kit for its own printer model, so first-time Box buyers do not need this."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "QIDI Box bought separately",
+   "value": "$228.00; the Plus4 version is pre-sale only ('In Stock' option sold out), while the Plus5 version is in stock",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Variant availability from storecheck.py. The Plus4 Combo at $799.00 includes a Box and was available."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Expansion beyond one Box",
+   "value": "Plus4 has its own $39.99 expansion kit, which is not compatible with the Q2; the other version covers PLUS5/Q2/MAX4; both sold out",
+   "source": "https://us.qidi3d.com/products/qidi-box-expansion-kit",
+   "source_title": "QIDI BOX Expansion Kit (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "The kit supports 4 boxes and 16 colors. QIDI's exclusion names the Q2; the Plus5 is grouped with the Q2 and Max4 version."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Firmware for multi-color printing",
+   "value": "Multi-color printing functions were added in firmware 1.7.0; newest release listed is 2.1.3",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/releases",
+   "source_title": "QIDITECH/QIDI_PLUS4 Releases",
+   "read": "2026-12-31",
+   "note": "The release text I got gave days and months without years (1.7.0 on 22 Jul, 2.1.3 on 03 Dec), so do not state a year. The 2.1.1 notes add support for new Box firmware."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "120 V chamber-heater board",
+   "value": "Early units' heater relay board was melting on 120 V; QIDI cut heater duty cycle in firmware and later designed a new board",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/heater-ssr-upgrade/README.md",
+   "source_title": "Plus4-Wiki: heater SSR upgrade (qidi-community)",
+   "read": "2026-12-31",
+   "note": "Owner community wiki, not a QIDI document. It says the new board 'appears to perform adequately' and that its wiring differs from the old one. ChatGPT's answer already covers the relay issue."
+  }
+ ],
+ "unsourced": [
+  "A QIDI store or wiki sentence saying outright that the Polar Cooler does not fit the Plus4. QIDI's store only omits the Plus4, and the QIDI wiki manual page loaded without its text.",
+  "The fit wording on QIDI's own Plus4 and Plus5/Q2 nozzle pages and its Plus5 hot-end page. Search results showed it, but the pages returned HTTP 429 on every try, so the nozzle fit is sourced to 3D Printer World and Filament2Print instead.",
+  "The Plus4 build plate's outer size, and any maker statement on whether Plus4 and Plus5 plates interchange. The US store sells a separate $39.99 PEI plate for each model.",
+  "Which heater relay board ships in Plus4 units sold today, and how a buyer can identify it. All3DP returned HTTP 403 and the community wiki gives no identifier.",
+  "Whether the Plus5's G3, H12 HEPA and carbon filter can be fitted to a Plus4. No maker statement turned up.",
+  "A restock date for the Plus5 hot end, the Plus5/Q2 nozzles or the QIDI Box adapter kits.",
+  "Any tester's result for the Polar Cooler with PLA and chamber heat on. 3Dwork installed the cooler on a Plus5 but did not report that test."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 4.301983000000002
+ }
+}

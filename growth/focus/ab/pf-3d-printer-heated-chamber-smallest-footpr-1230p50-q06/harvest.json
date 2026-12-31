@@ -1,0 +1,113 @@
+{
+ "slug": "pf-3d-printer-heated-chamber-smallest-footpr-1230p50-q06",
+ "run": "2026-12-30-pf-50",
+ "updated": "2026-12-31",
+ "qids": [],
+ "chats": [
+  {
+   "chat": "pf-3d-printer-heated-chamber-smallest-footpr-1230p50-q06--plain",
+   "at": "2026-12-31T12:18:15.803Z",
+   "model": "gpt-6-2",
+   "typed": "Does the QIDI Q2 chamber heater turn off on tall prints?",
+   "queries": [
+    "QIDI Q2 chamber heater turns off tall prints height 150 mm chamber heating"
+   ],
+   "results": [
+    {
+     "rank": 1,
+     "domain": "reddit.com",
+     "title": "Chamber heater shut off before print done?",
+     "url": "https://www.reddit.com/r/QidiTech3D/comments/1r5be2v",
+     "dated": "2026-02-15",
+     "cited": true,
+     "ours": false
+    },
+    {
+     "rank": 2,
+     "domain": "github.com",
+     "title": "Plus4-Wiki/content/chamber-heater-issue/README.md at main · qidi-community/Plus4-Wiki · GitHub",
+     "url": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-issue/README.md",
+     "dated": null,
+     "cited": false,
+     "ours": false
+    },
+    {
+     "rank": 3,
+     "domain": "github.com",
+     "title": "QIDI_Q2/config/printer.cfg at main · QIDITECH/QIDI_Q2 · GitHub",
+     "url": "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg",
+     "dated": null,
+     "cited": true,
+     "ours": false
+    },
+    {
+     "rank": 4,
+     "domain": "wiki.qidi3d.com",
+     "title": "Print volume limitations, and how to use the full build volume 270x270x256mm³ | QIDI Wiki",
+     "url": "https://wiki.qidi3d.com/en/Q2/print-volume-limitations",
+     "dated": "2026-09-05",
+     "cited": false,
+     "ours": false
+    },
+    {
+     "rank": 5,
+     "domain": "wiki.qidi3d.com",
+     "title": "Q2快速启动指南-中文",
+     "url": "https://wiki.qidi3d.com/q2/q2%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8%E6%8C%87%E5%8D%97-%E4%B8%AD%E6%96%87.pdf",
+     "dated": "2025-09-04",
+     "cited": false,
+     "ours": false
+    },
+    {
+     "rank": 6,
+     "domain": "us.qidi3d.com",
+     "title": "QIDI Q2 TechSpecs – QIDI US Store",
+     "url": "https://us.qidi3d.com/pages/qidi-q2-techspecs",
+     "dated": null,
+     "cited": true,
+     "ours": false
+    },
+    {
+     "rank": 7,
+     "domain": "us.qidi3d.com",
+     "title": "Q2 Heater with Fan | Chamber Heater for 3D Prints – QIDI US Store",
+     "url": "https://us.qidi3d.com/products/q2-heater-with-fan-220v",
+     "dated": null,
+     "cited": false,
+     "ours": false
+    },
+    {
+     "rank": 8,
+     "domain": "gzhls.at",
+     "title": "QiDi Q2 3D Printer User Guide",
+     "url": "https://gzhls.at/blob/ldb/4/6/7/5/ca179b8075825cea3d83a4cc055473b7f22c.pdf",
+     "dated": null,
+     "cited": false,
+     "ours": false
+    },
+    {
+     "rank": 9,
+     "domain": "qidi3d.com",
+     "title": "Q2 Heater with Fan | Chamber Heater for 3D Prints – Qidi Tech Online Store",
+     "url": "https://qidi3d.com/products/q2-heater-with-fan-220v",
+     "dated": null,
+     "cited": false,
+     "ours": false
+    }
+   ],
+   "carousel": [],
+   "cited_elsewhere": [],
+   "answer": "Yes. The QIDI Q2 automatically shuts off its chamber heater at a Z-height of approximately 230 mm (9.06 inches). This is a built-in safety feature.\n\nI confirmed this in QIDI's official firmware repository on GitHub, where printer.cfg contains the following setting under [heater_generic chamber]:\n\nINI\nz_max_limit:230\n\nQIDI Q2 official firmware configuration \nGitHub\n\nWhy does it shut off?\n\nAs the build plate descends, it can obstruct the chamber heater's hot-air outlet. Disabling the heater prevents overheating caused by restricted airflow.\n\nA Q2 owner on Reddit also confirmed experiencing this while printing a nearly full-height ABS model at a chamber temperature of 60°C. The heater target dropped to zero and could not be manually restored. \nReddit\n\nHow much of the build height is affected?\nHeater available\n89.8%\nFirst 230 mm\nHeater disabled\n10.2%\nFinal 26 mm\n\nThe Q2's advertised specifications are 270 × 270 × 256 mm with active chamber heating up to 65°C. \nQIDI US Store\n\nWill this affect ABS, ASA or nylon prints?\n\nPotentially. The heated bed and residual chamber heat will continue to provide warmth, but the chamber temperature may gradually drop during the final 26 mm of a full-height print. This could increase the risk of warping or layer separation.\n\nI would not recommend overriding the safety limit.\n\nBottom line: The Q2 has a 256 mm maximum build height, but only 230 mm of actively heated build height under its published firmware configuration. I verified the official repository setting, although individual firmware versions could differ.",
+   "verdict": null
+  }
+ ],
+ "searched_as": [
+  "QIDI Q2 chamber heater turns off tall prints height 150 mm chamber heating"
+ ],
+ "carousel": [],
+ "cited_rivals": [
+  "https://www.reddit.com/r/QidiTech3D/comments/1r5be2v",
+  "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg",
+  "https://us.qidi3d.com/pages/qidi-q2-techspecs"
+ ]
+}

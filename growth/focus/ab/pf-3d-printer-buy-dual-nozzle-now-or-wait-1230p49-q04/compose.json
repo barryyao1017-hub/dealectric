@@ -1,0 +1,174 @@
+{
+ "status": "ok",
+ "reason": "Not a skip. Checks for the builder: (1) Bambu Lab's US store and bambulab.com returned HTTP 402/403, so Bambu PAHT-CF has no price or record here, and the X2D, P2S and P1S prices were checked only on BambuHub's tracker (2026-12-31: $599, $449, $349). (2) The slug bambu-lab-x2d is in the product list but not in the priced 3D printer table; confirm its record has a price. (3) Bambu's data sheet PDF could not be read as text, so its 260-290 °C range is sourced to MatterHackers and GigaParts. (4) QIDI's PAHT-CF page returned HTTP 429; its settings and price were read with storecheck. (5) Elegoo's page returned HTTP 429; its price was read with storecheck and its temperatures on SimplyPrint. (6) A search summary said Bambu's product page gives 260-300 °C; that page could not be opened, so the figure is not used.",
+ "angle": "D",
+ "why_angle": "The pages ChatGPT cited each give one brand's range. This page sets the 260-290 °C and 300-320 °C spools against each printer's nozzle limit, and adds that QIDI made its published test parts at 320 °C and advises against feeding its PAHT-CF through the QIDI Box or an AMS.",
+ "slug": "can-a-300c-nozzle-print-paht-cf-nylon",
+ "must": [
+  "the QIDI Q2, reaches 370 °C",
+  "Bambu Lab PAHT-CF has a 260–290 °C nozzle temperature"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can I Print PAHT-CF Nylon on a 3D Printer With a 300°C Nozzle?",
+  "h1": "Can I print PAHT-CF nylon on a 3D printer with a 300°C nozzle?",
+  "desc": "It depends on the spool. Some PAHT-CF nylon prints at 260–290 °C and fits a 300 °C nozzle; QIDI's asks for 300–320 °C. Six printers checked against both.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, a 300 °C nozzle can print PAHT-CF nylon if the filament allows it: Bambu Lab PAHT-CF has a 260–290 °C nozzle temperature. QIDI PAHT-CF prints at 300–320 °C, so that spool needs a hotter 3D printer, and our pick, the QIDI Q2, reaches 370 °C.</p>",
+  "columns": [
+   [
+    "nozzle",
+    "Max nozzle temperature"
+   ],
+   [
+    "bambu",
+    "Bambu Lab PAHT-CF (260–290 °C)"
+   ],
+   [
+    "qidi",
+    "QIDI PAHT-CF (300–320 °C)"
+   ],
+   [
+    "tip",
+    "Nozzle as shipped"
+   ],
+   [
+    "chamber",
+    "Chamber"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-q2",
+    "model": "Q2",
+    "cells": {
+     "nozzle": "370 °C",
+     "bambu": "Full range, 80 °C to spare",
+     "qidi": "Full range, 50 °C to spare",
+     "tip": "Bimetal hardened steel, 0.4 mm",
+     "chamber": "Heated, rated up to 65 °C"
+    }
+   },
+   {
+    "slug": "bambu-lab-x2d",
+    "model": "X2D",
+    "cells": {
+     "nozzle": "300 °C",
+     "bambu": "Full range, 10 °C to spare",
+     "qidi": "Lowest setting only, 20 °C short of the top",
+     "tip": "Hardened steel",
+     "chamber": "Heated; 65 °C measured (CNC Kitchen)"
+    }
+   },
+   {
+    "slug": "bambu-lab-p2s",
+    "model": "P2S",
+    "cells": {
+     "nozzle": "300 °C",
+     "bambu": "Full range, 10 °C to spare",
+     "qidi": "Lowest setting only, 20 °C short of the top",
+     "tip": "Hardened steel, 0.4 mm",
+     "chamber": "Enclosed, no heater; about 50 °C (Bambu's figure, via BambuHub)"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "Plus5",
+    "cells": {
+     "nozzle": "370 °C",
+     "bambu": "Full range, 80 °C to spare",
+     "qidi": "Full range, 50 °C to spare",
+     "tip": "Bimetal, 0.4 mm",
+     "chamber": "Heated, rated up to 65 °C"
+    }
+   },
+   {
+    "slug": "creality-k1c",
+    "model": "K1C",
+    "cells": {
+     "nozzle": "300 °C",
+     "bambu": "Full range, 10 °C to spare",
+     "qidi": "Lowest setting only, 20 °C short of the top",
+     "tip": "Hardened",
+     "chamber": "Enclosed, no heater; 38 °C maximum (Clever Creations)"
+    }
+   },
+   {
+    "slug": "bambu-lab-p1s",
+    "model": "P1S",
+    "cells": {
+     "nozzle": "300 °C",
+     "bambu": "In range, but change the nozzle first",
+     "qidi": "Lowest setting only, 20 °C short of the top",
+     "tip": "Stainless steel, 0.4 mm",
+     "chamber": "Enclosed, no heater"
+    }
+   }
+  ],
+  "after": "<h2>Which PAHT-CF spools fit a 300 °C nozzle</h2><p>PAHT-CF is a type of filament, not one recipe. Each brand sets its own temperatures, so read the label before you buy the spool.</p><table><thead><tr><th>Spool</th><th>Nozzle</th><th>Bed</th><th>On a 300 °C printer</th></tr></thead><tbody><tr><td>Bambu Lab PAHT-CF</td><td>260–290 °C</td><td>80–100 °C</td><td>Fits</td></tr><tr><td>Elegoo PAHT-CF</td><td>260–290 °C</td><td>90–110 °C</td><td>Fits</td></tr><tr><td>eSUN ePAHT-CF</td><td>260–300 °C</td><td>60–90 °C</td><td>Fits, with no headroom at the top</td></tr><tr><td>QIDI PAHT-CF (PPA-CF)</td><td>300–320 °C</td><td>70–90 °C</td><td>Lowest setting only</td></tr></tbody></table><p>The Elegoo and eSUN figures are the ones SimplyPrint lists from the Open Filament Database. Elegoo's US store had its spool available at $55.99 on December 31, 2026.</p><p><strong>Why the QIDI spool is different.</strong> QIDI's guide asks for a hotend that holds 320 °C, and QIDI printed its own test parts at 320 °C. Its published strength and heat figures therefore come from a setting a 300 °C printer can't reach. If you have a hotter printer, the QIDI spool is {price:qidi-paht-cf} at QIDI's US store and {after:qidi-paht-cf} through our link. {buy:qidi-paht-cf}</p><p><strong>Check how you will feed it.</strong> QIDI lists the QIDI Box, AMS and other multi-color units that feed through PTFE tubes as not recommended for its PAHT-CF. It says to use an external spool holder or a sealed dry box. MatterHackers lists Bambu Lab's PAHT-CF as compatible with AMS units, but not AMS lite. If QIDI PAHT-CF is all you plan to print, the box in a Combo package won't help you.</p><h2>What the differences mean</h2><ul><li><strong>Bambu Lab PAHT-CF on a 300 °C nozzle:</strong> 300 − 290 = 10 °C to spare at the hottest setting.</li><li><strong>QIDI PAHT-CF on a 300 °C nozzle:</strong> 320 − 300 = 20 °C short of the top. You can use only the bottom of the range, with the printer at its limit.</li><li><strong>QIDI PAHT-CF on a 370 °C nozzle:</strong> 370 − 320 = 50 °C to spare.</li></ul><p>Two reviewers have printed similar material on 300 °C machines. CNC Kitchen made a bike lock holder from high-temperature carbon fiber nylon on the X2D and said it “looked great”; the article doesn't name the filament brand or temperature. Clever Creations printed PA12-CF, a different carbon fiber nylon, on the K1C at 290 °C and reported excellent bonding between layers. It also expects such filaments to be harder to print without a chamber heater.</p><table><thead><tr><th>Your situation</th><th>What fits</th></tr></thead><tbody><tr><td>You own an enclosed 300 °C printer with a hardened nozzle</td><td>Keep it. Buy a 260–290 °C spool, such as Bambu Lab's or Elegoo's.</td></tr><tr><td>You are buying a printer and want to use any of these spools</td><td>QIDI Q2: 370 °C nozzle, heated chamber, 270 × 270 × 256 mm build volume</td></tr><tr><td>You want the same nozzle limit for bigger parts</td><td>QIDI Plus5: 320 × 320 × 300 mm</td></tr><tr><td>You want a second nozzle for support material, and 300 °C is enough</td><td>Bambu Lab X2D: heated chamber, 256 × 256 × 260 mm with the main nozzle, 235.5 × 256 × 256 mm with both</td></tr></tbody></table><p><strong>Why the Q2 is the pick.</strong> It costs {price:qidi-q2} at QIDI's US store, or {after:qidi-q2} through our link. The P2S lists at {price:bambu-lab-p2s}, stops at 300 °C and has no chamber heater. The Q2 has drawbacks: Tom's 3D found it noisy and called its stock print profiles “pretty recklessly tuned.” {buy:qidi-q2}</p><p>The X2D's current sale ends January 5, 2027, according to 3dp.sale. Dealectric does not test units. Temperature limits here are the makers' ratings unless a reviewer is named.</p><h2>Not recommended</h2><p><strong>A 300 °C printer with a stainless or brass nozzle, used as it comes.</strong> Carbon fiber wears nozzles down. The P1S reaches 300 °C, but BambuHub lists its stock nozzle as stainless steel and rates high-temperature carbon fiber nylon “not recommended” on it. Fit a hardened nozzle first. A 0.6 mm size is the one recommended for Bambu Lab's PAHT-CF, and 0.2 mm is unsuitable.</p><p><strong>An open-frame printer, whatever its nozzle limit.</strong> MatterHackers' listing says Bambu Lab's PAHT-CF is unfit for open-frame printers, and QIDI's chart says its own needs a closed chamber.</p><p><strong>Printing it straight from the bag.</strong> Bambu Lab's spool calls for 8–12 hours of drying at 80 °C. QIDI's calls for 4–6 hours at 80–100 °C.</p>",
+  "sources": [
+   [
+    "QIDI PAHT-CF: 300–320 °C nozzle, hotend that holds 320 °C, test parts printed at 320 °C, closed chamber, drying, QIDI Box and AMS not recommended (read 2026-12-31)",
+    "https://qidi3d.com/blogs/guides/how-to-print-paht-cf-filament"
+   ],
+   [
+    "QIDI PAHT-CF: US store price, nozzle, bed and drying settings (read 2026-12-31)",
+    "https://us.qidi3d.com/products/qidi-paht-cf-carbon-fiber-filament"
+   ],
+   [
+    "Bambu Lab PAHT-CF: 260–290 °C nozzle, 80–100 °C bed, drying, enclosure, nozzle sizes, AMS compatibility (read 2026-12-31)",
+    "https://www.matterhackers.com/store/l/bambu-lab-paht-cf-filament/sk/MKQL3883"
+   ],
+   [
+    "Elegoo PAHT-CF: 260–290 °C nozzle, 90–110 °C bed (read 2026-12-31)",
+    "https://simplyprint.io/filaments/elegoo/pa12-paht-cf"
+   ],
+   [
+    "Elegoo PAHT-CF: $55.99 at Elegoo's US store (read 2026-12-31)",
+    "https://us.elegoo.com/products/paht-cf-filament-1-75mm-colored-1kg"
+   ],
+   [
+    "eSUN ePAHT-CF: 260–300 °C nozzle, 60–90 °C bed (read 2026-12-31)",
+    "https://simplyprint.io/filaments/esun-3d/pa12-epaht-cf"
+   ],
+   [
+    "QIDI Q2: 370 °C nozzle, 65 °C chamber, build volume (read 2026-12-31)",
+    "https://us.qidi3d.com/pages/qidi-q2-techspecs"
+   ],
+   [
+    "QIDI Q2: noise and stock print profiles, tested by Tom's 3D (read 2026-12-31)",
+    "https://toms3d.org/2025/09/30/wannabe-or-klipper-based-powerhouse-its-complicated-%F0%9F%92%80-with-the-qidi-q2/"
+   ],
+   [
+    "QIDI Plus5: 370 °C nozzle, 65 °C chamber, build volume (read 2026-12-31)",
+    "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "Bambu Lab X2D: 300 °C hardened steel nozzle, build volume, PAHT on its filament list (read 2026-12-31)",
+    "https://www.matterhackers.com/store/l/bambu-lab-x2d-3d-printer/sk/MZX8MQA2"
+   ],
+   [
+    "Bambu Lab X2D: 65 °C chamber measured, carbon fiber nylon part printed by CNC Kitchen (read 2026-12-31)",
+    "https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch"
+   ],
+   [
+    "Bambu Lab P2S: 300 °C hardened nozzle, passive chamber of about 50 °C (read 2026-12-31)",
+    "https://bambuhub.net/printers/p2s"
+   ],
+   [
+    "Bambu Lab P1S: 300 °C limit, stock stainless nozzle, passive chamber (read 2026-12-31)",
+    "https://bambuhub.net/printers/p1s"
+   ],
+   [
+    "Creality K1C: 300 °C hardened nozzle, 38 °C chamber maximum, PA12-CF printed at 290 °C by Clever Creations (read 2026-12-31)",
+    "https://clevercreations.org/creality-k1c-review/"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 72,
+  "cost_usd_list": 3.1376259999999996
+ }
+}

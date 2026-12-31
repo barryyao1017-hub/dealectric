@@ -1,0 +1,203 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the Q3D Combo's $649 balance payment is $51 short of the $700 minimum on QIDI's own 30FOR700 code, or that a later order at the $749 regular price would still cost $711.55 with 5% off, $32.55 more than the $679 pre-order.",
+ "standout": 2,
+ "standout_why": "I compared the 3DPrinting.com launch article (code 3DPRINTING3, but 'Price TBA' and no terms), QIDI's Christmas and Black Friday sale pages (codes and minimums, not applied to the Q3D payments), QIDI's Q3D vs Q2 Combo post ($30 + $649 = $679, no codes listed) and Dealhack (a code list that never names the Q3D). QIDI's Black Friday post uses the same threshold logic, but only for the $699 Plus5. The Q3D product page has the $679 total but could be read only through the store-check tool. None of these pages sets the code minimums against the two separate Q3D payments, or compares the pre-order with a coupon on the regular price. It scores 2, not 3, because no code was cart-tested in this job.",
+ "decides": "It confirms the $679 pre-order as the price to plan on. The built-in $70 off is worth more than a 5% code on the $749 regular price, so waiting for a coupon only pays if the later discount is larger than 9.35%. The $30 deposit is the wrong place to spend a code, because 5% of it is $1.50. Any code that matters has to be accepted on the $649 balance link, and 30FOR700 misses its minimum there. A shopper who wants a printer now and does not need two nozzles pays $80 less for the in-stock Q2 Combo at store prices.",
+ "candidates": [
+  "QIDI Q3D Combo",
+  "QIDI Q3D",
+  "QIDI Q3D Combo + Polar Cooler",
+  "QIDI Q2 Combo"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Pre-order total before tax",
+   "value": "$679",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$30 today + $649 later = $679. QIDI states the $30 deposit is not deducted from the remaining balance. Read with storecheck.py: variant 68128259080512 (Q3D Combo / Standard / Pre-Sale) is available at $30."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Built-in pre-order saving",
+   "value": "$70, or 9.35% off the regular price",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$749 - $679 = $70; $70 / $749 = 9.35%. The full-price variant 68128259047744 lists $749 and is not orderable today."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Shortfall against the 30FOR700 minimum",
+   "value": "$51 short on the balance; $21 short even on the full total",
+   "source": "https://us.qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$700 - $649 = $51; $700 - $679 = $21. The US page still displays '$30 OFF on orders over $700, code 30FOR700', but QIDI's global Christmas page says that sale ended December 27, 2026. Whether the code is still live was not tested."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "What a 5% code would save on the deposit",
+   "value": "$1.50",
+   "source": "https://3dprinting.com/news/qidi-launches-q3d-dual-nozzle-filament-3d-printer-with-a-70c-heated-chamber-at-formnext-2026/",
+   "source_title": "QIDI Launches Q3D Dual-Nozzle Filament 3D Printer With a 70°C Heated Chamber at Formnext 2026",
+   "read": "2026-12-31",
+   "note": "$30 x 5% = $1.50. The article publishes 3DPRINTING3 as 5% off at QIDI and gives no pre-order terms. Hypothetical: acceptance on the deposit was not tested."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Total if a 5% code were accepted on the balance link",
+   "value": "$646.55 before tax",
+   "source": "https://3dprinting.com/news/qidi-launches-q3d-dual-nozzle-filament-3d-printer-with-a-70c-heated-chamber-at-formnext-2026/",
+   "source_title": "QIDI Launches Q3D Dual-Nozzle Filament 3D Printer With a 70°C Heated Chamber at Formnext 2026",
+   "read": "2026-12-31",
+   "note": "$30 + ($649 x 0.95 = $616.55) = $646.55, a $32.45 saving. Conditional: no source shows the code working on a Q3D balance. ChatGPT's answer already showed this figure, so it is not the new fact."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Cost of waiting and using a 5% code on the regular price",
+   "value": "$711.55, or $32.55 more than the pre-order",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$749 x 0.95 = $711.55; $711.55 - $679 = $32.55. Assumes the later selling price equals today's listed regular price and that a 5% code applies."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Cost of waiting and using a $30-off-$700 code on the regular price",
+   "value": "$719, or $40 more than the pre-order",
+   "source": "https://us.qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$749 - $30 = $719; $719 - $679 = $40. Assumes QIDI runs the same tier again after launch and keeps the $749 price."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Estimated total with average US sales tax",
+   "value": "$730.13",
+   "source": "https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/",
+   "source_title": "Tax Foundation, 2026 Sales Tax Rates, Midyear",
+   "read": "2026-12-31",
+   "note": "$679 x 1.0753 = $730.13. 7.53% is the population-weighted average combined state and local rate as of July 1, 2026. Assumes both payments are taxed; the shopper's local rate decides."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Estimated total by state, average combined rate",
+   "value": "Oregon $679.00; Florida $726.39; Texas $734.68; New York $736.99; California $740.31",
+   "source": "https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/",
+   "source_title": "Tax Foundation, 2026 Sales Tax Rates, Midyear",
+   "read": "2026-12-31",
+   "note": "$679 x (1 + rate): Oregon 0%, Florida 6.98%, Texas 8.20%, New York 8.54%, California 9.03%. State averages as of July 1, 2026, not a checkout quote. Assumes both payments are taxed."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Shipping in the contiguous 48 states",
+   "value": "$0 standard shipping",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box?",
+   "read": "2026-12-31",
+   "note": "QIDI says printers and QIDI Boxes get free standard shipping in the contiguous 48 states, and that any applicable charge on a Q3D pre-order appears when the balance is paid. The shipping policy also lists printers as free there."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Codes per order",
+   "value": "1",
+   "source": "https://us.qidi3d.com/pages/payment-method",
+   "source_title": "Payment Methods Accepted at Qidi Tech, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI: 'Coupons cannot be combined. You can only use one coupon code per order.' It also says a code is valid only for its corresponding product."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Time to pay the balance",
+   "value": "7 days from QIDI's payment notice",
+   "source": "https://makers101.com/qidi-q3d/",
+   "source_title": "QIDI Q3D Price, Specs, and Pre-Order Details, Makers101",
+   "read": "2026-12-31",
+   "note": "Makers101 reports the seven-day window; its page was updated December 2, 2026. QIDI's own wording could not be opened (HTTP 429), so attribute this to Makers101."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Money at risk before the balance is paid",
+   "value": "$0 if cancelled; the $30 deposit is refunded",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box?",
+   "read": "2026-12-31",
+   "note": "$30 paid - $30 refunded = $0. QIDI: the full $30 goes back to the original payment method with no cancellation fee."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Estimated ship time",
+   "value": "About 3 months after the order is placed and fully paid",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box?",
+   "read": "2026-12-31",
+   "note": "QIDI's estimate. The count starts at full payment, so paying only the $30 does not start it."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Pre-order total and saving without the Box",
+   "value": "$529, or $150 less than the Combo",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$30 + $499 = $529; $679 - $529 = $150 for the Combo's feeder. Regular price $599. The $499 balance is $201 short of 30FOR700's $700 minimum."
+  },
+  {
+   "product": "QIDI Q3D Combo + Polar Cooler",
+   "label": "Pre-order total and cost of adding the cooler",
+   "value": "$829, with the cooler adding $150",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$30 + $799 = $829; $829 - $679 = $150. Its $799 balance is the only Q3D balance above the $700 minimum, but whether a code is accepted there was not tested."
+  },
+  {
+   "product": "QIDI Q3D Combo + Polar Cooler",
+   "label": "Cooler price in the bundle compared with buying it alone",
+   "value": "$49 less in the bundle",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$199 alone - $150 in the Q3D Combo pre-order = $49."
+  },
+  {
+   "product": "QIDI Q2 Combo",
+   "label": "In-stock price and gap to the Q3D Combo",
+   "value": "$599, or $80 less",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$679 - $599 = $80. Variant 51320453333312 (Q2 Combo / Standard / In Stock) is available. The supplied record shows $569.05 with DEALCTRIC5, cart-tested 2026-12-29 and not retested here: $679 - $569.05 = $109.95."
+  },
+  {
+   "product": "general",
+   "label": "Third-party warning on codes and pre-orders",
+   "value": "Dealhack says QIDI codes may fail if the cart contains pre-order items",
+   "source": "https://dealhack.com/coupons/qidi-tech",
+   "source_title": "QIDI Tech Promo Codes, Dealhack",
+   "read": "2026-12-31",
+   "note": "Dealhack's FAQ, not QIDI policy. The page lists 3DPRINTING3 with a February 12 expiry and does not mention the Q3D."
+  }
+ ],
+ "unsourced": [
+  "Whether any code works on the $30 deposit: the anonymous cart test needed a command approval this job did not have, so no code was tested.",
+  "Whether any code works on the $649 balance: the payment link is emailed only to people who paid a deposit, and the $749 full-price variant is not orderable.",
+  "QIDI's own wording for the balance window, coupon exclusions and pre-order end date: the US product page returned HTTP 429 on every direct read, including a last retry after a wait. Prices and the deposit rule came from the store-check tool.",
+  "Whether QIDI taxes the $30 deposit, the balance or both. The tax totals assume both.",
+  "Whether 30FOR700 is still live: the US Christmas and New Year pages still display it, but no current US end date could be read.",
+  "A Q3D shipping charge for Alaska, Hawaii or US territories: the part of QIDI's shipping policy I could read lists flat rates for the Q2, Plus4 and Max4 but not the Q3D.",
+  "An Amazon listing for the Q3D Combo: the Amazon search returned no result titled Q3D, but three results came back with blank titles, so this is not proof that none exists.",
+  "Process note: I opened two dealectric.com pages (/qidi-discount-codes and /qidi-q3d-combo), although the job rules say not to open the site unless told to. No finding relies on them."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 2.6838499
+ }
+}

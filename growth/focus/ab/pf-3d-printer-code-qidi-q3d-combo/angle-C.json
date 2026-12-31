@@ -1,0 +1,240 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that QIDI's US store sells the standalone QIDI Box ($228) for the Plus4, Max4, Q2, Q2C, Plus5 and Smart5 but has no Q3D option, so the $150 step up to the Q3D Combo at the deposit stage is the only Q3D-matched Box listed there today.",
+ "standout": 2,
+ "standout_why": "I compared the gap against these results. 3dprinting.com: price TBA, code 3DPRINTING3, nothing about the Box. The QIDI US Q3D product page: package totals, but the text I could read has no Box compatibility and was truncated. The QIDI US Christmas page: codes and 'Pay $30, Save $70' only. QIDI's Q3D vs Q2 Combo post comes closest: it says 'Choose the Q3D Combo or add a compatible Box' but does not say which Box is compatible or that the Box listing has no Q3D option. The Black Friday page and post, the payment page, Dealhack and our own Q3D Combo page do not state it in what I read. Secondary finding: 30FOR700 is live again in the New Year sale, while ChatGPT called it expired. Neither Combo payment ($30 or $649) is over $700. The Christmas page already shows the code and its minimum, so rivals have part of that one.",
+ "decides": "Confirms the Q3D Combo at $679 for anyone who wants automatic color changes. Buying the $529 Q3D and adding a $228 Box later comes to $757, which is $78 more, and that Box is not listed for the Q3D. The $529 Q3D wins for someone who needs only two filaments, because both nozzles are built in. On codes, each Combo payment is below the 'over $700' minimum of QIDI's current 30FOR700, so budget the full $679 plus tax and any shipping charge. Only the Combo + Polar Cooler has a balance over $700 ($799). I did not test whether the code works there, so the page must not promise it.",
+ "candidates": [
+  "QIDI Q3D Combo",
+  "QIDI Q3D",
+  "QIDI Q3D Combo + Polar Cooler",
+  "QIDI Q3D + Polar Cooler"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Box (standalone)",
+   "label": "Printers the US store sells it for",
+   "value": "Plus4, Max4, Q2, Q2C, Plus5, Smart5, at $228 each; no Q3D option",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read from the store's product data with storecheck.py: 12 variants (6 printers, In Stock or Pre-Sale). The page itself returned HTTP 429 on every try, so its body text was not read. The absence of a Q3D option is what the listing shows today, not a QIDI statement that the Box will not fit."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "Pre-order total and split",
+   "value": "$679 total: $30 today + $649 later (regular $749)",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Standard Combo, before tax and any shipping charge. The $30 is not deducted from the balance."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Pre-order total and split",
+   "value": "$529 total: $30 today + $499 later (regular $599)",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Arithmetic: the Combo adds $150 ($679 - $529). The Q3D plus a standalone Box would be $529 + $228 = $757, $78 more than the Combo, and no standalone Box is listed for the Q3D."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "QIDI Box support",
+   "value": "Up to 4 external QIDI Boxes; filament tangle detection works through the Box",
+   "source": "https://us.qidi3d.com/pages/qidi-q3d-faq",
+   "source_title": "QIDI Q3D FAQ, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI: the built-in dual-nozzle system 'can add up to 4 external QIDI BOXs.' The FAQ does not say which nozzle the Box feeds or which Box version to buy."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "QIDI's advice for a third or fourth color",
+   "value": "'Choose the Q3D Combo or add a compatible Box'",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box?",
+   "read": "2026-12-31",
+   "note": "The post does not say which Box is compatible. It also says two filaments need no Box because both nozzles are built in, and that colors sharing a nozzle still require filament changes."
+  },
+  {
+   "product": "QIDI Box (standalone)",
+   "label": "Why the printer version matters",
+   "value": "Hub cables differ by printer: 4-pin on the Plus4, 5-pin on the Q2 and Q2C, not interchangeable",
+   "source": "https://qidi3d.com/blogs/news/qidi-box-guide-multi-color-filament-system",
+   "source_title": "QIDI Box: A Complete Guide to QIDI's New Multi-Color and Filament Management System",
+   "read": "2026-12-31",
+   "note": "QIDI says a Plus4 or Q2 Box needs a $34.99 PLUS5/MAX4 hub and signal cable to run on a Plus5. The guide gives no Q3D cable."
+  },
+  {
+   "product": "QIDI Box Expansion Kit",
+   "label": "Versions for running more than one Box",
+   "value": "PLUS4 or PLUS5/Q2/MAX4, $39.99; no Q3D version; both sold out",
+   "source": "https://us.qidi3d.com/products/qidi-box-expansion-kit",
+   "source_title": "QIDI BOX Expansion Kit, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The Q3D FAQ allows four Boxes, but the US kit that links them does not name the Q3D."
+  },
+  {
+   "product": "QIDI Polar Cooler (standalone)",
+   "label": "Printers the US store lists it for",
+   "value": "Plus5, Q2 and Max4; Q3D not named; $199",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The page shows code PC50OFF, $50 off the Polar Cooler only, which would make it $149 (arithmetic, not cart-tested)."
+  },
+  {
+   "product": "QIDI Q3D Combo + Polar Cooler",
+   "label": "Pre-order total and split",
+   "value": "$829 total: $30 today + $799 later (regular $899)",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The cooler adds $150 to either Q3D package. Choosing the bundle at the deposit gets a cooler sold for the Q3D; the standalone listing names other printers."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Extruder cooler support",
+   "value": "Optional; requires the Polar Cooler accessory",
+   "source": "https://us.qidi3d.com/pages/qidi-q3d-faq",
+   "source_title": "QIDI Q3D FAQ, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI recommends it for large models and for long sessions with high-temperature or fiber-reinforced materials."
+  },
+  {
+   "product": "general",
+   "label": "QIDI US public codes shown now",
+   "value": "30FOR700: $30 off orders over $700. 50FOR1000: $50 off orders over $1,000",
+   "source": "https://us.qidi3d.com/pages/new-year-sale",
+   "source_title": "Exclusive New Year Offers, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The same codes ran in the Christmas and Black Friday sales. The readable part of the page did not include the New Year terms."
+  },
+  {
+   "product": "general",
+   "label": "Current QIDI US sale dates",
+   "value": "December 28, 2026 to January 17, 2027",
+   "source": "https://us.qidi3d.com/",
+   "source_title": "QIDI Tech US",
+   "read": "2026-12-31",
+   "note": "New Year Sale banner."
+  },
+  {
+   "product": "QIDI Q3D Combo",
+   "label": "30FOR700 against the Combo's payments",
+   "value": "$30 and $649, both below the code's 'over $700' minimum",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Arithmetic from the Q3D page's payment split and the minimum on the New Year page, not a cart test. By the same arithmetic the $499 balance (Q3D) and $649 balance (Q3D + Polar Cooler) also fall short; only the $799 balance (Combo + Polar Cooler) is over $700, and acceptance there is untested."
+  },
+  {
+   "product": "general",
+   "label": "Coupon stacking at QIDI US",
+   "value": "One coupon code per order; coupons cannot be combined",
+   "source": "https://us.qidi3d.com/pages/payment-method",
+   "source_title": "Payment Methods Accepted at Qidi Tech, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The page does not mention pre-orders."
+  },
+  {
+   "product": "general",
+   "label": "Codes across QIDI's regional stores",
+   "value": "US: 30FOR700 and 50FOR1000. UK: 25FOR600 (£25 off over £600) and 40FOR850 (£40 off over £850)",
+   "source": "https://uk.qidi3d.com/pages/new-year-sale",
+   "source_title": "Exclusive New Year Offers, QIDI UK Store",
+   "read": "2026-12-31",
+   "note": "UK codes read on this page, US codes on the US New Year page. QIDI's Christmas 2026 terms (https://qidi3d.com/pages/christmas-sale-2026) say offers in one region 'are not automatically valid in other regions'. Dealhack lists 40FOR850 and 25FOR600 without saying they are UK codes."
+  },
+  {
+   "product": "general",
+   "label": "Code 3DPRINTING3",
+   "value": "5% off at QIDI, published with no stated terms for pre-orders",
+   "source": "https://3dprinting.com/news/qidi-launches-q3d-dual-nozzle-filament-3d-printer-with-a-70c-heated-chamber-at-formnext-2026/",
+   "source_title": "QIDI Launches Q3D Dual-Nozzle Filament 3D Printer With a 70°C Heated Chamber at Formnext 2026",
+   "read": "2026-12-31",
+   "note": "The article says the code works on qidi3d.com. Not cart-tested in this job."
+  },
+  {
+   "product": "general",
+   "label": "Coupon site's warning on pre-orders",
+   "value": "Dealhack says promo codes may fail if the cart contains pre-order items",
+   "source": "https://dealhack.com/coupons/qidi-tech",
+   "source_title": "QIDI Tech Promo Codes, Dealhack",
+   "read": "2026-12-31",
+   "note": "Dealhack's statement, not a QIDI rule. Dealhack also says 3DPRINTING3 cannot be combined with other QIDI codes and expires Feb 12, no year given."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Balance deadline and refund",
+   "value": "Pay the balance within 7 days of the email; the $30 deposit is fully refundable if you cancel the reservation",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI: 'You may cancel your reservation at any time for a full refund of your $30 deposit' and 'Please complete payment within 7 days of notification.' Shipping is estimated at about 3 months after full payment, and dates are not guaranteed."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Shipping charge by region",
+   "value": "Contiguous 48 states: printers and QIDI Box ship free. Alaska, Hawaii, Puerto Rico and Guam: $280 to $300 for the printers listed; no Q3D rate listed",
+   "source": "https://us.qidi3d.com/policies/shipping-policy",
+   "source_title": "Shipping policy, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Listed remote rates: Q2 and Plus4 $280, Max4 $300, QIDI Box $20. The Q3D page says shipping fees are confirmed at final payment."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Filaments the auxiliary nozzle takes",
+   "value": "PLA (not PLA Aero), PETG, ABS, ASA, TPU 64D, PA, PC, PVA and support materials",
+   "source": "https://us.qidi3d.com/pages/qidi-q3d-faq",
+   "source_title": "QIDI Q3D FAQ, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The main hotend list adds TPU without a grade limit and carbon- or glass-fiber filaments. QIDI's Q3D vs Q2 Combo post says to use the main nozzle for PETG-CF, ASA-CF and PA6-CF."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "Filaments the Box does not support",
+   "value": "TPE, generic TPU, TPU 95A, damp PVA or BVOH, QIDI PAHT-CF, some silk PLA, glow-in-the-dark PLA",
+   "source": "https://qidi3d.com/blogs/news/qidi-box-guide-multi-color-filament-system",
+   "source_title": "QIDI Box: A Complete Guide to QIDI's New Multi-Color and Filament Management System",
+   "read": "2026-12-31",
+   "note": "General QIDI Box guide, not written for the Q3D. QIDI's Q3D vs Q2 Combo post repeats that the Box does not support soft grades such as TPU 95A."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Build volume by nozzle mode",
+   "value": "Main nozzle 260 × 260 × 260 mm; auxiliary or both nozzles 240 × 260 × 255 mm",
+   "source": "https://us.qidi3d.com/pages/qidi-q3d-faq",
+   "source_title": "QIDI Q3D FAQ, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "By default a 5 × 17 mm lower-left and an 11 × 17 mm lower-right area are non-printable."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Voltage by region",
+   "value": "Region-specific models: 110 V or 220-240 V AC, 50/60 Hz",
+   "source": "https://us.qidi3d.com/pages/qidi-q3d-faq",
+   "source_title": "QIDI Q3D FAQ, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI says to check the label next to the power socket before use."
+  }
+ ],
+ "unsourced": [
+  "A QIDI statement on whether a code can be used on the Q3D deposit or on the emailed balance link: looked on the Q3D page (text truncated), Q3D FAQ, payment page, and the Christmas and New Year pages. No cart or balance-link test was run in this job.",
+  "The New Year sale's full terms (stacking, excluded products, pre-orders): the readable text of the US, UK and CA pages did not include them.",
+  "Which QIDI Box version ships in the Q3D Combo: psych0h3ad.tech says 'QIDI BOX2'; the readable US product page text does not say, and no QIDI page I opened confirms the name.",
+  "Whether a Box or Polar Cooler sold for another QIDI printer works on the Q3D, or whether QIDI will sell a Q3D version later: looked on the store listings, the Q3D FAQ and the QIDI Box guide. The QIDI wiki pages returned only their titles.",
+  "Which Q3D nozzle or nozzles the QIDI Box feeds: looked in the Q3D FAQ, the tech specs and QIDI's comparison post.",
+  "A firmware version needed to run the QIDI Box on the Q3D: looked in the Q3D FAQ, the tech specs and the QIDI wiki.",
+  "The shipping charge for a Q3D to Alaska, Hawaii, Puerto Rico or Guam: neither QIDI shipping page has a Q3D row.",
+  "Whether the package can be changed after the deposit is paid: not in the readable Q3D page text or FAQ.",
+  "Sales tax on the Q3D: QIDI's shipping and payment pages give no US sales tax rule."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 3.6131559999999983
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could open states the Max4 Combo price on equal contents: QIDI's $1,199 Combo includes a Polar Cooler that costs $199 on its own, while Amazon's $1,299 listing calls the cooler optional, so matching QIDI's kit through Amazon costs $1,498 against $1,139.05 at QIDI with DEALCTRIC5.",
+ "standout": 2,
+ "standout_why": "Opened: QIDI's Christmas and Black Friday pages, QIDI's Black Friday blog post, stocksprom and both 3dp.sale pages. QIDI's blog has part of it: it says the Max4 Combo comes with a free Polar Cooler, but gives no value for the cooler and no comparison with another seller. 3dp.sale lists $1,199, or $1,149 with 50FOR1000, with no cooler and no Amazon price. stocksprom quotes a $2,399 Max4 Combo, which does not match the $1,199 US variant. None prices the same kit across sellers. Not compared: 3druck and 3dprintersbay (HTTP 403), QIDI's US product page text (HTTP 429; I read only its variant names and prices through the store tool), and the two cited dealectric.com pages (job rule). The score is 2 because the finding widens the winner's lead but does not change the winner.",
+ "decides": "It confirms QIDI's US store with DEALCTRIC5 among the in-stock sellers I could read. The sticker gap to Amazon is $159.95, and it becomes $358.95 once Amazon's $199 cooler is added. A shopper who does not want the cooler still pays less at QIDI. 5% also beats QIDI's own flat codes on this order: $59.95 off against $50 or $30. One open risk: a search result says 3DPrintersBay takes 7% off with code BAY, which would be $1,115.07 on a $1,199 Combo. That shop's page was blocked, so check it before the page calls QIDI the lowest of the sellers read.",
+ "candidates": [
+  "QIDI Max4 Combo (QIDI US store)",
+  "QIDI Max4 Combo (Amazon, B0GF87BKPD)",
+  "QIDI Max4 Combo (West3D)",
+  "QIDI Max4 Combo (3D Printers Depot, sold out)",
+  "QIDI Max4 + QIDI Box bought separately"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "QIDI US store price, with cooler",
+   "value": "$1,199.00, crossed-out price $1,299.00, available",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. Variant 51271374111040, named 'Max4 Combo / Standard / Polar Cooler*1'. Both US variants on the listing include the cooler, so there is no cheaper Combo without it."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Price with DEALCTRIC5",
+   "value": "$1,139.05",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Arithmetic on today's store price: $1,199.00 x 0.95 = $1,139.05, $59.95 off. It matches the 2026-12-29 cart test given in the job brief. I did not run a cart test."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "Price of the included cooler when bought alone",
+   "value": "$199.00 at QIDI US",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. In-stock and pre-order variants are both $199, for Plus5/Max4/Q2."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "Price on Amazon",
+   "value": "$199.00",
+   "source": "https://www.amazon.com/dp/B0GJCTGH7R",
+   "source_title": "QIDI Polar Cooler Extruder Cooling System for QIDI Max4/Q2/Plus5 3D Printer",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Amazon price",
+   "value": "$1,299.00",
+   "source": "https://www.amazon.com/dp/B0GF87BKPD",
+   "source_title": "QIDI Max4 Combo 3D Printer, 390×390×340mm Build Volume, 65℃ Heated Chamber",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py, which returns title and price, not the listing's contents text."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Cooler status on the Amazon listing",
+   "value": "Polar Cooler optional",
+   "source": "https://trackpin.co/p/B0GF87BKPD",
+   "source_title": "TrackPin price history, B0GF87BKPD",
+   "read": "2026-12-31",
+   "note": "TrackPin reproduces the listing title, which calls the cooler optional. This is second-hand: Amazon's own page returned HTTP 503 to me."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Same kit through Amazon",
+   "value": "$1,498.00",
+   "source": "https://www.amazon.com/dp/B0GF87BKPD",
+   "source_title": "QIDI Max4 Combo 3D Printer, 390×390×340mm Build Volume, 65℃ Heated Chamber",
+   "read": "2026-12-31",
+   "note": "Arithmetic: $1,299 + $199 cooler (B0GJCTGH7R) = $1,498. Minus $1,139.05 = $358.95 more than QIDI with DEALCTRIC5. Before tax. Rests on the Amazon Combo shipping without the cooler."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Lowest Amazon price TrackPin recorded",
+   "value": "$1,229.00 on 2026-11-26",
+   "source": "https://trackpin.co/p/B0GF87BKPD",
+   "source_title": "TrackPin price history, B0GF87BKPD",
+   "read": "2026-12-31",
+   "note": "Tracking began 2026-06-22. That low is still $89.95 above $1,139.05, before counting the cooler."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "West3D price, delivered",
+   "value": "$1,249.00",
+   "source": "https://west3d.com/products/qidi-max4-3d-printer",
+   "source_title": "Qidi Max4 Large Format Industrial Quality CoreXY 3D Printer (Max 4 and Combo Options)",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py: 'Max4 3D Printer Combo with Qidi Box' $1,199, available, plus the $50 shipping charge the listing states. The listing calls the Polar Cooler an optional accessory."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Same kit through West3D",
+   "value": "$1,408.99",
+   "source": "https://west3d.com/products/qidi-polar-cooler-for-max4-and-q2-external-extruder-cooling-system",
+   "source_title": "QIDI Polar Cooler for Max4 / Q2 / Plus5, West3D",
+   "read": "2026-12-31",
+   "note": "Arithmetic: $1,199 + $50 shipping + $159.99 cooler = $1,408.99, or $269.94 more than QIDI with DEALCTRIC5. Any shipping charge on the cooler is not included."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "3D Printers Depot price",
+   "value": "$1,199.00, sold out",
+   "source": "https://3dprintersdepot.com/products/qidi-max4-3d-printer",
+   "source_title": "QIDI Max4 3D Printer, 3D Printers Depot",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The variant is printer + QIDI Box + Polar Cooler, available: false. The listing advertises 7% off with 3DSALE; that would be $1,115.07 by arithmetic if the Combo were in stock and the code worked."
+  },
+  {
+   "product": "QIDI Max4 + QIDI Box",
+   "label": "Buying the parts separately at QIDI US",
+   "value": "$1,277.00",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Max4 with Polar Cooler $1,049 + Max4 version of the Box $228 = $1,277, which is $78 more than the $1,199 Combo before any code."
+  },
+  {
+   "product": "general",
+   "label": "5% code against QIDI's flat codes",
+   "value": "5% saves more on any eligible order over $1,000",
+   "source": "https://qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026, Qidi Tech Online Store",
+   "read": "2026-12-31",
+   "note": "The page gives 50FOR1000 as $50 off orders over $1,000 and 30FOR700 as $30 off orders over $700. 5% equals $50 at exactly $1,000 and is already $35 at $700. On $1,199: 5% = $59.95, so $9.95 better than 50FOR1000 ($1,149.00) and $29.95 better than 30FOR700 ($1,169.00)."
+  },
+  {
+   "product": "general",
+   "label": "Stacking QIDI's own codes",
+   "value": "One order-discount tier per order",
+   "source": "https://qidi3d.com/blogs/news/qidi-black-friday-cyber-monday-2026",
+   "source_title": "QIDI Black Friday & Cyber Monday 2026: 3D Printer Deals",
+   "read": "2026-12-31",
+   "note": "The post says the $30 and $50 discounts cannot be combined and that other codes depend on checkout eligibility. It does not address creator codes."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "What the $159.95 saving is made of",
+   "value": "$100.00 sale + $59.95 code",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The code itself takes 5% off. The 12.3% figure ChatGPT showed is measured from the crossed-out $1,299."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Stated sale end against today's price",
+   "value": "Sale terms ran 2026-12-07 to 2026-12-27; still $1,199 on 2026-12-31",
+   "source": "https://qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026, Qidi Tech Online Store",
+   "read": "2026-12-31",
+   "note": "The page's dates have passed. QIDI's blog gave the same $1,199 for its 2026-11-02 to 2026-12-06 sale. I found no end date for the current price."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "QIDI US shipping",
+   "value": "Free to the contiguous 48 states; $300 to Alaska, Hawaii, Puerto Rico, Guam and other territories",
+   "source": "https://qidi3d.com/policies/shipping-policy",
+   "source_title": "Shipping policy, QIDI",
+   "read": "2026-12-31",
+   "note": "Outside the lower 48, DEALCTRIC5 plus the listed fee is $1,439.05 by arithmetic."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "PLA chamber limit QIDI recommends",
+   "value": "45 °C maximum",
+   "source": "https://qidi3d.com/pages/qidi-max4-faq",
+   "source_title": "QIDI-Max4-FAQ",
+   "read": "2026-12-31",
+   "note": "From the answer about running chamber heat with the Polar Cooler fitted. The same page calls the cooler optional."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "Independent view on whether it is needed",
+   "value": "3DPrinterWorld (Owen Marsh): available tests do not establish that every Max4 needs it, or confirm QIDI's clog-reduction claim",
+   "source": "https://www.3dprinterworld.com/qidi-max4-review/",
+   "source_title": "QIDI MAX4 Review",
+   "read": "2026-12-31",
+   "note": "So $199 is the cooler's price, not a saving every buyer will value. The review also says QIDI's US listing includes it as a gift with both versions, shipped separately."
+  },
+  {
+   "product": "QIDI Max4 with Polar Cooler",
+   "label": "Measured noise",
+   "value": "56 dB normal use, 62 dB with the Polar Cooler",
+   "source": "https://androidpctv.com/qidi-max4-review/",
+   "source_title": "QIDI MAX4, Review: Large-volume CoreXY 3D printer",
+   "read": "2026-12-31",
+   "note": "Measured by AndroidPCTV (Kim, 2026-02-27). The text I read gave no measuring distance."
+  }
+ ],
+ "unsourced": [
+  "3DPrintersBay's Combo price and code. Its pages returned HTTP 403. A search result describes the Combo as $1,049 + $150 with 7% off using code BAY, which would be $1,115.07 and $23.98 below DEALCTRIC5. Open the page and test the cart before claiming QIDI is the lowest of the sellers read.",
+  "Amazon's and Best Buy's own wording that the Polar Cooler is not included and is sold separately. Search results quote it for both, but Amazon returned HTTP 503 and Best Buy timed out. Open the Amazon listing before printing the $1,498 comparison.",
+  "The Polar Cooler gift's current ship date. QIDI's US product page text returned HTTP 429 on every try, including a last retry after a pause. The job brief says Jan 28, 2027 and ChatGPT's answer says January 30, 2027.",
+  "Whether PC50OFF still takes $50 off the Polar Cooler. A search result attributes it to QIDI's cooler page, which returned HTTP 429. At $149 for the cooler, the Amazon kit would be $1,448, still $308.95 more than QIDI with DEALCTRIC5.",
+  "Whether DEALCTRIC5 stacks with 50FOR1000. No QIDI page I read addresses it, and I ran no cart test.",
+  "The eBay listing with a $100 coupon that search results show for the Max4 Combo (item 336853579167). The page returned HTTP 403.",
+  "The time limit and terms of QIDI's price protection. Its sale pages refer to a separate policy, and the return policy page does not mention price protection."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 1,
+  "cost_usd_list": 3.7079115
+ }
+}

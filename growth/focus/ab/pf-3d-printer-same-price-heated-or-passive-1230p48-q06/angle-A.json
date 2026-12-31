@@ -1,0 +1,245 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could read states that QIDI's own stock slicer presets for the Q2 set the chamber to 55 °C for its ABS and ASA, 60 °C for generic PC and PPS-CF, and 0 °C (heater off) for PLA, PETG, Generic ABS, ABS-GF and carbon-fiber nylon, while CNC Kitchen's logger showed 54.1 and 50.3 °C inside the unheated Bambu Lab P2S.",
+ "standout": 3,
+ "standout_why": "Compared with QIDI's Q2 landing page, QIDI's chamber blog, TechRadar's Q2 review, PickNexo, GoSavify and GoodPrints3D. They repeat 'up to 65 °C' (PickNexo adds 280 W). None gives a per-filament setpoint, says which presets leave the heater off, or gives a measured P2S chamber temperature. Four Q2 vs P2S comparison pages outside ChatGPT's results (bambureviews, PrintPick, FilamentPicks, GoodPrints3D) also lack the presets; PrintPick gives only 'about 40-45 °C' for the P2S. QIDI's own ABS guide has the 55 °C and heater-off figures, but for the Plus5, and it was not in ChatGPT's results. Not checked: the Tom's Hardware Q2 review body, the QIDI product pages (HTTP 429) and the Best Buy listing (timed out).",
+ "decides": "It confirms the heated printer (QIDI Q2) for people who will regularly print ABS, ASA or PC, and narrows the reason. For ABS the like-for-like comparison is a held 55 °C against roughly 50 to 54 °C when the P2S is warmed up, not 65 against 50. One P2S owner saw only 37 to 42 °C with the right auxiliary fan at 100%. The Q2's advantage is a setpoint it waits for and holds, plus 60 to 65 °C for PC and PPS-CF. For PLA and PETG the Q2's stock presets leave the heater off, so the heater is no reason to choose it and the P2S is a fair pick. A Q2 buyer using third-party ABS must choose a QIDI ABS preset or type in a chamber temperature, because Generic ABS leaves the heater off.",
+ "candidates": [
+  "QIDI Q2",
+  "Bambu Lab P2S",
+  "Bambu Lab X2D"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Q2",
+   "label": "Rated chamber maximum and heater power",
+   "value": "Up to 65 °C, 280 W chamber heater (350 W + 280 W rated power)",
+   "source": "https://qidi3d.com/blogs/news/qidi-3d-printer-comparison",
+   "source_title": "QIDI 3D Printer Comparison 2026: Q2C, Q2, Plus 5, Max4",
+   "read": "2026-12-31",
+   "note": "Maker's rating, not a measured chamber temperature."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, QIDI ABS Rapido",
+   "value": "55 °C (bed 90 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Rapido%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI ABS Rapido @Q2 preset",
+   "read": "2026-12-31",
+   "note": "chamber_temperatures = 55. Same value on the main branch. The 0.4 mm nozzle preset inherits it and changes only pressure advance. QIDI ABS Odorless is also 55 on the main branch."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, QIDI ASA",
+   "value": "55 °C (bed 90 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ASA%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI ASA @Q2 preset",
+   "read": "2026-12-31",
+   "note": "chamber_temperatures = 55. Same on the main branch."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, Generic ABS",
+   "value": "0 °C, heater off (bed 90 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20ABS%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, Generic ABS @Q2 preset",
+   "read": "2026-12-31",
+   "note": "The preset has no chamber_temperatures key, so it inherits 0 from fdm_filament_common. Same on the main branch, where the 0.4 mm nozzle preset adds no chamber value. The buyer can type in a value."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Default chamber setpoint inherited by presets that set none",
+   "value": "0 °C",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/fdm_filament_common.json",
+   "source_title": "QIDIStudio v2.07.02.73, fdm_filament_common",
+   "read": "2026-12-31",
+   "note": "chamber_temperatures = 0. Same on the main branch."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, glass-fiber ABS (QIDI ABS-GF)",
+   "value": "0 °C, heater off (bed 100 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS-GF%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI ABS-GF @Q2 preset",
+   "read": "2026-12-31",
+   "note": "Set explicitly to 0."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, carbon-fiber nylon (PAHT-CF)",
+   "value": "0 °C, heater off (bed 80 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20PAHT-CF%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI PAHT-CF @Q2 preset",
+   "read": "2026-12-31",
+   "note": "No chamber key, so it inherits 0. PA12-CF and PET-CF are the same in this release; PA6-CF is the same on the main branch. The 60 °C 'box_temperature' in this file is the QIDI Box filament dryer, not the print chamber."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, PLA and PETG",
+   "value": "0 °C, heater off",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20PLA%20Rapido%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI PLA Rapido @Q2 preset",
+   "read": "2026-12-31",
+   "note": "Neither preset has a chamber key, so both inherit 0. PETG read from QIDI PETG Basic @Q2 in the same folder."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, Generic PC",
+   "value": "60 °C (bed 110 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20PC%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, Generic PC @Q2 preset",
+   "read": "2026-12-31",
+   "note": "chamber_temperatures = 60."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, QIDI PC",
+   "value": "65 °C (bed 110 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/Q%20Series/filament/QIDI%20PC%20%40Q2.json",
+   "source_title": "QIDIStudio main branch, QIDI PC @Q2 preset",
+   "read": "2026-12-31",
+   "note": "The only Q2 preset I opened that uses the full 65 °C. Main branch only: the same path returned 404 in release v2.07.02.73, so do not say it ships in that release."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock chamber setpoint, PPS-CF",
+   "value": "60 °C (bed 110 °C)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20PPS-CF%20%40Q2.json",
+   "source_title": "QIDIStudio v2.07.02.73, QIDI PPS-CF @Q2 preset",
+   "read": "2026-12-31",
+   "note": "chamber_temperatures = 60. The 65 °C in the same file is the QIDI Box dryer."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "The preset value reaches the heater",
+   "value": "The start code passes CHAMBER=[chamber_temperatures] and M141 S[chamber_temperatures]",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/machine/Qidi%20Q2%200.4%20nozzle.json",
+   "source_title": "QIDIStudio v2.07.02.73, Q2 0.4 nozzle machine profile",
+   "read": "2026-12-31",
+   "note": "So the filament preset decides whether the chamber heats."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "What the firmware does with the setpoint",
+   "value": "Caps at 65 °C, waits until the chamber is within 2 °C of target, and skips heating when the target is 0",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/config/gcode_macro.cfg",
+   "source_title": "QIDITECH/QIDI_Q2, gcode_macro.cfg",
+   "read": "2026-12-31",
+   "note": "M191 waits for min(S, 65) - 2. A 55 °C preset therefore starts at 53 °C (55 - 2). With target 0 it returns at once and runs the circulation fan at full speed."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber temperature, CNC Kitchen",
+   "value": "Around 50 °C or more with the bed at 100 to 110 °C; logger photo shows 54.1 and 50.3 °C inside the chamber",
+   "source": "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+   "source_title": "CNC Kitchen, Bambu Lab P2S review (Stefan Hermann, 2025-10-14)",
+   "read": "2026-12-31",
+   "note": "No chamber heater. Sensor position, duration and room temperature are not stated. Against the Q2's 55 °C ABS setpoint: 55 - 54.1 = 0.9 °C and 55 - 50.3 = 4.7 °C. This compares a setpoint with a reading, not two readings."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber temperature, TechRadar",
+   "value": "Around 50 °C with a 100 °C bed",
+   "source": "https://www.techradar.com/pro/the-absolutely-superb-bambu-lab-p2s-we-tested-in-our-workshop-just-dropped-in-price",
+   "source_title": "TechRadar, P2S workshop test and price drop (Bryan M Wolfe, 2026-07-14)",
+   "read": "2026-12-31",
+   "note": "'in our testing'. The article adds that the P2S is not built for demanding filaments such as PA-CF or PEEK."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "One owner's ABS chamber readings",
+   "value": "37 to 42 °C with the right auxiliary fan at 100%; 50 to 52 °C with it off",
+   "source": "https://forum.bambulab.com/t/abs-printing-p2s-ams-2-pro/245911",
+   "source_title": "Bambu Lab forum, ABS printing P2S + AMS 2 Pro (user Druaka, 2026-04-01)",
+   "read": "2026-12-31",
+   "note": "One owner; bed and room temperature not given. The owner traced the 100% fan to the stock machine start code. The current start code does send M106 P2 S255 when the filament's chamber value is 40 or more."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber value in Bambu Studio's own P2S ABS preset",
+   "value": "65 °C, which is not a heater setpoint on this printer",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/filament/Bambu%20ABS%20%40BBL%20P2S.json",
+   "source_title": "BambuStudio master, Bambu ABS @BBL P2S preset",
+   "read": "2026-12-31",
+   "note": "ASA is also 65; PC and PAHT-CF are 60. A shopper comparing slicer numbers would see 65 for the P2S and 55 for the Q2, the reverse of the hardware."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "What the P2S does with that 65",
+   "value": "Closes the air flap and runs the filter fan; no heat command is sent",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20machine_start_gcode.json",
+   "source_title": "BambuStudio master, P2S 0.4 nozzle start code",
+   "read": "2026-12-31",
+   "note": "At a chamber value of 40 or more it sends M145 P1 (heating air mode). The file has no M141, and its only M191 is S0."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Can the user set a chamber temperature?",
+   "value": "No (support_chamber_temp_edit: false)",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/printers/N7.json",
+   "source_title": "BambuStudio master, printer definition N7 (Bambu Lab P2S)",
+   "read": "2026-12-31",
+   "note": "The X2D file (N6.json, same folder) says true, with a range of 0 to 65 °C."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Can the user set a chamber temperature?",
+   "value": "Yes, 0 to 65 °C",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/printers/N6.json",
+   "source_title": "BambuStudio master, printer definition N6 (Bambu Lab X2D)",
+   "read": "2026-12-31",
+   "note": "The Bambu route to active heat. The brief lists it at $599 (read 2026-12-30), so it is not a same-price option."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's published chamber advice for ABS",
+   "value": "About 55 °C, up to 65 °C for tall and wide parts; it puts passive enclosures at 35 to 45 °C",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "QIDI, ABS Print Settings: Temperature, Bed, Chamber and Speed",
+   "read": "2026-12-31",
+   "note": "Matches the 55 °C presets. QIDI's passive range is below CNC Kitchen's and TechRadar's P2S figures. The guide's preset table is for the Plus5 and also lists ABS-GF25 as heater off."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's published advice for nylon conflicts with its Q2 presets",
+   "value": "60 to 65 °C chamber for carbon- and glass-filled nylon; 50 to 60 °C for unfilled",
+   "source": "https://qidi3d.com/ja/blogs/print-lab/chamber-heating-prevents-nylon-cracking",
+   "source_title": "QIDI Print Lab, Why Chamber Heating Prevents Cracks in Nylon Kitchen Aids",
+   "read": "2026-12-31",
+   "note": "The Q2's PAHT-CF and PA12-CF presets leave the heater at 0. QIDI's PAHT-CF guide says the filament does not require chamber heat and calls 65 °C an extra margin for large or tall parts (https://qidi3d.com/blogs/guides/how-to-print-paht-cf-filament)."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US store price, Q2 / Standard / In Stock",
+   "value": "$449.00",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI US store, QIDI Q2 3D Printer (read with storecheck.py)",
+   "read": "2026-12-31",
+   "note": "Variant 50968342233408, compare-at $499, available. Price before our code."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "US store price, printer only",
+   "value": "$449",
+   "source": "https://www.tinkersignal.com/price-tracker/bambu-lab/p2s/",
+   "source_title": "Tinker Signal, Bambu Lab P2S price history",
+   "read": "2026-12-31",
+   "note": "Third-party tracker of Bambu's US store, not the store itself. It says in stock; Makers101 listed the P2S at $449 on backorder on 2026-12-29 (https://makers101.com/bambu-lab-p2s/). Use our record for the ship date."
+  }
+ ],
+ "unsourced": [
+  "P2S price and ship date from Bambu's own US store today: the store returned HTTP 402 and storecheck.py returned 404.",
+  "Bambu's own page for the 'about 50 °C' P2S figure: bambulab.com returned 403 and the Bambu wiki 402. BambuHub attributes it to https://bambulab.com/en-us/p2s/specs, which I could not open. Cite CNC Kitchen or TechRadar instead.",
+  "An independent measurement of the Q2's chamber temperature or its warm-up time. The only warm-up times (8 to 10 minutes to 65 °C) and a corner-lift test (0.0 mm at 60 °C, 2.1 mm at 45 °C) are on qiditech3dprinter.com, a site that sells QIDI printers, names a different company (Shenzhen Dingdangchuang Technology) and does not explain how lift was measured. I left them out of the findings.",
+  "The Q2 quick-start guide's chamber figures (search snippets say 45 °C for generic ABS and a 55 °C ceiling for non-QIDI ABS): manuals.plus returned 403 and the PDF copy could not be read as text.",
+  "Tom's Hardware's Q2 and P2S review text: only the headline and menus loaded, so I could not check whether it gives a chamber setpoint.",
+  "Whether the Q2's heater switches off high in the build: printer.cfg has z_max_limit:230 in the chamber heater section with no comment. One third-party guide (sfmth.github.io) reads it as heater off above 230 mm; I found no QIDI statement."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 174,
+  "cost_usd_list": 3.9982299
+ }
+}

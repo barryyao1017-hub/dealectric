@@ -1,0 +1,192 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "C",
+  "why_angle": "Of the four pages the answer cited, the three opened (Prusa, Polymaker's warping guide, Raise3D) give a chamber temperature or a loose size remark, and none gives a cutoff by part shape. This page has QIDI's three size limits (60 mm footprint, 150 mm flat, 120 mm tall with thin walls), an owner's result at 200 mm and 55 °C, and the largest plate each printer can hold. Two uncited results (Zorva3D and OmniTechs) do state a limit near 150 mm, so the 150 mm figure alone is not unique. Polymaker's cited shop page was not opened. Bambu's X2D is left out because its store price could not be read today (HTTP 402). The P2S store page was blocked the same way, so its price is the site record's.",
+  "slug": "heated-chamber-or-enclosure-for-abs-parts-over-150-mm",
+  "must": [
+   "The QIDI Q2 heats to 65 °C",
+   "QIDI's guide sets a 55–65 °C chamber temperature"
+  ],
+  "products": [],
+  "page": {
+   "title": "Do You Need a Heated Chamber for ABS Parts Bigger Than 150 mm?",
+   "h1": "Do I need a heated chamber to print ABS parts bigger than 150 mm, or is a plain enclosure enough?",
+   "desc": "Flat ABS parts over 150 mm call for a 55–65 °C heated chamber, and small ones print in a plain enclosure. Size limits, chamber readings and six printers compared.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Large flat ABS parts over 150 mm need a heated chamber: QIDI's guide sets a 55–65 °C chamber temperature. A plain enclosure is enough for small parts under a 60 mm footprint. The QIDI Q2 heats to 65 °C; one owner's ASA parts up to 200 mm showed no warping at 55 °C.</p>",
+   "columns": [
+    [
+     "flat150",
+     "Reaches 55 °C for flat ABS parts over 150 mm?"
+    ],
+    [
+     "chamber",
+     "Chamber heat"
+    ],
+    [
+     "plate",
+     "Widest square plate with a 10 mm brim"
+    ],
+    [
+     "build",
+     "Build volume"
+    ],
+    [
+     "bed",
+     "Max bed temperature"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "qidi-q2",
+     "model": "QIDI Q2",
+     "cells": {
+      "flat150": "Yes. 65 °C in about 12 min (Fahrradblog)",
+      "chamber": "280 W heater, rated to 65 °C",
+      "plate": "250 mm",
+      "build": "270 × 270 × 256 mm",
+      "bed": "120 °C"
+     }
+    },
+    {
+     "slug": "qidi-plus5",
+     "model": "QIDI Plus5",
+     "cells": {
+      "flat150": "Yes, by QIDI's rating",
+      "chamber": "550 W heater, rated to 65 °C",
+      "plate": "300 mm",
+      "build": "320 × 320 × 300 mm",
+      "bed": "120 °C"
+     }
+    },
+    {
+     "slug": "creality-k2-pro",
+     "model": "Creality K2 Pro",
+     "cells": {
+      "flat150": "Yes, with the bed on. 57 °C after 45 min (Igor's Lab)",
+      "chamber": "Heater, rated to 60 °C",
+      "plate": "280 mm",
+      "build": "300 × 300 × 300 mm",
+      "bed": "110 °C"
+     }
+    },
+    {
+     "slug": "qidi-max4",
+     "model": "QIDI Max4",
+     "cells": {
+      "flat150": "Yes, by QIDI's rating",
+      "chamber": "500 W heater, rated to 65 °C",
+      "plate": "370 mm",
+      "build": "390 × 390 × 340 mm",
+      "bed": "120 °C"
+     }
+    },
+    {
+     "slug": "bambu-lab-p2s",
+     "model": "Bambu Lab P2S",
+     "cells": {
+      "flat150": "Just short. 50.3 and 54.1 °C (CNC Kitchen)",
+      "chamber": "No heater, warmed by the bed",
+      "plate": "236 mm",
+      "build": "256 × 256 × 256 mm",
+      "bed": "110 °C"
+     }
+    },
+    {
+     "slug": "creality-k1c",
+     "model": "Creality K1C",
+     "cells": {
+      "flat150": "No. 38 °C maximum (Clever Creations)",
+      "chamber": "No heater, warmed by the bed",
+      "plate": "200 mm",
+      "build": "220 × 220 × 250 mm",
+      "bed": "100 °C"
+     }
+    }
+   ],
+   "after": "<h2>Which ABS parts need a heated chamber</h2><p>Shape matters as much as length. <a href=\"https://qidi3d.com/blogs/news/abs-3d-printing-success-guide\">QIDI's ABS guide</a> sorts parts this way. QIDI sells heated printers, so other makers' figures follow the table.</p><table><thead><tr><th>Your ABS part</th><th>What QIDI's guide asks for</th><th>Which printer fits</th></tr></thead><tbody><tr><td>Under a 60 mm footprint</td><td>Enclosed printer, no active chamber heat</td><td>Any printer in the table</td></tr><tr><td>Between 60 and 150 mm</td><td>No row of its own. The guide says small and medium parts can print without a heated chamber, using a closed enclosure, a 100–110 °C bed and a brim</td><td>P2S, or any heated model</td></tr><tr><td>Flat, over 150 mm on any axis</td><td>Heated chamber, 55–65 °C</td><td>Q2 up to a 250 mm plate, K2 Pro to 280 mm, Plus5 to 300 mm, Max4 to 370 mm</td></tr><tr><td>Over 120 mm tall with thin walls</td><td>Heated chamber, 55–65 °C</td><td>Q2 up to 230 mm tall</td></tr></tbody></table><ul><li><strong>Polymaker</strong> draws a similar line: an enclosure at about 40–50 °C for bigger prints, then active heat for models over about 15–20 cm in any direction. It asks for about 70 °C there, which is above the rating of every printer in the table. Its separate <a href=\"https://wiki.polymaker.com/printing-tips/common-printing-issues/warping\">warping guide</a> calls 50 °C good for ABS and up to 65 °C ideal.</li><li><strong>Raise3D</strong> puts the trouble later. In <a href=\"https://www.raise3d.com/academy/3d-printer-heated-chamber/\">its experience</a>, warping is very common with ABS parts over 250 mm.</li><li><strong>QIDI is not fully consistent.</strong> <a href=\"https://qidi3d.com/blogs/news/11-tips-for-successfully-3d-printing-with-abs-asa-and-pc\">Another of its guides</a> lists a passive enclosure as sufficient for ABS and gives no part size.</li></ul><p>So 150 mm is a planning line, not a cliff. Flat plates are the parts to buy a heater for, because QIDI notes that large, flat parts warp worst.</p><h2>What the differences mean</h2><ul><li><strong>Length raises the corners.</strong> A 2021 study in <em>Materials</em> printed ABS blocks 30 mm wide and high on an Ultimaker 3 with no heated or closed chamber and no brim. Average corner lift was 1.57 mm at 60 mm long and 4.27 mm at 120 mm. That is 4.27 ÷ 1.57 = 2.7 times the lift for twice the length. It was one print per size, and chamber heat was not tested.</li><li><strong>The Q2 has an owner's result past 150 mm.</strong> Fahrradblog bought its own Q2 Combo and reports no cracks and no warping on ASA parts up to 200 mm, with the chamber at 55 °C and the bed at 100 °C. ASA is a close relative of ABS, and QIDI gives both the same thermal profile. The review does not give the shapes of those parts.</li><li><strong>The P2S comes close, but it has no heater to hold a set temperature.</strong> CNC Kitchen's two chamber sensors read 54.1 and 50.3 °C, so the cooler one was 55 − 50.3 = 4.7 °C short. One P2S owner on Bambu's forum read 50–52 °C with the right fan off and 37–42 °C with it at full speed.</li><li><strong>The K2 Pro needs its bed to help.</strong> Igor's Lab measured 45 °C after 30 minutes from the chamber heater alone. With the bed at 100 °C as well, it reached 57 °C after 45 minutes.</li><li><strong>Leave room for the brim.</strong> QIDI suggests 5–10 mm on large parts. On the Q2, 270 − (2 × 10) = 250 mm of flat plate. On the P2S it is 256 − 20 = 236 mm.</li></ul><p>On price, the Q2 is {after:qidi-q2} through our link and the P2S is {after:bambu-lab-p2s}, so the heater costs nothing extra here. For ABS plates wider than 250 mm, the K2 Pro is {after:creality-k2-pro} and the Plus5 is {after:qidi-plus5}.</p><p>The P2S is still a fair choice if most of your ABS parts are under 150 mm. If you already own an enclosed printer, put a thermometer inside at print height before you replace it. Polymaker suggests at least 50 °C around an ABS print.</p><h2>How to print a large ABS part in a heated chamber</h2><ol><li><strong>Set the chamber to 55 °C yourself.</strong> In QIDI Studio 2.07.02.73, the Q2 preset for <a href=\"https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Rapido%20%40Q2.json\">QIDI ABS Rapido</a> uses 55 °C. The <a href=\"https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20ABS%20%40Q2.json\">Generic ABS preset</a> sets no chamber temperature, so the heater stays off until you enter a value.</li><li><strong>Let the heat soak in.</strong> QIDI says to wait 10–15 minutes once the bed and chamber are at temperature. Fahrradblog's Q2 took about 12 minutes to reach 65 °C, so allow up to 12 + 15 = 27 minutes before a big print.</li><li><strong>Use a 100–110 °C bed, a 5–10 mm brim and a slow first layer.</strong> These are QIDI's settings for flat parts over 150 mm.</li><li><strong>Keep the door shut until the part has cooled.</strong> QIDI warns that sudden temperature changes can crack ABS or lift its corners.</li></ol><p>Check the height too. The Q2 firmware QIDI has published turns the chamber heater off above 230 mm, so the last 256 − 230 = 26 mm of a full-height part prints without it.</p><p>ABS gives off <a href=\"https://help.prusa3d.com/article/abs_2058\">toxic fumes, as Prusa warns</a>, so ventilate the room even with a filtered enclosure.</p><h2>Not recommended for large ABS parts</h2><p>The Creality K1C is enclosed, but it is the wrong buy for this job. Clever Creations measured 38 °C at most, after 30 minutes with the lid on. An external fan starts at that point and cannot be switched off. That is 55 − 38 = 17 °C below QIDI's minimum for flat parts over 150 mm. Keep it to small ABS parts.</p><p>Dealectric does not test printers. The readings above belong to the reviewers and owners named, and the ratings are the makers' own.</p>",
+   "sources": [
+    [
+     "ABS part-size limits (60 mm, 150 mm, 120 mm), 55–65 °C chamber, brim, bed, soak time and small-part advice",
+     "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide"
+    ],
+    [
+     "Q2 owner test: ASA parts up to 200 mm without warping at 55 °C; 65 °C in about 12 minutes",
+     "https://fahrradblog.de/testberichte/elektronik/qidi-q2-combo-test/"
+    ],
+    [
+     "QIDI Q2 build volume, 280 W chamber heater, 65 °C rating, 120 °C bed",
+     "https://qidi3d.com/pages/qidi-q2-techspecs"
+    ],
+    [
+     "QIDI Q2 store price and stock, read 2026-12-31",
+     "https://us.qidi3d.com/products/qidi-q2"
+    ],
+    [
+     "QIDI Plus5 build volume, 550 W chamber heater, 65 °C rating, 120 °C bed",
+     "https://qidi3d.com/pages/qidi-plus5-techspecs"
+    ],
+    [
+     "QIDI Max4 build volume, 500 W chamber heater, 65 °C rating, 120 °C bed",
+     "https://qidi3d.com/pages/qidi-max4-techspecs"
+    ],
+    [
+     "Creality K2 Pro price, build volume, 60 °C chamber rating, 110 °C bed",
+     "https://store.creality.com/products/k2-pro-combo-3d-printer"
+    ],
+    [
+     "K2 Pro chamber readings: 45 °C heater only, 57 °C with the bed at 100 °C",
+     "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/"
+    ],
+    [
+     "Bambu Lab P2S chamber readings of 54.1 and 50.3 °C, build volume, 110 °C bed",
+     "https://www.cnckitchen.com/blog/bambu-lab-p2s-review"
+    ],
+    [
+     "P2S owner's chamber readings with the right fan on and off",
+     "https://forum.bambulab.com/t/abs-printing-p2s-ams-2-pro/245911"
+    ],
+    [
+     "Creality K1C 38 °C chamber maximum, fan behavior, build volume, 100 °C bed",
+     "https://clevercreations.org/creality-k1c-review/"
+    ],
+    [
+     "Polymaker's 15–20 cm line for active chamber heat with ABS",
+     "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/abs-and-asa/polymaker-abs"
+    ],
+    [
+     "ABS corner lift by part length, 30 to 120 mm (Materials, 2021)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8620654/"
+    ],
+    [
+     "Q2 firmware: 230 mm height limit on the chamber heater",
+     "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/config/printer.cfg"
+    ]
+   ]
+  }
+ },
+ "checked": 84,
+ "changed": [],
+ "removed": [],
+ "log": [
+  "All 14 listed sources and the 6 in-text links (Polymaker warping guide, Raise3D academy, QIDI 11-tips guide, two QIDI Studio v2.07.02.73 profile JSONs, Prusa ABS article) loaded and were read on 2026-12-31. Every figure in the answer, the six rows and the after-section matched its source; nothing was corrected or removed.",
+  "QIDI ABS guide (2026-12-31): table rows read as 'Small part, under 60 mm footprint' = enclosed printer, no active chamber heating; 'Large flat part, over 150 mm in any axis' = heated chamber 55–65 °C, 100–110 °C bed, 5–10 mm brim, slow first layer; 'Tall part over 120 mm, thin walls' = heated chamber 55–65 °C. Settings table: 'About 55°C, up to 65°C'. FAQ: yes for small and medium parts with closed enclosure, 100–110 °C bed and brim. Soak: wait 10–15 minutes. 'Large, flat parts warp worst.' 'Sudden temperature changes cause cracking and corner lift.' ASA/ABS 'Same thermal profile'.",
+  "Fahrradblog (2026-12-31): '65 Grad ... nach rund 12 Minuten'; ASA 'keine Risse, kein Verzug bei Teilen bis 200 mm'; ASA printed at 55 °C chamber, 100 °C bed; unit bought by the author in August 2026.",
+  "QIDI techspecs (2026-12-31): Q2 270*270*256 mm, 'Rated Power 350W+280W(Chamber Heating)', up to 65 °C, bed ≤120 °C. Plus5 320*320*300 mm, 550 W chamber heating, 65 °C, ≤120 °C. Max4 390*390*340 mm, 500 W chamber heating, 65 °C, ≤120 °C.",
+  "Creality K2 Pro store (2026-12-31): 300 × 300 × 300 mm, chamber ≤60 ℃, active chamber heater yes, heatbed ≤110 ℃; K2 Pro Combo $799.00 (was $1,099.00), in stock. No cell carries that price (slug row), so nothing changed.",
+  "Igor's Lab (2026-12-31): 45 °C after 30 min heater only from 20 °C; 57 °C after 45 min with bed at 100 °C and air heater on.",
+  "CNC Kitchen (2026-12-31): chamber channels 54.1 and 50.3 °C; 'It's not a heated chamber'; 256 x 256 x 256 mm; bed 110 °C. Bambu forum (2026-12-31): user Druaka, 50–52 °C right fan off, 37–42 °C right fan 100%.",
+  "Clever Creations (2026-12-31): max 38 °C, reached after 30 min from 25 °C with lid on; external fan turns on at 38 °C and can't be shut off; 220x220x250 mm; heatbed ≤100 ℃.",
+  "Polymaker ABS wiki (2026-12-31): enclosed ~40–50 °C for bigger prints; >~15–20 cm in any direction needs actively heated chamber ~70 °C+. Polymaker warping guide: 'at least 50°C', '50°C, and ideal up to 65°C'. Raise3D: 'warping is very common with ABS parts over 250 mm'. QIDI 11-tips: 'Passive enclosure sufficient' for ABS, no part size. Prusa: 'toxic fumes'.",
+  "Materials 2021 (PMC8620654, 2026-12-31): Ultimaker 3, no heated or closed chamber, no brim, 30 mm width/height, one print per size; Table 4 average lift 1.57 mm at 60 mm and 4.27 mm at 120 mm.",
+  "QIDI Studio v2.07.02.73 (2026-12-31): QIDI ABS Rapido @Q2 chamber_temperatures [\"55\"]; Generic ABS @Q2 has no chamber_temperatures key. QIDI_Q2 printer.cfg: [heater_generic chamber] z_max_limit:230, max_temp:70.",
+  "QIDI Q2 US store via storecheck (2026-12-31): Q2 Standard $449.00 (compare at $499.00), in stock; Q2 Combo Standard $599.00. The row is a slug row, so its price comes from the site record and no cell was changed."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.40450235
+ }
+}

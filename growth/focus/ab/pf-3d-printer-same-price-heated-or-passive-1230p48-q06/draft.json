@@ -1,0 +1,150 @@
+{
+ "status": "ok",
+ "reason": "",
+ "angle": "E",
+ "why_angle": "The results the shopper was shown give Durham's 104% headline, a 13% drop and a null result. None gives a bed-warmed box against a heated chamber on one printer: 23 MPa against 29 MPa in upright ABS (CNC Kitchen, 2023, QIDI-sponsored). The page sets that beside four studies that found at most 10%, no gain or a loss, including a 2026 review saying the 104% claim is not supported by that study's own results (19.2 to 21.2 MPa). Limits of today's checks: Bambu's US store returned HTTP 402 and Creality's store search HTTP 404, so the P2S, X2D and K1C prices must come from the site's own records. A tracker showed the P2S at $449 today. It also showed $799 for the X2D, which matches the AMS Combo price, so re-read the X2D printer-only price before publishing. The Durham paper and the 2024 study returned HTTP 403, so both are cited through the 2026 review.",
+ "slug": "heated-chamber-vs-bed-warmed-enclosure-abs-strength",
+ "must": [
+  "Pick: the QIDI Q2",
+  "29 MPa at 65 °C chamber temperature"
+ ],
+ "products": [],
+ "page": {
+  "title": "Does a Heated Chamber Make ABS Prints Stronger Than an Enclosure Warmed by the Bed?",
+  "h1": "Does a heated chamber actually make ABS prints stronger, or does an enclosure warmed by the bed do the same job?",
+  "desc": "ABS layer strength was 29 MPa in a 65 °C heated chamber, 23 MPa in a bed-warmed enclosure and 21 MPa open in one test. Four other studies found less or nothing.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> A heated chamber can make ABS prints stronger; an enclosure warmed by the bed did part of the job. Interlayer tensile strength: 29 MPa at 65 °C chamber temperature, 23 MPa bed-warmed (CNC Kitchen, QIDI-sponsored); other studies found 10% or less. Pick: the QIDI Q2.</p>",
+  "columns": [
+   [
+    "strength",
+    "ABS layer strength at that chamber temperature (CNC Kitchen's test on a QIDI X-Max 3)"
+   ],
+   [
+    "chamber",
+    "Chamber temperature, and who read it"
+   ],
+   [
+    "heat",
+    "What heats the chamber"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-q2",
+    "model": "Q2",
+    "cells": {
+     "strength": "29 MPa (heated, 65 °C)",
+     "chamber": "65 °C after about 12 minutes on a separate thermometer (Fahrradblog)",
+     "heat": "Its own 280 W heater, set up to 65 °C"
+    }
+   },
+   {
+    "slug": "bambu-lab-p2s",
+    "model": "P2S",
+    "cells": {
+     "strength": "About 23 MPa (bed-warmed, just under 50 °C)",
+     "chamber": "46 °C with a 90 °C bed (Call-3D); 50.3 and 54.1 °C on two sensors (CNC Kitchen)",
+     "heat": "The bed only"
+    }
+   },
+   {
+    "slug": "bambu-lab-x2d",
+    "model": "X2D",
+    "cells": {
+     "strength": "29 MPa (heated, 65 °C)",
+     "chamber": "65 °C in about 20 minutes on the heater alone (CNC Kitchen)",
+     "heat": "Its own heater, rated to 65 °C"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "Plus5",
+    "cells": {
+     "strength": "29 MPa (heated, 65 °C)",
+     "chamber": "Up to 65 °C (QIDI's rating)",
+     "heat": "Its own 550 W heater, set up to 65 °C"
+    }
+   },
+   {
+    "slug": "creality-k1c",
+    "model": "K1C",
+    "cells": {
+     "strength": "Between 21 MPa (open, 26 °C) and 23 MPa (just under 50 °C)",
+     "chamber": "38 °C at most, after 30 minutes (Clever Creations)",
+     "heat": "The bed only"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>The strength figures come from one QIDI X-Max 3, not from the printers in the table. Each printer is matched to the test condition nearest its own chamber temperature. Dealectric does not test units; every figure here belongs to the tester or maker named beside it.</p><ul><li><strong>Heated against bed-warmed:</strong> 29 ÷ 23 = 1.26, so the 65 °C chamber gave about 26% more layer strength.</li><li><strong>Bed-warmed against open:</strong> 23 ÷ 21 = 1.10, about 10% more, with significant scatter between samples.</li><li><strong>Against solid ABS:</strong> parts printed flat broke at 39 MPa. Upright parts reached 54% of that open (21 ÷ 39), 59% bed-warmed (23 ÷ 39) and 74% heated (29 ÷ 39).</li></ul><p>The QIDI Q2 and the Bambu Lab P2S have the same store price, {price:qidi-q2} and {price:bambu-lab-p2s}. The Q2 is {after:qidi-q2} through our link. The possible strength gain therefore costs nothing extra, which is why the Q2 is the pick even though the studies disagree on its size.</p><table><thead><tr><th>What you print</th><th>Which fits</th><th>Why</th></tr></thead><tbody><tr><td>ABS parts pulled or bent across their layers</td><td>QIDI Q2 {buy:qidi-q2}</td><td>It holds a set chamber temperature up to 65 °C</td></tr><tr><td>The same parts, in larger sizes</td><td>QIDI Plus5 {buy:qidi-plus5}</td><td>Same 65 °C rating with a 320 × 320 × 300 mm build volume</td></tr><tr><td>Mostly PLA, with some ABS</td><td>Bambu Lab P2S {buy:bambu-lab-p2s}</td><td>It draws in cool outside air for PLA, then closes a flap for ABS and reaches about 50 °C with the bed at 100 to 110 °C (CNC Kitchen)</td></tr><tr><td>ABS on a Bambu Lab printer with a chamber heater</td><td>Bambu Lab X2D {buy:bambu-lab-x2d}</td><td>CNC Kitchen reached 65 °C and credited the heated chamber for strong layer adhesion in ASA</td></tr></tbody></table><h2>Why the ABS strength studies disagree</h2><p>A new layer bonds well only if the layer below gets hot enough to fuse with it. Warm air slows the cooling and gives the two layers more time to join. That helps most when the load pulls the layers apart, so the way a test part was printed matters.</p><table><thead><tr><th>Study</th><th>Chamber temperatures</th><th>How the part was printed</th><th>ABS tensile strength</th></tr></thead><tbody><tr><td>CNC Kitchen, 2023 (sponsored by QIDI)</td><td>Open (26 °C at most), just under 50 °C, 65 °C</td><td>Upright</td><td>21, 23 and 29 MPa</td></tr><tr><td>Kumrai-Woodruff and Wang, Durham, 2020</td><td>Open against 70 °C</td><td>Upright</td><td>19.2 to 21.2 MPa, up 10.4%</td></tr><tr><td>Mukras and others, 2026</td><td>42 to 58 °C</td><td>Flat</td><td>No significant effect from chamber temperature alone</td></tr><tr><td>Nguyen Canh Khanh and others, 2025</td><td>30, 45 and 60 °C</td><td>Direction not stated</td><td>30.75, 30.53 and 30.45 MPa</td></tr><tr><td>Cuc and others, 2024</td><td>30 to 75 °C</td><td>Direction not given in the review we read</td><td>32.8 down to 28.5 MPa, a 13% drop</td></tr></tbody></table><p>The Durham study is often quoted for a 104% gain. A December 2026 review in the journal Polymers says that study's own results do not support the figure, and lists a 10.4% gain from three samples per condition.</p><p>The two upright tests both found a gain, but of very different size: 38% from open to 65 °C at CNC Kitchen (29 ÷ 21 = 1.38), and 10% from open to 70 °C at Durham. The flat test did not pull the layers apart, and its authors say it does not show that chamber temperature has no effect in general.</p><p>None of the five compares a chamber heater with a warm bed at the same air temperature. If your enclosure really holds 65 °C, the physics gives no reason to expect weaker parts from it. The bed-warmed chambers in the table were measured at 38 to 54 °C.</p><h3>Set the chamber temperature yourself</h3><p>On the Q2, QIDI's preset for its own ABS Rapido asks for 55 °C, not 65 °C. The Generic ABS preset sets no chamber temperature, so the heater stays off until you enter one. CNC Kitchen's 29 MPa was measured at 65 °C, so do not assume the same strength at 55 °C.</p><h2>Not recommended for stronger ABS: a chamber that stops at 38 °C</h2><p>The Creality K1C is enclosed but has no chamber heater. Clever Creations needed 30 minutes to get its chamber from 25 to 38 °C, where an external fan switches on and cannot be shut off. Its quick ABS warping test came out good but not perfect. At {price:creality-k1c} in the store it also costs more than the Q2, so choose it for other reasons than ABS layer strength.</p>",
+  "sources": [
+   [
+    "ABS layer strength open, bed-warmed and at 65 °C; flat reference; test printer; QIDI sponsorship",
+    "https://www.cnckitchen.com/blog/does-a-heated-chamber-make-your-3d-prints-stronger"
+   ],
+   [
+    "Review of ABS studies: 19.2 to 21.2 MPa upright, the unsupported 104% claim, and 32.8 to 28.5 MPa from 30 to 75 °C",
+    "https://www.mdpi.com/2073-4360/19/1/35"
+   ],
+   [
+    "Flat-printed ABS at 42 to 58 °C: no significant main effect on tensile strength",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13709048"
+   ],
+   [
+    "ABS at 30, 45 and 60 °C: 30.75, 30.53 and 30.45 MPa",
+    "https://www.sciepublish.com/article/pii/758"
+   ],
+   [
+    "QIDI Q2 chamber rating and 280 W chamber heater",
+    "https://us.qidi3d.com/pages/qidi-q2-techspecs"
+   ],
+   [
+    "QIDI Q2 chamber at 65 °C after about 12 minutes on a separate thermometer",
+    "https://fahrradblog.de/testberichte/elektronik/qidi-q2-combo-test/"
+   ],
+   [
+    "Bambu Lab P2S chamber readings of 50.3 and 54.1 °C, no chamber heater, cool outside air for PLA",
+    "https://www.cnckitchen.com/blog/bambu-lab-p2s-review"
+   ],
+   [
+    "Bambu Lab P2S chamber at 46 °C printing ABS with a 90 °C bed",
+    "https://www.call-3d.com/blogs/upgrades/p2s-vs-p3c-chamber-temperature"
+   ],
+   [
+    "Bambu Lab X2D chamber at 65 °C in about 20 minutes; ASA layer adhesion",
+    "https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch"
+   ],
+   [
+    "QIDI Plus5 chamber rating, 550 W chamber heater and build volume",
+    "https://uk.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "Creality K1C chamber maximum of 38 °C, 30-minute warm-up and ABS warping test",
+    "https://clevercreations.org/creality-k1c-review/"
+   ],
+   [
+    "QIDI ABS Rapido preset for the Q2: 55 °C chamber",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Rapido%20%40Q2.json"
+   ],
+   [
+    "Generic ABS preset for the Q2: no chamber temperature of its own",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20ABS%20%40Q2.json"
+   ],
+   [
+    "Default the Generic ABS preset inherits: chamber temperature 0, heater off",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/fdm_filament_common.json"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "ABS FDM chamber temperature tensile strength interlayer bonding 40 60 80 ambient temperature experimental study ABS 3D printing heated chamber"
+ ],
+ "query": "Does a heated chamber actually make ABS prints stronger, or does an enclosure warmed by the bed do the same job?",
+ "verified_changes": 0,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 5
+}

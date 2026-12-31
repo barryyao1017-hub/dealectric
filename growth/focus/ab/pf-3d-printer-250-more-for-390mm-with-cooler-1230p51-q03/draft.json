@@ -1,0 +1,186 @@
+{
+ "status": "ok",
+ "angle": "C",
+ "why_angle": "The pages ChatGPT cited or listed that I could open (Snapmaker, 3dprinterfitguide, NozzleFox, Nozzle Notes) give general margin and brim advice, and none names a 390 mm printer or its blocked strips. The UltiMaker page would not load. This page gives the four blocked strips from QIDI's own slicer profile and the part sizes they leave: 390 × 361 mm at full width, or 374 mm square.",
+ "slug": "can-a-390-mm-3d-printer-print-390-mm-wide",
+ "must": [
+  "The 390 mm QIDI Max4's slicer blocks strips at the bed edges",
+  "390 × 361 mm, or a 374 mm square"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can a 390 mm 3D Printer Print a Part the Full 390 mm Wide?",
+  "h1": "Can a 390 mm 3D printer actually print a part the full 390 mm wide?",
+  "desc": "Yes, up to 361 mm deep. The actual printable area of a 390 mm 3D printer after blocked bed edges, brim and skirt, and which bed size fits a full 390 mm square.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, if the part is no deeper than 361 mm. The 390 mm QIDI Max4's slicer blocks strips at the bed edges, so its actual printable area holds 390 × 361 mm, or a 374 mm square, before any brim or skirt. For a full 390 mm square, choose a 420 mm bed size 3D printer.</p>",
+  "columns": [
+   [
+    "wide390",
+    "Part 390 mm wide?"
+   ],
+   [
+    "square",
+    "Largest square part"
+   ],
+   [
+    "brim",
+    "Same square with a 5 mm brim"
+   ],
+   [
+    "volume",
+    "Maximum build volume"
+   ],
+   [
+    "chamber",
+    "Heated chamber"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-max4",
+    "model": "Max4",
+    "cells": {
+     "wide390": "Yes, up to 361 mm deep",
+     "square": "374 mm",
+     "brim": "364 mm",
+     "volume": "390 × 390 × 340 mm",
+     "chamber": "Active, up to 65 °C (QIDI)"
+    }
+   },
+   {
+    "slug": "creality-ender-3-v3-mega",
+    "model": "Ender-3 V3 Mega",
+    "cells": {
+     "wide390": "Yes, up to 420 mm deep",
+     "square": "420 mm, less the edge prime line",
+     "brim": "410 mm",
+     "volume": "420 × 420 × 420 mm",
+     "chamber": "None, open frame (3DWithUs)"
+    }
+   },
+   {
+    "slug": "anycubic-kobra-3-max-v2-amazon",
+    "model": "Kobra 3 Max V2",
+    "cells": {
+     "wide390": "Yes, up to 420 mm deep",
+     "square": "420 mm",
+     "brim": "410 mm",
+     "volume": "420 × 420 × 500 mm",
+     "chamber": "None (3DJake)"
+    }
+   },
+   {
+    "slug": "sovol-sv08-max",
+    "model": "SV08 Max",
+    "cells": {
+     "wide390": "Yes, up to 500 mm deep",
+     "square": "500 mm",
+     "brim": "490 mm",
+     "volume": "500 × 500 × 500 mm",
+     "chamber": "Optional module, sold separately"
+    }
+   },
+   {
+    "slug": "creality-k2-plus",
+    "model": "K2 Plus",
+    "cells": {
+     "wide390": "Only diagonally, up to 105 mm across",
+     "square": "350 mm",
+     "brim": "340 mm",
+     "volume": "350 × 350 × 350 mm",
+     "chamber": "Active, up to 60 °C (Creality)"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "Plus5",
+    "cells": {
+     "wide390": "Only diagonally, up to 62 mm across",
+     "square": "311 mm with the cutter fitted",
+     "brim": "301 mm",
+     "volume": "320 × 320 × 300 mm",
+     "chamber": "Active, up to 65 °C (QIDI)"
+    }
+   }
+  ],
+  "after": "<h2>Which parts of a 390 mm bed are blocked</h2><p>QIDI's spec page gives the Max4 a print size of 390 × 390 × 340 mm and lists no blocked area. QIDI's own slicer profile for the 0.4 mm nozzle does. It marks four strips at the bed edges as excluded, and OrcaSlicer's Max4 profile carries the same list, so switching slicer does not free them.</p><table><thead><tr><th>Blocked strip</th><th>Width × depth</th></tr></thead><tbody><tr><td>Front left corner</td><td>16 × 13 mm</td></tr><tr><td>Left edge, just behind that corner</td><td>6 × 10 mm</td></tr><tr><td>Back left</td><td>53 × 3 mm</td></tr><tr><td>Back right</td><td>52 × 6 mm</td></tr></tbody></table><p>Together they cover 739 mm², about 0.5% of the plate. They matter because they sit at the edges, where a full-width part has to go. QIDI's wiki says a gray area on the plate is not printable. If a part overlaps a strip, the slicer's warning reads \"too close to exclusion area, and collisions will be caused.\"</p><ul><li><strong>Full 390 mm width:</strong> the part must sit behind the left strips, which end 23 mm from the front, and ahead of the back right strip, which starts at 384 mm. 384 − 23 = 361 mm of depth.</li><li><strong>Largest square:</strong> start 16 mm from the left edge. 390 − 16 = 374 mm.</li><li><strong>Prime line:</strong> the Max4's start code draws a short line 1 mm from the front edge, between 175 and 215 mm across. Both sizes above can sit behind it. A 390 mm disc clears the four strips but touches this line, so scale a disc down slightly.</li></ul><p>These are our calculations from the profile, not a print test. Dealectric does not test units. China-Gadgets and Smartzone both printed large parts on a Max4, but neither gives their dimensions. Load your file in QIDI Studio, which you can do before buying, and check it against the gray areas.</p><h2>What the differences mean</h2><ul><li><strong>Brim:</strong> QIDI's profile sets a 5 mm brim width, which takes 10 mm off each direction. A full-width part drops to 380 × 351 mm, and the largest square to 374 − 10 = 364 mm.</li><li><strong>Skirt:</strong> a skirt also needs room around the part. QIDI's profile has it off, at zero loops.</li><li><strong>Several colors:</strong> the prime tower is set 60 mm wide and shares the plate, so plan near-full-plate parts in one color.</li><li><strong>A true 390 mm square:</strong> a 420 mm bed leaves (420 − 390) ÷ 2 = 15 mm on each side, enough for a 5 mm brim.</li><li><strong>A long, narrow part:</strong> turn it 45°. On a 320 mm bed the diagonal is 452 mm, so a 390 mm bar fits if it is no more than 452 − 390 = 62 mm across. On a 350 mm bed the limit is 105 mm. Both are before a brim.</li></ul><table><thead><tr><th>Your part</th><th>Fits best</th><th>Why</th></tr></thead><tbody><tr><td>390 mm wide, up to 361 mm deep, in ABS or ASA</td><td>QIDI Max4</td><td>It takes the full width and heats its chamber to a rated 65 °C</td></tr><tr><td>Square, 375 to 390 mm, in PLA or PETG</td><td>Creality Ender-3 V3 Mega or Anycubic Kobra 3 Max V2</td><td>A 420 mm bed leaves 15 mm on each side</td></tr><tr><td>Square, 375 mm or more, in ABS or ASA</td><td>Sovol SV08 Max with its enclosure and heater module</td><td>500 × 500 mm bed, 450 mm high with the enclosure kit</td></tr><tr><td>390 mm long and under 62 mm across</td><td>QIDI Plus5, placed diagonally</td><td>It needs no 390 mm bed</td></tr></tbody></table><p>The Max4 is our pick for wide ABS and ASA parts. It is {price:qidi-max4} at QIDI's US store with the Polar Cooler included, or {after:qidi-max4} through our link with code DEALCTRIC5. {buy:qidi-max4} China-Gadgets measured its bed corners up to 4.6 °C cooler than the center at 100 °C, so use a brim on ABS parts that reach the edges.</p><p>If you print only PLA or PETG, you do not need the heated chamber, and the Ender-3 V3 Mega gives more width for less: {after:creality-ender-3-v3-mega} through our link. {buy:creality-ender-3-v3-mega} Creality's profile blocks no area on it, though its start code draws a prime line along the left and front edges. 3DWithUs counts the open frame against it for high-temperature filaments, and 3Dwork says it needs an enclosure for ABS or ASA.</p><p>The Kobra 3 Max V2 has the same 420 × 420 mm bed area with 500 mm of height. Anycubic's own store lists the printer without the color unit at $459 (read 2026-12-31), with the plug option marked \"Other\", so check the plug before ordering there. {buy:anycubic-kobra-3-max-v2-amazon}</p><p>For big square ABS parts, the SV08 Max is {price:sovol-sv08-max-enclosure-us} with its enclosure, and the heater module adds {price:sovol-sv08-max-chamber-heating-module-us}. {buy:sovol-sv08-max}</p><h2>Not recommended: a 390 mm bed for a 390 mm square panel</h2><p>Do not buy the Max4 for a square-cornered part between 375 and 390 mm. The advertised size says it fits, but the default profile blocks its corners. QIDI tells Plus5 owners to remove the filament cutter for full-plate printing, but its Max4 spec page gives no such instruction, so do not count on freeing the strips. Split the part, trim it to 374 mm or choose a 420 mm bed.</p>",
+  "sources": [
+   [
+    "Max4 printable area 390 × 390 × 340 mm, four blocked bed areas and start-code prime line (0.4 mm nozzle profile)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/machine/Qidi%20X-Max%204%200.4%20nozzle.json"
+   ],
+   [
+    "Same blocked areas in OrcaSlicer's Max4 profile",
+    "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Qidi/machine/Qidi%20X-Max%204%200.4%20nozzle.json"
+   ],
+   [
+    "QIDI: a gray area on the plate is not printable",
+    "https://wiki.qidi3d.com/en/software/qidi-studio/print-settings/limitations"
+   ],
+   [
+    "QIDI Studio's exclusion-area collision warning",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/src/libslic3r/Print.cpp"
+   ],
+   [
+    "QIDI profile defaults: 5 mm brim width, zero skirt loops",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/process/fdm_process_common.json"
+   ],
+   [
+    "Max4 standard profile: 60 mm prime tower width",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/process/0.20mm%20Standard%20%40X-Max%204.json"
+   ],
+   [
+    "Max4 print size and 65 °C chamber rating",
+    "https://us.qidi3d.com/pages/qidi-max4-techspecs"
+   ],
+   [
+    "Plus5 print size, 65 °C chamber rating, 9 × 13 mm blocked corner and cutter note",
+    "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "Max4 bed corners up to 4.6 °C cooler at 100 °C (China-Gadgets, 21 October 2026)",
+    "https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/"
+   ],
+   [
+    "Max4 large prints without part dimensions (Holger Becker, Smartzone, 15 April 2026)",
+    "https://www.smartzone.de/qidi-max4-combo-test/"
+   ],
+   [
+    "Ender-3 V3 Mega 420 × 420 mm printable area, no blocked area, edge prime line",
+    "https://raw.githubusercontent.com/CrealityOfficial/CrealityPrint/master/resources/profiles/Creality/machine/Creality%20Ender-3%20V3%20Mega%200.4%20nozzle.json"
+   ],
+   [
+    "Ender-3 V3 Mega build volume and open-frame limit (Phil Macey, 3DWithUs)",
+    "https://3dwithus.com/creality-ender-3-v3-mega-review"
+   ],
+   [
+    "Ender-3 V3 Mega needs an enclosure for ABS and ASA (JJR, 3DWork, 13 December 2026)",
+    "https://3dwork.io/en/creality-ender-3-v3-mega/"
+   ],
+   [
+    "Kobra 3 Max V2 build volume, no heated chamber (3DJake)",
+    "https://www.3djake.com/anycubic-3d-printer-and-accessories/kobra-3-max-v2"
+   ],
+   [
+    "SV08 Max build volume with and without the enclosure kit, optional chamber heater",
+    "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
+   ],
+   [
+    "K2 Plus build volume and 60 °C chamber rating",
+    "https://www.creality.com/blog/which-to-buy-k2-series-3d-printers"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "3D printer maximum build volume actual printable area brim skirt slicer bed size Prusa Ultimaker"
+ ],
+ "query": "Can a 390 mm 3D printer actually print a part the full 390 mm wide?",
+ "verified_changes": 2,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 6
+}

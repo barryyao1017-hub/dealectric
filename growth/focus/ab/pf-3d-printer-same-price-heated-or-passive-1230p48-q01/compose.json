@@ -1,0 +1,184 @@
+{
+ "status": "ok",
+ "angle": "A",
+ "why_angle": "The cited results I could open stop at 55 °C for QIDI's own filaments or repeat 'up to 65 °C'. This page adds that QIDI Studio's Generic ABS profile leaves the Q2's heater at 0 °C, that its PolyLite and Overture ABS profiles use 60 °C, that a reviewer's separate thermometer read 65 °C after about 12 minutes, and that the 65 °C in Bambu Studio's P2S ABS profile sends no heat command. Not compared: the Tom's Hardware, LesImprimantes3D and Reddit pages, the Q2 user guide PDF and the tangled.org profile text, none of which could be read. The title and H1 name the QIDI Q2 because the shopper's question is about that one printer.",
+ "slug": "qidi-q2-chamber-temperature-abs-asa-55-or-65",
+ "must": [
+  "The QIDI Q2 runs ABS and ASA at 55 °C by default",
+  "The full 65 °C is the limit you set by hand"
+ ],
+ "products": [],
+ "page": {
+  "title": "QIDI Q2 chamber temperature for ABS and ASA: 55 °C or the full 65 °C?",
+  "h1": "What chamber temperature does the QIDI Q2 actually run for ABS and ASA, 55 °C or the full 65 °C?",
+  "desc": "QIDI Studio sets the Q2's chamber to 55 °C for QIDI ABS and ASA, 60 °C for PolyLite ABS and 0 °C for Generic ABS. When to raise it to the full 65 °C.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The QIDI Q2 runs ABS and ASA at 55 °C by default, not 65 °C: that is the chamber temperature in QIDI Studio's filament profiles for QIDI ABS Rapido and ASA. The full 65 °C is the limit you set by hand. Generic ABS is saved at 0 °C, so the heater stays off.</p>",
+  "columns": [
+   [
+    "abs",
+    "Maker's own ABS profile"
+   ],
+   [
+    "asa",
+    "Maker's own ASA profile"
+   ],
+   [
+    "generic",
+    "Generic ABS profile"
+   ],
+   [
+    "heater",
+    "Chamber heater"
+   ],
+   [
+    "build",
+    "Build volume"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-q2",
+    "model": "Q2",
+    "cells": {
+     "abs": "55 °C (ABS Rapido)",
+     "asa": "55 °C",
+     "generic": "0 °C, heater off",
+     "heater": "Active, up to 65 °C",
+     "build": "270 × 270 × 256 mm"
+    }
+   },
+   {
+    "slug": "qidi-q2-combo",
+    "model": "Q2 Combo",
+    "cells": {
+     "abs": "55 °C (same printer and profiles)",
+     "asa": "55 °C",
+     "generic": "0 °C, heater off",
+     "heater": "Active, up to 65 °C",
+     "build": "270 × 270 × 256 mm"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "Plus5",
+    "cells": {
+     "abs": "55 °C (ABS Rapido)",
+     "asa": "55 °C",
+     "generic": "0 °C, heater off",
+     "heater": "Active, up to 65 °C",
+     "build": "320 × 320 × 300 mm"
+    }
+   },
+   {
+    "slug": "qidi-max4",
+    "model": "Max4",
+    "cells": {
+     "abs": "55 °C (ABS Rapido)",
+     "asa": "55 °C",
+     "generic": "55 °C",
+     "heater": "Active, up to 65 °C",
+     "build": "390 × 390 × 340 mm"
+    }
+   },
+   {
+    "slug": "bambu-lab-x2d",
+    "model": "X2D",
+    "cells": {
+     "abs": "65 °C",
+     "asa": "65 °C",
+     "generic": "60 °C",
+     "heater": "Active, up to 65 °C",
+     "build": "256 × 256 × 260 mm (main nozzle)"
+    }
+   },
+   {
+    "slug": "bambu-lab-p2s",
+    "model": "P2S",
+    "cells": {
+     "abs": "65 °C shown, no heat command",
+     "asa": "65 °C shown, no heat command",
+     "generic": "60 °C shown, no heat command",
+     "heater": "None; about 50 °C from the bed (Bambu's figure, via BambuHub)",
+     "build": "256 × 256 × 256 mm"
+    }
+   },
+   {
+    "slug": "qidi-q2c",
+    "model": "Q2C",
+    "cells": {
+     "abs": "0 °C, no heater",
+     "asa": "0 °C, no heater",
+     "generic": "0 °C, no heater",
+     "heater": "None (enclosed, unheated)",
+     "build": "270 × 270 × 256 mm"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>The profile you pick in the slicer decides the chamber temperature. The Q2's start code passes the profile's number to the chamber heater, and the firmware caps it at 65 °C. These settings are from QIDI Studio v2.07.02.73, released 2026-10-19 and the newest release on QIDI's GitHub page when read on 2026-12-31.</p><ul><li><strong>Default against maximum:</strong> 65 − 55 = 10 °C. That is how much room you have above QIDI's own ABS and ASA setting.</li><li><strong>When printing starts:</strong> the firmware waits until the chamber is within 2 °C of the target. A 55 °C profile starts at 55 − 2 = 53 °C, and a 65 °C setting starts at 65 − 2 = 63 °C.</li><li><strong>Does it reach 65 °C?</strong> Fahrradblog, whose author bought the printer, read 65 °C on a separate thermometer after about 12 minutes with the door and lid closed. The same review printed ASA at 55 °C.</li><li><strong>Against a box warmed by its bed:</strong> Bambu's figure for the P2S is about 50 °C, so the Q2's default is set about 55 − 50 = 5 °C higher. This compares a setting with a maker's figure, not two measurements.</li></ul><table><thead><tr><th>What you load on the Q2</th><th>Chamber setting in the profile</th><th>What to do</th></tr></thead><tbody><tr><td>QIDI ABS Rapido, <a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Odorless%20%40Q2.json'>ABS Odorless</a> or ASA</td><td>55 °C</td><td>Start with the profile as it is</td></tr><tr><td>PolyLite ABS or <a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Overture%20ABS%20%40Q2.json'>Overture ABS</a></td><td>60 °C</td><td>Pick the named profile, not Generic ABS</td></tr><tr><td>Any other ABS on the Generic ABS profile</td><td>0 °C, heater off</td><td>Enter a chamber temperature yourself</td></tr><tr><td><a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS-GF%20%40Q2.json'>QIDI ABS-GF</a> (glass-filled)</td><td>0 °C, heater off</td><td>Leave it off: QIDI sets this one to 0 on purpose</td></tr><tr><td><a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20PC%20%40Q2.json'>Generic PC</a></td><td>60 °C</td><td>Start with the profile as it is</td></tr><tr><td><a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20PLA%20Rapido%20%40Q2.json'>PLA</a> or <a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20PETG%20Basic%20%40Q2.json'>PETG</a></td><td>0 °C, heater off</td><td>Leave it off</td></tr></tbody></table><p>The ABS and ASA profiles also contain a 45 °C figure. That is the limit for the QIDI Box filament dryer, not the print chamber.</p><h2>When to raise the QIDI Q2 from 55 °C to 65 °C for ABS and ASA</h2><p><strong>Large or tall parts are the reason to go higher.</strong> QIDI's ABS guide suggests about 55 °C and up to 65 °C, and says the setting matters most for tall and wide parts. For flat parts over 150 mm, or thin-walled parts over 120 mm tall, it gives a range of 55 to 65 °C.</p><p><strong>Some ABS will not like it.</strong> QIDI's manual for its older X-Max 3 says some other brands' ABS should stay at 55 °C or below, because it can soften early and clog. QIDI's current Q2 profiles for PolyLite and Overture ABS go to 60 °C, so the limit depends on the spool. Raise the setting a few degrees at a time and check the filament maker's advice first.</p><p><strong>QIDI's own pages differ by 5 °C.</strong> One QIDI article quotes the Q2 guide at 50 °C for ABS Rapido, while the slicer profile says 55 °C. The slicer figure is the one sent to the printer.</p><p><strong>Very tall prints lose the heat near the top.</strong> The Q2 firmware QIDI has published <a href='https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/klipper/klippy/extras/heaters.py'>turns the chamber heater off</a> above a height of <a href='https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg'>230 mm</a>, whichever temperature you choose.</p><h3>Why a slicer can show 65 °C on a printer with no heater</h3><p>Bambu Studio's <a href='https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/filament/Bambu%20ABS%20%40BBL%20P2S.json'>ABS profile for the P2S</a> says 65 °C, which looks hotter than the Q2's 55 °C. The P2S has no chamber heater. Its start code uses the number to switch the air duct to heating mode, where <a href='https://www.cnckitchen.com/blog/bambu-lab-p2s-review'>a flap closes and the air recirculates</a>, according to CNC Kitchen. It sends no command to heat the chamber. The X2D shows the same 65 °C, but its start code does turn on a heater and wait for it.</p><h3>Which printer fits</h3><ul><li><strong>Mostly ABS and ASA:</strong> the Q2 holds a chamber temperature you choose. It is {price:qidi-q2} at QIDI's US store and {after:qidi-q2} through our link. {buy:qidi-q2}</li><li><strong>Wider ABS parts:</strong> the Plus5 uses the same 55 °C ABS and ASA settings on a 320 × 320 mm bed. Its <a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/X%205%20Series/filament/Generic%20ABS.json'>Generic ABS profile</a> also sets no chamber heat. {buy:qidi-plus5}</li><li><strong>Mostly PLA and PETG:</strong> the Q2's profiles leave the heater off for both, so the heater is no reason to choose it. The P2S is a fair pick here. {buy:bambu-lab-p2s}</li><li><strong>65 °C without editing a profile:</strong> the X2D's own <a href='https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/filament/Bambu%20ABS%20%40BBL%20X2D.json'>ABS</a> and <a href='https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/filament/Bambu%20ASA%20%40BBL%20X2D.json'>ASA</a> profiles already ask for it. {buy:bambu-lab-x2d}</li></ul><p>Dealectric does not test printers. The settings above come from the makers' published slicer and firmware files, and measurements are credited to the reviewer who took them.</p><h2>Not recommended for this job: the Q2C</h2><p>The Q2C has a similar name and the same 270 × 270 × 256 mm build volume, but QIDI lists its chamber as enclosed and unheated. Its <a href='https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Rapido%20%40Q2C.json'>ABS Rapido profile</a> has no chamber setting. If you want 55 °C or 65 °C for ABS and ASA, check that the listing says Q2, not Q2C.</p>",
+  "sources": [
+   [
+    "QIDI Studio v2.07.02.73: the Q2 profile for QIDI ABS Rapido sets the chamber to 55 °C (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ABS%20Rapido%20%40Q2.json"
+   ],
+   [
+    "QIDI Studio v2.07.02.73: the Q2 profile for QIDI ASA sets the chamber to 55 °C (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/QIDI%20ASA%20%40Q2.json"
+   ],
+   [
+    "QIDI Studio v2.07.02.73: the Q2 Generic ABS profile has no chamber setting of its own (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/Generic%20ABS%20%40Q2.json"
+   ],
+   [
+    "QIDI Studio v2.07.02.73: profiles with no chamber setting inherit 0 °C (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/fdm_filament_common.json"
+   ],
+   [
+    "QIDI Studio v2.07.02.73: the Q2 profile for PolyLite ABS sets the chamber to 60 °C (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/filament/PolyLite%20ABS%20%40Q2.json"
+   ],
+   [
+    "QIDI's Q2 firmware caps the chamber at 65 °C and waits until it is within 2 °C of the target (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/config/gcode_macro.cfg"
+   ],
+   [
+    "QIDI Studio v2.07.02.73: the Q2 start code passes the profile's chamber temperature to the heater (read 2026-12-31)",
+    "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/v2.07.02.73/resources/profiles/Q%20Series/machine/Qidi%20Q2%200.4%20nozzle.json"
+   ],
+   [
+    "Fahrradblog: 65 °C on a separate thermometer after about 12 minutes, and ASA printed at 55 °C (read 2026-12-31)",
+    "https://fahrradblog.de/testberichte/elektronik/qidi-q2-combo-test/"
+   ],
+   [
+    "QIDI's ABS guide: about 55 °C and up to 65 °C, the part-size advice, and the Plus5 ABS Rapido setting of 55 °C (read 2026-12-31)",
+    "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide"
+   ],
+   [
+    "QIDI: the Q2 guide specifies 50 °C for ABS Rapido (read 2026-12-31)",
+    "https://qidi3d.com/blogs/guides/3d-printing-in-cold-weather"
+   ],
+   [
+    "QIDI X-Max 3 manual: no more than 55 °C for some other brands' ABS (read 2026-12-31)",
+    "https://www.manualslib.com/manual/3619571/Qidi-X-Max-3.html"
+   ],
+   [
+    "QIDI's comparison: chamber heating and build volume of the Q2C, Q2, Plus5 and Max4 (read 2026-12-31)",
+    "https://qidi3d.com/blogs/news/qidi-3d-printer-comparison"
+   ],
+   [
+    "Bambu Studio: the P2S start code switches the air duct mode and sends no chamber heat command (read 2026-12-31)",
+    "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20machine_start_gcode.json"
+   ],
+   [
+    "BambuHub: the P2S chamber is passive at about 50 °C by Bambu's figure, with a 256 mm cube build volume (read 2026-12-31)",
+    "https://bambuhub.net/printers/p2s"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 95,
+  "cost_usd_list": 3.1061214999999995
+ }
+}

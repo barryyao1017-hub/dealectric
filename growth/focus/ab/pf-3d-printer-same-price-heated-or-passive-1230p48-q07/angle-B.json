@@ -1,0 +1,219 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that QIDI's published Q2 firmware switches the chamber heater off once a print passes 230 mm of the 256 mm height, so its heated volume is 270 × 270 × 230 mm = 16.77 L, practically the same as the 16.78 L of the passively warmed Bambu Lab P2S at the same $449.",
+ "standout": 3,
+ "standout_why": "I compared this against the ChatGPT results that opened: the us.qidi3d.com Q2 page (cited; the fetched text was truncated), the qidi3d.com chamber-temperature blog (cited; truncated), the TechRadar Q2 review (cited; its end was cut off), PickNexo, GoSavify and goodprints3d Best Under $1,000. I also read four P2S-against-Q2 comparisons: PrintPick, FilamentPicks, BambuReviews and goodprints3d. In the text I could read, all of them give 65 °C or the full 270 × 270 × 256 mm. None gives a height limit on the heater, a heated volume, a cost to run the heater or a warm-up time. PickNexo has one input, the 350 W + 280 W rating, with no cost. Not checked: the Tom's Hardware review body (cited; only navigation text loaded), the two other qidi3d.com store pages (HTTP 429) and the Best Buy listing (timed out). Outside ChatGPT's results, the 230 mm setting is already public in a third-party Q2 guide on sfmth.github.io, a GitHub pull request and a GitHub issue, so do not claim to be first to find it.",
+ "decides": "It confirms the heated Q2 for ABS, ASA, nylon and PC parts up to 230 mm tall, and it sets the limit. At $449 each, the buyer gets a setpoint of up to 65 °C, against a passive box sold as reaching up to 50 °C. Running the heater costs at most about 5 cents an hour, so electricity is no reason to refuse it. For parts taller than 230 mm, the top 26 mm prints with the heater off, and the P2S stops at 256 mm too, so neither printer actively heats that zone. For PLA, PETG and TPU, QIDI's own blog says chamber heat is usually not needed. The heater then adds nothing, and the P2S is a fair pick on ease of use (PrintPick and FilamentPicks both favor it for most buyers).",
+ "candidates": [
+  "QIDI Q2",
+  "Bambu Lab P2S"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Q2",
+   "label": "Height at which the chamber heater switches off",
+   "value": "230 mm",
+   "source": "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_Q2 printer.cfg, [heater_generic chamber]",
+   "read": "2026-12-31",
+   "note": "QIDI's own published config, line 286: z_max_limit:230. This is firmware code, not a tested print. The repository's main branch is dated 2026-01-05 (releases V1.1.0 and V1.1.1). Write 'in the firmware QIDI has published', not 'every Q2'."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "What happens above that height",
+   "value": "Chamber heater target is set to 0 °C",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/klipper/klippy/extras/heaters.py",
+   "source_title": "QIDITECH/QIDI_Q2 heaters.py",
+   "read": "2026-12-31",
+   "note": "In temperature_callback, if position_z > self.z_max_limit and the chamber target is above 0, the code calls set_temperature(heater, 0.). This rule covers only the chamber heater, so the heated bed keeps running."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Same cutoff reported in later stock firmware",
+   "value": "Present in V01.01.02.04",
+   "source": "https://github.com/cedbossneo/q2-offload/pull/22",
+   "source_title": "cedbossneo/q2-offload pull request #22",
+   "read": "2026-12-31",
+   "note": "Developer cedbossneo compared the official V01.01.02.04 package on 2026-11-05 and wrote that stock 'sets the chamber heater target to 0 above Z 230' and that it 'can cool tall prints'. That is the developer's reading of the code, not a measured print."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Share of print height with chamber heat",
+   "value": "90% (230 of 256 mm)",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Derived: 230 ÷ 256 = 0.898. The top 26 mm (256 − 230) prints with the chamber heater off. Print size 270 × 270 × 256 mm is from this page; the 230 mm is from printer.cfg."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Full build volume",
+   "value": "18.66 L",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Derived: 270 × 270 × 256 mm = 18.66 L, which is 11% more than the P2S's 16.78 L."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Actively heated build volume",
+   "value": "16.77 L",
+   "source": "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_Q2 printer.cfg",
+   "read": "2026-12-31",
+   "note": "Derived: 270 × 270 × 230 mm = 16.77 L. The width and depth advantage over the P2S (270 against 256 mm) remains at every height."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Build volume",
+   "value": "16.78 L (256 × 256 × 256 mm), none of it actively heated",
+   "source": "https://bambuhub.net/printers/p2s",
+   "source_title": "Bambu Lab P2S: Specs, Owner Reports & Buying Guide (BambuHub)",
+   "read": "2026-12-31",
+   "note": "Derived: 256³ mm = 16.78 L. BambuHub cites Bambu's spec page, which returned HTTP 403 to me."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Maximum chamber setpoint",
+   "value": "65 °C, active PTC heater",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Maker's rating, not a measured chamber temperature. QIDI's gcode_macro.cfg also clamps M141 and M191 requests to 65 °C."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber temperature, passive",
+   "value": "Up to 50 °C, no active heater",
+   "source": "https://www.dynamism.com/bambu-lab/bambu-lab-p2s.html",
+   "source_title": "Dynamism, Bambu Lab P2S",
+   "read": "2026-12-31",
+   "note": "Seller's claim. The FAQ on the same page says the P2S 'does not have an active chamber heating function'. BambuHub also attributes about 50 °C to Bambu."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Owner's chamber readings printing ABS",
+   "value": "50 to 52 °C with the right fan off, 37 to 42 °C with it at 100%",
+   "source": "https://forum.bambulab.com/t/abs-printing-p2s-ams-2-pro/245911",
+   "source_title": "Bambu Lab Community Forum, ABS printing P2S + AMS 2 Pro",
+   "read": "2026-12-31",
+   "note": "One owner, Druaka, posting on April 1. No room temperature given. Attribute it to that owner."
+  },
+  {
+   "product": "general",
+   "label": "Gap between the two rated chamber temperatures",
+   "value": "15 °C",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Derived: 65 − 50 = 15 °C, a maker's rating less a seller's claim. Against Druaka's P2S readings the gap is 13 to 28 °C (65 − 52 to 65 − 37). It is not a side-by-side measurement."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heater power",
+   "value": "280 W, on top of 350 W for the printer",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Rated power: '350W+280W(Chamber Heating)'."
+  },
+  {
+   "product": "general",
+   "label": "US average residential electricity price",
+   "value": "18.64 cents per kWh (October 2026)",
+   "source": "https://www.eia.gov/electricity/monthly/update/print-version.php",
+   "source_title": "EIA Electricity Monthly Update",
+   "read": "2026-12-31",
+   "note": "Released 2026-12-22."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Most the chamber heater can cost to run",
+   "value": "About 5 cents an hour, or 52 cents for a 10-hour print",
+   "source": "https://www.eia.gov/electricity/monthly/update/print-version.php",
+   "source_title": "EIA Electricity Monthly Update",
+   "read": "2026-12-31",
+   "note": "Derived: 0.280 kW × $0.1864 = $0.052 an hour; × 10 h = $0.52. This is a ceiling that assumes the heater runs at full power throughout. It excludes the bed and the rest of the printer."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Heater hours covered by the price gap through our link",
+   "value": "About 430 hours at full power",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer, QIDI US store",
+   "read": "2026-12-31",
+   "note": "Derived: ($449.00 − $426.55) = $22.45; ÷ $0.0522 an hour = 430 h. The $426.55 is the job's cart-tested figure with DEALCTRIC5 (2026-12-28); I did not re-test the code."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Store price",
+   "value": "$449.00, crossed-out price $499.00",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer, QIDI US store",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. Variant 50968342233408, 'Q2 / Standard / In Stock', available."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Price",
+   "value": "$449.00, regular price $549.00",
+   "source": "https://www.dynamism.com/bambu-lab/bambu-lab-p2s.html",
+   "source_title": "Dynamism, Bambu Lab P2S",
+   "read": "2026-12-31",
+   "note": "The page says 'Save $100 now through January 5th!' and 'Shipment expected early January'. This is a reseller price: Bambu's own US store page returned HTTP 402 to me today, so re-read it before printing a Bambu store price."
+  },
+  {
+   "product": "general",
+   "label": "Price per litre of build volume at $449",
+   "value": "Q2 $24.06, P2S $26.76; counting only the heated part of the Q2, $26.78",
+   "source": "https://qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Tech Specs",
+   "read": "2026-12-31",
+   "note": "Derived: 449 ÷ 18.66, 449 ÷ 16.78 and 449 ÷ 16.77."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Print start waits for the chamber",
+   "value": "Holds until within 2 °C of the setpoint (63 °C for a 65 °C setting)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/config/gcode_macro.cfg",
+   "source_title": "QIDITECH/QIDI_Q2 gcode_macro.cfg",
+   "read": "2026-12-31",
+   "note": "PRINT_START runs M190 (bed), then M191 (chamber), and M191 waits for the setpoint minus 2. Chamber warm-up therefore adds to the job time whenever a chamber temperature is set."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Warm-up to 65 °C, seller's claim",
+   "value": "8 to 10 minutes",
+   "source": "https://www.qiditech3dprinter.com/en-us/blogs/news/qidi-q2-review-2026-is-this-the-best-budget-3d-printer-with-heated-chamber",
+   "source_title": "QIDI Q2 Review (2026), qiditech3dprinter.com",
+   "read": "2026-12-31",
+   "note": "From a site selling the Q2, run by Shenzhen Dingdangchuang Technology, with no named tester. A search summary of a Printables owner's page gave at least an hour for the stock heater alone, but that page returned HTTP 403. Best left off the page."
+  },
+  {
+   "product": "general",
+   "label": "Filaments that usually need no chamber heat",
+   "value": "PLA, PETG and TPU",
+   "source": "https://qidi3d.com/blogs/news/temperature-controlled-chamber",
+   "source_title": "3D Printer Chamber Temperature: Which Filaments Need It (QIDI)",
+   "read": "2026-12-31",
+   "note": "QIDI rates these 'Usually no', ABS and ASA 'Yes, recommended', and PC 'Strongly recommended'. ChatGPT cited this page, so it is context and not the new fact."
+  }
+ ],
+ "unsourced": [
+  "Whether the newest Q2 firmware (V01.01.03.x) still cuts the chamber heater at 230 mm: QIDI's release-history page returned only its title. The cutoff is sourced for QIDI's January 2026 repository and for V01.01.02.04.",
+  "A measured chamber temperature on a Q2 print taller than 230 mm, or QIDI's stated reason for the limit: none turned up in three searches.",
+  "An independently timed Q2 chamber warm-up and a metered wattage for a heated-chamber print: the Printables owner page and the lesimprimantes3d.fr review both returned HTTP 403.",
+  "Metered P2S power for an ABS print: I found only Bambu's rated and PLA figures, and those are quoted second-hand.",
+  "Bambu Lab's own US store price, ship date and specification wording for the P2S today: the store and wiki returned HTTP 402, the spec page HTTP 403, and storecheck.py HTTP 404.",
+  "The Tom's Hardware P2S chamber reading of about 33 °C: it appeared in search summaries and second-hand on bikmantech.com, but the review body did not load.",
+  "Bambu Lab X2D price and chamber figures today: its store page returned HTTP 402, so it is not listed as a candidate here.",
+  "Whether the QIDI Plus5 has the same height cutoff: the guessed path to its config file returned HTTP 404."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 102,
+  "cost_usd_list": 3.0837045000000014
+ }
+}

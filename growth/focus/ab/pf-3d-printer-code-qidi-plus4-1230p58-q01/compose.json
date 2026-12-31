@@ -1,0 +1,162 @@
+{
+ "status": "ok",
+ "angle": "A",
+ "why_angle": "Several cited results state the 40% cap or the 25-minute figure on their own. None of the cited pages opened puts the cap, the 70% it replaced, three owner or lab heating times with their different end points, and the same max_power line from QIDI's Q2 and Max4 configs side by side. This page does, and adds today's price and code for each printer.",
+ "slug": "qidi-plus4-chamber-heater-firmware-limit-heating-time",
+ "must": [
+  "The Plus4 is still a fair buy",
+  "25 minutes to bed mesh"
+ ],
+ "products": [],
+ "page": {
+  "title": "Is the QIDI Plus4 chamber heater throttled in firmware? 40% cap and real heating time",
+  "h1": "Is the QIDI Plus4 chamber heater throttled in firmware, and how long does it really take to heat up?",
+  "desc": "QIDI's public config caps the Plus4 chamber heater at max_power 0.4. Timed heating runs, the old 70% setting, how to check yours, and today's price with code.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes. QIDI's public firmware config caps the Plus4 chamber heater at max_power 0.4 (40%), down from 0.7. Heating time: 25 minutes to bed mesh at a 60 °C target in one community test, up from 16 min 30 s. The Plus4 is still a fair buy if you can wait; it is rated to 65 °C.</p>",
+  "columns": [
+   [
+    "cap",
+    "Chamber heater limit in QIDI's public config"
+   ],
+   [
+    "heater",
+    "Rated chamber heater"
+   ],
+   [
+    "heat",
+    "Chamber temperature"
+   ],
+   [
+    "build",
+    "Build volume"
+   ],
+   [
+    "feed",
+    "Filament feed"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-plus4",
+    "model": "Plus4",
+    "cells": {
+     "cap": "max_power 0.4 (40%)",
+     "heater": "400 W",
+     "heat": "Rated to 65 °C; 55 °C after 25 min 12 s (Igor's Lab)",
+     "build": "305 × 305 × 280 mm",
+     "feed": "One spool; QIDI Box optional"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "Plus5",
+    "cells": {
+     "cap": "No Plus5 config among QIDI's 12 public GitHub repositories",
+     "heater": "550 W",
+     "heat": "Rated to 65 °C",
+     "build": "320 × 320 × 300 mm",
+     "feed": "One spool; QIDI Box optional"
+    }
+   },
+   {
+    "slug": "qidi-q2",
+    "model": "Q2",
+    "cells": {
+     "cap": "max_power 1 (100%)",
+     "heater": "280 W",
+     "heat": "Rated to 65 °C",
+     "build": "270 × 270 × 256 mm",
+     "feed": "One spool; QIDI Box optional"
+    }
+   },
+   {
+    "slug": "qidi-plus4-combo",
+    "model": "Plus4 Combo",
+    "cells": {
+     "cap": "max_power 0.4 (40%), same printer as the Plus4",
+     "heater": "400 W",
+     "heat": "Rated to 65 °C; 55 °C after 25 min 12 s (Igor's Lab, Plus4)",
+     "build": "305 × 305 × 280 mm",
+     "feed": "Four spools with the included QIDI Box"
+    }
+   },
+   {
+    "slug": "qidi-max4",
+    "model": "Max4",
+    "cells": {
+     "cap": "max_power 1 (100%)",
+     "heater": "500 W",
+     "heat": "Rated to 65 °C",
+     "build": "390 × 390 × 340 mm",
+     "feed": "One spool; QIDI Box optional"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><ul><li><strong>The cap itself:</strong> max_power went from 0.7 to 0.4 in QIDI's V1.4.3 update. (0.7 − 0.4) ÷ 0.7 = 43% less maximum heater on-time.</li><li><strong>The cost in time:</strong> 25 min − 16 min 30 s = 8 min 30 s longer before bed meshing starts. 25 ÷ 16.5 = 1.52, so about 52% longer.</li><li><strong>Rated heater power against build volume:</strong> Plus4 400 W ÷ 26.0 L = 15.4 W per litre. Plus5 550 W ÷ 30.7 L = 17.9. Q2 280 W ÷ 18.7 L = 15.0. Max4 500 W ÷ 51.7 L = 9.7. These use the makers' ratings and the printable volume, not the full air space in the box.</li><li><strong>What 40% does not tell you:</strong> it limits how much of the time the heater may run. It does not mean a measured 160 W, and none of the tests below metered the heater on its own.</li></ul><table><thead><tr><th>What you print</th><th>Which fits</th><th>Why</th></tr></thead><tbody><tr><td>Mostly PETG and other filament that does not need a hot chamber</td><td>Plus4</td><td>3DWork lists chamber heat as optional for PETG, so the cap rarely matters</td></tr><tr><td>ABS, ASA or nylon a few times a week, parts up to 305 mm</td><td>Plus4</td><td>Allow about 25 minutes before the bed mesh, more for a large part</td></tr><tr><td>The same materials daily, and you want the higher-rated heater</td><td>Plus5</td><td>550 W rated against 400 W, with a larger build volume</td></tr><tr><td>Smaller engineering parts at a lower price</td><td>Q2</td><td>Its public config sets no reduced limit: max_power 1</td></tr></tbody></table><p>The Q2 and Max4 settings are higher, but that alone does not prove a faster warm-up. We read no timed run by a named tester for the Q2, Plus5 or Max4, so this page compares their settings and ratings, not their speed. Links: {buy:qidi-plus5} {buy:qidi-q2}</p><h3>Plus4 price and discount code</h3><p>The Plus4 with one spool of filament is {price:qidi-plus4} at QIDI's US store (read 2026-12-31) and {after:qidi-plus4} with code DEALCTRIC5, which last passed in the store's cart on this printer on 2026-12-28. {buy:qidi-plus4}</p><ul><li>QIDI accepts one coupon code per order. Its public 30FOR700 code needs an order over $700, so the printer alone does not qualify.</li><li>QIDI's home page dates the New Year Sale December 28, 2026 to January 17, 2027. The part of the sale page we could read shows no Plus4 price, so do not assume the printer's price ends on that date.</li><li>The code does not currently take anything off a QIDI Box bought on its own.</li><li>Our Amazon searches returned no listing for the Plus4 printer itself.</li><li>QIDI's global site says the Plus4 is discontinued, with the Plus5 as its successor. The US store still had it in stock on 2026-12-31.</li></ul><h2>How long the Plus4 chamber really takes to heat up</h2><p>The published times differ mostly because they stop the clock at different points. Dealectric does not test units; these are other people's results.</p><table><thead><tr><th>Source</th><th>Conditions</th><th>End point</th><th>Time</th></tr></thead><tbody><tr><td>Plus4 Wiki, old setting</td><td>70% power, 23 °C start, bed target 100 °C, chamber target 60 °C</td><td>Bed meshing starts</td><td>16 min 30 s</td></tr><tr><td>Plus4 Wiki, stock setting</td><td>40% power, same targets</td><td>Bed meshing starts</td><td>25 min</td></tr><tr><td>Plus4 Wiki, edited macros</td><td>40% power, same targets</td><td>Bed meshing starts</td><td>19 min 30 s</td></tr><tr><td>Igor's Lab</td><td>Heater limited to 40%, 23 °C start, bed at 80 °C</td><td>55 °C inside</td><td>25 min 12 s</td></tr><tr><td>Owner nobbistyles, German 3D-printing forum</td><td>40% power, room about 21 °C</td><td>55 °C</td><td>15 min at most</td></tr><tr><td>TechRadar (Alastair Jennings)</td><td>No method given</td><td>Up to 65 °C</td><td>About 8 min</td></tr><tr><td>QIDI's blog</td><td>From cold</td><td>About 60 °C</td><td>About 5 min</td></tr></tbody></table><p>None of the timed runs goes all the way to 65 °C, and none states the mains voltage. If you print at 65 °C on a US outlet, treat 25 minutes as a starting point, not a ceiling.</p><p><strong>The bed is part of the wait.</strong> In the wiki's 70% run the chamber reached its target within 10 minutes, but the bed took 16 min 30 s to reach 100 °C. QIDI's V1.6.0 notes add that chamber heating starts only once the bed reaches its specified temperature.</p><p><strong>The built-in sensor can read hot.</strong> It sits where the heater's warm air hits the chamber wall. A Plus4 Wiki tester with a separate probe found the true air at only about 45 °C when a stock print started, about 10 minutes in, with a 60 °C target. For a tall ABS or ASA part, let the chamber soak after the screen says it is ready.</p><p><strong>How to check your own printer.</strong> Open printer.cfg in the Fluidd page, find [heater_generic chamber] and read the max_power line. QIDI's public copy was last updated with v1.7.0 on July 29, 2025. The notes for the later v2.1.1 and v2.1.3 releases mention no change to chamber power, but they do not print the setting either.</p><p><strong>For comparison,</strong> Igor's Lab also ran the Creality K2 Pro Combo with its bed at 100 °C and a 60 °C chamber target. It reached 55 °C after 30 minutes and stopped at 57 °C after 45. The bed settings differ from the Plus4 run, so read the two as similar. {buy:creality-k2-pro-combo}</p><h2>Not recommended: raising the cap, or an unchecked early unit</h2><p>The limit has a safety history. The Plus4 Wiki says the heater's relay board was melting on 120 V in early units, and that QIDI responded by lowering the heater's maximum duty cycle. Igor's Lab reports the same fault in 110 to 120 V regions, with a firmware fix, a replacement relay and a one-year warranty extension.</p><ul><li><strong>Do not set max_power back to 0.7 to save 8 minutes.</strong> The wiki also links the old setting to thermal-protection shutdowns. Its edited start macros cut the wait to 19 min 30 s without raising the cap, but they mean replacing QIDI's own start routine.</li><li><strong>Buying used?</strong> Ask for the build date and whether the relay board was replaced. The wiki says units made after December 2024 should already have the fixed part.</li></ul>",
+  "sources": [
+   [
+    "Plus4 chamber heater max_power 0.4, target range 45 to 65 °C (read 2026-12-31)",
+    "https://github.com/QIDITECH/QIDI_PLUS4/blob/main/config/printer.cfg"
+   ],
+   [
+    "V1.4.3 update changed max_power from 0.7 to 0.4 (read 2026-12-31)",
+    "https://github.com/QIDITECH/QIDI_PLUS4/commit/d944264"
+   ],
+   [
+    "Plus4 firmware release notes: V1.6.0 chamber heating logic, v2.1.1 and v2.1.3 (read 2026-12-31)",
+    "https://github.com/QIDITECH/QIDI_PLUS4/releases"
+   ],
+   [
+    "Preheat of 16 min 30 s, 25 min and 19 min 30 s to bed meshing (read 2026-12-31)",
+    "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/tuning-for-40-percent-heater-power/README.md"
+   ],
+   [
+    "Air near 45 °C at print start with a 60 °C target (read 2026-12-31)",
+    "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md"
+   ],
+   [
+    "Early relay boards melting on 120 V, lower duty cycle, new board (read 2026-12-31)",
+    "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/heater-ssr-upgrade/README.md"
+   ],
+   [
+    "Igor's Lab Plus4 test: 23 to 55 °C in 25 min 12 s, heater limited to 40% (read 2026-12-31)",
+    "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7/"
+   ],
+   [
+    "Owner report: 55 °C within 15 minutes at 40% (read 2026-12-31)",
+    "https://forum.drucktipps3d.de/forum/thread/40940-plus4-bauraumheizung-die-firmware/"
+   ],
+   [
+    "QIDI blog: about 60 °C in about five minutes; Plus4 discontinued, Plus5 successor (read 2026-12-31)",
+    "https://qidi3d.com/blogs/news/qidi-plus-4-3d-printer-review"
+   ],
+   [
+    "Plus4 rated 400 W chamber heating, up to 65 °C, 305 × 305 × 280 mm (read 2026-12-31)",
+    "https://us.qidi3d.com/pages/qidi-plus-4-techspecs"
+   ],
+   [
+    "Plus5 rated 550 W chamber heating, up to 65 °C, 320 × 320 × 300 mm (read 2026-12-31)",
+    "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "Q2 chamber heater max_power 1 (read 2026-12-31)",
+    "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg"
+   ],
+   [
+    "Max4 chamber heater max_power 1 (read 2026-12-31)",
+    "https://github.com/QIDITECH/QIDI_MAX4/blob/main/config/printer.cfg"
+   ],
+   [
+    "QIDI US coupon rule: one code per order (read 2026-12-31)",
+    "https://us.qidi3d.com/pages/payment-method"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 63,
+  "cost_usd_list": 2.9194180999999997
+ }
+}

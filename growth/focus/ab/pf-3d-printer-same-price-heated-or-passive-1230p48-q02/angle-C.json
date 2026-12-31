@@ -1,0 +1,228 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got that I could open states the part size at which ABS needs chamber heat: QIDI's own ABS guide says a part under a 60 mm footprint needs no active chamber heat, while a flat part over 150 mm on any axis, or a thin-walled part over 120 mm tall, needs an actively heated 55–65 °C chamber.",
+ "standout": 3,
+ "standout_why": "Compared with the pages that opened. QIDI's chamber article (cited) says only that a regular enclosure 'may be enough' for small ABS parts. It gives no size, and its article text does not cover PPS-CF, PET-CF or PC/ABS-FR. TechRadar's Q2 review (cited) lists materials and the 65 °C maximum, with no size or per-filament limit. PickNexo, GoSavify and GoodPrints3D say ABS/ASA or warp-prone polymers benefit from heat, with no size cutoff. Outside ChatGPT's list, printer-hub.com says small parts are fine and big ones a gamble, also with no mm figure. NOT compared, because the text could not be read: the Tom's Hardware Q2 Combo review (cited; only navigation text loaded), QIDI's Q2 product pages (rank 1, cited, plus ranks 2 and 4; HTTP 429 on the US and one global URL, rank 4 not tried) and Best Buy (timed out). Check those before publishing the words 'no result'.",
+ "decides": "It turns 'take the heated one' into a test the shopper can run on their own parts. At the same $449, the QIDI Q2 wins for ABS or ASA parts over about 150 mm, thin walls over 120 mm tall, larger PC parts, and PPS-CF. PPS-CF is a hard exclusion for the P2S: QIDI asks for a 310–350 °C nozzle and a 60–65 °C heated chamber, and the P2S nozzle stops at 300 °C with no chamber heater. For PLA, PETG, small ABS parts and PET-CF, the makers' own documents do not call for the heater, so it should not decide the purchase and the Bambu Lab P2S is a fair pick. This corrects ChatGPT's table, which rates ABS and ASA 'High' at every size. The Bambu Lab X2D adds a 65 °C chamber but keeps a 300 °C nozzle, and BambuHub says PPS-CF is not on its list, so paying more for it does not open up PPS-CF.",
+ "candidates": [
+  "QIDI Q2",
+  "Bambu Lab P2S",
+  "Bambu Lab X2D"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "ABS part that needs no chamber heater",
+   "value": "Under 60 mm footprint: enclosed printer, no active chamber heat needed",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "ABS Print Settings: Temperature, Bed, Chamber and Speed (QIDI)",
+   "read": "2026-12-31",
+   "note": "Row in QIDI's 'Which ABS Setup for Which Job' table. Conditions: room air, about 240–250 °C nozzle, 100 °C bed, fan off, brim. Page dated Jul 10, 2024. This is maker guidance, not a test result."
+  },
+  {
+   "product": "general",
+   "label": "ABS part that needs an actively heated chamber",
+   "value": "Flat part over 150 mm on any axis, or thin-walled part over 120 mm tall: 55–65 °C",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "ABS Print Settings: Temperature, Bed, Chamber and Speed (QIDI)",
+   "read": "2026-12-31",
+   "note": "Same table. The table has no row for parts between 60 and 150 mm. The FAQ on the page answers 'Can you print ABS without a heated chamber?' with 'Yes, for small and medium parts', using a closed enclosure, a 100–110 °C bed and a brim. The table has no printer column; the text after it says the Q2, Plus 5 and Max4 have a separate chamber heater and the Q2C does not."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's figure for a passive enclosure",
+   "value": "35–45 °C chamber",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "ABS Print Settings: Temperature, Bed, Chamber and Speed (QIDI)",
+   "read": "2026-12-31",
+   "note": "From the speed table, which pairs this range with 40–60 mm/s outer walls. It is a general figure for passive boxes, not a P2S measurement, and it is lower than the 50 °C attributed to Bambu for the P2S."
+  },
+  {
+   "product": "general",
+   "label": "Chamber by filament: ABS, ASA and PC",
+   "value": "ABS and ASA: passive enclosure sufficient. PC: actively heated, 50–70 °C",
+   "source": "https://qidi3d.com/blogs/news/11-tips-for-successfully-3d-printing-with-abs-asa-and-pc",
+   "source_title": "ABS, ASA & PC 3D Printing: 11 Tips + Settings Tables (QIDI)",
+   "read": "2026-12-31",
+   "note": "Comparison table, page dated Jun 19, 2025. The PC column also lists a 110–130 °C bed and 270–310 °C nozzle. The page calls an actively heated chamber 'close to mandatory for anything large' in PC."
+  },
+  {
+   "product": "general",
+   "label": "QIDI page that disagrees on ABS and ASA",
+   "value": "ABS and ASA: 55–65 °C chamber, heated chamber required for reliable results",
+   "source": "https://us.qidi3d.com/blogs/print-lab/best-filament-car-interiors-abs-asa",
+   "source_title": "Best Filament for Car Interiors: ABS vs. ASA Heat Resistance Test (QIDI)",
+   "read": "2026-12-31",
+   "note": "Dated March 26, 2026. It conflicts with the 'passive enclosure sufficient' table and gives large parts warping and splitting as the reason. If the page cites QIDI on ABS, attribute the size cutoff to the ABS guide and disclose this conflict."
+  },
+  {
+   "product": "general",
+   "label": "ABS-GF25 (glass-filled ABS) preset",
+   "value": "Chamber heater off",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "ABS Print Settings: Temperature, Bed, Chamber and Speed (QIDI)",
+   "read": "2026-12-31",
+   "note": "QIDI recommends this filament, in an enclosed printer with the heater off, for jigs and fixtures that must hold their size. Needs a hardened steel nozzle or harder."
+  },
+  {
+   "product": "general",
+   "label": "PET-CF chamber requirement",
+   "value": "No heated chamber required",
+   "source": "https://us.qidi3d.com/products/pet-cf-filament",
+   "source_title": "PET-CF Filament (QIDI US)",
+   "read": "2026-12-31",
+   "note": "Read through storecheck. The listing says 'no heating chamber is required during the printing process'. $39.99 for 1 kg, in stock. QIDI's PET-CF guide (qidi3d.com/blogs/guides/how-to-print-pet-cf-filament, Sep 18, 2026) lists the chamber as room temperature but marks PET-CF as a closed-chamber material."
+  },
+  {
+   "product": "general",
+   "label": "PAHT-CF (PPA-CF) chamber requirement",
+   "value": "Enclosure required; 65 °C active heating not required by QIDI",
+   "source": "https://qidi3d.com/blogs/guides/how-to-print-paht-cf-filament",
+   "source_title": "PAHT-CF (PPA-CF) Filament Guide: Settings & Annealing (QIDI)",
+   "read": "2026-12-31",
+   "note": "Dated Sep 18, 2026. Nozzle 300–320 °C, bed 70–90 °C. The P2S maximum of 300 °C only reaches the bottom of that range. The same guide says the QIDI Box, AMS and other PTFE-fed multicolor systems are not recommended for PAHT-CF."
+  },
+  {
+   "product": "general",
+   "label": "PPS-CF requirement",
+   "value": "Actively heated chamber at 60–65 °C, nozzle 310–350 °C, bed 100–110 °C",
+   "source": "https://qidi3d.com/blogs/guides/how-to-print-pps-cf-filament-perfectly",
+   "source_title": "PPS-CF Filament Guide: Settings, Drying & Annealing (QIDI)",
+   "read": "2026-12-31",
+   "note": "QIDI says 'actively heated, not merely enclosed' and that passive enclosures 'do not reach the 60–65 °C that keeps PPS-CF layers bonded'. The guide names the Plus 4 as suitable and does not name the Q2 for PPS-CF. The Q2's rated 65 °C chamber and 370 °C nozzle cover these numbers."
+  },
+  {
+   "product": "general",
+   "label": "PC/ABS-FR (flame-retardant) requirement",
+   "value": "60–80 °C chamber, 260–280 °C nozzle, 70–80 °C bed",
+   "source": "https://us.qidi3d.com/products/qidi-tech-pc-abs-fr-filament",
+   "source_title": "PC/ABS-FR Filament (QIDI US)",
+   "read": "2026-12-31",
+   "note": "Read through storecheck. The Q2's rated 65 °C falls in the lower part of the range. Listed at $39.99 but sold out today, so use it as a limit, not a product to buy."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heat",
+   "value": "Active, up to 65 °C; 280 W for chamber heating",
+   "source": "https://uk.qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Technical Specifications (QIDI UK)",
+   "read": "2026-12-31",
+   "note": "Maker's rated maximum, not a measured temperature. Power is listed as 350 W plus 280 W for chamber heating. The page lists 110 V or 220–240 V AC by region."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Nozzle and bed maximums",
+   "value": "370 °C nozzle, 120 °C bed",
+   "source": "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+   "source_title": "Qidi Q2 3D printer review (TechRadar)",
+   "read": "2026-12-31",
+   "note": "TechRadar's review states both figures. QIDI's US store text, read today through storecheck, also gives 'Max 370°C nozzle temperature'."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "PPS-CF printed by a named reviewer",
+   "value": "Printed PPS-CF, and it fed through the QIDI Box",
+   "source": "https://toms3d.org/2025/09/30/wannabe-or-klipper-based-powerhouse-its-complicated-%F0%9F%92%80-with-the-qidi-q2/",
+   "source_title": "Wannabe or Klipper-based powerhouse? \"It's complicated\" with the Qidi Q2 (Tom's 3D)",
+   "read": "2026-12-31",
+   "note": "Tom's 3D: 'it did print just fine, and it even works with the Qidi Box'. The part did not come off the bed in one piece. The review gives no measured chamber temperature."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "PLA with the top closed",
+   "value": "Clogged the extruder; printed normally with the top open",
+   "source": "https://toms3d.org/2025/09/30/wannabe-or-klipper-based-powerhouse-its-complicated-%F0%9F%92%80-with-the-qidi-q2/",
+   "source_title": "Wannabe or Klipper-based powerhouse? \"It's complicated\" with the Qidi Q2 (Tom's 3D)",
+   "read": "2026-12-31",
+   "note": "Tom's 3D: 'the Qidi Q2 instantly punished me for forgetting to open its top.' One reviewer's experience. It supports telling PLA buyers to open the lid, not only to leave the heater off."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US store price",
+   "value": "$449.00 (Q2 / Standard / In Stock)",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer (QIDI US)",
+   "read": "2026-12-31",
+   "note": "Read through storecheck, variant 50968342233408, available, $499.00 crossed out. The Q2 Combo / Standard / In Stock is $599.00."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber heat",
+   "value": "No active chamber heating",
+   "source": "https://www.matterhackers.com/store/l/bambu-lab-p2s-3d-printer-bundle/sk/MD042SPT",
+   "source_title": "Bambu Lab P2S 3D Printer Bundle (MatterHackers)",
+   "read": "2026-12-31",
+   "note": "MatterHackers says the chamber relies on passive heat and a flap that switches between internal and external air. It says the P2S can print PA and PC but is 'not the superior choice' and points those buyers to the H2 series."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Passive chamber temperature",
+   "value": "About 50 °C (Bambu's figure, as reported by BambuHub)",
+   "source": "https://bambuhub.net/printers/p2s",
+   "source_title": "Bambu Lab P2S: Specs, Owner Reports & Buying Guide (BambuHub)",
+   "read": "2026-12-31",
+   "note": "BambuHub cites Bambu's P2S spec page, which it checked October 2, 2026. GoodPrints3D separately cites page 11 of Bambu's P2S manual for 'up to 50°C'. Second-hand: Bambu's own pages would not load for me."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Nozzle and bed maximums",
+   "value": "300 °C nozzle, 110 °C bed",
+   "source": "https://www.ifixit.com/Device/Bambu_Lab_P2S",
+   "source_title": "Bambu Lab P2S (iFixit)",
+   "read": "2026-12-31",
+   "note": "MatterHackers lists the same figures. The nozzle is 10 °C short of QIDI's 310 °C minimum for PPS-CF (310 − 300 = 10). The bed only reaches the bottom of QIDI's 110–130 °C range for PC."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Filaments on Bambu's P2S list",
+   "value": "Includes ABS, ASA, PC, PA6-CF, PAHT-CF, PPA-CF and PET-CF; PPS and PPS-CF are absent",
+   "source": "https://www.goodprints3d.com/blogs/3d/what-materials-can-the-bambu-lab-p2s-print",
+   "source_title": "What Filaments Can the Bambu P2S Print? 21 Materials (GoodPrints3D)",
+   "read": "2026-12-31",
+   "note": "GoodPrints3D quotes Bambu's 21-entry FAQ list and says its sources were rechecked October 26, 2026. iFixit prints the same families. MatterHackers' page conflicts by naming PPS among listed materials; the 300 °C nozzle limit argues against that."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "PLA with the door closed",
+   "value": "Allowed while the room stays below 30 °C",
+   "source": "https://bambuhub.net/printers/p2s",
+   "source_title": "Bambu Lab P2S: Specs, Owner Reports & Buying Guide (BambuHub)",
+   "read": "2026-12-31",
+   "note": "BambuHub's summary of Bambu's P2S FAQ. It adds that Bambu's general filament guide still recommends opening the door or top glass for PLA on a bed above 45 °C."
+  },
+  {
+   "product": "general",
+   "label": "Bambu Lab PPS-CF limits",
+   "value": "310–340 °C nozzle, 60–90 °C chamber; compatible only with X1E and H2D per this retailer",
+   "source": "https://filament2print.com/en/reinforced/3665-pps-cf-bambu-lab.html",
+   "source_title": "PPS-CF - Bambu Lab (Filament2Print)",
+   "read": "2026-12-31",
+   "note": "Retailer listing of Bambu's own filament. A search result showed Bambu's wiki also naming the H2S and H2C, so do not print 'only X1E and H2D' as current. The P2S is in neither version."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Chamber, nozzle and PPS-CF",
+   "value": "65 °C active chamber, 300 °C nozzle, PPS and PPS-CF not on its filament list",
+   "source": "https://bambuhub.net/printers/x2d",
+   "source_title": "Bambu Lab X2D: Specs, Build Volume & Buying Guide (BambuHub)",
+   "read": "2026-12-31",
+   "note": "BambuHub says PPS and PPS-CF are on the H2D's list, not the X2D's. It showed $599 for the X2D as checked December 1, 2026; that is not a price read today."
+  }
+ ],
+ "unsourced": [
+  "Today's Bambu Lab P2S and X2D prices and ship dates from Bambu's US store: WebFetch on the P2S page returned HTTP 402, and storecheck returned HTTP 404 for both products. BambuHub showed $449 and $599 as checked December 1, 2026. Read both again before publishing.",
+  "Bambu's own wording on the P2S chamber, its 50 °C figure and its filament list: the P2S FAQ on Bambu's wiki returned HTTP 402, so these come from BambuHub, GoodPrints3D, iFixit and MatterHackers.",
+  "A measured P2S chamber temperature: a search result attributed about 33 °C during ABS printing to Tom's Hardware, but the review text would not load, so it is not in the findings. Worth opening by hand at https://www.tomshardware.com/3d-printing/bambu-lab-p2s-review because it would be a strong figure.",
+  "A measured Q2 chamber temperature or warm-up time: looked in Tom's 3D, TechRadar and JC Print Farm; none gives one.",
+  "The Q2 manual's chamber settings by filament, including a 55 °C limit for some other brands' ABS: seen only in search results. The copies on manuals.plus, device.report and Botland returned HTTP 403, and the gzhls.at PDF downloaded but its text could not be extracted here.",
+  "A QIDI page I could open that names PPS-CF as supported on the Q2: search results attribute it to the Q2 product page, which returned HTTP 429 on every try. The findings rely on QIDI's PPS-CF requirements, the Q2's ratings and Tom's 3D's print.",
+  "Chamber guidance for ABS parts between 60 and 150 mm: QIDI's table has no such row; only the FAQ's 'small and medium parts' covers it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 97,
+  "cost_usd_list": 3.287559699999999
+ }
+}

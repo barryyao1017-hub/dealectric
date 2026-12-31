@@ -1,0 +1,174 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got that I could open states how many filaments the hotter nozzle adds: of 35 QIDI filament lines with listed temperatures, 29 stay at or under the $599 printer's 300 °C limit, 5 start at or under 300 °C but run past it, and only 1 (PPS-CF, 310-350 °C) starts above it.",
+ "standout": 3,
+ "standout_why": "I read QIDI's own Q3D vs Q2 Combo post, 3D Printing Industry, Domechy, Makers101 and SFFGeek. They give the 350 °C and 70 °C maximums. Domechy and Makers101 set them against the X2D's 300 °C, and Makers101 also lists the Q2's 370 °C and $449. None counts the filaments that need more than 300 °C, prices a spool of one, or says the in-stock Q2 covers every one of those temperature ranges. ChatGPT's answer only says the extra heat is 'potentially valuable for specialized engineering materials'. Caveat: three results could not be opened (All3DP, which is cited, and Print3DIndex both returned 403; the cited Reddit thread was blocked), and QIDI's Q3D product page was read only through the store-check tool. The gap is therefore not checked against those pages in full.",
+ "decides": "It confirms paying $599 now for most buyers: the X2D's 300 °C nozzle covers the full listed range of 29 of the 35 lines (83%), and the 5 borderline lines start at 280 or 300 °C. It also changes the advice for the buyer who does need more heat. That buyer need not wait for the Q3D, because the QIDI Q2 has a 370 °C nozzle, was in stock at $449 on 2026-12-31 ($80 under the Q3D's $529 total), and Tom Sanladerer printed PPS-CF on it. The Q2 has one nozzle, and he found it loud, with poorly tuned stock profiles. Waiting for the Q3D makes sense only for someone who needs two nozzles and more than 300 °C in the same printer. Suggested segments: X2D wins the question, Q2 wins 'hotter now, one nozzle is enough', Q3D wins 'two nozzles above 300 °C, and you can wait'.",
+ "candidates": [
+  "Bambu Lab X2D",
+  "QIDI Q3D",
+  "QIDI Q2"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "QIDI filament lines that fit fully within a 300 °C nozzle",
+   "value": "29 of 35 (83%)",
+   "source": "https://simplyprint.io/filaments/qidi-tech",
+   "source_title": "QIDI Tech filament: print temperatures (SimplyPrint)",
+   "read": "2026-12-31",
+   "note": "Count of lines whose listed maximum is 300 °C or less: 35 - 6 = 29; 29 / 35 = 83%. SimplyPrint says the temperatures come from the Open Filament Database as QIDI gives them, or from QIDI's slicer profiles. PET-CF is the one conflict: 270-300 °C here, 280-320 °C in QIDI's own carbon-fiber guide. Using QIDI's guide the count is 28 of 35. This counts temperature only, not chamber or slicer support."
+  },
+  {
+   "product": "general",
+   "label": "QIDI filament lines that cannot start printing at 300 °C",
+   "value": "1 of 35: PPS-CF, 310-350 °C",
+   "source": "https://simplyprint.io/filaments/qidi-tech",
+   "source_title": "QIDI Tech filament: print temperatures (SimplyPrint)",
+   "read": "2026-12-31",
+   "note": "Lines whose listed minimum is above 300 °C. This holds whichever PET-CF range is used. QIDI's carbon-fiber guide gives the same 310-350 °C for PPS-CF."
+  },
+  {
+   "product": "general",
+   "label": "QIDI filament lines that start at or below 300 °C but run past it",
+   "value": "5 of 35: PET-GF 280-320 °C, PAHT-CF 300-320 °C, PAHT-GF 300-320 °C, UltraPA-CF25 300-340 °C, PPS-GF20 300-350 °C",
+   "source": "https://simplyprint.io/filaments/qidi-tech",
+   "source_title": "QIDI Tech filament: print temperatures (SimplyPrint)",
+   "read": "2026-12-31",
+   "note": "Four of the five start exactly at 300 °C, so a 300 °C nozzle would run them flat out at the bottom of their range. QIDI's US store text confirms PAHT-CF at 300-320 °C and QIDI's US product page confirms UltraPA-CF25 at 300-340 °C (both read 2026-12-31)."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's requirement for PPS-CF and UltraPA-CF25",
+   "value": "350 °C-capable hotend and an actively heated chamber",
+   "source": "https://qidi3d.com/blogs/news/3d-printing-carbon-fiber-filament-guide",
+   "source_title": "Carbon Fiber 3D Printing Filament: Types & Settings (QIDI)",
+   "read": "2026-12-31",
+   "note": "Maker's guidance. The same page lists PPS-CF at 310-350 °C, UltraPA-CF25 at 300-340 °C and PET-CF at 280-320 °C."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Nozzle limit and PPS support",
+   "value": "300 °C; PPS is not on its filament list; fiber-filled PPA is listed for the main nozzle only",
+   "source": "https://bambuhub.net/printers/x2d",
+   "source_title": "Bambu Lab X2D: Specs, Build Volume & Buying Guide (BambuHub)",
+   "read": "2026-12-31",
+   "note": "BambuHub reporting Bambu's lists: 'For PPS, step up to the H-series (350°C).' Third-party page, because Bambu's own X2D and wiki pages refused the reader today."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Nozzle and chamber limits",
+   "value": "350 °C on both nozzles; chamber up to 70 °C",
+   "source": "https://qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box? (QIDI)",
+   "read": "2026-12-31",
+   "note": "Maker's claims for an unshipped printer. The 350 °C limit covers the listed ranges of all 6 lines that go past 300 °C. QIDI's Q3D FAQ names PLA, ABS, ASA, PETG, TPU, PA, PC and fiber-reinforced polymers for the main nozzle; it does not name PPS."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Nozzle and chamber limits, and how many of the 6 hotter lines it covers",
+   "value": "370 °C nozzle, 65 °C active chamber; covers the nozzle range of all 6",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "370 °C is above the highest listed maximum, 350 °C. 370 - 350 = 20 °C hotter than the Q3D's nozzle; its chamber limit is 70 - 65 = 5 °C lower. Maker's ratings. One nozzle only."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Independent PPS-CF test",
+   "value": "PPS-CF 'did print just fine', but the part did not come off the bed in one piece",
+   "source": "https://toms3d.org/2025/09/30/wannabe-or-klipper-based-powerhouse-its-complicated-%F0%9F%92%80-with-the-qidi-q2/",
+   "source_title": "Wannabe or Klipper-based powerhouse? 'It's complicated' with the Qidi Q2 (Tom's 3D)",
+   "read": "2026-12-31",
+   "note": "Tom Sanladerer, 2025-09-30. He notes his PPS-CF does not print quite as hot as 370 °C and would work on many other printers. He also reports loud running, poorly tuned stock profiles and a PLA jam with the lid closed."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Price against the Q3D",
+   "value": "$449 in stock, $80 less than the Q3D's $529 total",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Variant 'Q2 / Standard / In Stock', $499 crossed out. $529 - $449 = $80. With the job's cart-tested price through our link, $529 - $426.55 = $102.45."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "What the preorder costs in full",
+   "value": "$529 ($30 today + $499 later), against $599 regular",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "$30 + $499 = $529; $599 - $529 = $70. QIDI states the $30 deposit is refundable and is not deducted from the balance. Variant 'Q3D / Standard / Pre-Sale'."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "When the wait starts",
+   "value": "About three months after the order is placed and fully paid",
+   "source": "https://qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs Q2 Combo: Dual Nozzle or QIDI Box? (QIDI)",
+   "read": "2026-12-31",
+   "note": "The clock runs from full payment of $529, not from the $30 deposit. It is an estimate, not a delivery date."
+  },
+  {
+   "product": "general",
+   "label": "One spool of the only filament that starts above 300 °C, against the $70 saved by waiting",
+   "value": "$104.99 for 750 g of PPS-CF, 1.5 times the $70 saving",
+   "source": "https://us.qidi3d.com/products/pps-cf-filament",
+   "source_title": "PPS-CF Filament (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "$104.99 / $70 = 1.5. $104.99 / 0.75 kg = $139.99 per kg. Sale price; $129.99 crossed out."
+  },
+  {
+   "product": "general",
+   "label": "Lowest QIDI US price among the 6 lines that go past 300 °C",
+   "value": "PET-GF at $39.99; PPS-GF20 at $59.99 for 750 g; PAHT-CF and PAHT-GF at $62.99; UltraPA-CF25 at $99.99; PPS-CF at $104.99 for 750 g",
+   "source": "https://us.qidi3d.com/products/pet-gf-filament",
+   "source_title": "PET-GF Filament and related listings (QIDI US store)",
+   "read": "2026-12-31",
+   "note": "Read through the store-check tool on each product's listing. PLA Basic is $16.99 at the same store."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Sale price and what the gap becomes when the sale ends",
+   "value": "$599 until 2027-01-05, then $649 list; the gap to the Q3D goes from $70 to $120",
+   "source": "https://www.3dp.sale/3d-printers/bambu-lab/x2d",
+   "source_title": "Bambu Lab X2D Price: $599 Deal (3DP.sale)",
+   "read": "2026-12-31",
+   "note": "$599 - $529 = $70; $649 - $529 = $120. Price tracker, not the store page: Bambu's US store refused the reader today. TinkerSignal showed $799 for the X2D page on the same day without naming the variant; $799 is also the AMS Combo's sale price. Read the standalone variant on the store before publishing."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "What the second nozzle saved in a named test",
+   "value": "4 h 14 min and 96 g, against 7 h 25 min and 148.55 g on the single-nozzle Bambu P2S",
+   "source": "https://planet3dp.com/bambu-lab-x2d-review/",
+   "source_title": "Bambu Lab X2D Review: Nick's Verdict After 4 Videos (Planet 3DP)",
+   "read": "2026-12-31",
+   "note": "Nick Nicholls, same PETG part with PLA support interface. 7:25 - 4:14 = 3 h 11 min saved; 148.55 - 96 = 52.55 g saved. The P2S purged 59.69 g, the X2D 0 g. The comparison printer is the P2S, not the Q2."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Engineering filaments a named tester ran on it",
+   "value": "9: Easy PA, PA12-CF, PA6-GF, ASA, ABS-GF, PC-ABS, PA6-CF, PC and TPU",
+   "source": "https://planet3dp.com/bambu-lab-x2d-review/",
+   "source_title": "Bambu Lab X2D Review: Nick's Verdict After 4 Videos (Planet 3DP)",
+   "read": "2026-12-31",
+   "note": "Nick Nicholls, support-interface test of 2026-07-22. Support for ABS welded itself to PA6-CF, and TPU bound up in the AMS 2 Pro tubes. This shows the 300 °C nozzle handling nylon, PC and fiber blends."
+  }
+ ],
+ "unsourced": [
+  "The X2D's price, sale end date and ship date on Bambu's own US store: the store and Bambu's wiki returned HTTP 402, bambulab.com returned 403, and B&H returned 403. The $599 figure comes from a price tracker read today.",
+  "The Q3D's 2027-03-25 ship date from the job's records: no page I opened states it. QIDI's blog says about three months after full payment, and TinkerSignal says no firm date has been announced.",
+  "A measured chamber temperature for the X2D, Q3D or Q2 from a named tester. A search result attributed a reading of about 32 °C on the X2D to Tom's Hardware, but the article text would not load, so it is left out.",
+  "Any independent test of the Q3D: Nodak Mesh and Domechy both say its figures are QIDI's own claims.",
+  "Whether QIDI lists PPS-CF, PPS-GF20 or PAHT-CF by name for the Q3D: its FAQ and spec pages name only broad material groups.",
+  "Nozzle ranges for PPS-GF20, PAHT-GF and PET-GF on QIDI's own product pages: the store rate-limited the reader (HTTP 429), so those ranges rest on SimplyPrint's list.",
+  "The text of the cited All3DP article, the cited Reddit thread and the Print3DIndex page: all three were blocked."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 93,
+  "cost_usd_list": 3.3296440999999994
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "angle": "E",
+ "gap": "None of the result pages I could open states how long the Plus4's heated chamber takes to warm up: Igor's Lab timed 25 min 12 s from 23 °C to 55 °C, while QIDI's own blog says about 60 °C in about five minutes.",
+ "standout": 2,
+ "standout_why": "Pages compared: the QIDI US Plus4 listing (opened at /products/plus4-3d-printer; that text was truncated), dealectric.com/qidi-plus4, ai2gomatch and dealhack through the page reader, and 3dprintersdepot through the store tool. They cover prices, codes, stock or rated specs, and none showed a timed chamber warm-up, a dB reading or a wall-power reading. Not compared: the two cited QIDI US collection URLs, qidi3d.com's product page and shop.com (HTTP 429), 3dprintersbay (HTTP 403), and dealectric.com/qidi-discount-codes (not opened). Not a 3, because the shopper asked about a code and a price, and this does not change either.",
+ "decides": "It does not change the code or price answer; it tells the buyer what the money gets. The Plus4 suits ABS, ASA and nylon buyers who accept roughly 25 minutes of preheating, not the five minutes QIDI advertises. In the same lab, the Creality K2 Pro was no quicker: 55 °C after 30 minutes with the bed helping, and 57 °C after 45 minutes against a 60 °C target. I found no timed chamber warm-up for the Plus5, so its 550 W heater (400 W on the Plus4) supports 'more heater power', not a measured time saving. Separate from this angle but important for the page: QIDI's global blog says the Plus4 is discontinued and tells readers to buy the Plus5, while the US store still sells the Plus4 at $649.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "Creality K2 Pro"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber warm-up, measured by Igor's Lab (Tim Kutzner)",
+   "value": "25 min 12 s from 23 °C to 55 °C",
+   "source": "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7/",
+   "source_title": "Igor's Lab: QIDI Tech Plus4 3D printer test, page 7",
+   "read": "2026-12-31",
+   "note": "Published 2024-12-12. The review says the chamber heater runs only together with the bed, which is set to 80 °C, and that the heating module is limited to 40% of maximum output. It does not state the mains voltage of the unit or whether door and lid were closed. The test stops at 55 °C, so it is not a time to the rated 65 °C."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Preheat to start of bed mesh, measured by the QIDI community Plus4 Wiki",
+   "value": "25 min at 40% heater power; 16 min 30 s at the earlier 70% setting",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/tuning-for-40-percent-heater-power/README.md",
+   "source_title": "qidi-community Plus4-Wiki: tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "Owner-community test, not a lab. Start 23 °C, targets chamber 60 °C and bed 100 °C, timed from sending the print to the start of bed meshing. The wiki says stock heater power dropped from a 70% to a 40% duty cycle with firmware 1.4.3. At 70% the chamber itself reached target within 10 minutes. With edited macros at 40% the time was 19 min 30 s. Mains voltage and tester name are not stated. End point differs from Igor's Lab's, so the two 25-minute figures agree only roughly."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber warm-up, maker's claim",
+   "value": "around 60 °C in about five minutes",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-4-3d-printer-review",
+   "source_title": "QIDI blog: QIDI Plus 4 Review: Test Data and What Plus 5 Changes",
+   "read": "2026-12-31",
+   "note": "QIDI's own text, with no tester named for this figure. Post dated Oct 24, 2024 with a September 2026 update. Use it only as the claim set against the timed results."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber warm-up as stated by TechRadar (Alastair Jennings)",
+   "value": "up to 65 °C in around eight minutes",
+   "source": "https://www.techradar.com/sg/pro/qidi-x4-plus-3d-printer-review",
+   "source_title": "TechRadar: QIDI Plus4 3D printer review",
+   "read": "2026-12-31",
+   "note": "Published 2024-10-12. No timing method is given, so do not call it a measurement. It predates the Igor's Lab review."
+  },
+  {
+   "product": "Creality K2 Pro",
+   "label": "Chamber warm-up, measured by Igor's Lab (Tim Kutzner)",
+   "value": "55 °C after 30 min and 57 °C after 45 min with the build plate helping; 45 °C after 30 min with the chamber heater alone",
+   "source": "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/6/",
+   "source_title": "Igor's Lab: Creality K2 Pro Combo review, page 6",
+   "read": "2026-12-31",
+   "note": "Published 2026-08-03. Target was 60 °C and was not reached. Chamber-only run started at 20 °C. Same author as the Plus4 test, but the Plus4 started at 23 °C and the bed settings differ (80 °C on the Plus4, 100 °C on the K2 Pro), so read the two as similar, not as a win for either."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Noise, measured by Igor's Lab",
+   "value": "55.2 dB(A) closed; 58.5 dB(A) with door and lid slightly open; 49.7 dB(A) while heating the chamber; 37.9 dB(A) idle",
+   "source": "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7/",
+   "source_title": "Igor's Lab: QIDI Tech Plus4 3D printer test, page 7",
+   "read": "2026-12-31",
+   "note": "Measured 40 cm from the front screen. Published 2024-12-12."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Noise, reported by 3DPrint.com (Orville Wright IV)",
+   "value": "60 dB average; 63 dB average when travel speeds exceed 600 mm/s",
+   "source": "https://3dprint.com/313877/qidi-plus-4-3d-printer-review-hotter-than-the-competition-is-it-safe/",
+   "source_title": "3DPrint.com: Qidi Plus 4 3D Printer Review: Hotter Than The Competition? Is it Safe?",
+   "read": "2026-12-31",
+   "note": "Published 2024-11-07. No meter distance or enclosure state given, so not directly comparable with Igor's Lab."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Noise, attributed to Aurora Tech by QIDI's blog",
+   "value": "mid to high 40s dB fully enclosed, brief peaks near 50 dB",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-4-3d-printer-review",
+   "source_title": "QIDI blog: QIDI Plus 4 Review: Test Data and What Plus 5 Changes",
+   "read": "2026-12-31",
+   "note": "Second-hand, on the maker's site. Meter in front of the machine, no distance in the text I read. Aurora Tech's original was not opened."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise, measured by Smartzone (Holger Becker)",
+   "value": "61 dB(A) door closed; 76 dB(A) door open",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "Smartzone: QIDI Plus 5 3D-Drucker im ausführlichen Test",
+   "read": "2026-12-31",
+   "note": "From about 40 cm, published 2026-08-25. Similar distance to Igor's Lab's Plus4 reading, but a different tester and unnamed meter, so it does not prove the Plus5 is louder."
+  },
+  {
+   "product": "Creality K2 Pro",
+   "label": "Noise, measured by Igor's Lab",
+   "value": "54.8 dB(A) in operation; 33.9 dB(A) idle",
+   "source": "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/6/",
+   "source_title": "Igor's Lab: Creality K2 Pro Combo review, page 6",
+   "read": "2026-12-31",
+   "note": "Published 2026-08-03. Distance not stated on the page."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Power draw, measured by Igor's Lab",
+   "value": "245 W printing PLA; 523 W peak while heating the chamber, settling to about 450 W; 31.9 W idle",
+   "source": "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7/",
+   "source_title": "Igor's Lab: QIDI Tech Plus4 3D printer test, page 7",
+   "read": "2026-12-31",
+   "note": "PLA at 220 °C nozzle and 65 °C bed. Peak with nozzle and bed heating together was 570 W."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Power draw, measured by Smartzone (Holger Becker)",
+   "value": "about 180 W printing PLA; 875 W briefly with nozzle, bed and chamber heating",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "Smartzone: QIDI Plus 5 3D-Drucker im ausführlichen Test",
+   "read": "2026-12-31",
+   "note": "Measured at the wall socket, published 2026-08-25."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Power draw, measured by China-Gadgets (Thommy)",
+   "value": "201.8 W average printing PLA",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "China-Gadgets: Qidi Plus5 im Test",
+   "read": "2026-12-31",
+   "note": "At the wall socket, published 2026-08-29."
+  },
+  {
+   "product": "Creality K2 Pro",
+   "label": "Power draw, measured by Igor's Lab",
+   "value": "151 W printing PLA; 977 W peak with nozzle and bed heating together",
+   "source": "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/6/",
+   "source_title": "Igor's Lab: Creality K2 Pro Combo review, page 6",
+   "read": "2026-12-31",
+   "note": "PLA at 225 °C nozzle and 55 °C bed, 10 °C cooler on the bed than the Plus4 run."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Benchy print time, Igor's Lab",
+   "value": "31 min 28 s under Speedboat Challenge rules; 44 min 43 s on a lightly adjusted 0.20 mm Standard profile",
+   "source": "https://www.igorslab.de/qidi-tech-plus4-3d-printer-test/6/",
+   "source_title": "Igor's Lab: QIDI Tech Plus4 test, page 6 (German)",
+   "read": "2026-12-31",
+   "note": "Published 2024-12-12. A separate 16 min 23 s run used settings the author could not check."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Dimensional error, measured by TechRadar (Alastair Jennings)",
+   "value": "0.062 mm average across X and Y",
+   "source": "https://www.techradar.com/sg/pro/qidi-x4-plus-3d-printer-review",
+   "source_title": "TechRadar: QIDI Plus4 3D printer review",
+   "read": "2026-12-31",
+   "note": "Targets of 5 to 25 mm; X average 0.072 mm, Y average 0.052 mm. Published 2024-10-12."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber heater relay fault on early units",
+   "value": "Relay overheated on 110-120 V mains with older firmware; Igor's Lab reports QIDI fixed the firmware, replaced the relay and extended the warranty by one year",
+   "source": "https://www.igorslab.de/qidi-tech-plus4-3d-printer-test/5/",
+   "source_title": "Igor's Lab: QIDI Tech Plus4 test, page 5 (German)",
+   "read": "2026-12-31",
+   "note": "Relevant to US buyers. Igor's Lab says newer units ship with the new relay. The qidi-community Plus4 Wiki index says units made after December 2024 should already have it (https://github.com/qidi-community/Plus4-Wiki)."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Product status (outside this angle)",
+   "value": "'QIDI has discontinued the Plus 4 and lists the Plus 5 as its direct successor'",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4",
+   "source_title": "QIDI blog: QIDI Plus 5 vs Plus 4",
+   "read": "2026-12-31",
+   "note": "Dated Sep 18, 2026, on QIDI's global site, which adds that some regional stores may still have stock. The US store's version of the post did not show this statement when read, and the US listing is available."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "QIDI US store price, variant Plus4+Filament*1",
+   "value": "$649.00 ($799.00 crossed out), available",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI US Store: QIDI Plus4 3D Printer",
+   "read": "2026-12-31",
+   "note": "Read with the store tool. No code was cart-tested in this job."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "QIDI US store price",
+   "value": "$699.00, available",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI US Store: QIDI Plus5 3D Printer",
+   "read": "2026-12-31",
+   "note": "From a store-tool search result; the variant list was not opened. $50 above the Plus4 before any code."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "3D Printers Depot stock",
+   "value": "$649.00 listed, sold out",
+   "source": "https://3dprintersdepot.com/products/qidi-plus4-3d-printer",
+   "source_title": "3D Printers Depot: QIDI Plus4 3D Printer",
+   "read": "2026-12-31",
+   "note": "Printer-only and Combo variants both show unavailable. The page advertises code 3DSALE for 7% off, which cannot be used on a sold-out item; the code was not tested."
+  }
+ ],
+ "unsourced": [
+  "A timed chamber warm-up for the QIDI Plus5: looked in Smartzone, China-Gadgets, 3DWork, GamingTrend, AndroidPCtv, 3D Printer World, Technix AM and PrintElevate, none of which gives one; derStandard's full test was behind a consent wall.",
+  "A timed Plus4 warm-up to the full 65 °C, or one on a unit stated to run on US 120 V mains.",
+  "NikkTech's noise, power and print-time results for the Plus4 and Plus5. It describes the same meter and distance (Extech HD600, about 30 cm) for both, which would be the best like-for-like comparison, but the numbers exist only in chart images I could not read here. A person can read them at https://www.nikktech.com/main/images/pics/reviews/qidi/plus_4/dba.jpg, https://www.nikktech.com/main/images/pics/reviews/qidi/plus_4/consumption.jpg, https://www.nikktech.com/main/images/pics/reviews/qidi/plus5/dba.jpg and https://www.nikktech.com/main/images/pics/reviews/qidi/plus5/consumption.jpg",
+  "Tom's Hardware's Plus4 and Plus5 figures: the pages opened without the review body. Search snippets mention a 12 min 58 s Plus4 speed Benchy and a chamber that can hit 55 °C; neither was confirmed on the page, so neither is listed as a finding.",
+  "Aurora Tech's original noise test: only QIDI's summary of it was read.",
+  "An end date for the $649 Plus4 sale: none in the part of the QIDI US listing I could read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 102,
+  "cost_usd_list": 3.368601400000001
+ }
+}

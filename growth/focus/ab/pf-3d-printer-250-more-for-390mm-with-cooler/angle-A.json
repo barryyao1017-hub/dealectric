@@ -1,0 +1,192 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the bigger 390 mm printer has the weaker chamber heater for its size: QIDI rates the Max4's at 500 W for 51.7 L of print space (9.7 W per liter) and the Plus5's at 550 W for 30.7 L (17.9 W per liter), though both are sold as '65 °C'.",
+ "standout": 2,
+ "standout_why": "Compared with ChatGPT's answer and the result pages I could open. ChatGPT's answer lists 65 °C for both and says they have 'identical temperature limits'; it never mentions heater watts. Raw watts are not new: QIDI's own comparison post (result 27, uncited) gives 550 W and 500 W plus 30.7 L and 51.7 L, but never divides them or notes that the larger machine has the smaller heater. QIDI's Max4 vs Plus5 fit guide (results 24, 25, 28) covers size and price only. QIDI's school guide (result 23, cited) gives 65 °C for both with no watts. 3DJake (result 11) gives the Max4's 500 W alone. LIMIT: the cited US Max4 and Plus5 product pages returned HTTP 429 to the page reader on every try. I read only their price, variants and short description through the store checker, so check their full text for heater watts before publishing the gap. Not a 3, because no independent tester has published a timed chamber warm-up for either printer.",
+ "decides": "It narrows what the $250 buys: 21.0 L more print space, not a hotter chamber. The rated ceiling is the same 65 °C, and the Max4 has less chamber-heater power per liter. Pick the Max4 with cooler ($1,049) when a part does not fit 320 × 320 × 300 mm. Pick the Plus5 with cooler ($799) when ABS, ASA or nylon parts fit it. The page must not say the Max4 fails to reach 65 °C or heats more slowly, because nobody has published that measurement. It should also say the Max4's 700 W bed (against 500 W) offsets part of the gap.",
+ "candidates": [
+  "QIDI Plus5 with Polar Cooler",
+  "QIDI Max4 with Polar Cooler",
+  "Anycubic Kobra S1 Max"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber heater, rated",
+   "value": "550 W, up to 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Maker's rating: 'Rated Power 150W+550W(Chamber Heating)+500W(Heatbed)'. Not a measured chamber temperature."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Chamber heater, rated",
+   "value": "500 W, up to 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Maker's rating: 'Rated Power 150W+500W(Chamber Heating)+700W(Heating Bed)'. Not a measured chamber temperature."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber-heater power per liter of print space",
+   "value": "17.9 W per liter",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Our arithmetic: 320 × 320 × 300 mm = 30.72 L; 550 / 30.72 = 17.9. Print volume stands in for chamber air volume, which QIDI does not publish."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Chamber-heater power per liter of print space",
+   "value": "9.7 W per liter",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Our arithmetic: 390 × 390 × 340 mm = 51.71 L; 500 / 51.71 = 9.7, which is 46% less than the Plus5."
+  },
+  {
+   "product": "general",
+   "label": "Same comparison by outer cabinet surface (conservative check)",
+   "value": "Max4 about 246 W per m², Plus5 about 346 W per m² (29% less)",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Our arithmetic, since heat is lost through the walls. Max4 558 × 578 × 612 mm = 2.04 m²; Plus5 500 × 488 × 558 mm = 1.59 m² (dimensions from the Plus5 TechSpecs page). Outer dimensions, so an approximation. The direction matches the per-liter figure."
+  },
+  {
+   "product": "general",
+   "label": "Counting the heated bed too (the honest footnote)",
+   "value": "Chamber heater plus bed: Max4 1,200 W (23.2 W per liter), Plus5 1,050 W (34.2 W per liter)",
+   "source": "https://qidi3d.com/blogs/news/qidi-3d-printer-comparison",
+   "source_title": "QIDI 3D Printer Comparison 2026: Q2C, Q2, Plus 5, Max4",
+   "read": "2026-12-31",
+   "note": "The bed also warms the chamber. With it included the Max4 is 32% lower per liter, and only about 11% lower per m² of cabinet surface. Our arithmetic from QIDI's ratings; the post lists 550 W + 500 W for the Plus 5 and 500 W + 700 W for the Max4."
+  },
+  {
+   "product": "general",
+   "label": "QIDI on what more heater power does",
+   "value": "More power to hold the set temperature and less waiting before long ABS or nylon jobs; the 65 °C maximum does not rise",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4",
+   "source_title": "QIDI Plus 5 vs Plus 4: Spec-by-Spec Comparison and Upgrade Guide",
+   "read": "2026-12-31",
+   "note": "QIDI wrote this about the Plus 4 (400 W) against the Plus 5 (550 W), not about the Max4. It cites about 60 °C in roughly five minutes for the Plus 4 and gives no time for the Plus 5."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Seller's chamber warm-up claim",
+   "value": "65 °C setpoint in 8 to 12 minutes from a cold start",
+   "source": "https://www.qiditech3dprinter.com/en-us/blogs/news/qidi-max-4-review-2026-is-this-the-best-3d-printer-for-small-business",
+   "source_title": "QIDI Max 4 Review (2026): Is This the Best 3D Printer for Small Business",
+   "read": "2026-12-31",
+   "note": "Seller's blog, no room temperature or method given. Printer-hub.com says 5 to 8 minutes to 'working temperature' without a source for it. The two disagree, so do not use either as a measurement."
+  },
+  {
+   "product": "general",
+   "label": "Rated power, normalized to one total",
+   "value": "Max4 1,350 W, Plus5 1,200 W",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Sum of QIDI's three ratings per printer; Plus5 parts from its own TechSpecs page. The Polar Cooler is rated at another 60 W, giving 1,410 W and 1,260 W. Nameplate totals, not measured draw."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Steady-state power against rated power",
+   "value": "190 W in PLA, 500 W in ABS, at 25 °C ambient",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Maker's figures. QIDI says maximum power lasts about 3 to 5 minutes while the bed heats. The Max4 TechSpecs page has no matching line, so running costs cannot be compared like for like."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "What 'includes a cooler' means",
+   "value": "60 W external unit that blows 5 to 10 °C air (at the outlet) onto the extruder's cold side and filament path",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read through the store checker. It targets heat creep and clogs; it is not a chamber cooler. The one listed variant covers PLUS5/MAX4/Q2, so both printers take the same unit and the cooler does not separate them."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "Chamber limit for PLA with the cooler",
+   "value": "45 °C maximum",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The 65 °C chamber figure is not usable for PLA even with the cooler. QIDI's Max4 and Plus5 FAQ pages repeat the 45 °C limit."
+  },
+  {
+   "product": "general",
+   "label": "Speed ratings normalized by melt flow",
+   "value": "800 mm/s (Max4) and 600 mm/s (Plus5) both fall to about 444 mm/s on a 0.45 × 0.20 mm line",
+   "source": "https://qidi3d.com/blogs/news/qidi-3d-printer-comparison",
+   "source_title": "QIDI 3D Printer Comparison 2026: Q2C, Q2, Plus 5, Max4",
+   "read": "2026-12-31",
+   "note": "Our arithmetic: 40 mm³/s / (0.45 × 0.20 mm) = 444 mm/s, a theoretical ceiling. The post gives both speeds and the Max4's 40 mm³/s; the Plus5's 40 mm³/s was read at https://filament2print.com/en/filament-fdm/4859-qidi-plus-5-fdm-3d-printer.html. ChatGPT already made the general point about equal flow, so this is support, not the gap."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Full-plate footnote",
+   "value": "9 × 13 mm lower-left corner is non-printable by default",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Removing the cutter frees it. QIDI's fit guide says the Max4's listed specs carry no such note, but 3D Printer World says QIDI marks areas near the Max4's bed edges unavailable in the 0.4 mm profile, so do not call the Max4 plate fully usable."
+  },
+  {
+   "product": "QIDI Max4 with Polar Cooler",
+   "label": "Noise with and without the cooler",
+   "value": "56 dB in normal use, 62 dB with the Polar Cooler",
+   "source": "https://androidpctv.com/qidi-max4-review/",
+   "source_title": "QIDI MAX4, Review: Large-volume CoreXY 3D printer",
+   "read": "2026-12-31",
+   "note": "AndroidPCtv's figures; I saw no distance stated. QIDI rates the cooler alone at 54 dB at 1 m. 3Dwork measured 45 to 55 dB on the Plus5 without the cooler. Methods differ, so do not rank the printers on noise."
+  },
+  {
+   "product": "QIDI Plus5 with Polar Cooler",
+   "label": "US store price",
+   "value": "$799",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Variant 'Plus5 / Polar Cooler Bundle' (52902142083392), available, $948 crossed out. The standard Plus5 is $699, so the $199 cooler adds $100. The store checker returned no ship date. We have no record or cart test for this exact variant."
+  },
+  {
+   "product": "QIDI Max4 with Polar Cooler",
+   "label": "US store price",
+   "value": "$1,049",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer, QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Variant 'Max4 / Standard / Polar Cooler*1' (51271374078272), available, $1,149 crossed out. $1,049 - $799 = $250, or $11.91 per extra liter (20.99 L). The Combos with the cooler are also $250 apart: $1,199 and $949. The store checker returned no ship date."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "US store price",
+   "value": "$699",
+   "source": "https://store.anycubic.com/products/kobra-s1-max",
+   "source_title": "Anycubic Kobra S1 Max, Anycubic Store",
+   "read": "2026-12-31",
+   "note": "Variant 'Kobra S1 Max / None / Other', available, $899 crossed out. The store labels the plug 'Other', not 'US', so confirm US shipping. Its page text was blocked (HTTP 429), so I report no heater, size or cooler spec."
+  }
+ ],
+ "unsourced": [
+  "A timed, independent chamber warm-up or measured chamber temperature for the Max4 or Plus5: checked 3Dwork, Technix AM, GamingTrend, AndroidPCtv, 3D Printer World, 3D Tech Valley, Serial Testeur and JC Print Farm; none gives one. The Tom's Hardware Plus5 review body did not load, and AppleInsider's Max4 review returned HTTP 403.",
+  "NikkTech measured Max4 power and noise, but the results are only in chart images I could not read.",
+  "Steady-state power for the Max4: not on its US or global TechSpecs page. QIDI's Max4 spec-sheet PDF downloaded but I could not extract its text.",
+  "Test material and nozzle temperature behind the 40 mm³/s flow rating on either printer.",
+  "Chamber air volume of either printer; print volume and outer dimensions were used instead.",
+  "Chamber-heater wattage of the Anycubic Kobra S1 Max: Anycubic's store pages returned HTTP 429 and its wiki page loaded only a title.",
+  "Polar Cooler ship dates for the two printer bundles: the US product pages returned HTTP 429 to the page reader."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 77,
+  "cost_usd_list": 2.7833865
+ }
+}

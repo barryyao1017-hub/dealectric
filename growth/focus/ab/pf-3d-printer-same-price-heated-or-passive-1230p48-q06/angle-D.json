@@ -1,0 +1,166 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got that I could read states what the heater adds over a closed box warmed by its own bed: on one printer, ABS layer strength was 21 MPa open, 23 MPa in a bed-warmed chamber just under 50 °C, and 29 MPa in a heated 65 °C chamber (CNC Kitchen, 2023, sponsored by QIDI).",
+ "standout": 3,
+ "standout_why": "Pages read in full or in part:\n- QIDI's chamber-temperature article defines active and passive and rates filaments in words. It gives no strength figure, no passive temperature and no test (I asked the page for each).\n- TechRadar gives only 'up to 65°C' and a general line about controlling warping.\n- PickNexo gives the 65 °C rating and the 350 W + 280 W power figures.\n- GoSavify says the P2S manages temperature with its enclosure and an air flap, with no temperature.\n- GoodPrints3D says 'No actively heated chamber' for the P2S, with no temperature.\n\nNot read, so the gap is unverified against them:\n- Tom's Hardware's Q2 Combo review: only site menus came back at four offsets.\n- Best Buy: timed out.\n- The three QIDI Q2 product listings: HTTP 429 on the ones tried. I read QIDI's Q2 landing, tech-spec and FAQ pages instead.\n\nThe page builder should check Tom's before printing 'no other page says this'. 3dbite.com, which was not in ChatGPT's results, already reports the CNC Kitchen test, so the figures are not unique on the web.",
+ "decides": "It confirms the heated printer (QIDI Q2) for ABS, ASA and polycarbonate parts that carry load or are large, and it narrows the reason.\n\nA bed-warmed box gets most of its heat from the bed. CNC Kitchen saw about 50 °C or more in the P2S only with the bed at 100-110 °C. That is enough to print ABS: QIDI's own Q2 guide asks for 50 °C for its ABS Rapido. So the heater does not decide whether ABS prints at all. It decides layer strength (29 against 23 MPa in the X-Max 3 test, about 26% more), large parts, and polycarbonates whose maker recommends at least 60 °C.\n\nFor PLA the heater adds nothing. QIDI's Plus5 FAQ says to stay at or below 45 °C, and the P2S pulls in cool outside air for PLA. A mostly PLA or PETG buyer should therefore take the P2S at the same store price. The Q2 wins the engineering-plastics segment.",
+ "candidates": [
+  "QIDI Q2",
+  "Bambu Lab P2S",
+  "Bambu Lab X2D"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "ABS layer strength by chamber: open / bed-warmed / heated",
+   "value": "21 MPa open (sensor never above 26 °C), 23 MPa bed-warmed (slightly below 50 °C), 29 MPa heated to 65 °C; flat-printed reference 39 MPa",
+   "source": "https://www.cnckitchen.com/blog/does-a-heated-chamber-make-your-3d-prints-stronger",
+   "source_title": "Does a HEATED CHAMBER make your 3D prints STRONGER? (CNC Kitchen, 2023-10-21)",
+   "read": "2026-12-31",
+   "note": "One QIDI X-Max 3 with a 300 W chamber heater, eSUN ABS, 20 °C room. Not a Q2 or a P2S. QIDI sponsored the test, and the page should say so. CNC Kitchen reports significant scatter in the bed-warmed samples. Arithmetic: 29/23 = 1.26, about 26% stronger than bed-warmed; 23/21 = 1.10; 29/39 = 74%."
+  },
+  {
+   "product": "general",
+   "label": "Polycarbonate blend layer strength by chamber",
+   "value": "65% of the flat reference open, 72% bed-warmed, 77% heated to 65 °C",
+   "source": "https://www.cnckitchen.com/blog/does-a-heated-chamber-make-your-3d-prints-stronger",
+   "source_title": "Does a HEATED CHAMBER make your 3D prints STRONGER? (CNC Kitchen, 2023-10-21)",
+   "read": "2026-12-31",
+   "note": "Prusament PC Blend, same printer and sponsorship. The step from bed-warmed to heated is 5 points, smaller than for ABS. CNC Kitchen says an enclosure 'already gets you most of the way'."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber temperature seen by a named reviewer",
+   "value": "Around 50 °C or more with the bed at 100-110 °C; two logger channels inside the chamber read 54.1 and 50.3 °C",
+   "source": "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+   "source_title": "The P2S Is the Upgrade No One Expected (CNC Kitchen)",
+   "read": "2026-12-31",
+   "note": "The heat is a by-product of the bed, not a setpoint. The logger readings come from an image caption. Room temperature and soak time were not in the text I read."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber type",
+   "value": "No active chamber heating; passive regulation up to 50 °C through the enclosure and an automatic airflow flap",
+   "source": "https://www.gigaparts.com/bambu-lab-p2s-3d-printer.html",
+   "source_title": "Bambu Lab P2S 3D Printer (GigaParts)",
+   "read": "2026-12-31",
+   "note": "US retailer page. Bambu's own store, wiki and product pages refused the fetch (HTTP 402 and 403), so this is not a direct reading of Bambu."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "One owner's chamber readings by fan setting",
+   "value": "37-42 °C with the right fan at 100% in heating mode; 50-52 °C with that fan off",
+   "source": "https://forum.bambulab.com/t/abs-printing-p2s-ams-2-pro/245911",
+   "source_title": "ABS printing. P2S+AMS 2 pro (Bambu Lab Community Forum)",
+   "read": "2026-12-31",
+   "note": "User Druaka, 2026-04-01. A single owner report, so attribute it that way. It illustrates how much a bed-warmed chamber moves with airflow."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heater",
+   "value": "Independent PTC chamber heating up to 65 °C; rated power 350 W + 280 W for the chamber; bed up to 120 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 Technical Specifications",
+   "read": "2026-12-31",
+   "note": "Maker's rated maximum, not a measured chamber temperature."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber setting QIDI asks for with its own ABS",
+   "value": "50 °C (122 °F) for QIDI ABS Rapido",
+   "source": "https://qidi3d.com/blogs/guides/3d-printing-in-cold-weather",
+   "source_title": "3D Printing in Cold Weather: How to Prepare Your Setup (QIDI)",
+   "read": "2026-12-31",
+   "note": "QIDI's article citing its Q2 guide. I could not open the guide itself. QIDI's ABS article gives 55 °C for the same filament, so QIDI's own pages differ by 5 °C."
+  },
+  {
+   "product": "general",
+   "label": "When QIDI says ABS needs a heated chamber",
+   "value": "Actively heated chamber at 55-65 °C for flat parts over 150 mm in any axis, or thin-walled parts over 120 mm tall; no active heat needed for small parts under a 60 mm footprint",
+   "source": "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "ABS Print Settings: Temperature, Bed, Chamber and Speed (QIDI)",
+   "read": "2026-12-31",
+   "note": "QIDI sells the heated printer, so name it as QIDI's guidance. The same article describes a passive enclosure as a 35-45 °C chamber, lower than CNC Kitchen's P2S reading."
+  },
+  {
+   "product": "general",
+   "label": "Independent filament maker's size threshold for ABS",
+   "value": "Enclosed printer at about 40-50 °C for bigger prints; actively heated chamber at about 70 °C or more for models over about 15-20 cm in any direction",
+   "source": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/abs-and-asa/polymaker-abs",
+   "source_title": "Polymaker ABS (Polymaker Wiki)",
+   "read": "2026-12-31",
+   "note": "The size line roughly matches QIDI's. The 70 °C figure is above the Q2's 65 °C maximum, so the Q2 does not fully meet Polymaker's advice for very large ABS parts."
+  },
+  {
+   "product": "general",
+   "label": "Chamber temperature Polymaker recommends for polycarbonate",
+   "value": "Minimum 60 °C chamber highly recommended, actively heated; parameter table lists 70-100 °C",
+   "source": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/polycarbonate/polylite-tm-pc",
+   "source_title": "PolyLite PC (Polymaker Wiki)",
+   "read": "2026-12-31",
+   "note": "Clearest case where the two printers separate: the Q2's 65 °C rating clears the 60 °C minimum, and a chamber around 50 °C does not. Neither reaches the 70-100 °C table range. PolyMax PC carries the same wording."
+  },
+  {
+   "product": "general",
+   "label": "Chamber ceiling for PLA",
+   "value": "Not above 45 °C",
+   "source": "https://qidi3d.com/pages/qidi-plus5-faq",
+   "source_title": "QIDI Plus5 FAQ",
+   "read": "2026-12-31",
+   "note": "Plus5 page, not a Q2 page. QIDI adds that excessive chamber heat could increase the risk of nozzle clogging, and says to set the chamber about 10 °C below the filament's softening temperature."
+  },
+  {
+   "product": "general",
+   "label": "Chamber ceiling for other brands' ABS",
+   "value": "No more than 55 °C",
+   "source": "https://www.manualslib.com/manual/3619571/Qidi-X-Max-3.html",
+   "source_title": "QIDI X-Max 3 manual (ManualsLib)",
+   "read": "2026-12-31",
+   "note": "QIDI's manual for an older printer. It says some other ABS brands are less heat resistant and can soften early and clog. So 65 °C is a ceiling, not the setting for every ABS spool."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "What it does for PLA",
+   "value": "A side fan pulls cool outside air into the chamber for PLA; for ABS, ASA or polycarbonate a flap closes and the air recirculates through a carbon filter",
+   "source": "https://www.cnckitchen.com/blog/bambu-lab-p2s-review",
+   "source_title": "The P2S Is the Upgrade No One Expected (CNC Kitchen)",
+   "read": "2026-12-31",
+   "note": "The mechanical reason the P2S suits PLA with the door shut. CNC Kitchen says air that is too warm causes cooling problems and softens filament in the PTFE tube."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US store price",
+   "value": "$449.00 (compare-at $499.00), variant Q2 / Standard / In Stock, available",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer (QIDI US)",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The Q2 / Standard / Pre-Sale variant is also $449.00."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "US store price, read from a price tracker",
+   "value": "$449, shown as in stock at Bambu Lab's US store",
+   "source": "https://www.tinkersignal.com/price-tracker/bambu-lab/p2s/",
+   "source_title": "Bambu Lab P2S price history (Tinker Signal)",
+   "read": "2026-12-31",
+   "note": "Second-hand: the tracker says it checked the official US store on 2026-12-31. Bambu's store returned HTTP 402 to me. 'In stock' conflicts with our record's 2027-01-07 ship date, so read the store page before quoting either."
+  }
+ ],
+ "unsourced": [
+  "A measured chamber temperature or warm-up time for the QIDI Q2 itself. Searches found only the 65 °C rating.",
+  "The same strength test run on a Q2 against a P2S. The CNC Kitchen figures come from one QIDI X-Max 3.",
+  "The filament table in the Q2 user guide. The PDF downloaded but its text could not be read here, and manuals.plus and device.report returned HTTP 403.",
+  "Bambu Lab's own wording on P2S chamber temperature, its P2S ship date, and its X1E and Bambu Studio chamber guides. Its store and wiki returned HTTP 402 and bambulab.com returned 403.",
+  "Bambu's 45-60 °C chamber range for its ABS, ASA and PC filaments. It appeared in search results and on a third-party page, but I could not open the data sheets.",
+  "Tom's Hardware's text on the Q2 Combo and the P2S, including a search-snippet reading of about 33 °C in the P2S chamber. Only site menus loaded.",
+  "QIDI's chamber setting for polycarbonate and for PA12-CF. Its articles recommend a heated chamber without a number, or the page would not load.",
+  "The X2D's chamber behaviour and today's price. I did not open a page for it, so it is a candidate from the cluster map only."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 99,
+  "cost_usd_list": 3.3447026000000015
+ }
+}

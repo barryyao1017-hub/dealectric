@@ -1,0 +1,201 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the older printer's 400 W chamber heater is capped at 40% power by its own stock firmware, and that an independent tester with that cap timed 25 min 12 s to reach 55 °C, against the 'about five minutes to 60 °C' on QIDI's own pages.",
+ "standout": 2,
+ "standout_why": "Checked by asking each page directly. QIDI's Plus 5 vs Plus 4 page (cited), QIDI's Plus 4 review and the goodprints3d page have no mention of the 40% cap, max_power, duty cycle, relay or a 25-minute warm-up. Both QIDI pages repeat about 60 °C in about five minutes, and goodprints3d gives 400 W vs 550 W with no times. Part of the finding is already in ChatGPT's results: the title of the cited Reddit thread (rank 7) says firmware v1.4.3 lowered heater power to 0.4 and mentions warm-up times. ChatGPT's answer used only the relay overheating and still printed 400 W vs 550 W with no footnote. What looks new is the timed result set against QIDI's five-minute figure, plus the cap still being in QIDI's published config. Not scored 3 because no one has published a Plus5 warm-up time, so the finding weakens the Plus4's rating without proving how much faster the Plus5 is. Reddit, Yahoo, both Tom's Hardware article bodies and the YouTube video could not be read, so the gap sentence is not verified against those five.",
+ "decides": "It supports paying the $50 (or $47.50 with our code) for the Plus5 if the buyer prints ABS, ASA, nylon or PC, the materials that need the hot chamber. The Plus4's 400 W and 65 °C ratings hide a wait of about 25 minutes per hot print on stock firmware. It matters little for PLA, where chamber heat stays off. For that buyer the Plus4 keeps two advantages: an included spool and a tangle sensor that works without the QIDI Box. The Plus5's advantage must be written as a higher rated heater (550 W vs 400 W), never as a measured time. If 270 mm is enough, the Q2 costs $200 less than the Plus4 and its published config has no 40% cap.",
+ "candidates": [
+  "QIDI Plus5",
+  "QIDI Plus4",
+  "QIDI Q2"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber heater power limit in stock firmware",
+   "value": "40% (max_power:0.4)",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDI_PLUS4/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_PLUS4, config/printer.cfg (QIDI's own GitHub)",
+   "read": "2026-12-31",
+   "note": "[heater_generic chamber] section; target_max_temp is 65. The file's last commit is Jul 29, 2025 ('update v1.7.0', https://github.com/QIDITECH/QIDI_PLUS4/commits/main/config/printer.cfg). Releases v2.1.1 and v2.1.3 came later and their install packages were not opened, so write 'QIDI's published config', not 'every firmware'. Do NOT multiply 400 W by 0.4: no source says whether 400 W is the figure before or after the cap."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber warm-up, independently timed",
+   "value": "25 min 12 s from 23 °C to 55 °C",
+   "source": "https://www.igorslab.de/qidi-tech-plus4-3d-printer-test/7/",
+   "source_title": "igor'sLAB, QIDI Tech Plus4 test, page 7 (Tim Kutzner, 2024-12-12, updated 2025-05-31)",
+   "read": "2026-12-31",
+   "note": "Arithmetic: 32 °C in 25.2 min is about 1.3 °C per minute. The article says the heating module is limited to 40% of maximum power. The chamber heater could only be switched on together with the bed, which goes to 80 °C. German review; the page does not state mains voltage or firmware version for this test."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Whole-printer draw while heating the chamber",
+   "value": "523 W peak, about 450 W after a few minutes",
+   "source": "https://www.igorslab.de/qidi-tech-plus4-3d-printer-test/7/",
+   "source_title": "igor'sLAB, QIDI Tech Plus4 test, page 7 (Tim Kutzner)",
+   "read": "2026-12-31",
+   "note": "Whole printer including the bed, not the chamber heater alone. QIDI rates the machine at 450 W plus a 400 W chamber heater, which adds to 850 W."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Wait before the bed mesh starts, 60 °C chamber and 100 °C bed",
+   "value": "25 min at 40% power (stock config); 16 min 30 s at the earlier 70% power",
+   "source": "https://raw.githubusercontent.com/qidi-community/Plus4-Wiki/main/content/tuning-for-40-percent-heater-power/README.md",
+   "source_title": "Plus4-Wiki (owner community), tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "Start: room, chamber and bed all at 23 °C. At 70% power the chamber reached target within 10 minutes and the bed was the slower part. Arithmetic: the cap added 8 min 30 s. Owner test, not a lab."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Same wait on stock firmware vs edited macros",
+   "value": "25 min stock; 19 min 30 s with edited PRINT_START and M191 macros",
+   "source": "https://raw.githubusercontent.com/qidi-community/Plus4-Wiki/main/content/tuning-for-40-percent-heater-power/README.md",
+   "source_title": "Plus4-Wiki (owner community), tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "Heater still at 40%. The edit starts the print at 5 °C below the chamber target. QIDI's V2.1.1 notes say the update replaces the Klipper configuration file and keeps a backup, so config edits have to be redone (https://raw.githubusercontent.com/QIDITECH/QIDI_PLUS4/main/README.md)."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Maker's published warm-up figure",
+   "value": "Around 60 °C in about 5 minutes",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-4-3d-printer-review",
+   "source_title": "QIDI Plus 4 Review: Test Data and What Plus 5 Changes",
+   "read": "2026-12-31",
+   "note": "Given with no test conditions or named tester. QIDI's Plus 5 vs Plus 4 page repeats it, citing this review. TechRadar (Alastair Jennings, 2024-10-12) gives a third figure, up to 65 °C in around eight minutes, as a product claim: https://www.techradar.com/pro/qidi-x4-plus-3d-printer-review"
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "When the cap arrived",
+   "value": "Firmware 1.4.3, from 70% to 40%",
+   "source": "https://raw.githubusercontent.com/qidi-community/Plus4-Wiki/main/content/tuning-for-40-percent-heater-power/README.md",
+   "source_title": "Plus4-Wiki (owner community), tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "QIDI's config history shows 'update V1.4.3' on Oct 23, 2024. The wiki's relay page says QIDI lowered the maximum duty cycle after relay boards melted on 120 V units."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Relay fix",
+   "value": "Firmware update plus a free replacement part on request",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/issues/15",
+   "source_title": "QIDITECH/QIDI_PLUS4 issue 15, QIDI reply of 2024-10-25",
+   "read": "2026-12-31",
+   "note": "The report was from a 115 V owner. igor'sLAB page 5 says newer units ship with the new relay fitted (https://www.igorslab.de/qidi-tech-plus4-3d-printer-test/5/). The community wiki index says units made after Dec 2024 should have it. So a new Plus4 bought today should not be described as having the original fault."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber heating waits for the bed",
+   "value": "Since V1.6.0, chamber heating starts only when the bed reaches its set temperature",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/releases/tag/Plus4_V1.6.0",
+   "source_title": "Plus4_V1.6.0 release notes",
+   "read": "2026-12-31",
+   "note": "The two heat-ups run one after the other, so the chamber time is not the whole wait."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Set temperature vs air temperature at print start",
+   "value": "About 45 °C air with the chamber set to 60 °C",
+   "source": "https://raw.githubusercontent.com/qidi-community/Plus4-Wiki/main/content/chamber-heater-investigation/README.md",
+   "source_title": "Plus4-Wiki (owner community), chamber heater investigation",
+   "read": "2026-12-31",
+   "note": "Owner measurement with a 100 °C bed in a 21 to 24 °C room. Stock macros start once the built-in sensor is within 2 °C of target. No equivalent Plus5 test was found, so do not present this as a Plus4-only fault."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber heater rating",
+   "value": "550 W, up to 65 °C",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer, QIDI US store",
+   "read": "2026-12-31",
+   "note": "Maker's claim. QIDI's '38% Increased Heating Efficiency' matches the wattage ratio: 550 / 400 = 1.375. It is not a measured time saving."
+  },
+  {
+   "product": "general",
+   "label": "Rated chamber watts per litre of build volume",
+   "value": "Plus4 15.4 W/L; Plus5 17.9 W/L; Q2 15.0 W/L",
+   "source": "https://qidi3d.com/blogs/news/qidi-3d-printer-comparison",
+   "source_title": "QIDI 3D Printer Comparison 2026",
+   "read": "2026-12-31",
+   "note": "Our arithmetic from maker ratings: 400 W / 26.05 L, 550 W / 30.72 L, 280 W / 18.66 L. The Plus5's 37.5% bigger heater is about 17% more per litre. Build volume is smaller than the air space inside, and the Plus4's 40% cap is not reflected. Plus4 and Plus5 volumes are from https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4; the Q2 volume is computed from the 270 × 270 × 256 mm in the brief."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heater power limit in published config",
+   "value": "100% (max_power:1), 280 W heater",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDI_Q2/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_Q2, config/printer.cfg (QIDI's own GitHub)",
+   "read": "2026-12-31",
+   "note": "The 280 W rating is from https://qidi3d.com/blogs/news/qidi-3d-printer-comparison. QIDI's Max4 config also shows max_power:1. Of the three published configs opened, only the Plus4's is capped at 40%."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Seller's warm-up figure",
+   "value": "8 to 10 min to 65 °C, about 630 W while heating",
+   "source": "https://www.qiditech3dprinter.com/en-us/blogs/news/qidi-q2-review-2026-is-this-the-best-budget-3d-printer-with-heated-chamber",
+   "source_title": "QIDI Q2 Review 2026, qiditech3dprinter.com",
+   "read": "2026-12-31",
+   "note": "A seller's blog, with no room temperature or method given. Not comparable with igor'sLAB's Plus4 timing; label it as a claim if used."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US store price",
+   "value": "$649.00 with one spool of filament",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer, QIDI US store",
+   "read": "2026-12-31",
+   "note": "Variant 'Plus4+Filament*1', id 50737704501568, available, $799 crossed out. Read with storecheck."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US store price",
+   "value": "$699.00",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer, QIDI US store",
+   "read": "2026-12-31",
+   "note": "Variant 'Plus5 / Standard', id 52704701088064, available, $749 crossed out. The variant name lists no filament, while the Plus4's does, so the real gap is $50 plus a spool. The page's 30FOR700 code needs $700, so the printer alone misses it by $1; not cart-tested."
+  },
+  {
+   "product": "general",
+   "label": "Tangle detection, same feature with different conditions",
+   "value": "Plus4: built-in sensor. Plus5: needs a QIDI Box",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4",
+   "source_title": "QIDI Plus 5 vs Plus 4: Specs, Upgrades and Who Should Buy",
+   "read": "2026-12-31",
+   "note": "The rival page already states this, so it is supporting detail. The QIDI Box is $228 on the US store (read 2026-12-31)."
+  },
+  {
+   "product": "general",
+   "label": "Filtration",
+   "value": "Plus4: activated carbon only. Plus5: G3 pre-filter, H12 HEPA and carbon",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4",
+   "source_title": "QIDI Plus 5 vs Plus 4: Specs, Upgrades and Who Should Buy",
+   "read": "2026-12-31",
+   "note": "Maker's claim, already in ChatGPT's answer."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Status",
+   "value": "Discontinued; Plus 5 is the named successor, launched August 5, 2026",
+   "source": "https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4",
+   "source_title": "QIDI Plus 5 vs Plus 4: Specs, Upgrades and Who Should Buy",
+   "read": "2026-12-31",
+   "note": "QIDI says regional stores may still have stock. The US store showed it available today."
+  }
+ ],
+ "unsourced": [
+  "A measured Plus5 chamber warm-up time. Looked at QIDI's US product page, Plus5 FAQ and comparison blog, 3DWork, Technix AM, 3D Printer World, GamingTrend and laptop251, plus three searches. 3DWork says QIDI gives no heating time.",
+  "The Plus5's firmware power limit. QIDI's GitHub lists 12 repositories and none is for the Plus5, so do not claim the Plus5 heater runs uncapped.",
+  "Whether the Plus4's 400 W rating is before or after the 40% cap. A search summary of the Yahoo review says early firmware drew up to 800 W and was then capped to 400 W, but the page returned 403 and could not be opened.",
+  "The Plus4 heater's own wattage. igor'sLAB measured the whole printer only.",
+  "The conflicting 370/360 °C nozzle and 65/55 °C chamber figures on the Plus4 US page. The page returned 429 on every attempt; only its price, variants and short description (65 °C) were read, through storecheck.",
+  "Tom's Hardware on the Plus4 and Plus5 (only navigation text loaded), the cited Reddit thread (blocked), All3DP's relay report (403) and the YouTube video (not opened).",
+  "Whether a Plus4 shipped today has the revised relay. igor'sLAB and the community wiki say newer units do; no QIDI statement on current US stock was found."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 96,
+  "cost_usd_list": 3.054913700000001
+ }
+}
