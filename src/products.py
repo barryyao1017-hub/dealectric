@@ -19383,6 +19383,24 @@ PRODUCTS = [
  "ship_notes": ['Both the 90° and 180° versions in stock at rexing.com on 2026-12-30'],
  "caveats": ["Rexing's compatibility list for this kit names specific models and leaves out the C3 and C4."]},
 
+{"slug": 'ddpai-n4t-pro-hardwire-kit',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'DDPAI N4T Pro 3-Channel Dash Cam + Hardwire Kit, 4K front + 1080p infrared cabin + 1080p rear',
+ "model": 'N4T Pro + Hardwire Kit',
+ "url": 'https://www.ddpai.com/en-us/products/n4t-pro?variant=52734123114783',
+ "price": 149.0,
+ "verified": '2026-12-30',
+ "specs": [('Channels', '3: front road, infrared cabin, rear road (DDPAI)'), ('Front camera', '3840 × 2160, F1.8, 143° (DDPAI N4T Series manual)'), ('Cabin and rear cameras', '1080p infrared cabin camera and 1080p rear camera (DDPAI)'), ('Variant', 'N4T Pro + Hardwire Kit; DDPAI also sells the camera without the kit and a 4G Bundle'), ('Parked recording', 'Time-lapse, or sleep mode that wakes on a collision and records a 30-second video (DDPAI manual)'), ('Battery protection', 'Cut-off voltage can be set by the user (DDPAI manual)'), ('GPS', 'Built in, on by default (DDPAI manual)'), ('Wi-Fi', '2.4 GHz (DDPAI manual)'), ('Storage', 'microSD up to 512 GB, U3 or faster recommended; card bought separately (DDPAI manual)'), ('Power backup', 'Supercapacitor (DDPAI manual)'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI manual)')],
+ "warranty": "One year on the dash cam and 3 months on accessories, from DDPAI's online store",
+ "returns": 'Refund or exchange within 14 days of delivery, unused and in original packaging; the buyer pays return shipping',
+ "summary": 'A three-camera DDPAI kit that records the road ahead, the cabin and the road behind, sold with the hardwire kit that its parking modes need. DDPAI states 3840 × 2160 for the front camera and 1080p for the other two.',
+ "fit": 'For a driver who wants a 4K front camera, a cabin view and parked recording in one purchase, and who already has a microSD card or budgets for one.',
+ "ship_notes": ["In stock at DDPAI's US store on 2026-12-30"],
+ "caveats": ["The resolution figures are DDPAI's own; the manual does not name the image sensors", 'The manual tells buyers to purchase a memory card separately', "Remote 4G viewing needs DDPAI's 4G Cloud Box, which is not part of this variant", 'DDPAI recommends having the hardwire kit fitted by a professional auto shop']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
