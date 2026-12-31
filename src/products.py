@@ -18942,6 +18942,24 @@ PRODUCTS = [
  "ship_notes": ["The 400 W version was out of stock on 2026-12-30; Renogy's store says restocking in early January."],
  "caveats": ['Renogy describes ground, vehicle and hanging use; thisWATT points buyers who want a freestanding panel to a kickstand model.', 'The manual asks for a station that accepts more than 13.1 A and at least 400 W of solar input (thisWATT).']},
 
+{"slug": 'fossibot-f3600-pro-2x-sp400-pro-solar-kit',
+ "brand": 'FOSSiBOT',
+ "program": 'impact:fossibot',
+ "asin": None,
+ "category": 'solar-kit',
+ "name": 'FOSSiBOT F3600 Pro + 2× SP400 Pro 400 W Solar Generator Kit (3,840 Wh, 3,600 W, 800 W of panels)',
+ "model": 'F3600 Pro + 2× SP400 Pro',
+ "url": 'https://us.fossibot.com/products/fossibot-f3600pro-solar-generator?variant=68307640287554',
+ "price": 2077.0,
+ "verified": '2026-12-30',
+ "specs": [('US store variant', '68307640287554'), ('Battery', '3,840 Wh LiFePO4; 3,360 Wh delivered (Best Batteries)'), ('AC output', '3,600 W continuous, 7,200 W surge (FOSSiBOT)'), ('Panels', '2× SP400 Pro 400 W bifacial folding panel (32.6 V and 12.3 A working, 39.1 V open-circuit, 9 kg each; Best Batteries)'), ('Solar input', '2,000 W max, 12–160 V, 20 A (Best Batteries spec table)'), ('Two panels in series', '78.2 V open-circuit at 12.3 A, inside the 160 V and 20 A limits (our arithmetic)'), ('Solar recharge with this kit', "About 6.4 hours of good sun (our estimate, at 75% of the panels' rating)"), ('Station weight', '92.6 lb (42 kg)')],
+ "warranty": "5 years on the station when bought from FOSSiBOT's own store; 2 years on the SP400 Pro panel (FOSSiBOT)",
+ "returns": "See the return policy on FOSSiBOT's US store",
+ "summary": 'A 3,840 Wh, 3,600 W station with two 400 W folding panels. Its 160 V solar input takes both panels in series at full rating.',
+ "fit": 'Best for a shopper who wants two 400 W folding panels and a battery large enough for longer outages, and who can live with a 92.6 lb station.',
+ "ship_notes": ["Two-panel version listed as available at $2,077.00 on FOSSiBOT's US store, read 2026-12-30.", 'FOSSiBOT ships the panels and the power station separately (read 2026-12-30).', 'Our record for the one-panel version of this listing carries a January 10, 2027 dispatch date (read 2026-12-28).'],
+ "caveats": ['The station weighs 92.6 lb (42 kg).', 'Best Batteries reports app connection problems and mixed support experiences.', "The 5-year station warranty applies only to purchases from FOSSiBOT's own store."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
