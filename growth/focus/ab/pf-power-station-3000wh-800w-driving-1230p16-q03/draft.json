@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "reason": "Not a skip; notes for the editor. (1) The title and H1 name the product because the shopper's question is about that exact station and charger, and the family rule asks for the search words. The general 'no brand, no model numbers' rule could not also be met. (2) No timed empty-to-full drive of an Apex 200 on Charger 2 turned up, so every hours figure is labelled arithmetic. (3) The 712 W reading was taken on an Elite 200 V2. GoRV does not say which end its 640 W was read at, so the page gives 4.0 hours and also 4.3 hours. This softens the assigned finding that the Apex 200 stays inside four hours even on a weak install. (4) The Charger 2 manual was not read: the job's Apex 200 manual PDF was over the fetch limit and downloading it needed an approval I did not have. Apex 200 manual figures come from the ManualsLib copy. (5) The Elite 300 + Charger 2 record is new. Code DEALECTRIC has not been cart-tested on it, so the page uses its store price only.",
+ "reason": "Not a skip; notes for the editor. (1) The title and H1 name the product because the shopper's question is about that exact station and charger, and the family rule asks for the search words. The general 'no brand, no model numbers' rule could not also be met. (2) No timed empty-to-full drive of an Apex 200 on Charger 2 turned up, so every hours figure is labelled arithmetic. (3) The 712 W reading was taken on an Elite 200 V2. GoRV does not say which end its 640 W was read at, so the page gives 4.0 hours and also 4.3 hours. This softens the assigned finding that the Apex 200 stays inside four hours even on a weak install. (4) The Charger 2 manual was not read: the job's Apex 200 manual PDF was over the fetch limit and downloading it needed an approval I did not have. Apex 200 manual figures come from the ManualsLib copy. (5) The Elite 300 + Charger 2 bundle already has a product record in the catalog, so this draft adds no record for it; its row and its price and buy tokens use the existing record. Its BLUETTI store page showed $1,699 on 2026-12-30 if the editor wants to compare against the stored price.",
  "angle": "A",
  "why_angle": "The pages cited for this question give ratings only, and ChatGPT's 3.5-4 hours rests on an assumed 90% efficiency. This page times the 2,560 Wh battery at watts named testers read from Charger 2 (712 W, 640 W, 500 W). It also shows that the 3-hour figure credited to BLUETTI needs 853 W on average, more than the 800 W the alternator side can supply.",
  "slug": "bluetti-apex-200-charger-2-alternator-charging-time",
@@ -8,61 +8,7 @@
   "The BLUETTI Apex 200 (2,560 Wh) takes about 3.6 hours",
   "at 712 W measured reaching a BLUETTI station"
  ],
- "products": [
-  {
-   "slug": "bluetti-elite-300-charger-2-bundle",
-   "brand": "BLUETTI",
-   "program": "awin:bluetti_us",
-   "asin": null,
-   "category": "power-station",
-   "name": "BLUETTI Elite 300 + Charger 2 Bundle (3,014.4 Wh, 2,400 W)",
-   "model": "Elite 300 + Charger 2",
-   "url": "https://www.bluettipower.com/products/elite-300-chrager-2",
-   "price": 1699.0,
-   "verified": "2026-12-30",
-   "specs": [
-    [
-     "Battery",
-     "3,014.4 Wh; 6,000+ cycles, to 80% capacity per StorageReview"
-    ],
-    [
-     "AC output",
-     "2,400 W continuous; 4,800 W Power Lifting for heating loads"
-    ],
-    [
-     "Alternator + solar charger",
-     "Charger 2: up to 800 W from the alternator, up to 600 W from solar, 1,200 W combined (BLUETTI)"
-    ],
-    [
-     "Station DC input",
-     "1,200 W max, 12-60 V, 22 A (StorageReview)"
-    ],
-    [
-     "Outlets",
-     "4x 120 V 20 A, 1x TT-30 RV outlet, 12 V / 30 A DC port (StorageReview)"
-    ],
-    [
-     "Delivered energy",
-     "2.67 kWh measured by StorageReview"
-    ],
-    [
-     "Weight",
-     "57.98 lb, station only (StorageReview)"
-    ]
-   ],
-   "warranty": "5 years on the station (StorageReview)",
-   "returns": "30 days from purchase, complete, unused and in the original package; the buyer covers return shipping (BLUETTI refund policy, read 2026-12-30)",
-   "summary": "BLUETTI's 3,014.4 Wh Elite 300 station bundled with the Charger 2 alternator and solar charger.",
-   "fit": "Drivers who want about 3 kWh on board and can accept a little over four hours of driving for a full refill.",
-   "ship_notes": [
-    "Orders placed on or after Nov. 30 (PST) ship starting early February, in order of purchase (BLUETTI, read 2026-12-30)."
-   ],
-   "caveats": [
-    "BLUETTI's 3.2-hour full charge for this bundle counts alternator and solar together, not the alternator alone.",
-    "The Solar Lab could not get more than 500 W from the alternator on two Charger 2 units tested in Canada; it says US users don't seem to have the same issue."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "How Long Does the BLUETTI Apex 200 Take to Recharge From a Car Alternator With Charger 2?",
   "h1": "How long does the BLUETTI Apex 200 take to recharge from a car alternator with Charger 2?",
@@ -267,5 +213,20 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product bluetti-elite-300-charger-2-bundle already exists"
+  ],
+  "log": [
+   "Removed the product record for bluetti-elite-300-charger-2-bundle from products, which is now an empty list. The check says that slug already exists in the catalog, and the other four rows (Apex 200, Elite 200 V2, Elite 100 V2 and Elite 400 bundles) already reference existing records by slug alone, so the Elite 300 row now does the same. Its row, cells, price and buy tokens, and the Elite 300 sources (BLUETTI product page read 2026-12-30, StorageReview, BLUETTI refund policy) are unchanged.",
+   "Rewrote editor note (5) in reason, which said the Elite 300 record was new and untested with code DEALECTRIC. It now says the record already exists and gives the $1,699 price read on the BLUETTI store page on 2026-12-30 for comparison against the stored record. No other field changed.",
+   "Could not read the existing catalog record: the repository at /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30 was blocked for listing and searching in this session, and the job folder held no copy. The existing record's price, specs, warranty and returns were therefore not compared with the dropped record. verified_changes left at 7 as given."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1463
+ }
 }
