@@ -20145,6 +20145,23 @@ PRODUCTS = [
  "ship_notes": ["Estimated shipping date shown: Dec 29 - Dec 31, while the K3's own listing showed early January (both read 2026-12-31)."],
  "caveats": ['On 2026-12-31 the combo cost $1 more than the K3 four-spool bundle plus the dryer bought separately.']},
 
+{"slug": 'creality-k1-max-flash-sale',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality K1 Max Enclosed 3D Printer, Flash Sale listing, 300 × 300 × 300 mm',
+ "model": 'K1 Max (Flash Sale listing, version year not stated)',
+ "url": 'https://store.creality.com/products/creality-k1-max-3d-printer',
+ "price": 549.0,
+ "verified": '2026-12-31',
+ "specs": [('US variant', 'Flash Sale - Creality K1 Max 3D Printer, printer only'), ('Build volume', '300 × 300 × 300 mm (27 L)'), ('Enclosure and chamber', 'Enclosed, warmed by the bed with no chamber heater. Hartware measured 51 °C after 15 minutes with the bed at 100 °C'), ('Nozzle', 'Hardened steel with a titanium alloy heatbreak, up to 300 °C (Creality)'), ('Print speed', '600 mm/s maximum, 300 mm/s typical (Creality)'), ('Size and weight', '435 × 462 × 526 mm, 18 kg')],
+ "warranty": '12-month standard warranty on the complete machine. Some wear parts have 3 months (Creality US return policy, read 2026-12-31).',
+ "returns": '14 calendar days from the day after delivery. The buyer pays return shipping when the return is for personal reasons (Creality US return policy, read 2026-12-31).',
+ "summary": "The K1 Max on Creality's separate Flash Sale page, which was $100 below the store's K1 Max 2025 page on 2026-12-31.",
+ "fit": 'Buyers who want a 300 mm enclosed printer at the sale price and do not need the listing to state the version year.',
+ "ship_notes": ['Creality showed an estimated shipping date of Dec 29 - Dec 31, with Add To Cart active and no pre-order notice (read 2026-12-31).', 'Standard shipping is free to the 48 contiguous states and takes 3-7 business days once shipped (read 2026-12-31).', "Creality's Year-End Sale is listed to end December 31, 2026 at 23:59 EDT, and select prices may end sooner."],
+ "caveats": ['The listing does not say whether the printer is the 2025 version. Ask Creality before ordering if you need root access or plan to add a multicolor kit.', "Creality's coupon page names the K1 Max among products that may not be eligible for coupons."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
