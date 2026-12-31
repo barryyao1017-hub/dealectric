@@ -1,0 +1,235 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states how many watts each 100 W panel can push into a 12 V battery through a PWM controller. PWM holds the panel near battery voltage, so amps decide: at 13.3 V, JJNSOLAR's 17.5 V / 5.72 A panel works out to about 76 W, HQST's 20.4 V / 4.91 A panel to about 65 W and Callsun's 22.68 V / 4.41 A panel to about 59 W.",
+ "standout": 2,
+ "standout_why": "Compared with the results I could open. Off Grid Ninja (cited) has the principle: PWM pulls the panel down to battery voltage and wastes the extra volts. It gives no watts or percentage, treats every 17 to 20 V panel as equally fine, and does not mention JJNSOLAR. SolarGenAdvisor says the PWM/MPPT gap at 100 W is 'a few watts', with no Vmp or Imp. GearRanking's HQST page (cited) says it works with any common PWM or MPPT controller. GearRanking's Renogy bifacial and JJN pages, which I opened but which were not in ChatGPT's results, say a 23.6 V panel wastes power on PWM and that JJN works with a basic PWM controller, but give no watts. SolarReviews and the two Own Your Watts reviews I opened never mention Vmp or Imp. The new part is the per-panel watts and dollars per delivered watt. It is not a 3 because the principle is already on a cited page and HQST still wins on price.",
+ "decides": "It splits the pick by controller. On MPPT, or a power station whose voltage and amp limits the panel fits, every panel can work near its rated 100 W, so the lowest price leads: HQST at $59.99 on sale. On a basic 12 V PWM controller, the JJNSOLAR panels deliver the most of the store-priced candidates, about 11 W (16 to 17%) more than HQST for $15 more. HQST still costs slightly less per delivered watt ($0.92 against $0.99 for the JJNSOLAR P-Type). At HQST's $109.99 list price, JJNSOLAR wins on both counts. So JJNSOLAR honestly wins 'most charge through a cheap PWM controller', not 'cheapest per watt'. The P-Type at $75 is the better buy of the two only if the N-Type shares its volts and amps, which I could not confirm on an opened page. The finding also counts against Callsun and the Renogy bifacial for PWM users.",
+ "candidates": [
+  "JJNSOLAR 100W P-Type",
+  "JJNSOLAR 100W N-Type",
+  "HQST 100W 9BB",
+  "ECO-WORTHY 100W N-Type",
+  "Callsun 100W N-Type 16BB",
+  "Renogy 100W N-Type (RSP100DC)",
+  "Renogy 100W N-Type Bifacial",
+  "Newpowa 100W Bifacial 12V",
+  "Rich Solar MEGA 100"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Mechanism, in a controller maker's words",
+   "value": "\"the array output voltage is 'pulled down' to the battery voltage\"; \"The greater the difference between battery voltage and the Vmp of the array, the more energy is wasted\"",
+   "source": "https://www.morningstarcorp.com/whitepapers/traditional-pwm-vs-morningstars-trakstar-mppt-technology/",
+   "source_title": "Morningstar: Traditional PWM vs Morningstar's TrakStar MPPT Technology",
+   "read": "2026-12-30",
+   "note": "Same page: a nominal 12 V battery normally sits at 10 to 15 V, and 12 V nominal modules commonly have a Vmp of about 17 V. It multiplies current by battery voltage (15A * 13.3V = 200W), which is where the 13.3 V used below comes from."
+  },
+  {
+   "product": "general",
+   "label": "Mechanism, second maker",
+   "value": "\"The result is that the voltage of the array will be pulled down to near that of the battery.\"",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Victron Energy: Which solar charge controller: PWM or MPPT?",
+   "read": "2026-12-30",
+   "note": "Victron describing PWM controllers."
+  },
+  {
+   "product": "general",
+   "label": "PWM against MPPT on one 100 W panel, 12 V bank",
+   "value": "About 81 W with PWM and about 100 W with MPPT at 25 °C panel temperature; almost equal at 75 °C",
+   "source": "https://offgriddr.com/energy-storage/charge-controller",
+   "source_title": "Offgriddr: Solar Charge Controller Guide",
+   "read": "2026-12-30",
+   "note": "Offgriddr attributes the figures to Victron. Victron's own PDF would not open as text, so attribute them as 'Victron's figures, as reported by Offgriddr'. Heat narrows the gap, so do not present the PWM loss as constant."
+  },
+  {
+   "product": "general",
+   "label": "Heat narrows the PWM penalty",
+   "value": "\"in hotter climates Vmp is reduced\"; MPPT gains 5 to 30% over PWM",
+   "source": "https://www.morningstarcorp.com/faq/what-are-the-different-types-of-solar-charge-controllers/",
+   "source_title": "Morningstar FAQ: types of solar charge controllers",
+   "read": "2026-12-30",
+   "note": "The maker's range, not a measurement of these panels."
+  },
+  {
+   "product": "JJNSOLAR 100W (GearRanking's 'JJN 100W 12V Rigid')",
+   "label": "Operating point",
+   "value": "Vmp 17.5 V, Imp 5.7 A, Voc 20.8 V, Isc 6.4 A; 38.2 x 22.7 x 1.2 in, 13.4 lb",
+   "source": "https://www.gearranking.com/rigid-solar-panels/jjn-100w-rigid/",
+   "source_title": "GearRanking: JJN 100W 12V Rigid",
+   "read": "2026-12-30",
+   "note": "The page says it 'works with a basic PWM controller on a 12 V battery'. Search extracts of JJNSOLAR's own P-Type page gave 17.5 V, 5.72 A, 20.8 V and 6.42 A, but that page returned HTTP 429 every time I tried it. Confirm on jjnsolar.com before publishing. An older JJN 9BB listing appeared in search with 20.4 V / 4.91 A, so match the exact version."
+  },
+  {
+   "product": "JJNSOLAR 100W",
+   "label": "Watts into a 12 V battery through PWM (our arithmetic)",
+   "value": "about 76 W",
+   "source": "https://www.gearranking.com/rigid-solar-panels/jjn-100w-rigid/",
+   "source_title": "GearRanking: JJN 100W 12V Rigid",
+   "read": "2026-12-30",
+   "note": "5.72 A x 13.3 V = 76.1 W (5.7 A as printed gives 75.8 W). Standard test conditions, before wiring losses. Slightly low, because current rises from Imp toward Isc as voltage drops: 6.4 A would give 85 W."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Store price",
+   "value": "$75.00, single panel in stock; 2, 3 and 4 packs sold out",
+   "source": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs",
+   "source_title": "JJNSOLAR: 100W P-Type Solar Panels",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. $75 / 76.1 W = $0.99 per watt delivered through PWM."
+  },
+  {
+   "product": "JJNSOLAR 100W N-Type",
+   "label": "Store price",
+   "value": "$79.00, single panel in stock; 2, 3 and 4 packs sold out",
+   "source": "https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs",
+   "source_title": "JJNSOLAR: 100W N-Type Solar Panels",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. 25% efficiency is the maker's claim. If it shares the 17.5 V / 5.72 A figures, $79 / 76.1 W = $1.04 per PWM watt."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 20.4 V, Imp 4.91 A; about 65 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Off Grid Ninja: Best 100 Watt Solar Panels (2026)",
+   "read": "2026-12-30",
+   "note": "4.91 A x 13.3 V = 65.3 W. GearRanking's HQST page gives the same volts and 4.9 A."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Store price",
+   "value": "$59.99 on sale (list $109.99), in stock",
+   "source": "https://hqsolarpower.com/products/100-watt-12-volt-9bb-cell-monocrystalline-solar-panel",
+   "source_title": "HQST: 100W 12V 9BB Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck, which showed no sale end date. $59.99 / 65.3 W = $0.92 per PWM watt; at list price it is $1.68. GearRanking lists $49.99 on Amazon the same day; I did not open the Amazon page."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 22.68 V, Imp 4.41 A, Voc 26.02 V; about 59 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Off Grid Ninja: Best 100 Watt Solar Panels (2026)",
+   "read": "2026-12-30",
+   "note": "4.41 A x 13.3 V = 58.7 W. Off Grid Ninja calls it a better match for MPPT."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Store price",
+   "value": "$74.99, shown as available",
+   "source": "https://callsunsolar.com/products/100watt-solar-panel-n-type-16bb",
+   "source_title": "Callsun: 100W N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. ChatGPT called it backordered; the store feed shows it available, but I could not open the page itself to check for a dispatch notice. $74.99 / 58.7 W = $1.28 per PWM watt."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 20.2 V, maximum current 4.95 A; about 66 W",
+   "source": "https://www.eco-worthy.com/products/400w-12v-4-100w-panel-off-grid-solar-panel-kits-with-1-2kwh-lithium-battery",
+   "source_title": "ECO-WORTHY: 400W 12V (4x100W) Off Grid Solar Kit",
+   "read": "2026-12-30",
+   "note": "Spec is for the 100 W N-type panel in the maker's kit, read with storecheck; its size and weight match the figures Off Grid Ninja lists for the single panel. 4.95 A x 13.3 V = 65.8 W. Off Grid Ninja lists 19.5 V, 22.7 V Voc and 5.55 A Isc for the single panel, so the sources disagree."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Store price",
+   "value": "$89.00, in stock",
+   "source": "https://www.eco-worthy.com/products/bifacial-100w-12v-monocrystalline-solar-panel",
+   "source_title": "ECO-WORTHY: 100W 18V Monocrystalline N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. $89 / 65.8 W = $1.35 per PWM watt."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 19.97 V, Imp 5.01 A; about 67 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Off Grid Ninja: Best 100 Watt Solar Panels (2026)",
+   "read": "2026-12-30",
+   "note": "5.01 A x 13.3 V = 66.6 W."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Store price",
+   "value": "$109.99, in stock",
+   "source": "https://www.renogy.com/products/renogy-n-type-solar-panel",
+   "source_title": "Renogy: 100/175/200W N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck, 100W / 1 Piece variant. $109.99 / 66.6 W = $1.65 per PWM watt."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 23.6 V, Imp 4.24 A, Voc 28.5 V; about 56 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Off Grid Ninja: Best 100 Watt Solar Panels (2026)",
+   "read": "2026-12-30",
+   "note": "4.24 A x 13.3 V = 56.4 W, front side only. GearRanking also says its voltage 'wastes power through a cheap 12 V PWM controller'."
+  },
+  {
+   "product": "Newpowa 100W Bifacial 12V",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 17.1 V, Imp 5.8 A; about 77 W",
+   "source": "https://www.gearranking.com/rigid-solar-panels/newpowa-100w-bifacial-rigid/",
+   "source_title": "GearRanking: Newpowa 100W Bifacial 12V",
+   "read": "2026-12-30",
+   "note": "5.8 A x 13.3 V = 77.1 W, level with JJNSOLAR. GearRanking lists $69.99 on Amazon; I did not open Amazon or a Newpowa store page. Do not write that JJNSOLAR delivers the most of any 100 W panel."
+  },
+  {
+   "product": "Rich Solar MEGA 100 (2026)",
+   "label": "Operating point and PWM watts (our arithmetic)",
+   "value": "Vmp 17.6 V, Imp 5.68 A; about 76 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Off Grid Ninja: Best 100 Watt Solar Panels (2026)",
+   "read": "2026-12-30",
+   "note": "5.68 A x 13.3 V = 75.5 W, about the same as JJNSOLAR, but Off Grid Ninja lists it at $119.99."
+  },
+  {
+   "product": "general",
+   "label": "Limit in the other direction: MPPT start voltage",
+   "value": "\"The PV voltage must exceed Vbat + 5V for the controller to start. Thereafter the minimum PV voltage is Vbat + 1V.\"",
+   "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/technical-specifications.html",
+   "source_title": "Victron SmartSolar MPPT 75/10 to 100/20 manual: Technical specifications",
+   "read": "2026-12-30",
+   "note": "With a 13.3 V battery it needs over 18.3 V to start. JJNSOLAR's 20.8 V open-circuit figure leaves 2.5 V to spare at 25 °C, HQST's 24.3 V leaves 6 V. Heat lowers voltage, so a 20 V-class panel is the safer single panel on this kind of MPPT."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial",
+   "label": "Limit on a small power station",
+   "value": "28.5 V open-circuit against a 12 to 28 V input",
+   "source": "https://www.solargenadvisor.com/best-100-watt-solar-panel/",
+   "source_title": "SolarGenAdvisor: Best 100W Portable Solar Panel & Kit 2026",
+   "read": "2026-12-30",
+   "note": "SolarGenAdvisor says BLUETTI lists 12 to 28 V for the Elite 30 Mini; the 28.5 V figure is from Off Grid Ninja and GearRanking. The panel is over the limit before cold raises its voltage. JJNSOLAR's 20.8 V sits well inside. I could not read BLUETTI's own manual, so check it before publishing."
+  },
+  {
+   "product": "general",
+   "label": "Rival claim this finding tests",
+   "value": "\"At 100W the difference is a few watts\"",
+   "source": "https://www.solargenadvisor.com/best-100-watt-solar-panel/",
+   "source_title": "SolarGenAdvisor: Best 100W Portable Solar Panel & Kit 2026",
+   "read": "2026-12-30",
+   "note": "At 25 °C the arithmetic gives gaps of about 24 W (JJNSOLAR), 35 W (HQST) and 41 W (Callsun) from 100 W. The claim is closer to true for a hot, low-voltage panel."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR's volts, amps and temperature coefficients on its own product pages: jjnsolar.com returned HTTP 429 on every page fetch, and storecheck returns only price, stock and description. Search extracts matched the GearRanking figures, but I did not open the page.",
+  "Whether the JJNSOLAR 100W N-Type currently on sale has the same 17.5 V / 5.72 A operating point as the P-Type: seen only in search extracts of other JJN listings.",
+  "Maker product-page volts and amps for HQST, Callsun and Renogy: their pages also returned HTTP 429, so those figures are from Off Grid Ninja and GearRanking.",
+  "Victron's white paper in its own words for the 100 W example: the PDF opened only as binary.",
+  "A measured PWM and MPPT comparison on any of these exact panels. Footprint Hero's 100 W test (search extract: 284.4 Wh PWM against 292.2 Wh MPPT in one day) returned HTTP 402, so its panel model and conditions are unread. If that figure holds, the real-day gap can be far smaller than the 25 °C arithmetic, so the page should label the watts as arithmetic.",
+  "BLUETTI's own statement of the Elite 30 input voltage limit: the product pages show no voltage range and the manual PDF was unreadable.",
+  "Amazon prices for JJN, HQST and Newpowa: the JJN listings I tried returned HTTP 503, and I did not run the Amazon price tool; the Amazon prices noted above are GearRanking's.",
+  "Several results ChatGPT got were not opened: the Newegg, academic, datasheet and small-panel links, the Own Your Watts Renogy vs ECO-WORTHY comparison and the JJN Shop Abunda listing (HTTP 403)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 108,
+  "cost_usd_list": 3.6692527000000017
+ }
+}

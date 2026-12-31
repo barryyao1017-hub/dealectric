@@ -1,0 +1,244 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how many watts each 100 W panel puts into a 12 V battery through a cheap PWM controller, or what those watts cost: at 13 V, HQST delivers about 64 W ($0.78 per delivered watt at Amazon's $49.99), JJNSOLAR's P-Type about 74 W ($1.01) and Callsun about 57 W ($1.31).",
+ "standout": 2,
+ "standout_why": "Compared with offgridninja (cited), gearranking's 100 W ranking plus its HQST, Renogy, Callsun and Newpowa-vs-Renogy pages, ownyourwatts (three pages), solargenadvisor and solarreviews. Offgridninja has the closest content: it lists operating current for most panels and says PWM wastes the extra voltage, but it computes no delivered watts, no cost per delivered watt and no second-panel-versus-MPPT comparison, and it does not mention JJNSOLAR. Solargenadvisor says the PWM/MPPT gap at 100 W is 'a few watts'; the rated-condition arithmetic gives 26 to 45 W for the panels computed here. The others rank on price per rated watt. It is not a 3 because the general principle is already published and the figure confirms the winner instead of changing it.",
+ "decides": "It confirms HQST as the value pick: at Amazon's $49.99 it is cheapest per rated watt ($0.50), per operating amp ($10.18) and per PWM-delivered watt ($0.78) among the panels with a price read today. It also changes the runners-up. On a PWM controller, JJNSOLAR's P-Type ($75) delivers about 16% more current than HQST and about 29% more than Callsun, so its honest segment is 'most charging current from one panel under $80 on a basic 12 V PWM controller'. It does not beat HQST on value: the extra 10 W or so costs $25.01 more. Callsun and Renogy's bifacial need an MPPT controller to justify their higher voltage. A buyer with an HQST and a PWM controller gets more by adding a second HQST (about 128 W, $132.97 in all) than by buying one HQST with an $89.99 MPPT controller (100 W at most, $139.98). If the panel feeds an MPPT input, use price per rated watt; HQST still leads.",
+ "candidates": [
+  "HQST 100W 9BB",
+  "JJNSOLAR 100W P-Type",
+  "JJNSOLAR 100W N-Type",
+  "ECO-WORTHY 100W N-Type",
+  "Callsun 100W N-Type 16BB",
+  "Renogy 100W N-Type",
+  "Renogy 100W N-Type Bifacial",
+  "Rich Solar MEGA 100 (2026)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Why operating current decides output on PWM",
+   "value": "Panel voltage is pulled down to near battery voltage",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Which solar charge controller: PWM or MPPT? (Victron Energy)",
+   "read": "2026-12-30",
+   "note": "Victron: the PWM controller 'is in essence a switch that connects a solar array to a battery'. So delivered watts are roughly operating current (Imp) x battery voltage."
+  },
+  {
+   "product": "general",
+   "label": "Battery voltage used in the arithmetic",
+   "value": "13 V",
+   "source": "https://poweredbysolarpanels.com/guides/mppt-vs-pwm-charge-controller/",
+   "source_title": "MPPT vs PWM Charge Controller for RV, Camping & Off-Grid Solar",
+   "read": "2026-12-30",
+   "note": "This guide's generic example is 5.5 A x 13 V = about 72 W from a 100 W panel; it names no panel brand. All delivered-watt figures below are our arithmetic at rated sun and 25 °C, before wiring and weather losses. They are not tests."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Amazon price",
+   "value": "$49.99",
+   "source": "https://www.amazon.com/dp/B0H4152J7K",
+   "source_title": "HQST 100W 12V Solar Panel, 9BB, 23% High Efficiency, Grade A+ Cells, IP65",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck.py (ASIN B0H4152J7K, 492 ratings). Gearranking also showed $49.99 at Amazon, checked 2026-12-30. $49.99 / 100 W = $0.50 per rated watt."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "HQST store price",
+   "value": "$59.99",
+   "source": "https://hqsolarpower.com/products/100-watt-12-volt-9bb-cell-monocrystalline-solar-panel",
+   "source_title": "HQST 100W 12V 9BB Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; single panel, available, compare-at $109.99. Two panels $119.98. Amazon is $10 cheaper today."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Operating voltage and current",
+   "value": "20.4 V, 4.91 A",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) | Off Grid Ninja",
+   "read": "2026-12-30",
+   "note": "Gearranking lists 20.4 V and 4.9 A. The HQST store text we could read does not give these figures."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 64 W; $0.78 per delivered watt (Amazon), $0.94 (HQST store)",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) | Off Grid Ninja (current); prices as sourced above",
+   "read": "2026-12-30",
+   "note": "4.91 A x 13 V = 63.8 W. $49.99 / 63.8 = $0.78; $59.99 / 63.8 = $0.94. Per operating amp: $49.99 / 4.91 = $10.18."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Price and stock",
+   "value": "$75.00 for one panel, available",
+   "source": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs",
+   "source_title": "100W P-Type Solar Panels - JJNSOLAR",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py, variant 52892751069400 (100Wx1). The 2, 3 and 4 packs show unavailable. The code DEALECTRIC6 was not cart-tested on this product in this job, so no after-code price is given."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Operating voltage and current",
+   "value": "17.5 V, 5.7 A",
+   "source": "https://www.gearranking.com/rigid-solar-panels/jjn-100w-rigid/",
+   "source_title": "JJN 100W 12V Rigid: Rating, Price per Watt & Specs (GearRanking)",
+   "read": "2026-12-30",
+   "note": "GearRanking describes a 10BB half-cut JJN 100 W panel, 13.4 lb, 38.2 x 22.7 x 1.2 in. Matching it to the P-Type is our inference from its half-cut cells. A search result for JJNSOLAR's own P-Type page showed 17.5 V and 5.72 A; the page returned HTTP 429, so confirm there before publishing."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 74 W; $1.01 per delivered watt",
+   "source": "https://www.gearranking.com/rigid-solar-panels/jjn-100w-rigid/",
+   "source_title": "JJN 100W 12V Rigid (GearRanking, current); JJNSOLAR store (price)",
+   "read": "2026-12-30",
+   "note": "5.7 A x 13 V = 74.1 W; $75 / 74.1 = $1.01. That is about 10 W more than HQST for $25.01 more than HQST's Amazon price."
+  },
+  {
+   "product": "JJNSOLAR 100W N-Type",
+   "label": "Price and stock",
+   "value": "$79.00 for one panel, available",
+   "source": "https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs",
+   "source_title": "100W N-Type Solar Panels - JJNSOLAR",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py, variant 52890765787352 (100Wx1). The 2, 3 and 4 packs show unavailable. $79 / 100 W = $0.79 per rated watt. Its delivered watts are left out because its operating current could not be opened on a page (see unsourced)."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Price",
+   "value": "$74.99",
+   "source": "https://callsunsolar.com/products/100watt-solar-panel-n-type-16bb",
+   "source_title": "100W N-Type Solar Panel - Callsun Solar",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; one piece, marked available. ChatGPT's answer called it backordered; the page itself returned HTTP 429, so any dispatch notice was not read."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 57 W; $1.31 per delivered watt",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) | Off Grid Ninja (22.68 V, 4.41 A)",
+   "read": "2026-12-30",
+   "note": "4.41 A x 13 V = 57.3 W; $74.99 / 57.3 = $1.31. Its 22.68 V suits an MPPT controller, where it costs $0.75 per rated watt."
+  },
+  {
+   "product": "Renogy 100W N-Type",
+   "label": "Price",
+   "value": "$109.99 at Renogy; $94.95 on Amazon",
+   "source": "https://www.renogy.com/products/renogy-n-type-solar-panel",
+   "source_title": "100/175/200W N-Type Solar Panel - Renogy",
+   "read": "2026-12-30",
+   "note": "Renogy variant 43232667795571 (100W / 1 Piece), available, read with storecheck.py. Amazon ASIN B07GF5JY35 (https://www.amazon.com/dp/B07GF5JY35) read with amzcheck.py. Renogy is a program brand, so the page should use the Renogy store price."
+  },
+  {
+   "product": "Renogy 100W N-Type",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 65 W; $1.69 per delivered watt at Renogy's price",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) | Off Grid Ninja (19.97 V, 5.01 A)",
+   "read": "2026-12-30",
+   "note": "5.01 A x 13 V = 65.1 W; $109.99 / 65.1 = $1.69. Only about 1 W more than HQST on PWM."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 55 W from the front side; $2.03 per delivered watt",
+   "source": "https://www.renogy.com/products/100-200w-n-type-bifacial-solar-panel",
+   "source_title": "100/200W N-Type Bifacial Solar Panel - Renogy (price $111.99)",
+   "read": "2026-12-30",
+   "note": "Offgridninja (https://offgridninja.com/blog/best-100-watt-solar-panels) lists 23.6 V and 4.24 A. 4.24 A x 13 V = 55.1 W; $111.99 / 55.1 = $2.03. Rear-side gain is not counted."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Price",
+   "value": "$89.00 at ECO-WORTHY; $79.99 on Amazon",
+   "source": "https://www.eco-worthy.com/products/bifacial-100w-12v-monocrystalline-solar-panel",
+   "source_title": "ECO-WORTHY 100W 18V Monocrystalline N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Store price for one piece read with storecheck.py, available. Amazon ASIN B0GTYZNSQB (https://www.amazon.com/dp/B0GTYZNSQB) read with amzcheck.py; we did not confirm it is the identical version."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Watts into a 12 V battery on PWM, and cost",
+   "value": "About 64 W; $1.24 per delivered watt (Amazon)",
+   "source": "https://www.eco-worthy.com/products/400w-12v-4-100w-panel-off-grid-solar-panel-kits-with-1-2kwh-lithium-battery",
+   "source_title": "ECO-WORTHY 400W 12V (4x100W) Off Grid Solar Kit (panel spec: 20.2 V, 4.95 A)",
+   "read": "2026-12-30",
+   "note": "4.95 A x 13 V = 64.4 W; $79.99 / 64.4 = $1.24. The current comes from the store's kit listing, whose panel matches in size and weight. Offgridninja lists 19.5 V for the single panel, so the two voltage figures conflict."
+  },
+  {
+   "product": "Rich Solar MEGA 100 (2026)",
+   "label": "Operating current, delivered watts and stock",
+   "value": "5.68 A, about 74 W on PWM; single panel sold out at $119.99",
+   "source": "https://richsolar.com/products/mega-100-100w-12v-n-type-topcon-solar-panel",
+   "source_title": "MEGA 100 2026 | 100 Watt Solar Panel - Rich Solar",
+   "read": "2026-12-30",
+   "note": "5.68 A x 13 V = 73.8 W. The one-panel variant is unavailable; the two-panel pack is $239.99 and available. Its current is close to JJNSOLAR's $75 P-Type."
+  },
+  {
+   "product": "general",
+   "label": "PWM controller price",
+   "value": "$32.99",
+   "source": "https://www.renogy.com/products/wanderer-li-30a-pwm-charge-controller",
+   "source_title": "Wanderer Li 30A PWM Charge Controller - Renogy",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py, available. We list it as renogy-wanderer-li-30a-pwm-charge-controller."
+  },
+  {
+   "product": "general",
+   "label": "MPPT controller price",
+   "value": "$89.99 for the 20 A version",
+   "source": "https://www.renogy.com/products/rover-2-20a-30a-40a-50a-mppt-solar-charge-controller",
+   "source_title": "Rover 2 12V/24V 20A/30A Compact MPPT Charge Controller with Bluetooth - Renogy",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py, available. $89.99 - $32.99 = $57.00 more than the PWM controller. We list it as renogy-rover-2-20a-mppt-charge-controller."
+  },
+  {
+   "product": "HQST 100W 9BB",
+   "label": "Second panel versus MPPT upgrade",
+   "value": "Two panels + PWM: about 128 W for $132.97. One panel + MPPT: 100 W at most for $139.98",
+   "source": "https://www.renogy.com/products/rover-2-20a-30a-40a-50a-mppt-solar-charge-controller",
+   "source_title": "Renogy controller prices with HQST's Amazon price (our arithmetic)",
+   "read": "2026-12-30",
+   "note": "2 x $49.99 + $32.99 = $132.97; 2 x 63.8 W = 127.7 W, with the panels wired in parallel. $49.99 + $89.99 = $139.98; MPPT cannot exceed the panel's 100 W rating. Needs roof space for two panels of 31.8 x 27.5 in. Tax, shipping, cable and fuses are left out."
+  },
+  {
+   "product": "general",
+   "label": "Measured check on the PWM penalty",
+   "value": "MPPT delivered 20.8% more amp-hours over 7 days",
+   "source": "https://marinehowto.com/mppt-vs-pwm-solar-controllers/",
+   "source_title": "MPPT vs. PWM Solar Controllers - Marine How To",
+   "read": "2026-12-30",
+   "note": "220.44 Ah against 182.48 Ah, two identical Kyocera KD140SX panels swapped daily, 400 Ah LiFePO4 bank. None of the panels on this page was used. The measured gap is smaller than the rated-condition arithmetic, so present the delivered watts as a full-sun, 25 °C comparison between panels, not a daily forecast."
+  },
+  {
+   "product": "general",
+   "label": "Heat shrinks the MPPT advantage",
+   "value": "22.0% MPPT gain at 25 °C, 3.4% at 65 °C",
+   "source": "https://techfinepv.com/mppt-vs-pwm-solar-charge-controller/",
+   "source_title": "MPPT vs. PWM Solar Charge Controller: Yield & Cost Math (Techfine)",
+   "read": "2026-12-30",
+   "note": "A controller maker's calculation, not a test, for a generic 18.0 V panel on a 13.8 V battery. It applies most to low-voltage panels such as JJNSOLAR's 17.5 V one; higher-voltage panels keep more headroom when hot."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 100W N-Type operating voltage and current from an opened page: JJNSOLAR's pages returned HTTP 429 on every try, including one more after a wait. A search result for the store's N-Type page showed 17.5 V and 5.72 A, and said its comparison table gives N-Type and P-Type identical electrical values, size and weight. If confirmed, the $4 dearer N-Type delivers the same rated power and costs about $1.06 per PWM-delivered watt. Open the page before using this.",
+  "HQST, Callsun and Renogy operating figures from the makers' own pages: the pages returned HTTP 429, so named third-party pages are cited instead.",
+  "Callsun's Amazon price: Amazon blocked the listings tried. Gearranking showed $78.99 at Amazon, checked 2026-12-30.",
+  "Newpowa 100W Bifacial current price: the store address tried returned 404 and the Amazon search returned nothing. Gearranking lists 17.1 V and 5.8 A, about 75 W on PWM, with a $69.99 Amazon price last checked 2026-10-26. At that price it would cost $0.93 per delivered watt, below JJNSOLAR, and it would also deliver slightly more current. Check it before publishing JJNSOLAR's 'most charging current under $80' segment.",
+  "WERCHTAY 100W, from ChatGPT's answer: its operating current and price were not looked up.",
+  "Footprint Hero's side-by-side test of PWM and MPPT on a 100 W panel: the page returned HTTP 402. A search summary gave 284.4 Wh for PWM and 292.2 Wh for MPPT, only about 2.7% apart, which weakens any claim of a large MPPT gain in daily use.",
+  "An independent output test of the exact HQST 9BB, JJNSOLAR, Callsun or ECO-WORTHY 100 W panels: one web search on the HQST found no test of the 9BB model; the other three were not searched for tests.",
+  "Shipping cost and any dispatch notice for JJNSOLAR, HQST and Callsun: the store pages could not be opened.",
+  "Whether DEALECTRIC6 works on JJNSOLAR's 100 W panels: no cart test was run."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 3.8474840999999995
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got that I could open states that a two-panel 800 W FOSSiBOT F3600 Pro kit can only take its full rated solar power with the panels wired in series: in parallel the pair offers 24.6 A to a 20 A input, which caps it at about 652 W.",
+ "standout": 2,
+ "standout_why": "Compared against the cited and top results on 2026-12-30. Anker's F3800 Plus page (cited) has part of the idea: it gives its own window (11-165 V, 17 A) and says to connect 400 W panels in series, but it names no parallel penalty and covers no 4 kWh kit with panels. Anker's F3800 home-generator page gives only '2x 165V Solar'. Volt and Trail gives only an upper voltage limit for the F3800 Plus. EcoFlow's power-bundle page listed no volts, amps or wiring in the part that loaded. FOSSiBOT's own US kit page gives 2,000 W and 12-160 V but no amp limit and no wiring advice. The two other cited pages, EcoFlow US DELTA Pro 3 and ShopSolar DELTA Pro 3, returned HTTP 429 on every fetch. I saw only their store-feed text (ShopSolar's was cut short), which gave no solar volts, amps or wiring, so check both by eye before publishing the gap sentence. Scored 2, not 3, because the finding tells the buyer how to get the kit's rated watts but does not change which kit wins.",
+ "decides": "It confirms the FOSSiBOT F3600 Pro + 2 x SP400 Pro as the pick on solar input, with one instruction: wire the two panels in series. That gives 65.2 V and 12.3 A, about 802 W, inside 12-160 V and 20 A. In parallel the ceiling is about 652 W. The cap only bites in strong sun: at 75% of rating the parallel pair makes about 18.5 A, under the limit, so do not claim the 6.4-hour refill estimate gets longer in parallel. For the PECRON E3800LFP the reason is the opposite end of the window: its main solar ports need at least 32 V, and one PV300 works at about 36 V, so two in series (about 72 V) is the safer wiring. The BLUETTI Elite 400 stops at 60 V and 20 A, so its single 500 W panel fits but a second one cannot go in series. The Jackery HomePower 3600 Plus also stops at 60 V, with 12 A per port, so a second 500 X goes on the second port.",
+ "candidates": [
+  "FOSSiBOT F3600 Pro + 2 x SP400 Pro",
+  "PECRON E3800LFP + 2 x PV300",
+  "Jackery HomePower 3600 Plus + SolarSaga 500 X",
+  "BLUETTI Elite 400 + 500 W",
+  "EcoFlow DELTA Pro 3",
+  "Anker SOLIX F3800 Plus"
+ ],
+ "findings": [
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar input window (maker)",
+   "value": "2,000 W max, 12-160 V, XT90 to MC4",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT F3600 Pro + 400W Portable Solar Panel | Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Maker's words: '2000W Max. (12-160V)'. The page states no solar amp limit and no series or parallel advice."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar input current limit",
+   "value": "20 A",
+   "source": "https://us.best-batteries.com/power-stations/fossibot-f3600-pro/",
+   "source_title": "Fossibot F3600 Pro: power station - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Best Batteries' spec table: 2000 W, 12 to 160 V, 20 A. The same table lists an XT60 connector and 2 MPPT controllers, while FOSSiBOT's US page lists one XT90 solar input. The parallel arithmetic below assumes both panels feed that one XT90 port."
+  },
+  {
+   "product": "FOSSiBOT F3600 (older model, same XT90 connector)",
+   "label": "Maker's own explanation of the parallel cap",
+   "value": "Four SP420 panels: 1,676.8 W in series, 640 W in parallel",
+   "source": "https://eu.fossibot.com/blogs/news/how-to-connect-sp420",
+   "source_title": "How to Connect 4 pcs of SP420 Solar Panels to the FOSSiBOT F3600 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Maker's words: 'The maximum current of the XT90 interface of the F3600 supports 20A' and 'So the maximum input power that the F3600 can receive is 20A*32V=640W.' This is FOSSiBOT's calculation, not a measurement, and it is about the F3600, not the F3600 Pro."
+  },
+  {
+   "product": "FOSSiBOT F3600 / SP420",
+   "label": "Two panels in series (retailer's calculation)",
+   "value": "838.4 W",
+   "source": "https://www.geekbuying.com/geekgiz/?p=39472",
+   "source_title": "Charge FOSSiBOT F3600 Power Station with SP420 Solar Panel (Geekbuying)",
+   "read": "2026-12-30",
+   "note": "Geekbuying: 'connecting 2 SP420 solar panels still receives a max power of 32*2*13.1=838.4W.' Older station and older 420 W panel."
+  },
+  {
+   "product": "FOSSiBOT SP400 Pro",
+   "label": "Panel electrical figures",
+   "value": "32.6 V and 12.3 A at maximum power; 39.1 V open-circuit; 12.5 A short-circuit",
+   "source": "https://hybridenergy.lt/en/product/fossibot-sp400-pro-foldable-solar-panel-400-w/",
+   "source_title": "FOSSiBOT SP400 Pro foldable solar panel 400 W (Hybrid Energy)",
+   "read": "2026-12-30",
+   "note": "Best Batteries' SP400 Pro page, also opened, gives the same Vmp, Imp and Voc. FOSSiBOT's US panel page returned HTTP 429."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + 2 x SP400 Pro",
+   "label": "Two panels in series against two in parallel",
+   "value": "Series: about 802 W (65.2 V, 12.3 A, 78.2 V open-circuit). Parallel: capped at about 652 W",
+   "source": "https://us.best-batteries.com/power-stations/fossibot-f3600-pro/",
+   "source_title": "Fossibot F3600 Pro: power station - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Our arithmetic from the 20 A limit here and the SP400 Pro figures at Hybrid Energy. Series: 2 x 32.6 V x 12.3 A = 802 W. Parallel: 2 x 12.3 A = 24.6 A, held to 20 A x 32.6 V = 652 W, about 150 W or 19% less at full rated sun. The cap starts above about 81% of rated current (20 / 24.6), so in weaker sun the two wirings are close. Not measured."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Adding panels later: four SP400 Pro in series leave almost no voltage margin",
+   "value": "156.4 V open-circuit against a 160 V limit; three in series is 117.3 V",
+   "source": "https://eu.fossibot.com/blogs/news/fossibot-f3600-pro-faq",
+   "source_title": "FOSSiBOT F3600 Pro FAQ: Everything You Need to Know",
+   "read": "2026-12-30",
+   "note": "FOSSiBOT's FAQ: 'the voltage limit is 160V', with 4 x SP420 as its maximum. Our arithmetic for the SP400 Pro: 4 x 39.1 V = 156.4 V, 3.6 V (2.3%) under the limit at the panel's rated conditions. Cold raises panel voltage, so three in series is the safer string."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + 2 x SP400 Pro",
+   "label": "Cable needed",
+   "value": "MC4 to XT90 cable comes with the station; the panel's own MC4 to XT60 cable does not fit it",
+   "source": "https://hybridenergy.lt/en/product/fossibot-sp400-pro-foldable-solar-panel-400-w/",
+   "source_title": "FOSSiBOT SP400 Pro foldable solar panel 400 W (Hybrid Energy)",
+   "read": "2026-12-30",
+   "note": "Retailer's compatibility table: F3600 Pro 'Yes', by 'MC4 → XT90 (power station cable)'. An EU retailer, so check the US box contents."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + 2 x SP400 Pro",
+   "label": "Price and ship date",
+   "value": "$2,077.00; pre-order, restock expected January 10, 2027",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT F3600 Pro + 400W Portable Solar Panel | Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Variant 68307640287554. The page says the station and panels ship separately. The panel alone (SP400 Pro, $549) reads sold out in the US store feed today."
+  },
+  {
+   "product": "PECRON E3800LFP + 2 x PV300",
+   "label": "Solar input window (maker)",
+   "value": "3,000 W max: two XT60 ports, each 1,500 W, 32-150 V, 20 A",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-solar-generator-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Solar Generator 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Maker's words: '2*1500W XT60 port 32V-150V/20A Max'. Read through the store feed. The 2 x PV300 variant is $1,937.00, available, title says ships mid-January."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "Minimum panel voltage (manual)",
+   "value": "Working voltage (Vmp) above 32 V, open-circuit voltage under 150 V",
+   "source": "https://www.manualslib.com/manual/4375341/Pecron-E3800-Lfp.html",
+   "source_title": "PECRON E3800 LFP User Manual (ManualsLib copy)",
+   "read": "2026-12-30",
+   "note": "Manual's words: 'The VOC of a single solar panel should be less than 150V, and the VMP should be greater than 32V.' PECRON's own PDF opened only as unreadable binary, so this is the ManualsLib copy."
+  },
+  {
+   "product": "PECRON PV300 on the E3800LFP",
+   "label": "One panel against two in series",
+   "value": "One PV300: about 36 V working, 41.4 V open-circuit. Two in series: about 72 V working, 82.8 V open-circuit",
+   "source": "https://www.rvpartsgiant.com/blogs/blog/pecron-not-charging",
+   "source_title": "Pecron Not Charging? Fixes for Solar, AC & Car by Model (RV Parts Giant)",
+   "read": "2026-12-30",
+   "note": "RV Parts Giant: 'One PV300 clears the 32V minimum on the E2400LFP, E3600LFP and E3800LFP', and it calls two in series fine under the 150 V limit. The Camping Nerd's page, also opened, gives 36 V Vmp and 41.4 V Voc for the PV300. Our arithmetic: one panel, or two in parallel, clears the floor by only about 4 V."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "12 V panels do not start the main solar ports singly",
+   "value": "The main XT60 ports need at least 32 V",
+   "source": "https://thecampingnerd.com/pecron-portable-power-stations-connect-any-solar-panel/",
+   "source_title": "Pecron Solar Panels: Which One Fits Your Power Station (The Camping Nerd)",
+   "read": "2026-12-30",
+   "note": "The page says the XT60 inputs on the E3600LFP and E3800LFP need at least 32 V, so 12 V panels have to go in series. A single one can use the separate DC5521 input (12-30 V, 150 W max)."
+  },
+  {
+   "product": "general",
+   "label": "Heat lowers panel voltage",
+   "value": "'As the temperature rises, the panel generates less voltage'",
+   "source": "https://www.pecron.com/blogs/news/why-my-solar-panel-is-underperformed",
+   "source_title": "Why My Solar Panel Is Underperformed? (PECRON)",
+   "read": "2026-12-30",
+   "note": "PECRON's words. It supports wiring PV300s in series on the 32 V floor. No source gives a temperature at which a PV300 falls below 32 V, so do not state one."
+  },
+  {
+   "product": "BLUETTI Elite 400 + 500 W",
+   "label": "Solar input window (maker)",
+   "value": "1,000 W max, 12-60 V, 20 A max",
+   "source": "https://www.bluettipower.com/products/elite-400-500w",
+   "source_title": "BLUETTI Elite 400 + 500W",
+   "read": "2026-12-30",
+   "note": "Kit price $2,349.00 in the store feed. Page: orders placed on or after December 30 ship starting late February."
+  },
+  {
+   "product": "BLUETTI SORA 500 on the Elite 400",
+   "label": "Why a second 500 W panel cannot go in series",
+   "value": "One panel: 49.1 V open-circuit, fits 60 V. Two in series: 98.2 V, over the limit. Two in parallel: 24.4 A, capped at about 818 W",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review (Impulse Gamer)",
+   "read": "2026-12-30",
+   "note": "Panel figures from Impulse Gamer: 40.92 V, 12.22 A, 49.1 V open-circuit. Our arithmetic against BLUETTI's 12-60 V, 20 A: 2 x 49.1 = 98.2 V; 20 A x 40.92 V = 818 W."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Tested output",
+   "value": "About 400 W average from the 500 W panel",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review (Impulse Gamer)",
+   "read": "2026-12-30",
+   "note": "Impulse Gamer: 'During our testing, we averaged closer to 400 W', in Australian winter, connected to an Elite 300."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + SolarSaga 500 X",
+   "label": "Solar input window and panel voltage",
+   "value": "16-60 V, 12 A per port, 24 A for both ports, 1,000 W max. The 500 X is 48.5 V open-circuit, 41.7 V working",
+   "source": "https://thecampingnerd.com/jackery-explorer-solar-panels/",
+   "source_title": "Can You Use Any Solar Panel With a Jackery? What to Check (The Camping Nerd)",
+   "read": "2026-12-30",
+   "note": "Station Arena's page, also opened, gives the same 16-60 V, 12 A per port and 48.5 V. Our arithmetic: 41.7 V x 12 A = 500 W, so one 500 X fills one port; two in series would be 97 V, over 60 V."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + SolarSaga 500 X",
+   "label": "Price and ship dates",
+   "value": "$2,729.00; station ships by February 2, panel by March 1",
+   "source": "https://www.jackery.com/products/jackery-solar-generator-homepower-3600-plus",
+   "source_title": "Jackery Solar Generator HomePower 3600 Plus",
+   "read": "2026-12-30",
+   "note": "Variant 41939887751255, read through the store feed. Both parts are pre-orders."
+  },
+  {
+   "product": "EcoFlow DELTA Pro 3",
+   "label": "Two different solar ports (manual)",
+   "value": "High-PV: 30-150 V, 15 A, 1,600 W. Low-PV: 11-60 V, 20 A, 1,000 W",
+   "source": "https://manuals.ecoflow.com/au/product/delta-pro-3-portable-power-station?lang=en_US",
+   "source_title": "EcoFlow DELTA Pro 3 Portable Power Station User Manual",
+   "read": "2026-12-30",
+   "note": "Australian manual page. For series, EcoFlow says total open-circuit voltage must not exceed the port's maximum; for parallel, total current should be 'CLOSE TO' the port's maximum input current."
+  },
+  {
+   "product": "Anker SOLIX F3800 Plus",
+   "label": "Solar input window and wiring (cited rival page)",
+   "value": "Two inputs, each 11-165 V, 17 A, 1,600 W",
+   "source": "https://www.ankersolix.com/f3800-plus",
+   "source_title": "F3800 Plus Portable Power Station - Anker SOLIX US",
+   "read": "2026-12-30",
+   "note": "The nearest any cited page I opened comes to this angle: 'Connect up to eight 400W panels in series'. It gives no parallel penalty."
+  }
+ ],
+ "unsourced": [
+  "A measured watt figure for two SP400 Pro panels on the F3600 Pro, in series or in parallel. Best Batteries says the 2,000 W solar ceiling has never been independently verified; the Guru3D review returned HTTP 403.",
+  "FOSSiBOT's own amp limit for the F3600 Pro on a page I could open. A search summary attributed 'under 20A' to fossibot.com's F3600 Pro kit page, but that page returned HTTP 429 on every try, so 20 A rests on Best Batteries plus FOSSiBOT's own XT90 article for the older F3600.",
+  "Whether the US F3600 Pro has one or two solar inputs. FOSSiBOT's US page lists one XT90 to MC4 input; Best Batteries lists 2 MPPT controllers. If a second port exists, one panel per port would avoid the parallel cap.",
+  "The solar sections of the FOSSiBOT, PECRON and Jackery PDF manuals. The PDFs opened as unreadable binary, and the text-extraction command needed an approval this job did not have.",
+  "A temperature coefficient for the SP400 Pro or PV300, which would give the exact cold voltage of four SP400 Pro in series and the hot working voltage of one PV300.",
+  "PECRON's own PV300 electrical figures. The PV300 manual PDF was unreadable; the 36 V and 41.4 V figures come from RV Parts Giant and The Camping Nerd, and search summaries of other sellers gave 33 V and 34.5 V working.",
+  "Solar input text on the two cited DELTA Pro 3 pages (us.ecoflow.com and shopsolarkits.com). Both returned HTTP 429 on every fetch; only their store-feed text was read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 108,
+  "cost_usd_list": 3.4957548
+ }
+}

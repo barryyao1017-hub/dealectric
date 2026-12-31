@@ -1,0 +1,263 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the LoadAware premium depends on the car plug: on Autel's store on 2026-12-31 the LoadAware costs $170 more than the AC Single in J1772 ($609 vs $439), but only $20 more than the AC Lite in NACS ($619 vs $599), and the Lite needs separately bought hardware to follow the house's load.",
+ "standout": 2,
+ "standout_why": "Compared with these ChatGPT results: the Autel store pages for the AC Lite J1772 and AC Single LoadAware J1772 (specs opened), the Autel store listings for the AC Lite NACS, AC Single LoadAware NACS, AC Single and AC Elite (price and short description only), Autel's Single CT blog, autelenergy.us full lineup, autelenergy.com AC Elite, and innovativeautomotives.com. Each listing gives its own price, and the AC Lite page itself says ALM needs additional hardware, so the raw parts are public. None of the pages opened sets the four families side by side by connector. The Single CT blog lists the J1772 prices and does not compare the models. Innovative Automotive covers only Elite and Lite and says the evidence on load management is thin. ChatGPT's own answer quotes the $170 gap, which is the J1772 gap only, and marks the Lite as having no load management without saying it is supported with extra hardware. Not 3, because it changes the pick for NACS cars, not for every shopper. Not compared: the LoadAware-vs-Emporia-vs-Wallbox blog, the excess-solar blog, the Autel collection page and the autelenergy.us Elite product pages (not opened, or HTTP 429).",
+ "decides": "Splits the pick by the car's inlet. J1772 car with spare panel capacity: AC Single 50A at $439 is the lowest-priced of the four 50 A families on Autel's store and carries a 5-year label. NACS car wanting a native plug: LoadAware NACS at $619 beats AC Lite NACS at $599, because $20 adds two included current sensors and a 5-year instead of 3-year charger warranty. NACS car on the lowest budget: a J1772 AC Single plus a UL 2252 J1772-to-NACS adapter is $439.00 + $45.99 = $484.99, which is $134.01 below the LoadAware NACS, so the LoadAware wins only if the buyer wants load management or no adapter. Full panel, either plug: LoadAware. On a 60 A breaker the LoadAware and the AC Lite are both 48 A chargers, so the 50 A on the box should not decide it. AC Elite wins only for its separate holster or looks. All store prices are sale prices; Autel's sale page gives an end time of 2027-01-02 04:00 -0500.",
+ "candidates": [
+  "Autel AC Single 50A (J1772)",
+  "Autel AC Single LoadAware 50A (J1772)",
+  "Autel AC Single LoadAware 50A (NACS)",
+  "Autel AC Lite 50A (J1772)",
+  "Autel AC Lite 50A (NACS)",
+  "Autel AC Elite 50A (J1772)",
+  "Autel AC Lite 40A plug-in (J1772)",
+  "Lectron J1772 to Tesla (NACS) Adapter 80A UL 2252"
+ ],
+ "findings": [
+  {
+   "product": "Autel AC Single LoadAware 50A (NACS)",
+   "label": "Store price, NACS",
+   "value": "$619.00",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired NACS Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock; compare-at $836. $619 - $599 = $20 more than the AC Lite NACS. At compare-at prices the gap would be $836 - $749 = $87. Our record's cart-tested price through our link is $588.05 (DEALECTRIC5, tested 2026-12-28, from the job brief); use the slug autel-ac-single-loadaware-50a-dual-ct-nacs."
+  },
+  {
+   "product": "Autel AC Lite 50A (NACS)",
+   "label": "Store price, NACS",
+   "value": "$599.00",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-12kw-ev-charger-nacs",
+   "source_title": "AC Lite 50A Hardwired NACS Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock; compare-at $749. $150 more than the J1772 Lite at $449. No Dealectric record and no cart test of our code on this variant."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A (J1772)",
+   "label": "Store price, J1772",
+   "value": "$609.00",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock; compare-at $825. $609 - $439 = $170 more than the AC Single; $609 - $449 = $160 more than the AC Lite. NACS adds only $10 on this model."
+  },
+  {
+   "product": "Autel AC Single 50A (J1772)",
+   "label": "Store price",
+   "value": "$439.00",
+   "source": "https://store.autelenergy.com/products/ac-single-charger-50a-ev-charger",
+   "source_title": "AC Single 50A Hardwired J1772 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock; one variant; compare-at $599. A storecheck search for NACS on Autel's store returned NACS versions of the AC Lite and LoadAware only. No Dealectric record and no cart test of our code."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "Store price",
+   "value": "$449.00 (Dark Gray, Silver); $459.00 (Wood Grain, Sierra Blue)",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock. Record slug autel-ac-lite-home-50a-hardwired-j1772 carries the cart-tested code price."
+  },
+  {
+   "product": "Autel AC Elite 50A (J1772)",
+   "label": "Store price",
+   "value": "$459.00 in-body holster; $479.00 separate holster",
+   "source": "https://store.autelenergy.com/products/ac-elite-home-50a-ev-charger",
+   "source_title": "AC Elite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; both variants in stock. $10 more than the Lite for the in-body version, $30 more for the separate holster."
+  },
+  {
+   "product": "Autel AC Lite 40A plug-in (J1772)",
+   "label": "Store price",
+   "value": "$409.00",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-40a-ev-charger",
+   "source_title": "AC Lite 40A Plug-In J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py search; in stock. The only plug-in model (NEMA 14-50) the storecheck searches returned."
+  },
+  {
+   "product": "Lectron J1772 to Tesla (NACS) Adapter 80A UL 2252",
+   "label": "Cost of putting a J1772 Autel on a NACS car",
+   "value": "$45.99",
+   "source": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp",
+   "source_title": "Lectron J1772 to Tesla (NACS) EV Adapter | 240V | 80 Amp | UL 2252 Certified",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py; in stock; rated 80 A at 240 V AC. AC Single $439.00 + $45.99 = $484.99: $114.01 under the AC Lite NACS and $134.01 under the LoadAware NACS. Record slug lectron-j1772-to-nacs-80a-ul2252."
+  },
+  {
+   "product": "general",
+   "label": "Autel's own advice on adapter or native NACS",
+   "value": "Says owners of a J1772 charger do not need to replace it and can use a UL 2252 J1772-to-NACS adapter for everyday Level 2 charging; suggests native NACS for a new charger if a NACS car is planned within 2-3 years",
+   "source": "https://store.autelenergy.com/blogs/blog/nacs-to-j1772-j1772-to-nacs-adapters-home-charging-guide",
+   "source_title": "NACS to J1772 & J1772 to NACS Adapters Explained: How to Safely Charge Any 2027 EV at Home",
+   "read": "2026-12-31",
+   "note": "Maker's blog, not one of the results ChatGPT got. Its product cards list the same prices, including AC Lite NACS $599 and LoadAware NACS $619."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "What 'load management' means on this model",
+   "value": "ALM & DLB Supported; Additional Hardware Required for ALM",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger?variant=47561361457472",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Autel defines ALM as adjusting charging to available home power, which needs compatible additional hardware. DLB only shares power between Autel chargers and needs no extra hardware, so DLB alone does nothing about an air conditioner or dryer. Read on the J1772 listing; the NACS listing's spec table could not be opened."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A (J1772)",
+   "label": "What 'load management' means on this model",
+   "value": "Two 200 A CT sensors included and wired to the charger; keeps balancing without Wi-Fi once configured",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct?variant=68269914587456",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Must be enabled in the Autel Charge app during setup. Sensor cables are 16.4 ft (5 m), extendable to 98 ft (30 m) with third-party cable. Maker's claim; no independent test was found."
+  },
+  {
+   "product": "Autel AC Elite 50A (J1772)",
+   "label": "What 'load management' means on this model",
+   "value": "Autel advertises Adaptive Load Management that shares power between loads in the home",
+   "source": "https://www.autelenergy.com/global/product/ac-elite",
+   "source_title": "MaxiCharger AC Elite",
+   "read": "2026-12-31",
+   "note": "Autel's global product page; it states no meter or sensor requirement. Do not present it as included hardware. Innovative Automotive says Autel names ALM and DLB without describing what they do."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A (J1772)",
+   "label": "Real output by breaker",
+   "value": "60 A breaker: 48 A; 70 A breaker: 50 A",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct?variant=68269914587456",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Arithmetic: 48 A x 240 V = 11.5 kW; 50 A x 240 V = 12 kW, a 4% difference. Hardware limit settings are 16/24/32/40/48/50 A; the app sets 6-50 A within that limit."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "Real output by breaker",
+   "value": "Breaker options 20-70 A, sized at 125% of maximum load; 48 A setting gives up to 11.5 kW at 240 V",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger?variant=47561361457472",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Arithmetic: 50 A x 1.25 = 62.5 A, so the next listed option is 70 A; 48 A x 1.25 = 60 A. Same result as the LoadAware. The page does not itself name the breaker for 50 A."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A (J1772)",
+   "label": "Warranty by part",
+   "value": "5 years on the main charger (replacement); 3 years on the CT sensors",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "The page does not state a term for the cable or the wiring box. ChatGPT's answer gave only the 5-year charger term. The NACS listing carries the same 5-year/3-year wording."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "Warranty",
+   "value": "3 years",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger?variant=47561361457472",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "The same page shows a site-wide '5-Year Warranty' badge in the footer; the product spec says 3 years."
+  },
+  {
+   "product": "Autel AC Elite 50A (J1772)",
+   "label": "Warranty",
+   "value": "3-year warranty",
+   "source": "https://www.autelenergy.com/global/product/ac-elite",
+   "source_title": "MaxiCharger AC Elite",
+   "read": "2026-12-31",
+   "note": "From Autel's global product page. Innovative Automotive also reports a 3-year limited warranty across the Elite and Lite Home pages it checked."
+  },
+  {
+   "product": "Autel AC Single 50A (J1772)",
+   "label": "Warranty",
+   "value": "5-Year Warranty label",
+   "source": "https://store.autelenergy.com/pages/autelenergy-christmas-sales",
+   "source_title": "Christmas EV Charger Sale",
+   "read": "2026-12-31",
+   "note": "Taken from Autel's sale page, not from the AC Single spec table, which could not be opened."
+  },
+  {
+   "product": "general",
+   "label": "Warranty policy conflicts with the 5-year label",
+   "value": "Policy page says home EV chargers are covered for 36 months and accessories for 12 months",
+   "source": "https://store.autelenergy.com/pages/warranty-policy",
+   "source_title": "Autel warranty policy",
+   "read": "2026-12-31",
+   "note": "The policy has no per-model table and does not mention the 5-year term. Coverage is for the original consumer purchaser. Practical advice: save the product page showing 5 years with the receipt."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A (J1772)",
+   "label": "Operating heat range against full-output range",
+   "value": "Runs -40 to 131 °F, but output derates above 113 °F",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct?variant=68269914587456",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "The 131 °F figure is an operating limit, not a full-power limit. ChatGPT's answer already mentions the 113 °F derating. Enclosure on this page: NEMA 4X / IP54."
+  },
+  {
+   "product": "Autel AC Elite 50A (J1772)",
+   "label": "Operating heat range against full-output range",
+   "value": "Claims full-power charging from -40 °F to 131 °F",
+   "source": "https://www.autelenergy.com/global/product/ac-elite",
+   "source_title": "MaxiCharger AC Elite",
+   "read": "2026-12-31",
+   "note": "Maker's claim, stated as full power, so it is not the same measure as the LoadAware's operating range."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "Heat test by a named reviewer",
+   "value": "Kept charging without derating at 153.5 °F",
+   "source": "https://evchargingstations.com/chargerreviews/autel-maxicharger-lite-50-amp/",
+   "source_title": "Autel MaxiCharger Lite 50-Amp EV Charging Station Review",
+   "read": "2026-12-31",
+   "note": "Tom Moloughney's heat-lamp test: 121.5 °F before charging, 153.5 °F peak. Autel's own Lite page gives an operating range of -40 to 131 °F and an IP65 / NEMA 4X enclosure."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772)",
+   "label": "Score and cold-cable test",
+   "value": "83 points, 4.15 of 5 stars; failed the cold-cable test at -16 °F",
+   "source": "https://evchargingstations.com/chargerreviews/autel-maxicharger-lite-50-amp/",
+   "source_title": "Autel MaxiCharger Lite 50-Amp EV Charging Station Review",
+   "read": "2026-12-31",
+   "note": "Tom Moloughney's ChargerRater. The score belongs to the 50 A Lite only; do not carry it over to the Elite, Single, LoadAware or the 40 A plug-in."
+  },
+  {
+   "product": "Autel AC Elite 50A (J1772)",
+   "label": "Difference from the AC Lite",
+   "value": "Only the front glass panel, which is cosmetic and not a touchscreen",
+   "source": "https://insideevs.com/reviews/702737/autel-maxicharger-lite-review/",
+   "source_title": "Autel MaxiCharger 50-A Lite Review: Is This The EV Charger For You?",
+   "read": "2026-12-31",
+   "note": "InsideEVs reports that Autel now includes all the same features in the Lite. The store also sells an Elite variant with a separate holster."
+  },
+  {
+   "product": "general",
+   "label": "When these prices end",
+   "value": "Autel's sale page gives an end time of 2027-01-02 04:00 -0500",
+   "source": "https://store.autelenergy.com/pages/autelenergy-christmas-sales",
+   "source_title": "Christmas EV Charger Sale",
+   "read": "2026-12-31",
+   "note": "The listed gaps are sale-price gaps. The same page says a 5% email code cannot be combined with the automatic $60 off $1,000 or $100 off $1,500 offers."
+  }
+ ],
+ "unsourced": [
+  "AC Single 50A spec table (load-management support, whether CT sensors can be added later, breaker line, derating, enclosure rating, certification): the store page returned HTTP 429 on every WebFetch attempt; only its price and short description were read through storecheck.py. Do not state that sensors can or cannot be added to it.",
+  "AC Elite 50A store spec table (ALM hardware, breaker line, enclosure rating): HTTP 429 on every attempt; the Elite facts above come from Autel's global page and InsideEVs.",
+  "AC Lite NACS and LoadAware NACS full spec tables: HTTP 429; only price and description were read. A search summary mentioned 2 x 100 A sensors on the NACS LoadAware against 200 A on the J1772 page; the NACS page could not be opened to check, so do not state a sensor rating for the NACS version.",
+  "Which meter or kit the AC Lite needs for ALM in the US, and its price: looked on the Lite page, in storecheck searches of Autel's store and in web searches; only European manuals naming Eastron meters turned up, in search summaries.",
+  "Autel manuals (AC Lite V2, AC Elite Residential v2.1) and the DLB/ALM guide: downloaded as PDFs, but WebFetch could not decode them and running pdftotext needed an approval this job did not have. The LoadAware manual, CT guide and load-management setup guide were not opened. Nothing above is taken from a manual.",
+  "What the LoadAware does if a CT sensor is disconnected or fails: the product page and Autel's Single CT blog do not say.",
+  "An independent test of the AC Single or the LoadAware: two extended searches returned only Autel pages, retailers and a 9to5Toys deal post.",
+  "Amazon prices for the LoadAware (B0HLK2KBV3, B0HLKB9J1S): amzcheck.py was blocked.",
+  "ENERGY STAR status by exact model: the product finder pages returned no fields and the PDF export could not be decoded.",
+  "Whether DEALECTRIC5 works on the AC Single 50A, AC Elite 50A or AC Lite NACS: the job brief shows no cart test for them."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 112,
+  "cost_usd_list": 4.311074699999999
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states how many of each panel's 100 watts reach a 12 V battery through a basic PWM controller: about 66 W from the HQST, 77 W from the JJN 10-busbar panel and 60 W from the Callsun (our arithmetic from published current, at Victron's 13.5 V operating point).",
+ "standout": 2,
+ "standout_why": "Compared against Off Grid Ninja (cited), GearRanking's HQST page (cited), its Callsun, Renogy, JJN, ECO-WORTHY and Newpowa pages, its 27-panel ranking and its Newpowa vs Renogy page, plus Own Your Watts (3 pages), SolarReviews and Solar Gen Advisor. Off Grid Ninja comes closest. It lists each panel's voltage and current, says PWM wastes the extra voltage, and says Callsun and the Renogy bifacial suit MPPT better. It gives no delivered watts for any panel, and its price per watt divides by the 100 W label. GearRanking prints voltage and current for several panels and says the JJN and Newpowa work with a basic PWM controller, but gives no delivered watts. Solar Gen Advisor puts the PWM/MPPT difference at 'a few watts' at 100 W. SolarReviews never mentions PWM. Cell versus panel efficiency is not a gap, because GearRanking and Own Your Watts already cover it. Not scored 3 because the principle is already on a cited page and the HQST pick survives.",
+ "decides": "It confirms the HQST as the value pick and changes the order behind it. With MPPT, which draws the full rating, the HQST wins on price: $59.99 against $75 for the JJNSOLAR P-Type and $74.99 for the Callsun. With a basic PWM controller, the JJN's higher current closes the gap. Panel plus Renogy's $32.99 PWM controller costs about $1.40 per delivered watt for both HQST and JJN, and the JJN delivers about 11 W more. The Callsun, ChatGPT's third pick, falls to about $1.81. So JJN honestly wins the segment 'one panel on a cheap PWM controller, most watts into a 12 V battery'. That rests on matching GearRanking's JJN spec table to the P-Type sold on JJNSOLAR's store, so confirm the label values before publishing. All delivered watts are calculated, not tested.",
+ "candidates": [
+  "HQST 100W 9BB (HSP100DL-36)",
+  "JJNSOLAR 100W P-Type",
+  "JJNSOLAR 100W N-Type",
+  "Callsun 100W N-Type 16BB",
+  "Renogy 100W N-Type (RSP100DC)",
+  "Renogy 100W N-Type Bifacial",
+  "ECO-WORTHY 100W N-Type",
+  "Rich Solar MEGA 100 (2026)",
+  "Newpowa 100W Bifacial"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Why a PWM controller does not deliver 100 W",
+   "value": "The array's voltage is pulled down to near that of the battery",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Which solar charge controller: PWM or MPPT? - Victron Energy",
+   "read": "2026-12-30",
+   "note": "Victron calls PWM a good low-cost solution for small systems only, when cell temperature is moderate to high (45 to 75 °C)."
+  },
+  {
+   "product": "general",
+   "label": "Worked example: 100 W panel on PWM vs MPPT",
+   "value": "81 W on PWM vs 100 W on MPPT at 25 °C cell temperature; about 77 W for both at 75 °C",
+   "source": "https://offgridninja.com/blog/best-solar-charge-controllers",
+   "source_title": "Best Charge Controllers for Solar Panels (MPPT vs PWM) - Off Grid Ninja",
+   "read": "2026-12-30",
+   "note": "Off Grid Ninja reporting Victron's calculation for an 18 V, 5.56 A panel on a 13 V battery, with 0.5 V lost, so the panel runs at 13.5 V. WattBuild quotes the same line: '13.5 V x 6 A = 81 W'. This is a calculation, not a field test. The page was not in ChatGPT's results."
+  },
+  {
+   "product": "general",
+   "label": "Method for the delivered-watt rows",
+   "value": "Published current at maximum power (Imp) × 13.5 V",
+   "source": "https://www.wattbuild.com/topics/a-pwm-charge-controller-runs-solar-panels-at-about-battery-voltage",
+   "source_title": "A PWM charge controller runs solar panels at about battery voltage, not their best voltage - WattBuild",
+   "read": "2026-12-30",
+   "note": "Our arithmetic using Victron's 13.5 V operating point. Imp gives the low end, because current rises slightly below the maximum-power voltage. Short-circuit current (Isc) × 13.5 V gives the ceiling. 25 °C cells, full sun; real output is lower."
+  },
+  {
+   "product": "HQST 100W 9BB (HSP100DL-36)",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 66 W (ceiling 70 W)",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) - Off Grid Ninja",
+   "read": "2026-12-30",
+   "note": "Vmp 20.4 V, Imp 4.91 A, Voc 24.3 V, Isc 5.21 A. 4.91 × 13.5 = 66.3 W; 5.21 × 13.5 = 70.3 W. GearRanking lists 20.4 V and 4.9 A."
+  },
+  {
+   "product": "HQST 100W 9BB (HSP100DL-36)",
+   "label": "Price today",
+   "value": "$59.99, available",
+   "source": "https://hqsolarpower.com/products/100-watt-12-volt-9bb-cell-monocrystalline-solar-panel",
+   "source_title": "HQST 100W 12V 9BB Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool; compare-at $109.99, no sale end date in the data. $0.60 per rated watt; $59.99 / 66.3 W = $0.90 per PWM-delivered watt."
+  },
+  {
+   "product": "JJN 100W 12V Rigid (10BB, half-cut)",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 77 W (ceiling 86 W)",
+   "source": "https://www.gearranking.com/rigid-solar-panels/jjn-100w-rigid/",
+   "source_title": "JJN 100W 12V Rigid review - GearRanking",
+   "read": "2026-12-30",
+   "note": "Vmp 17.5 V, Imp 5.7 A, Voc 20.8 V, Isc 6.4 A. 5.7 × 13.5 = 77.0 W; 6.4 × 13.5 = 86.4 W. GearRanking says it 'works with a basic PWM controller on a 12 V battery'. The review covers Amazon ASIN B09V4ZDJTJ. We match it to JJNSOLAR's P-Type because both list half-cut cells and a 30-year performance warranty; the store's own electrical table was not read."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Price today",
+   "value": "$75.00 for one panel, available; 2, 3 and 4 packs sold out",
+   "source": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs",
+   "source_title": "100W P-Type Solar Panels - JJNSOLAR",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool, variant 100Wx1. $75.00 / 77.0 W = $0.97 per PWM-delivered watt. DEALECTRIC6 (8%) would make it $69.00, or $0.90, but the code was not cart-tested on this panel here."
+  },
+  {
+   "product": "JJNSOLAR 100W N-Type",
+   "label": "Price today",
+   "value": "$79.00 for one panel, available; 2, 3 and 4 packs sold out",
+   "source": "https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs",
+   "source_title": "100W N-Type Solar Panels - JJNSOLAR",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool, variant 100Wx1. The store claims 25% efficiency. No delivered-watt figure given, because its electrical table could not be opened (see unsourced)."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 60 W (ceiling 63 W)",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) - Off Grid Ninja",
+   "read": "2026-12-30",
+   "note": "Vmp 22.68 V, Imp 4.41 A, Voc 26.02 V, Isc 4.63 A. 4.41 × 13.5 = 59.5 W; 4.63 × 13.5 = 62.5 W. Off Grid Ninja says its voltage suits MPPT better than PWM."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Price today",
+   "value": "$74.99 for one panel, shown as available",
+   "source": "https://callsunsolar.com/products/100watt-solar-panel-n-type-16bb",
+   "source_title": "100W N-Type Solar Panel - Callsun Solar",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool. $74.99 / 59.5 W = $1.26 per PWM-delivered watt. ChatGPT called it backordered; the product page would not open, so re-check for a ship-date notice."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Product warranty, which ChatGPT marked 'Unconfirmed'",
+   "value": "10 years workmanship, original buyer from callsunsolar.com only",
+   "source": "https://callsunsolar.com/pages/warranty",
+   "source_title": "Warranty - Callsun Solar",
+   "read": "2026-12-30",
+   "note": "Models CS100W-TCB1V1-US, TCB2V1-US and TCB4V1-US. Not transferable; the buyer pays return shipping after 30 days."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB",
+   "label": "Output guaranteed at year 25",
+   "value": "84.5% of rated power",
+   "source": "https://callsunsolar.com/products/100watt-solar-panel-n-type-16bb",
+   "source_title": "100W N-Type Solar Panel - Callsun Solar",
+   "read": "2026-12-30",
+   "note": "Maker's claim, from the store product text. HQST and Renogy guarantee 80% at 25 years (GearRanking), so on 100 W the difference is 4.5 W in year 25."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 68 W (ceiling 72 W)",
+   "source": "https://www.sprinterstore.com/100-watt-12-volt-16bb-n-type-monocrystalline-solar-panel",
+   "source_title": "Renogy 100 Watt 12 Volt 16BB N-Type Solar Panel - Sprinter Store",
+   "read": "2026-12-30",
+   "note": "Vmp 19.97 V, Imp 5.01 A, Voc 22.79 V, Isc 5.31 A. 5.01 × 13.5 = 67.6 W; 5.31 × 13.5 = 71.7 W. Off Grid Ninja lists the same values from Renogy's datasheet."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Price today",
+   "value": "$109.99 for one panel; $189.99 for two; $363.99 for four",
+   "source": "https://www.renogy.com/products/renogy-n-type-solar-panel",
+   "source_title": "100/175/200W N-Type Solar Panel - Renogy",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool. $109.99 / 67.6 W = $1.63 per PWM-delivered watt. ChatGPT showed $82.34 from Off Grid Stores."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 57 W (ceiling 60 W), front side",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026) - Off Grid Ninja",
+   "read": "2026-12-30",
+   "note": "Vmp 23.6 V, Imp 4.24 A, Isc 4.45 A. 4.24 × 13.5 = 57.2 W. Renogy's store price today is $111.99 (renogy.com/products/100-200w-n-type-bifacial-solar-panel, store check tool)."
+  },
+  {
+   "product": "Rich Solar MEGA 100 (2026)",
+   "label": "Watts into a 12 V battery through PWM, and price",
+   "value": "About 77 W (ceiling 81 W); $119.99, single panel sold out",
+   "source": "https://richsolar.com/products/mega-100-100w-12v-n-type-topcon-solar-panel",
+   "source_title": "MEGA 100 2026 | 100 Watt Solar Panel - Rich Solar",
+   "read": "2026-12-30",
+   "note": "Maker's table: Vmp 17.6 V, Imp 5.68 A, Isc 5.98 A, module efficiency 20.0%, tolerance 0 to +5%. 5.68 × 13.5 = 76.7 W. The 2-panel variant ($239.99) is available. Off Grid Ninja's top pick."
+  },
+  {
+   "product": "Newpowa 100W Bifacial",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 78 W (ceiling 84 W), front side",
+   "source": "https://www.gearranking.com/rigid-solar-panels/newpowa-100w-bifacial-rigid/",
+   "source_title": "Newpowa 100W Bifacial 12V review - GearRanking",
+   "read": "2026-12-30",
+   "note": "Vmp 17.1 V, Imp 5.8 A, Isc 6.2 A. 5.8 × 13.5 = 78.3 W. GearRanking lists $69.99 at Amazon but says that price was checked 2026-10-26, so do not quote it as today's. 2-year warranty."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Watts into a 12 V battery through PWM",
+   "value": "About 67 W",
+   "source": "https://www.eco-worthy.com/products/400w-12v-4-100w-panel-off-grid-solar-panel-kits-with-1-2kwh-lithium-battery",
+   "source_title": "ECO-WORTHY 400W 12V (4x100W) Off Grid Solar Kit",
+   "read": "2026-12-30",
+   "note": "From the kit listing's 100 W panel table (store check tool): Vmp 20.2 V, maximum current 4.95 A, tolerance ±3%. 4.95 × 13.5 = 66.8 W. Off Grid Ninja lists 19.5 V for the single panel, so ECO-WORTHY's figures may not describe one identical panel."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Price today",
+   "value": "$89.00 for one, $169.00 for two, $279.00 for four",
+   "source": "https://www.eco-worthy.com/products/bifacial-100w-12v-monocrystalline-solar-panel",
+   "source_title": "ECO-WORTHY 100W 18V Monocrystalline N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool, available. $89 / 66.8 W = $1.33 per PWM-delivered watt. Own Your Watts reads ECO-WORTHY's warranty as 1 year with no output warranty."
+  },
+  {
+   "product": "general",
+   "label": "Price of the PWM controller",
+   "value": "$32.99 (Renogy Wanderer Li 30A PWM)",
+   "source": "https://www.renogy.com/products/wanderer-li-30a-pwm-charge-controller",
+   "source_title": "Wanderer Li 30A PWM Charge Controller - Renogy",
+   "read": "2026-12-30",
+   "note": "Panel plus this controller, per delivered watt: HQST $92.98 / 66.3 W = $1.40; JJNSOLAR P-Type $107.99 / 77.0 W = $1.40; Callsun $107.98 / 59.5 W = $1.81; Renogy N-Type $142.98 / 67.6 W = $2.11."
+  },
+  {
+   "product": "general",
+   "label": "Price of the MPPT controller, and what it changes",
+   "value": "$87.99 (Renogy Rover Li, 20 A), $55 more than the PWM model",
+   "source": "https://www.renogy.com/products/rover-li-40-amp-mppt-solar-charge-controller",
+   "source_title": "Rover Li 20/30/40 Amp MPPT Solar Charge Controller - Renogy",
+   "read": "2026-12-30",
+   "note": "The store check tool shows the lowest variant price; Off Grid Ninja names the 20A at $87.99. Renogy claims 98% peak conversion, so any 100 W panel yields about 98 W at best. Panel plus this controller: HQST $147.98 / 98 W = $1.51; Callsun $162.98 = $1.66; JJNSOLAR P-Type $162.99 = $1.66; Renogy N-Type $197.98 = $2.02."
+  },
+  {
+   "product": "general",
+   "label": "Advertised cell efficiency vs whole-panel efficiency (secondary, already on rival pages)",
+   "value": "HQST 23% cell, 17.7% panel; Renogy N-Type 25% cell, 20.0% panel; Callsun 25% cell, 22% panel; JJN 100W 12V Rigid 17.9% panel",
+   "source": "https://www.gearranking.com/rigid-solar-panels/small/",
+   "source_title": "Best 100W Rigid Solar Panels 2026: 27 Ranked - GearRanking",
+   "read": "2026-12-30",
+   "note": "Panel figures are GearRanking's (rated power over area), except Renogy's 20.0% datasheet value on GearRanking's Renogy page. HQST and Renogy cell figures come from GearRanking's product pages; Callsun's 25% is from its store. Efficiency affects size, not watts, since every panel here is rated 100 W."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 100W N-Type voltage and current: search results repeatedly quoted JJNSOLAR's own pages at 17.5 V and 5.72 A (20.8 V open-circuit, 6.42 A short-circuit). The live product page returned HTTP 429 on every try, the older listings returned 404, and Amazon returned 503. If confirmed, it would deliver about 77 W through PWM. Check the label or page before publishing.",
+  "JJNSOLAR 100W P-Type electrical table on JJNSOLAR's own store: HTTP 429. The figures used are GearRanking's for the matching Amazon listing.",
+  "JJNSOLAR 100W warranty from the maker's own warranty terms: the FAQ page gives no length. GearRanking says 5 years workmanship on the 10-busbar panel; SolarReviews says 18 months on an older 9-busbar JJN panel.",
+  "A measured PWM vs MPPT test on any of these exact panels: no opened page had one, so every delivered-watt figure is calculated.",
+  "Victron's white paper PDF: downloaded, but its text could not be extracted here. The 81 W example is cited through Off Grid Ninja and WattBuild.",
+  "Amazon prices: the price check was blocked on the one ASIN tried (JJN B0DHWVDP1D), so no Amazon price is reported as read today.",
+  "Callsun backorder or ship date, and an HQST sale end date: both product pages returned HTTP 429; the store data shows both as available.",
+  "ECO-WORTHY's current rating on its single-panel page: the page returned HTTP 429, and Off Grid Ninja does not list it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 129,
+  "cost_usd_list": 4.4219986
+ }
+}

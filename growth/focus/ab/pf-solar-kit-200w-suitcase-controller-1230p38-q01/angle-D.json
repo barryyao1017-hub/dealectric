@@ -1,0 +1,176 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got that I could read states that a PWM suitcase delivers roughly its panel's rated amps (Imp), not its 200 W, so Renogy's 11.05 A panel puts only about 147 W into a 13.3 V battery and Rich Solar's 11.2 A panel, $127 dearer, about 149 W.",
+ "standout": 2,
+ "standout_why": "I read four rival pages or feeds. ACOPOWER's PTK listing claims MPPT makes 10-20% more than PWM but gives no amps in the text returned. The ZOUPW listing text, cut off by the tool, says only '20A PWM controller' in the part I could read. Rich Solar's kit page lists Imp 11.2 A but never says that figure sets the PWM charge rate. ACOPOWER's HY-PLK-200W20A page lists no Vmp or Imp. ChatGPT's own answer gave 9-11 A for PWM and 11-14 A for MPPT as unsourced estimates, with no mechanism and no per-model figure. Best Batteries, which is not in ChatGPT's results, explains the mechanism for the OLDER Renogy suitcase (20.4 V, 9.82 A) but gives no watt figure. Not scored 3 for two reasons: ChatGPT already had the rough range, and the cited Renogy product page, Renogy FAQ, Home Depot page and Camping World product details could not be read, so the gap is unproven against those four.",
+ "decides": "It supports Renogy's 200 W N-type suitcase as the PWM pick. Its rated current is within 0.15 A of Rich Solar's kit, at $322.99 against $449.99 on the makers' stores. It is about 0.95 A above the ACOPOWER PLK's reseller-listed 10.1 A. A 20 A controller label does not separate these kits, because each panel supplies only 10-11 A. The ACOPOWER PTK ($399) honestly wins the segment for the most charge from 200 W, because its maker claims MPPT. That claim is ACOPOWER's own and I found no test of it. Morningstar says the MPPT gain is greatest in cold climates and shrinks in hot ones, so a hot-weather camper gets less for the extra $76 over Renogy. If the suitcase will feed a power station, the attached controller is the wrong path: use the panel's direct connection, or buy a panel without a controller.",
+ "candidates": [
+  "Renogy 200W 12V N-Type Portable Suitcase Kit with 20A PWM Controller (RNG-KIT-STCS200DC-VOY20)",
+  "ACOPOWER PTK 200W Briefcase Kit (HY-PTK-2X100)",
+  "ACOPOWER PLK 200W Lightweight Kit (HY-PLK-200W20A)",
+  "Rich Solar MEGA 200 Portable Briefcase Charging Kit"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What a PWM controller does to the panel",
+   "value": "\"The PWM controller is in essence a switch that connects a solar array to a battery.\" \"The result is that the voltage of the array will be pulled down to near that of the battery.\"",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-PWM-or-mppt/",
+   "source_title": "Which solar charge controller: PWM or MPPT? (Victron Energy)",
+   "read": "2026-12-30",
+   "note": "Quoted through the page-reading tool. Victron also calls PWM 'a good low cost solution for small systems only', when cell temperature is between 45°C and 75°C, and puts the MPPT advantage at 10% to 40% when cells are below 45°C or above 75°C, or when irradiance is very low."
+  },
+  {
+   "product": "general",
+   "label": "Second controller maker on the same mechanism",
+   "value": "With PWM, \"the array output voltage is 'pulled down' to the battery voltage\"; PWM controllers \"generally operate below Vmp\"",
+   "source": "https://www.morningstarcorp.com/faq/what-are-the-different-types-of-solar-charge-controllers/",
+   "source_title": "What are the different types of solar charge controllers? (Morningstar)",
+   "read": "2026-12-30",
+   "note": "Vmp is the panel's best working voltage."
+  },
+  {
+   "product": "general",
+   "label": "How much MPPT adds, and when",
+   "value": "5 to 30% more harvest than PWM depending on climate; at least 10-15% more charging capability from even a basic MPPT controller",
+   "source": "https://www.morningstarcorp.com/faq/what-are-the-different-types-of-solar-charge-controllers/",
+   "source_title": "What are the different types of solar charge controllers? (Morningstar)",
+   "read": "2026-12-30",
+   "note": "Morningstar: 'The greatest benefit of an MPPT regulator will be observed in colder climates (Vmp is higher)'; 'in hotter climates Vmp is reduced', which reduces the MPPT harvest relative to PWM. Morningstar sells both types. This is a general claim, not a test of these suitcases."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Panel electrical ratings",
+   "value": "Vmp 18.65 V, Imp 11.05 A, Voc 21.47 V, Isc 11.89 A",
+   "source": "https://offgridpowerboom.com/solar-dc-well-pump-suitcase-voc/",
+   "source_title": "Solar DC well pump path: suitcase Voc and 12-30 V sizing (Off Grid Power Boom)",
+   "read": "2026-12-30",
+   "note": "SECONDARY SOURCE. The article says it took these from renogy.com, rechecked 11 September 2026. A search extract of Renogy's own manual (version A0, November 13, 2025, https://pdf.lowes.com/productdocuments/4d7961b4-8095-4713-a321-59aa0f54edf3/83564673.pdf) showed the same four numbers. I fetched that PDF but could not read its text, so check the table there before printing."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Estimated power into a 12 V battery through its PWM controller",
+   "value": "About 147 W (11.05 A × 13.3 V), about 73% of the 200 W label",
+   "source": "https://offgridpowerboom.com/solar-dc-well-pump-suitcase-voc/",
+   "source_title": "Solar DC well pump path: suitcase Voc and 12-30 V sizing (Off Grid Power Boom)",
+   "read": "2026-12-30",
+   "note": "Our arithmetic, not a measurement. It combines the panel rating with the PWM mechanism described by Victron and Morningstar. 13.3 V is our assumed charging voltage. Assumes full lab-rated sun and ignores cable and controller losses. Current pulled below Vmp can sit slightly above Imp, up to the 11.89 A Isc; normal sun gives less."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Controller",
+   "value": "Pre-installed Voyager 20A PWM; PV input limit 25 V open-circuit and 260 W on a 12 V system",
+   "source": "https://offgridpowerboom.com/solar-dc-well-pump-suitcase-voc/",
+   "source_title": "Solar DC well pump path: suitcase Voc and 12-30 V sizing (Off Grid Power Boom)",
+   "read": "2026-12-30",
+   "note": "Limits come from this secondary source only. The PWM type is confirmed by Renogy's product title. On these limits, two suitcases in series (about 43 V) would exceed the 25 V cap."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Price, 200W variant",
+   "value": "$322.99, in stock",
+   "source": "https://www.renogy.com/products/200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller",
+   "source_title": "100/200W 12V N-Type Portable Solar Panel Suitcase Kit with 20A PWM Controller (Renogy US)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck, variant 44583759446131. The 100W variant is $229.99. FactoryPure lists RNG-KIT-STCS200DC-VOY20-G1-US at $260.99, available, read the same day: https://factorypure.com/products/renogy-rng-kit-stcs200dc-voy20-g1-us-solar-panel-suitcase-kit-200w-12v-n-type-with-20a-pwm-controller-new"
+  },
+  {
+   "product": "Rich Solar MEGA 200 Portable Briefcase Charging Kit",
+   "label": "Panel ratings, controller and price",
+   "value": "Vmp 19.8 V, Imp 11.2 A, Voc 23.1 V, Isc 11.5 A; built-in 20A PWM; $449.99, available",
+   "source": "https://richsolar.com/products/mega-200-portable-briefcase-charging-kit-200-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "MEGA 200 Portable Briefcase Charging Kit (Rich Solar)",
+   "read": "2026-12-30",
+   "note": "Maker's figures. Our arithmetic: 11.2 A × 13.3 V = about 149 W, some 2 W more than the Renogy for $127.00 more at the makers' stores. Panel weight 26.5 lb; includes a 10 ft extension cable with battery clamps."
+  },
+  {
+   "product": "ACOPOWER PLK 200W (HY-PLK-200W20A)",
+   "label": "Panel ratings",
+   "value": "Vmp 19.8 V, Imp 10.1 A, Voc 23.4 V, Isc 11.56 A; 20 A LCD controller; panel weight 20.9 lb",
+   "source": "https://solarparadise.com/products/acopower-plk-200w-monocrystalline-solar-panel",
+   "source_title": "Acopower PLK 200W Monocrystalline Solar Panel Kit (Solar Paradise)",
+   "read": "2026-12-30",
+   "note": "Reseller's figures; ACOPOWER's own HY-PLK-200W20A page lists no Vmp or Imp. IF the controller is PWM, 10.1 A × 13.3 V = about 134 W (our arithmetic). ACOPOWER's HY-PLK-200W20A page links the controller to its Proteus 20A product, which ACOPOWER sells as PWM; see the next finding."
+  },
+  {
+   "product": "ACOPOWER PLK 200W (HY-PLK-200W20A)",
+   "label": "Controller type, by the maker's own link",
+   "value": "The linked ProteusX 20A is sold by ACOPOWER as a waterproof PWM charge controller",
+   "source": "https://www.acopower.com/products/proteus-20a-solar-charge-controller",
+   "source_title": "ProteusX 20A PWM Solar Charge Controller (ACOPOWER)",
+   "read": "2026-12-30",
+   "note": "Inference from two ACOPOWER pages: https://www.acopower.com/pages/hy-plk-200w20a lists '1 x 20A Charge Controller' and its link goes to the Proteus 20A product. The kit page itself does not print 'PWM'."
+  },
+  {
+   "product": "ACOPOWER PLK 200W (HY-PLK-200W20A)",
+   "label": "Price, 200W variant with controller",
+   "value": "$389.00, available",
+   "source": "https://www.acopower.com/products/acopower-plk-portable-solar-panel-kit-100w-200w",
+   "source_title": "ACOPOWER PLK Portable Solar Panel Kit, Lightweight 20A Charge Controller, 200W, 100W",
+   "read": "2026-12-30",
+   "note": "Variant 46064710451452. Amazon ASIN B09FPQ7Z2P, titled as the 200W lightweight kit with waterproof 20A LCD controller, showed $279.00 through amzcheck the same day. ACOPOWER is a program brand, so this is a note for the page, not an Amazon row."
+  },
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2X100)",
+   "label": "Controller claim",
+   "value": "\"Advanced MPPT Technology with High Tracking Efficiency up to 99.5% and Peak Conversion Efficiency of 98%\"; \"10~20% Higher than the PWM Solar Charge Controller\"",
+   "source": "https://www.acopower.com/products/hy-ptk-2x100",
+   "source_title": "ACOPower Ptk 200W Portable Solar Panel Kit Briefcase (ACOPOWER)",
+   "read": "2026-12-30",
+   "note": "Maker's claim, read through storecheck; the page names no controller model and I found no independent test. Ceiling on the maker's own numbers: 200 W × 98% ÷ 13.3 V = about 14.7 A in lab-rated sun (our arithmetic)."
+  },
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2X100)",
+   "label": "Price",
+   "value": "$399.00, available",
+   "source": "https://www.acopower.com/products/hy-ptk-2x100",
+   "source_title": "ACOPower Ptk 200W Portable Solar Panel Kit Briefcase (ACOPOWER)",
+   "read": "2026-12-30",
+   "note": "$76.01 more than the Renogy 200W on the makers' stores."
+  },
+  {
+   "product": "Renogy 200W suitcase, older non-N-type version (RNG-100D-SS panels)",
+   "label": "Why old reviews do not describe the current kit",
+   "value": "Vmp 20.4 V, Imp 9.82 A, Voc 24.3 V",
+   "source": "https://en.best-batteries.com/reviews/renogy-valise-solaire-200w/",
+   "source_title": "Renogy Solar Suitcase 200W: review, weight, PWM (Best Batteries)",
+   "read": "2026-12-30",
+   "note": "Both versions are labelled 200 W with a 20A Voyager PWM controller. On PWM the newer one's 11.05 A is about 12.5% more current than 9.82 A (our arithmetic). Best Batteries says it found 'No independent measurement of the power actually delivered to a battery' for this kit."
+  },
+  {
+   "product": "ACOPOWER PLK 200W (HY-PLK-200W20A)",
+   "label": "Built-in controller is for 12 V batteries, not power stations",
+   "value": "The controller \"must be used to charge 12V batteries\"; for solar generators with their own controller, plug the supplied MC4 cables into the power station's cable instead",
+   "source": "https://greengearstore.com/products/acopower-plk-200w-portable-solar-panel-kit-lightweight-briefcase-with-20a-charge-controller",
+   "source_title": "ACOPOWER Plk 200W Portable Solar Panel Kit with 20A Charge Controller (Green Gear Store)",
+   "read": "2026-12-30",
+   "note": "Reseller's listing text; the second half is paraphrased because the original wording is garbled."
+  },
+  {
+   "product": "general",
+   "label": "Bypassing the controller on a Renogy suitcase",
+   "value": "\"if you're using a Goal Zero Yeti, you must bypass the solar charge controller\", because the Yeti already has one",
+   "source": "https://thecampingnerd.com/bypass-solar-charge-controller-renogy/",
+   "source_title": "How To Bypass Solar Charge Controller On Renogy Suitcase (The Camping Nerd)",
+   "read": "2026-12-30",
+   "note": "One owner's modification of a Renogy suitcase; the author warns it 'will void the warranty'. The suitcase version was not established, so do not apply the warranty line to the current N-type kit without Renogy's manual."
+  }
+ ],
+ "unsourced": [
+  "Renogy's Vmp and Imp read directly from Renogy: the US product page returned rate-limit errors or only menu text, and the November 2025 manual PDF downloaded but its text could not be extracted.",
+  "Whether the cited Renogy product page, Renogy FAQ, Home Depot page (blocked) or Camping World page (menu text only) already explains PWM amps.",
+  "ACOPOWER PTK's Vmp, Imp and controller model: the ACOPOWER page text gives none, and I found no PDF manual. A search extract attributed 17.6 V and 11.43 A to Camping World, but I could not see those figures on the page.",
+  "Independent confirmation that the PTK's controller really is MPPT.",
+  "ZOUPW's Vmp and Imp: the page was rate-limited and the store tool's text was cut off. The store tool showed it sold out at $203.99.",
+  "A named reviewer's measured amps or watts into a battery from any of these four suitcases through its built-in controller.",
+  "A maker's statement on whether RV solar ports run straight to the battery or through a controller already fitted: owner forum posts conflict, and the Forest River/Zamp PDF could not be read.",
+  "A maker's figure for how far the suitcase's controller can sit from the battery before cable voltage drop makes it end the main charge early: only forum and blog explanations turned up."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 101,
+  "cost_usd_list": 3.469043100000001
+ }
+}

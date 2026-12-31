@@ -1,0 +1,238 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could read states that the \"50A / 12 kW\" printed on both Autel NACS chargers becomes 48 A / 11.5 kW on a Premium or Performance Tesla (60 A breaker) and 32 A / 7.7 kW on a rear-drive Model 3 or a non-Premium Model Y (40 A breaker), so the 70 A circuit needed for the full 50 A adds nothing on those cars.",
+ "standout": 2,
+ "standout_why": "Compared with the two cited Autel listings (text read through the store feed), Autel's Single CT blog post, and the autelenergy.us lineup page. The LoadAware listing says full 50 A needs a 70 A circuit but does not mention the car's own limit. The AC Lite NACS listing text gives only '50A, 12kW, up to 48 miles'. The blog gives 12 kW and 46 miles per hour with no breaker size and no onboard-charger limit. The lineup page lists 16/24/32/40/48/50 A steps and no car limits. None puts the charger setting, breaker and car limit side by side, or notes that Autel gives different miles per hour for the same 12 kW. It is not a 3 because the 70 A half is already on one cited page, third-party guides outside ChatGPT's results cover the car limits, and I could not read the full spec tables on the two cited pages, MotorTrend, or the two PDF results.",
+ "decides": "It confirms the LoadAware NACS as the pick and changes the reason. Both chargers have the same 50 A ceiling, so neither charges a given car faster. What separates them is $20 at store price ($599 against $619), a 3-year against a 5-year charger warranty, and the two included current sensors. The Lite NACS wins only for a buyer who wants the lower store price and no load management. The finding also sets the wiring advice: 60 A breaker for a car that takes 48 A, 40 A for one that takes 32 A, and 70 A only for a car that accepts more than 48 A. The J1772 AC Single plus an adapter is the cheaper route, but it does not meet the question's 'comes with a NACS plug'.",
+ "candidates": [
+  "Autel AC Single LoadAware 50A NACS (Dual CT)",
+  "Autel AC Lite Home 50A NACS",
+  "Autel AC Single 50A J1772 plus Lectron J1772 to NACS adapter",
+  "EVIQO Gen 2 48A hardwired NACS (outside the Autel lineup, comparison only)"
+ ],
+ "findings": [
+  {
+   "product": "Autel AC Single LoadAware 50A NACS",
+   "label": "Claimed output and the circuit it needs",
+   "value": "50 A / 12 kW at 240 V; full 50 A needs a 70 A circuit",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired NACS Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Autel's own listing text, read with storecheck. Hardware limit settable from 16 A to 50 A; the app sets 6 A to 50 A within that limit."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A NACS",
+   "label": "Store price",
+   "value": "$619.00, in stock",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired NACS Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Compare-at $836. The $588.05 price with DEALECTRIC5 comes from the job's record (cart test 2026-12-28); I did not re-test it."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A NACS",
+   "label": "Warranty",
+   "value": "5 years on the charger, 3 years on the current sensors",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired NACS Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "ChatGPT's answer said '5-year warranty' without the shorter sensor term."
+  },
+  {
+   "product": "Autel AC Lite Home 50A NACS",
+   "label": "Claimed output",
+   "value": "50 A / 12 kW, 'up to 48 miles', hardwired, 25 ft cable",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-12kw-ev-charger-nacs",
+   "source_title": "AC Lite 50A Hardwired NACS Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "The listing text returned by the store feed gives no breaker size. The page's own spec table was rate-limited, so do not write that the page omits it."
+  },
+  {
+   "product": "Autel AC Lite Home 50A NACS",
+   "label": "Store price",
+   "value": "$599.00, in stock",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-12kw-ev-charger-nacs",
+   "source_title": "AC Lite 50A Hardwired NACS Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Compare-at $749. I have no cart test of DEALECTRIC5 on this exact product, so no after-code price is given."
+  },
+  {
+   "product": "Autel AC Lite Home 50A NACS",
+   "label": "Circuit for full 50 A",
+   "value": "70 A circuit",
+   "source": "https://thechargeport.com/home-ev-chargers",
+   "source_title": "Best Level 2 Home EV Chargers (2026), Ranked",
+   "read": "2026-12-31",
+   "note": "The Charge Port lists the hardwired 50 A NACS version on a 70 A circuit. Third party, not Autel."
+  },
+  {
+   "product": "Autel AC Lite Home 50A NACS",
+   "label": "Warranty",
+   "value": "3 years",
+   "source": "https://www.evdances.com/blogs/blog/evdance-50a-vs-autel-ac-lite-50a-nacs",
+   "source_title": "EVDANCE 50A vs Autel AC Lite 50A NACS",
+   "read": "2026-12-31",
+   "note": "Published by a competitor on 2026-12-02. The Charge Port also gives 3 years for its two AC Lite versions, and Qmerit gives 3 years for the MaxiCharger Lite."
+  },
+  {
+   "product": "Autel AC Lite 50A (J1772 page, model Maxi US AC LW12)",
+   "label": "Charger setting to breaker",
+   "value": "16 A on 20 A; 24 A on 30 A; 32 A on 40 A (7.7 kW); 40 A on 50 A (9.6 kW); 48 A on 60 A (11.5 kW); 50 A on 70 A (12 kW)",
+   "source": "https://electricvehiclegeek.com/product/autel-maxi-us-ac-lw12/",
+   "source_title": "Autel Home Smart Electric Vehicle (EV) Charger Review (2026)",
+   "read": "2026-12-31",
+   "note": "James Ndungu, updated 2026-12-16. The table is for the J1772 unit; the pairs match the rule that a continuous load may use 80% of the breaker (70 A x 0.8 = 56 A, 60 A x 0.8 = 48 A)."
+  },
+  {
+   "product": "Autel AC Single",
+   "label": "Hardware amp steps",
+   "value": "16, 24, 32, 40, 48 or 50 A by dip switch; J1772 and NACS both offered",
+   "source": "https://autelenergy.us/pages/autel-energy-full-product-lineup/",
+   "source_title": "Autel Energy Full Product Lineup",
+   "read": "2026-12-31",
+   "note": "One of ChatGPT's uncited results. A cap set by the switch is a hardware limit; the app setting can be changed."
+  },
+  {
+   "product": "general",
+   "label": "What 60, 50 and 40 A breakers deliver",
+   "value": "60 A: 48 A / 11.5 kW; 50 A: 40 A / 9.6 kW; 40 A: 32 A / 7.6 kW",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html",
+   "source_title": "Circuit Breaker Rating / Maximum Output (Tesla Universal Wall Connector)",
+   "read": "2026-12-31",
+   "note": "Tesla's install table for its own unit, used here as a maker's confirmation of the breaker arithmetic. It rounds 32 A x 240 V to 7.6 kW; other sources write 7.7 kW."
+  },
+  {
+   "product": "general",
+   "label": "Tesla onboard charger limit, Model 3 and Model Y",
+   "value": "Model 3: 48 A / 11.5 kW, rear-drive 32 A / 7.7 kW. Model Y: 48 A / 11.5 kW, RWD and AWD 32 A",
+   "source": "https://evchargerinstallhub.com/blog/new-evs-home-charging/",
+   "source_title": "New EVs and Home Charging: What Every New Model Needs",
+   "read": "2026-12-31",
+   "note": "Updated 2026-10-29. Third party. Tell the shopper to check the maximum amps on the car's charging screen."
+  },
+  {
+   "product": "general",
+   "label": "2026 Model Y limit by trim",
+   "value": "Standard RWD and AWD: 32 A / 7.7 kW. Premium RWD, Premium AWD and Performance: 48 A / 11.5 kW",
+   "source": "https://teslawallcharger.com/2026-tesla-model-y/",
+   "source_title": "2026 Tesla Model Y Trims Compared: Standard to Performance",
+   "read": "2026-12-31",
+   "note": "Daniel J. Wyche, updated 2026-10-13, citing Tesla's Wall Connector page. Sources conflict: buywhatfits.com says every Model Y from 2020 to 2027 takes 48 A, and HomeEnergyX puts only the Standard Range RWD at 32 A. Attribute the claim."
+  },
+  {
+   "product": "general",
+   "label": "Other NACS-port cars at 48 A",
+   "value": "Hyundai IONIQ 9, Kia EV6 and Kia EV9: 10.9 kW / 48 A; Chevrolet Equinox EV and 2027 Bolt: 11.5 kW / 48 A",
+   "source": "https://evchargerinstallhub.com/blog/new-evs-home-charging/",
+   "source_title": "New EVs and Home Charging: What Every New Model Needs",
+   "read": "2026-12-31",
+   "note": "On these a 60 A breaker and the 48 A setting reach the car's limit; the 70 A circuit adds nothing."
+  },
+  {
+   "product": "general",
+   "label": "NACS cars that can use more than 48 A",
+   "value": "Volvo EX60, dual-motor Cadillac Lyriq and Optiq, and Silverado EV with the 19.2 kW option",
+   "source": "https://evchargerinstallhub.com/blog/new-evs-home-charging/",
+   "source_title": "New EVs and Home Charging: What Every New Model Needs",
+   "read": "2026-12-31",
+   "note": "The exception: never write that no car can use the full 50 A. The gain from 48 A to 50 A is 0.48 kW (2 A x 240 V)."
+  },
+  {
+   "product": "Autel 50A NACS pair",
+   "label": "Two range claims for the same power",
+   "value": "46 miles per hour for the Single CT at 12 kW, against 48 for the AC Lite at 12 kW",
+   "source": "https://store.autelenergy.com/en-ca/blogs/blog/autel-single-ct-home-ev-charger-review-50-amp-smart-load-management",
+   "source_title": "Autel Single CT Home EV Charger Review: 50 Amp Smart Load Management",
+   "read": "2026-12-31",
+   "note": "The 48 is on the AC Lite NACS store listing. Arithmetic: 12 kW / 48 mi = 25.0 kWh per 100 mi; 12 / 46 = 26.1. The gap is the assumed car, not the charger."
+  },
+  {
+   "product": "Autel AC Lite Home 40A J1772",
+   "label": "A third conversion in the same lineup",
+   "value": "9.6 kW, 'up to 32 miles per hour'",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-40a-ev-charger",
+   "source_title": "AC Lite 40A Plug-In J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read in the store search feed. 9.6 / 32 = 30.0 kWh per 100 mi. By Autel's miles the 50 A Lite looks 50% faster than the 40 A (48 against 32); by kW it is 25% faster (12 against 9.6)."
+  },
+  {
+   "product": "general",
+   "label": "EPA energy use for a common NACS car",
+   "value": "27 kWh per 100 miles, 2026 Tesla Model Y Long Range AWD",
+   "source": "https://www.energystar.gov/products/other/ev_chargers/electric-vehicles-and-hybrids/details/49744",
+   "source_title": "ENERGY STAR: 2026 Tesla Model Y Long Range AWD",
+   "read": "2026-12-31",
+   "note": "Our arithmetic, same for both Autel NACS chargers: 48 A x 240 V = 11.52 kW, / 0.27 = about 43 miles per hour, against Autel's 46 and 48."
+  },
+  {
+   "product": "general",
+   "label": "Same sum for a 32 A Model Y",
+   "value": "About 28 miles per hour on either charger",
+   "source": "https://teslawallcharger.com/2026-tesla-model-y/",
+   "source_title": "2026 Tesla Model Y Trims Compared: Standard to Performance",
+   "read": "2026-12-31",
+   "note": "The page lists the AWD at 27 kWh per 100 mi and 32 A. 32 x 240 = 7.68 kW, / 0.27 = 28.4. Label it as our arithmetic."
+  },
+  {
+   "product": "Autel AC Lite Home 50A",
+   "label": "Extra charge for the NACS plug, AC Lite",
+   "value": "$150 ($599 NACS against $449 J1772)",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Both are Autel store prices today; the two listings carry the same bullet text apart from the connector in the title."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A",
+   "label": "Extra charge for the NACS plug, LoadAware",
+   "value": "$10 ($619 NACS against $609 J1772)",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Strong second finding: in J1772 the LoadAware costs $160 more than the Lite ($609 against $449); in NACS it costs $20 more."
+  },
+  {
+   "product": "Autel AC Single 50A J1772 plus Lectron adapter",
+   "label": "Adapter route price",
+   "value": "$439.00 charger + $45.99 adapter = $484.99",
+   "source": "https://store.autelenergy.com/products/ac-single-charger-50a-ev-charger",
+   "source_title": "AC Single 50A Hardwired J1772 EV Charger",
+   "read": "2026-12-31",
+   "note": "Adapter read today at https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp ($45.99, UL 2252, J1772 charger to NACS car, 80 A). The adapter does not raise the 50 A limit."
+  },
+  {
+   "product": "EVIQO Gen 2 48A hardwired NACS",
+   "label": "How another maker words the same limit",
+   "value": "'48A (50A Max)', 11.5 kW, dedicated 60 A circuit minimum; $400.99",
+   "source": "https://eviqo.io/products/eviqo-level-2-ev-charger-hardwired-nacs-charger-compatible-with-tesla",
+   "source_title": "EVIQO NACS Level 2 EV Charger, 48A (50A Max), 240V, Hardwired, for Tesla EVs",
+   "read": "2026-12-31",
+   "note": "Price is the 3-year-warranty variant. Not an Autel, so it does not answer the question; it shows the 48 A wording Autel leaves out of its titles."
+  },
+  {
+   "product": "general",
+   "label": "A NACS port that will not take a home NACS charger",
+   "value": "2026 Nissan LEAF: its NACS port accepts DC fast charging only",
+   "source": "https://insideevs.com/news/762582/nissan-leaf-j1772-nacs-slow-charging/",
+   "source_title": "InsideEVs on the 2026 Nissan Leaf's J1772 and NACS ports",
+   "read": "2026-12-31",
+   "note": "Mack Hogan, 2025-06-17, reporting Nissan's statement. A LEAF owner should buy the J1772 version."
+  }
+ ],
+ "unsourced": [
+  "Tesla's own table of onboard charger limits by model: tesla.com and shop.tesla.com returned HTTP 403. Search summaries of the shop page say Model 3 RWD, Model Y RWD and Model Y AWD are capped at 32 A, while summaries of the onboard-charger support page list Model Y at 48 A. Open both in a browser before publishing the Model Y line.",
+  "The full spec tables on the two cited Autel product pages: they returned HTTP 429 on every page fetch, so only the listing text and prices from the store feed were read. Check whether the AC Lite NACS page prints a breaker size before saying it does not.",
+  "The breaker table in Autel's own installation manuals (AC Lite V2 and Single Charger UL): the PDFs downloaded, but their text could not be extracted in this session. The setting-to-breaker table above comes from Electric Vehicle Geek.",
+  "MotorTrend's Best Home EV Chargers of 2026 and the manuals.plus PDF, both in ChatGPT's results: MotorTrend is blocked to the fetch tool and the PDF text was unreadable. The evcharger.wiki AC Pro spec sheet was not opened. None of the three could be checked for this finding.",
+  "The 2026 Model Y figures on fueleconomy.gov: the site returned HTTP 503, so the EPA figure comes from the ENERGY STAR vehicle page.",
+  "A named reviewer's test of either NACS version: none found. Qmerit's 83/100 ChargerRater score is for the MaxiCharger Lite and does not say which connector was tested.",
+  "Whether DEALECTRIC5 works on the AC Lite 50A NACS: no cart test was supplied and none was run."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 97,
+  "cost_usd_list": 3.220475800000001
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "status": "ok",
+ "reason": "Not a skip; notes for the job owner. (1) No cart test was run on either K1 Max listing, so the page says our code last passed on another Creality product. (2) Creality's US store has two K1 Max pages today: $549.00 (flash sale, no model year stated) and $649.00 (K1 Max 2025). Our record matches the $649.00 page. (3) The creality-k2-pro record says pre-order, ships Jan 27, 2027, but both Creality K2 Pro pages showed an estimated shipping date of Dec 29 - Dec 31 and no pre-order notice on 2026-12-31. Recheck that record. (4) Bambu's store and the QIDI Plus4 page refused the page-fetching tool. The Plus4 price, stock, build size and 65 °C rating were read with storecheck.py, and the P1S figures come from Polymaker's wiki. The P1S price was not re-read today.",
+ "angle": "E",
+ "why_angle": "The cited rivals give one reading (HowToMechatronics, 47 °C) and Creality's ABS settings. This page adds Hartware's timed 51 °C reading and its lifted corners on larger prints, then sets both against Polymaker's size limits for ABS (about 40-50 °C for bigger prints, about 70 °C or more above 15-20 cm) and against measured chamber temperatures of heated printers.",
+ "slug": "creality-k1-max-chamber-temperature-abs",
+ "must": [
+  "the Creality K1 Max chamber temperature reached 51 °C in 15 minutes",
+  "enough for ABS parts up to about 15–20 cm"
+ ],
+ "products": [],
+ "page": {
+  "title": "How hot does the Creality K1 Max chamber get without a heater, and is that enough for ABS?",
+  "h1": "How hot does the Creality K1 Max chamber get without a heater, and is that enough for ABS?",
+  "desc": "Two reviewers measured 47 °C and 51 °C in the Creality K1 Max chamber without a heater. What that means for ABS part size, fan settings and heated alternatives.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Without a heater, the Creality K1 Max chamber temperature reached 51 °C in 15 minutes with the bed at 100 °C (Hartware) and 47 °C while printing ABS (HowToMechatronics). That is enough for ABS parts up to about 15–20 cm. Larger ones need an active chamber heater.</p>",
+  "columns": [
+   [
+    "chamber",
+    "Chamber temperature reached"
+   ],
+   [
+    "test",
+    "Conditions and source"
+   ],
+   [
+    "heater",
+    "Active chamber heater"
+   ],
+   [
+    "build",
+    "Build volume"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "creality-k1-max",
+    "model": "Creality K1 Max",
+    "cells": {
+     "chamber": "51 °C after 15 min; 47 °C while printing ABS",
+     "test": "Bed at 100 °C in both. Hartware (51 °C), HowToMechatronics (47 °C, lid closed)",
+     "heater": "None, warmed by the bed",
+     "build": "300 × 300 × 300 mm"
+    }
+   },
+   {
+    "slug": "qidi-plus4",
+    "model": "QIDI Plus4",
+    "cells": {
+     "chamber": "55 °C after 25 min 12 s",
+     "test": "Heated from 23 °C, igor'sLAB",
+     "heater": "Yes, rated to 65 °C by QIDI",
+     "build": "305 × 305 × 280 mm"
+    }
+   },
+   {
+    "slug": "creality-k2-pro",
+    "model": "Creality K2 Pro",
+    "cells": {
+     "chamber": "55 °C after 30 min; 57 °C after 45 min, then no higher",
+     "test": "Bed at 100 °C plus chamber heater set to 60 °C, igor'sLAB (tested as the Combo)",
+     "heater": "Yes, rated to 60 °C by Creality",
+     "build": "300 × 300 × 300 mm"
+    }
+   },
+   {
+    "slug": "bambu-lab-p1s",
+    "model": "Bambu Lab P1S",
+    "cells": {
+     "chamber": "About 50 °C at most",
+     "test": "Listed by Polymaker's printer guide, no test conditions given",
+     "heater": "None, warmed by the bed",
+     "build": "256 × 256 × 256 mm"
+    }
+   },
+   {
+    "slug": "creality-k1c",
+    "model": "Creality K1C",
+    "cells": {
+     "chamber": "38 °C after 30 min",
+     "test": "Heated from 25 °C with the lid on and all fans off, Clever Creations",
+     "heater": "None, warmed by the bed",
+     "build": "220 × 220 × 250 mm"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>ABS shrinks as it cools, and a warm chamber slows that cooling. How much heat you need depends mostly on the size of the part. Polymaker, which makes PolyLite ABS, asks for an enclosed printer at about 40–50 °C for bigger prints, and an actively heated chamber at about 70 °C or more for models over about 15–20 cm in any direction.</p><ul><li><strong>Against the enclosed-printer range:</strong> the K1 Max's 47 °C and 51 °C sit at the top of Polymaker's 40–50 °C.</li><li><strong>Against the large-part figure:</strong> 70 − 51 = 19 °C short.</li><li><strong>In plate terms:</strong> 200 ÷ 300 mm is about two thirds. Beyond roughly two thirds of the K1 Max's plate width, an ABS part is past what Polymaker recommends for a chamber with no heater.</li><li><strong>What the K2 Pro's heater adds:</strong> 57 − 51 = 6 °C. Two different testers took those readings, at 45 and 15 minutes, so treat the gap as approximate.</li></ul><p>Hartware's prints show the same limit. ASA and ABS came out very well overall, but larger objects lifted at the corners despite glue stick and a large brim. The reviewer thought a coarse PEI plate would probably have held better.</p><table><thead><tr><th>Your ABS job</th><th>What fits</th></tr></thead><tbody><tr><td>Brackets, clips and housings up to about 15–20 cm</td><td>The K1 Max as it ships, with the lid closed and the enclosure fan off</td></tr><tr><td>The same parts, all under 256 mm, on a smaller budget</td><td>The Bambu Lab P1S: {price:bambu-lab-p1s}, with a similar listed chamber temperature</td></tr><tr><td>Warp-prone parts where you want to set the chamber temperature</td><td>The Creality K2 Pro: same 300 mm cube, with a chamber heater</td></tr><tr><td>Parts over about 20 cm</td><td>The QIDI Plus4: its 65 °C rating is the closest here to Polymaker's 70 °C, though still 5 °C under it</td></tr></tbody></table><p>If you already own a K1 Max, or want one for mixed printing, you don't need to add a heater for ordinary ABS parts. If you're buying mainly for ABS, choose a printer with a chamber heater instead. The {buy:qidi-plus4} is {after:qidi-plus4} through our link, and the {buy:creality-k2-pro} is {after:creality-k2-pro}. The {buy:creality-k1-max} is {after:creality-k1-max} if the code is accepted.</p><h2>How to get about 50 °C from a K1 Max without a heater</h2><p>The bed is the chamber's main heat source, so the job is to keep that heat inside.</p><ol><li><strong>Set the bed to 100 °C and the nozzle to 260 °C.</strong> Those are Creality's own values for generic ABS. HowToMechatronics used the same settings for its 47 °C print.</li><li><strong>Close the door and the top lid.</strong> HowToMechatronics advises keeping the lid on for ABS.</li><li><strong>Turn the enclosure fan off.</strong> Creality recommends doing this by hand for ABS and ASA. Its ABS profile also sets the auxiliary fan to 0%.</li><li><strong>Preheat for about 15 minutes.</strong> That is how long Hartware's chamber took to reach 51 °C.</li></ol><p><strong>Your room matters.</strong> DannyM, an owner in Creality's K1 Max forum thread, saw the chamber climb to about 33 °C above room temperature with the exhaust and side fans off, and said it takes time. By that figure, a 20 °C room gives 20 + 33 = 53 °C, and a 10 °C garage gives 10 + 33 = 43 °C. Another owner in the thread, alessandro_zuin, first reported no more than 40 °C, so check your own printer's chamber reading before starting a long print.</p><p><strong>Strong extraction costs heat.</strong> Adam, in the same thread, measured about 50 °C without an added exhaust blower and about 35 °C with it: 50 − 35 = 15 °C lost, and the ABS prints began to warp. ABS gives off toxic fumes, so ventilate the room, but keep the draft away from the printer.</p><p><strong>Keep large parts near the middle of the plate.</strong> With the bed set to 100 °C, China-Gadgets measured 99.6 °C in the center after 15 minutes but only 86.2 °C at the back right corner. That corner is 90 − 86.2 = 3.8 °C under the bottom of Polymaker's 90–100 °C bed range.</p><p>The two chamber readings come from reviews published in 2023 and 2024, before the K1 Max 2025 version. Dealectric does not test units. The measurements here belong to the reviewers and owners named beside them.</p><h2>K1 Max price and code on 2026-12-31</h2><ul><li><strong>Two Creality pages:</strong> the regular K1 Max 2025 page shows {price:creality-k1-max}. A separate page titled “Flash Sale - Creality K1 Max 3D Printer” shows $549.00 with no code, and doesn't state a model year. Compare both before you order.</li><li><strong>Sale end:</strong> Creality lists its year-end sale as ending December 31 at 23:59 EDT.</li><li><strong>Our code:</strong> CREAFF5-US takes 5% off when the cart accepts it. It last passed on 2026-12-23, on a different Creality product. Creality's coupon page names the K1 Max among products that may not be eligible, so check that the total drops before you pay.</li><li><strong>Another published code:</strong> 3DPrinting.com lists the flash-sale K1 Max at $521.55 with its own 5% code, 3dPrinting5. We haven't tested it in the cart. Creality says one code per order is typical.</li><li><strong>Amazon:</strong> one K1 Max listing showed $599.00 and another showed $649.00.</li><li><strong>K2 Pro:</strong> its flash-sale page also shows $549.00, so the version with a chamber heater costs the same as the K1 Max there.</li></ul><h2>Not recommended</h2><p><strong>The Creality K1C for larger ABS parts.</strong> Clever Creations needed 30 minutes to reach 38 °C, where an external fan switched on and couldn't be turned off. That is 40 − 38 = 2 °C under the bottom of Polymaker's range for bigger prints. The reviewer's quick ABS warping test was good but not perfect. Polymaker's own printer guide lists about 50 °C for the K1C, so results may vary, but the measured figure is the safer one to plan around.</p><p><strong>Polymaker ABS Max in any printer without a chamber heater.</strong> Polymaker says to heat the chamber to 65 °C or higher before starting. That is 65 − 51 = 14 °C above Hartware's K1 Max reading. For a K1 Max, buy a regular ABS such as PolyLite ABS.</p>",
+  "sources": [
+   [
+    "Hartware: K1 Max chamber at 51 °C after 15 minutes with the bed at 100 °C; corners lifted on larger prints (read 2026-12-31)",
+    "https://www.hartware.de/2023/12/12/creality-k1-max-3d-drucker-im-test/6/"
+   ],
+   [
+    "HowToMechatronics: 47 °C chamber while printing ABS at 260 °C nozzle and 100 °C bed, lid closed (read 2026-12-31)",
+    "https://howtomechatronics.com/tools/reviews/creality-k1-max-review-the-perfect-3d-printer/"
+   ],
+   [
+    "Polymaker: PolyLite ABS needs about 40–50 °C for bigger prints and about 70 °C or more above 15–20 cm; bed 90–100 °C (read 2026-12-31)",
+    "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/abs-and-asa/polylite-tm-abs"
+   ],
+   [
+    "Polymaker: ABS Max needs an actively heated chamber at 65 °C or higher (read 2026-12-31)",
+    "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/prime-materials/abs-and-asa/polymaker-tm-abs-max"
+   ],
+   [
+    "igor'sLAB: K2 Pro chamber at 55 °C after 30 minutes and 57 °C after 45 minutes (read 2026-12-31)",
+    "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/6/"
+   ],
+   [
+    "igor'sLAB: QIDI Plus4 chamber from 23 °C to 55 °C in 25 minutes 12 seconds (read 2026-12-31)",
+    "https://www.igorslab.de/en/qidi-tech-plus4-3d-printer-test/7/"
+   ],
+   [
+    "QIDI US store: Plus4 build size and 65 °C active chamber heating (read 2026-12-31)",
+    "https://us.qidi3d.com/products/plus4-3d-printer"
+   ],
+   [
+    "Clever Creations: K1C chamber at 38 °C after 30 minutes, external fan and ABS warping test (read 2026-12-31)",
+    "https://clevercreations.org/creality-k1c-review/"
+   ],
+   [
+    "Polymaker printer guide: Bambu Lab P1S passive chamber at about 50 °C, 256 mm build volume (read 2026-12-31)",
+    "https://wiki.polymaker.com/the-basics/3d-printers/popular-printers/bambu-lab"
+   ],
+   [
+    "Polymaker printer guide: Creality K1C passive chamber at about 50 °C (read 2026-12-31)",
+    "https://wiki.polymaker.com/the-basics/3d-printers/popular-printers/creality"
+   ],
+   [
+    "China-Gadgets: K1 Max bed at 99.6 °C in the center and 86.2 °C at the back right corner (read 2026-12-31)",
+    "https://www.china-gadgets.de/creality-k1-max/"
+   ],
+   [
+    "Creality: generic ABS settings and advice to turn off the enclosure fan (read 2026-12-31)",
+    "https://store.creality.com/blogs/all/k1-k1-max-printing-parameter-settings"
+   ],
+   [
+    "Creality forum: owners' K1 Max chamber readings, with and without an exhaust blower (read 2026-12-31)",
+    "https://forum.creality.com/t/adding-chamber-heater-to-k1-max/9388"
+   ],
+   [
+    "Creality US store: Flash Sale K1 Max page at $549.00 (read 2026-12-31)",
+    "https://store.creality.com/products/creality-k1-max-3d-printer"
+   ],
+   [
+    "Creality US store: K1 Max 2025 page at $649.00 (read 2026-12-31)",
+    "https://store.creality.com/products/k1-max-3d-printer"
+   ],
+   [
+    "Creality US store: Flash Sale K2 Pro page at $549.00 (read 2026-12-31)",
+    "https://store.creality.com/products/flash-sale-k2-pro-k2-pro-combo-3d-printer"
+   ],
+   [
+    "Creality: K2 Pro active chamber heating up to 60 °C, 300 × 300 × 300 mm build volume (read 2026-12-31)",
+    "https://www.creality.com/products/creality-k2-pro-3d-printer"
+   ],
+   [
+    "Creality US store: Year-End Sale runs December 26 (00:00 EDT) to December 31 (23:59 EDT) (read 2026-12-31)",
+    "https://store.creality.com/pages/sale"
+   ],
+   [
+    "Creality: coupon rules and the products that may not be eligible, K1 Max included (read 2026-12-31)",
+    "https://store.creality.com/pages/coupon"
+   ],
+   [
+    "3DPrinting.com: K1 Max at $549, $521.55 with code 3dPrinting5, sale through December 31 (read 2026-12-31)",
+    "https://3dprinting.com/news/creality-christmas-deals-2026/"
+   ],
+   [
+    "Amazon: Creality K1 Max listing at $599.00 (read 2026-12-31)",
+    "https://www.amazon.com/dp/B0GGW2R3C8"
+   ],
+   [
+    "Amazon: Creality K1 Max listing at $649.00 (read 2026-12-31)",
+    "https://www.amazon.com/dp/B0GGRQNL96"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "Creality K1 Max official specifications chamber temperature passive heating ABS chamber temperature",
+  "Creality K1 Max chamber temperature without chamber heater ABS enclosure temperature real world tests"
+ ],
+ "query": "How hot does the Creality K1 Max chamber get without a heater, and is that enough for ABS?",
+ "verified_changes": 3,
+ "verified_removed": 0
+}
