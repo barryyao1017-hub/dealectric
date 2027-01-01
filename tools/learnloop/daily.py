@@ -7,7 +7,7 @@ first. It says when the weekly review is due.
     python3.12 tools/learnloop/daily.py [--no-amazon] [--no-cj]
 
 Side reads it keeps current, as the old daily update did: Amazon Associates totals into D1 amazon_daily
-(tools/amzsales.py, Agent Chrome), ChatGPT's page reads (tools/chatgptreads.py), CJ through its API as a check on D1.
+(tools/amzsales.py, Agent Chrome), GoAffPro orders into D1 sales (tools/goaffsales.py, Agent Chrome), ChatGPT's page reads (tools/chatgptreads.py), CJ through its API as a check on D1.
 """
 from __future__ import annotations
 
@@ -287,6 +287,11 @@ def side_reads(no_amazon: bool) -> dict:
         if not no_amazon:
             amz, err = U.amazon_read()
             out["Amazon read"] = (f"ok; {U.AMAZON_STORE}" if amz else f"failed: {err}; SALES DASHBOARD NOT UPDATED")
+            # GoAffPro has no callback (DLC-540): the signed-in dashboard is read once a day, before the record reads D1
+            import goaffsales
+            out["GoAffPro orders"], ok = goaffsales.sync()
+            if not ok:
+                out["GoAffPro failed"] = "yes"
         today = D.pt_today()
         out["Store check"] = U.sweep_health(today)
     except Exception as e:  # noqa: BLE001
@@ -336,6 +341,7 @@ def main() -> int:
                 print(f"{y}  {f}" + ("" if ran else "  [no update was written for this day: it would not have been seen]"))
         return 0
     side = side_reads(a.no_amazon)          # Amazon first, so amazon_daily has yesterday before the record reads it
+    goaff_failed = side.pop("GoAffPro failed", None)
     canary_flag = None
     try:   # Barry 12-20: is OpenAI's search still finding our pages (tools/learnloop/citecanary.py)
         import citecanary as K
@@ -366,6 +372,8 @@ def main() -> int:
     fl = flags(trend, y, errors)
     if canary_flag:
         fl.insert(0, canary_flag)
+    if goaff_failed:
+        fl.insert(0, f"GoAffPro orders {side['GoAffPro orders']}. Sign in at https://goaffpro.com/login through agent-vault, then `python3.12 tools/goaffsales.py --store`")
     if "NOT UPDATED" in side.get("Amazon read", ""):   # the dashboard is missing Amazon's day: the run must fix it
         fl.insert(0, "Amazon sales are NOT in the sales dashboard: " + side["Amazon read"][:200])
     s = state()
