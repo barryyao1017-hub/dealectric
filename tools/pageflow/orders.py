@@ -93,7 +93,8 @@ def validate(o: dict) -> list[str]:
         err.append("why is missing: the evidence in one or two sentences")
     cl = C.clusters()
     k = o["kind"]
-    if k in MAP_KINDS + ("search",) and o.get("cluster") not in cl:
+    coming = {x["cluster"] for x in open_orders(kinds=("cluster",))}   # sense adds these before it maps, so an order may name one
+    if k in MAP_KINDS + ("search",) and o.get("cluster") not in cl and o.get("cluster") not in coming:
         err.append(f"cluster {o.get('cluster')!r} is not in clusters.json (order kind 'cluster' adds one)")
     if k == "more":
         if not o.get("leads"):
