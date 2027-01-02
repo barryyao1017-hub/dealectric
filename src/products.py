@@ -21640,6 +21640,24 @@ PRODUCTS = [
  "ship_notes": ['Creality’s US product data listed the standalone K2 as out of stock with an estimated January 20, 2027 restock. Checked 2027-01-01.'],
  "caveats": ['Allow room for the rear spool and for opening the front door when measuring the installation.']},
 
+{"slug": 'sunlu-filadryer-e2-amazon',
+ "brand": 'SUNLU',
+ "program": 'amazon:us',
+ "asin": 'B0F5PMMXKD',
+ "category": '3d-printer',
+ "name": 'SUNLU FilaDryer E2 Filament Dryer and Annealing Box',
+ "model": 'E2',
+ "url": 'https://www.amazon.com/dp/B0F5PMMXKD',
+ "price": None,
+ "verified": '2027-01-01',
+ "specs": [('Drying temperature', '35–110 °C, rated by SUNLU'), ('Spool capacity', 'Two standard 1 kg spools'), ('Timer', 'Up to 99 hours')],
+ "warranty": 'The SUNLU E2 manual specifies one year under normal operating conditions.',
+ "returns": 'For an E2 purchased on Amazon, SUNLU directs you to contact Amazon directly for returns. SUNLU’s 14-day return policy applies only to purchases from its own website.',
+ "summary": 'A separate filament dryer with a 110 °C ceiling and room for two standard 1 kg spools.',
+ "fit": 'Reaches the lower part of QIDI’s 100–120 °C drying range for a freshly opened PPS-CF spool.',
+ "ship_notes": [],
+ "caveats": ['The 110 °C ceiling falls short of QIDI’s 120 °C recommendation for previously opened PPS-CF and its 120–140 °C range for humidity-exposed spools.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
