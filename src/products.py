@@ -20402,6 +20402,24 @@ PRODUCTS = [
  "ship_notes": ['AGM’s store guarantee says orders ship within 7 days, excluding legal holidays. Read 2027-01-01.', 'The product-linked shipping guide estimates 1–7 business days for free US UPS shipping where offered. Some remote areas fall outside that estimate. Read 2027-01-01.'],
  "caveats": ['Buyers can check the unit’s IMEI with T-Mobile before moving a line. AGM says voice over LTE depends on the SIM and area, and picture messaging depends on the carrier’s APN settings.', 'The two nano-SIMs can stay on standby, with one SIM at a time handling calls or data. The M11 runs ThreadX and offers services such as YouTube and TikTok through Cloud Phone.', 'The battery doors and USB-C port cover must be fully closed for water resistance. Reverse charging has to be enabled in the menu again after a restart.', 'The US box includes the removable battery, a 5 V / 2 A wall charger, a USB-C cable and the manual. A SIM, microSD card, headphones and charging cradle are outside the listed box contents.']},
 
+{"slug": 'agm-g3',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM G3 Rugged Smartphone, 12 GB + 512 GB, 10,000 mAh',
+ "model": 'G3',
+ "url": 'https://www.agmmobile.com/products/agm-g3',
+ "price": 359.0,
+ "list_price": 459.0,
+ "verified": '2027-01-01',
+ "specs": [('US carrier', 'T-Mobile only'), ('Battery and charging', '10,000 mAh built-in battery, up to 33 W USB-C PD and 18 W wireless charging'), ('Dust, water and drops', 'IP68 dust protection and immersion up to 1.5 m for 30 minutes, IP69K high-pressure water jets, and MIL-STD-810H drops up to 1.5 m'), ('Thermal imaging', 'No thermal sensor or thermal video'), ('Weight and size', '375 g (13.2 oz), 177.5 × 82.8 × 16.0 mm'), ('Memory and storage', '12 GB RAM, 512 GB storage, microSD expansion up to 1 TB'), ('Display', '6.72-inch 2400 × 1080, 120 Hz'), ('Chipset and software', 'MediaTek Dimensity 7300, Android 15'), ('Cameras', '64 MP main, 2 MP macro, 50 MP front'), ('US store price', '$359.00 for the 12 GB + 512 GB T-Mobile variant')],
+ "warranty": 'AGM provides a one-year limited hardware warranty from delivery for defects in materials or workmanship. Claims must be made in the original country or region of purchase. Read 2027-01-01.',
+ "returns": 'AGM’s refund policy allows 15 calendar days from delivery to request a return for a manufacturing defect. AGM pays return shipping for eligible manufacturer-caused defects. Its guarantee page also covers items that differ from the description and lists a 7-day window for AGM-paid return shipping. Read 2027-01-01.',
+ "summary": 'The $359 AGM G3 is a rugged Android phone for US T-Mobile shoppers, with 512 GB of storage and a 10,000 mAh battery that charges at up to 18 W wirelessly. In a G3 test on iXBT Live, reviewer square used 40% of the battery in nearly nine hours of YouTube playback at 36% screen brightness.',
+ "fit": 'It suits T-Mobile shoppers who want room for offline maps and jobsite photos, a large battery and wireless charging. Shoppers who need to locate heat leaks or inspect equipment for hot spots should choose the AGM G3 Pro for its built-in thermal camera.',
+ "ship_notes": ['AGM’s store terms say orders dispatch within 7 days, excluding legal holidays. Read 2027-01-01.', 'AGM’s shipping guide lists free US UPS shipping with an estimated transit time of 1–7 business days where offered. The estimate excludes some remote areas. Read 2027-01-01.'],
+ "caveats": ['T-Mobile’s bring-your-own-device checker can verify activation eligibility for the individual phone’s IMEI before a shopper moves service.', 'The shared tray takes two nano-SIMs or one nano-SIM and a microSD card.', 'The US package list includes the phone, a wired power adapter, a USB cable, a SIM ejector tool and an AGM sticker. A wireless charging pad and microSD card are separate purchases.', 'AGM’s manual specifies charging between 5 °C and 40 °C (41 °F to 104 °F) and directs owners to close the USB-C port cover after wired charging.', 'AGM’s limited warranty excludes accidental damage and damage from improper liquid exposure. Read 2027-01-01.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
