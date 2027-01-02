@@ -21588,6 +21588,23 @@ PRODUCTS = [
  "ship_notes": [],
  "caveats": ['Budget separately for a microSD card and for parking power if you need it.']},
 
+{"slug": 'ddpai-z90t',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z90T 3-Channel Dash Cam',
+ "model": 'Z90T',
+ "url": 'https://www.ddpai.com/en-us/products/z90t?variant=52734554669343',
+ "price": 199.0,
+ "verified": '2027-01-01',
+ "specs": [('Variant', 'Base Z90T three-camera kit, variant 52734554669343'), ('Simultaneous recording', '4K front road, 2K cabin and 2K rear road, as labelled by DDPAI'), ('Cabin camera', 'Rotatable infrared camera'), ('Parking power', 'Separate Intelligent Hardwire Kit (DDPAI)')],
+ "warranty": 'One-year dash cam warranty under DDPAI’s US store policy, read 2027-01-01.',
+ "returns": 'Request an eligible refund or exchange within 14 days of delivery under DDPAI’s US store policy, read 2027-01-01.',
+ "summary": 'Three simultaneous views with infrared cabin recording and DDPAI-rated 2K output for both the cabin and rear.',
+ "fit": 'For drivers who want an infrared cabin camera and want to step up from 1080p interior recording.',
+ "ship_notes": ['In stock at DDPAI US on 2027-01-01. DDPAI’s US shipping policy lists free shipping on orders of $100 or more.'],
+ "caveats": ['The base variant requires a separate hardwire kit for parking monitoring.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
