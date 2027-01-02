@@ -20751,6 +20751,23 @@ PRODUCTS = [
  "ship_notes": [],
  "caveats": ['xTool classifies the F2 as Class 4 and specifies professional use (read 2027-01-01, https://support.xtool.com/article/2639).']},
 
+{"slug": 'wecreat-lumos-50w-metal-pack',
+ "brand": 'WECREAT',
+ "program": 'awin:wecreat',
+ "category": 'laser-engraver',
+ "name": 'WeCreat Lumos 50W Fiber Laser Engraver, Metal Pack',
+ "model": 'Lumos 50W Metal Pack',
+ "url": 'https://wecreat.com/products/wecreat-lumos?variant=67784595603753',
+ "price": 2899,
+ "verified": '2027-01-01',
+ "specs": [('Metal head', '50 W fiber for bare-metal engraving and relief work'), ('Second head', '10 W blue diode for wood and 3 W infrared for metal color marking'), ('Desktop switching', 'One module at a time on the stand. Swap modules to move between the 50 W fiber and the blue diode.'), ('Stock work area', '116 × 116 mm, as listed by WeCreat'), ('Positioning', '50 MP camera with automatic and manual focus, as listed by WeCreat')],
+ "warranty": 'WeCreat lists a 12-month machine warranty.',
+ "returns": 'Request a return within 30 days of delivery. WeCreat lists condition requirements and service fees. The buyer pays return shipping for reasons unrelated to product quality.',
+ "summary": 'The Metal Pack includes two interchangeable heads for the same desktop stand. One carries the 50 W fiber laser. The other carries the 10 W blue diode and 3 W infrared laser.',
+ "fit": 'For a shop that prioritizes metal relief engraving and can group wood jobs to reduce head changes.',
+ "ship_notes": ['2027-01-01. US variant 67784595603753 was in stock. WeCreat listed free shipping and dispatch in 3–5 business days for this pack.'],
+ "caveats": ['Using the 50 W fiber and the wood diode on the same stand requires a physical swap.', 'The 3 W infrared source shares the diode head and handles metal color marking on polished stainless steel, copper and titanium. Deep relief and cutting need the 50 W fiber head.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
