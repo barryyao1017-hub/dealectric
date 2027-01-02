@@ -1,0 +1,212 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could open states that the Plus4's advertised 65 °C, 400 W chamber heater is capped at a 40% duty cycle in QIDI's own public printer config, cut from 70% after early 120 V boards melted.",
+ "standout": 2,
+ "standout_why": "Compared against dealectric.com/qidi-plus4 (no specs at all), dealectric.com/qidi-discount-codes, ai2gomatch.com and dealhack.com (codes only), and the listing text storecheck returned for QIDI US and 3D Printers Depot (both say only 'Second-Gen 65℃ active chamber heating'). QIDI's US tech-spec page gives 400 W and 65 °C with no mention of a cap. None of them puts the makers' heater claims on one basis. The code arithmetic is weaker as a standout: ChatGPT already said 30FOR700 is not worthwhile for the printer alone, and AI2GoMatch already prices its own 3% code. Not fully compared: the rendered QIDI US product page, qidi3d.com and shop.com returned HTTP 429, and 3dprintersbay.com returned 403. Re-check those before the page says 'no other page'.",
+ "decides": "It does not change the answer to the code question: DEALCTRIC5 at $616.55 is the lowest Plus4 price among the sellers read that had it in stock. It narrows who should use the code. The price is good for a 305 × 305 × 280 mm enclosed printer. A buyer paying for the hot chamber (ABS, ASA, nylon) should expect a long preheat: one community test took 25 minutes to bed mesh on the stock 40% setting, and 19.5 minutes needed edited macros. That buyer should weigh the Plus5 (550 W rated chamber heater, $47.50 more after the same code) or the smaller, cheaper Q2, whose public config has no such cap. No measured Plus5 or Q2 warm-up time was found, so the page must not say either one heats faster in practice.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus4 Combo",
+  "QIDI Plus5",
+  "QIDI Q2"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber heater duty-cycle cap in QIDI's public config",
+   "value": "max_power 0.4 (40%), target range 45 to 65 °C",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/blob/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_PLUS4 config/printer.cfg",
+   "read": "2026-12-31",
+   "note": "Main finding, from QIDI's own repository. The file's last listed commit is 'update v1.7.0', 2025-07-29. The releases page shows later firmware up to v2.1.3, and I did not inspect that package, so write 'in QIDI's public config', not 'on every unit shipping today'. Do not multiply 40% by 400 W to get 160 W: the cap is a duty cycle, and I could not establish whether 400 W is the draw before or after it."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "When the cap was introduced",
+   "value": "max_power changed from 0.7 to 0.4 in the V1.4.3 update",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/commit/d944264",
+   "source_title": "QIDITECH/QIDI_PLUS4 commit d944264, update V1.4.3",
+   "read": "2026-12-31",
+   "note": "The commit list dates it 2024-10-23. QIDI's V1.4.3 release note says only 'Optimize the execution logic of chamber heating' and does not mention the power cut."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Why it was capped",
+   "value": "Early heater control boards were 'melting on 120V'; QIDI reduced the heater's maximum duty cycle in firmware",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/heater-ssr-upgrade/README.md",
+   "source_title": "qidi-community Plus4-Wiki: heater SSR upgrade",
+   "read": "2026-12-31",
+   "note": "Owner-community source, not QIDI. The same page says QIDI 'has since designed a new SSR board which appears to perform adequately'. 3DWithUs separately reports that initial units in 120 V regions had the problem and that QIDI sent replacement boards. Do not present it as a current hazard."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Preheat before and after the cap, stock macros",
+   "value": "16 min 30 s at 70% power; 25 min at 40% power",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/tree/main/content/tuning-for-40-percent-heater-power",
+   "source_title": "qidi-community Plus4-Wiki: tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "One community tester. Time is to the start of bed meshing with a 100 °C bed and a 60 °C chamber target, not to 65 °C. Mains voltage is not stated. Difference: 8 min 30 s."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Stock versus modified preheat",
+   "value": "25 min on the stock config; 19 min 30 s with edited macros",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/tree/main/content/tuning-for-40-percent-heater-power",
+   "source_title": "qidi-community Plus4-Wiki: tuning for 40 percent heater power",
+   "read": "2026-12-31",
+   "note": "The faster time needs a replacement PRINT_START macro, a printer.cfg edit and, on v1.6.0 or later, a patched heaters.py. It is not a stock feature."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Actual air temperature when a stock print starts",
+   "value": "About 45 °C with a 60 °C target",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md",
+   "source_title": "qidi-community Plus4-Wiki: chamber heater investigation",
+   "read": "2026-12-31",
+   "note": "One community tester with a separate thermal probe in the chamber. The stock macros start printing about 10 minutes in, when the built-in sensor reads near target. The tester says that sensor does not represent the true air temperature."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Maker's chamber spec",
+   "value": "Up to 65 °C; rated power 450 W + 400 W (chamber heating)",
+   "source": "https://us.qidi3d.com/pages/qidi-plus-4-techspecs",
+   "source_title": "QIDI Plus 4 TechSpecs, QIDI US",
+   "read": "2026-12-31",
+   "note": "The page gives no power cap and no warm-up time. 65 °C is a rated maximum, not a measurement."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Warm-up time QIDI publishes",
+   "value": "60 °C in 5 minutes",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-plus-4-3d-printer-review",
+   "source_title": "QiDi PLUS 4 3D Printer In-Depth Review, QIDI US blog",
+   "read": "2026-12-31",
+   "note": "QIDI's write-up of a sponsored Aurora Tech video, posted 2024-10-24, one day after the commit that cut heater power. The post does not state the firmware used."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Warm-up time in a named review",
+   "value": "Up to 65 °C in around eight minutes",
+   "source": "https://www.techradar.com/pro/qidi-x4-plus-3d-printer-review",
+   "source_title": "QIDI Plus4 3D printer review, TechRadar",
+   "read": "2026-12-31",
+   "note": "The portion I could read gives no firmware version, mains voltage or probe method. Show it beside the 25-minute figure with the different end points labeled; they are not the same test."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber heater, same basis",
+   "value": "550 W rated, up to 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs, QIDI US",
+   "read": "2026-12-31",
+   "note": "Rated power is listed as 150 W + 550 W chamber + 500 W bed. QIDI's GitHub page lists no Plus5 repository, so its duty-cycle setting could not be read."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heater, same basis",
+   "value": "280 W rated, up to 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-q2-techspecs",
+   "source_title": "QIDI Q2 TechSpecs, QIDI US",
+   "read": "2026-12-31",
+   "note": "Rated power is listed as 350 W + 280 W (chamber heating)."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heater duty-cycle cap in QIDI's public config",
+   "value": "max_power 1 (100%)",
+   "source": "https://github.com/QIDITECH/QIDI_Q2/blob/main/config/printer.cfg",
+   "source_title": "QIDITECH/QIDI_Q2 config/printer.cfg",
+   "read": "2026-12-31",
+   "note": "Same setting as the Plus4's 0.4. This compares settings, not measured heat."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Store price today",
+   "value": "$649.00, in stock (variant 'Plus4+Filament*1', compare-at $799.00)",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer, QIDI US",
+   "read": "2026-12-31",
+   "note": "Read with storecheck, variant 50737704501568. The Combo variant is $799.00 (compare-at $949.00), also in stock."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "DEALCTRIC5 in dollars",
+   "value": "5% = $32.45 off, $616.55",
+   "source": "https://dealectric.com/qidi-discount-codes",
+   "source_title": "QIDI coupon code December 2026, Dealectric",
+   "read": "2026-12-31",
+   "note": "Our own page shows the last Plus4 cart pass as 2026-12-30 and code expiry as 2027-02-18; the job's record says 2026-12-28. I did not run a cart test. Arithmetic: 649.00 × 0.05 = 32.45."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "SMD3 in dollars",
+   "value": "3% = $19.47 off, $629.53",
+   "source": "https://ai2gomatch.com/promo-codes/3d-printers/",
+   "source_title": "3D printer deals, December 2026, AI2GoMatch",
+   "read": "2026-12-31",
+   "note": "$12.98 more than with DEALCTRIC5. AI2GoMatch marks it as tested at this store on another model, not on the Plus4. It gives an end date of 2027-02-11."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "QIDI's public code 30FOR700 in dollars",
+   "value": "$0 off the $649 printer, which is $51 short of the $700 minimum",
+   "source": "https://us.qidi3d.com/pages/new-year-sale",
+   "source_title": "New Year Sale, QIDI US",
+   "read": "2026-12-31",
+   "note": "QIDI prints 30FOR700 ($30 off orders over $700) and 50FOR1000 ($50 off orders over $1,000). Adding items to pass $700 still yields $30, less than the $32.45 that 5% takes off the printer alone. The visible page text gave no stacking rule."
+  },
+  {
+   "product": "QIDI Plus4 Combo",
+   "label": "30FOR700 versus DEALCTRIC5 on the Combo",
+   "value": "$769.00 with 30FOR700; $759.05 with DEALCTRIC5",
+   "source": "https://us.qidi3d.com/pages/new-year-sale",
+   "source_title": "New Year Sale, QIDI US",
+   "read": "2026-12-31",
+   "note": "Arithmetic on the $799 Combo: $30.00 versus $39.95 off. The 30FOR700 result is calculated from QIDI's stated terms, not cart-tested."
+  },
+  {
+   "product": "general",
+   "label": "QIDI US current sale window",
+   "value": "December 28, 2026 to January 17, 2027",
+   "source": "https://us.qidi3d.com/",
+   "source_title": "QIDI US Store home page",
+   "read": "2026-12-31",
+   "note": "New Year Sale banner. The visible sale-page text gives no Plus4 price, so do not state that the $649 price ends on January 17."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Lower advertised reseller offer that cannot be bought today",
+   "value": "$649.00 with code 3DSALE advertised as an extra 7% off, about $603.57; sold out",
+   "source": "https://3dprintersdepot.com/products/qidi-plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer, 3D Printers Depot",
+   "read": "2026-12-31",
+   "note": "storecheck shows both the printer ($649) and the Combo ($799) as unavailable. Arithmetic: 649.00 × 0.93 = 603.57. The code was not tested. This page was in ChatGPT's results, so it explains a lower number a shopper may see; it is not a new discovery."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Price for the step up",
+   "value": "$699.00 store price, in stock; $664.05 with DEALCTRIC5",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer, QIDI US",
+   "read": "2026-12-31",
+   "note": "Store price read with storecheck, 'Plus5 / Standard' variant. After-code figure is from the job's cart-test record (2026-12-28). 664.05 − 616.55 = $47.50."
+  }
+ ],
+ "unsourced": [
+  "Whether firmware v2.1.1 or v2.1.3, or units shipping now with the newer heater board, still use the 40% cap. QIDI's public config was last changed at v1.7.0, and the v2.x release notes do not mention heater power.",
+  "Measured watts of the Plus4 chamber heater on US 120 V power. A Reddit thread and a Yahoo-syndicated review appeared in search summaries with conflicting figures, but both pages returned HTTP 403, so no number is reported.",
+  "A measured warm-up time to 65 °C for the Plus5 or Q2. QIDI's Plus5 vs Plus4 article gives none for the Plus5 chamber, and the Tom's Hardware Plus5 review text did not load.",
+  "The Plus5's chamber heater duty-cycle setting: no Plus5 repository is listed on QIDI's GitHub page.",
+  "The rendered QIDI US Plus4 product page (HTTP 429 on every try). Price, variants and short text came from storecheck, so any code box, shipping term or footnote on that page was not read.",
+  "The 3DPrintersBay Plus4 Combo price and stock (HTTP 403), and the shop.com listing (HTTP 429).",
+  "Whether DEALCTRIC5 stacks with 30FOR700 or 50FOR1000. No stacking rule was visible on the pages read, and no cart test was run in this job.",
+  "A current Amazon price for the Plus4. I did not run an Amazon check; the job's research notes say no Plus4 printer listing came up there."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 91,
+  "cost_usd_list": 2.821008100000001
+ }
+}
