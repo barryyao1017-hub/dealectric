@@ -151,7 +151,7 @@ def retire(brand: str, code: str, reason: str, today: str, rows: list[dict]) -> 
     c["retired_at"] = today
     c["retired_reason"] = reason
     order = {"works": 0, "rejected": 1, "inconclusive": 2, "pending": 3}
-    data["codes"].sort(key=lambda x: (order[x["result"]], not x.get("publish"), x["brand"], x["code"].upper()))
+    data["codes"].sort(key=lambda x: (order.get(x["result"], 4), not x.get("publish"), x["brand"], x["code"].upper()))
     save(data)
     return {"brand": brand, "code": code, "was": was, "exclusive": bool(c.get("exclusive")), "expires": c.get("expires"), "recorded": len(mine)}
 
