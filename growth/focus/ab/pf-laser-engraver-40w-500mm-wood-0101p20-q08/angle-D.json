@@ -1,0 +1,137 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that a horizontal raster engraving spanning 500 mm needs more than 500 mm of usable travel when overscan is enabled, because the laser head has to accelerate and brake beyond the artwork.",
+ "standout": 3,
+ "standout_why": "Read 2027-01-01. Snapmaker's Ray specs and Aliencell's X1 and X1 Lite listings give working rectangles, and AtomStack's A70 Pro video gives its 500 × 400 mm field. LONGER's manual shows an overscan checkbox without explaining how it affects the width of a job. The saved answer allows extra room for placement and says the A70 Pro has zero margin. LaserPecker and LightBurn explain the additional motion a filled engraving actually requires. Compared pages: https://www.snapmaker.com/en-US/snapmaker-ray-20w-40w-laser-engraver-and-cutter-with-air-assist/specs/ , https://shop.aliencell.com/products/aliencell-x1-laser-engraver , https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver , https://vimeo.com/923589482 , https://images.thdstatic.com/catalog/pdfImages/22/22aaa235-3635-4ff1-95c8-02431f4e5dfd.pdf#page=18 . Mechanism sources: https://support.laserpecker.net/hc/en-us/articles/14362346473743-LX2-Processing-Modes , https://docs.lightburnsoftware.com/latest/Reference/CutSettingsEditor/FillMode/ .",
+ "decides": "For filled artwork that actually spans the entire sign, favor the Aliencell X1 Lite 40W over the two exact-500 mm enclosed beds on fit. Its 610 mm X span leaves 110 mm total for the extra motion and placement. The LX2 and Vision Pro remain candidates for inset artwork or an outline cut at the nominal limit, with placement and hold-downs checked separately. A 90° LightBurn fill moves the overscan to Y if the artwork is short enough in that direction. This is a comparison of documented travel and software behavior. Dealectric does not test units.",
+ "candidates": [
+  "Aliencell X1 Lite 40W",
+  "LaserPecker LX2 40W",
+  "WeCreat Vision Pro 45W",
+  "Snapmaker Ray 40W",
+  "Sculpfun S40 MAX 48W",
+  "iKier K40 Max 48W",
+  "AtomStack A70 Max 70W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Travel required for a full-width horizontal fill",
+   "value": "500 mm plus the overscan distance at each end",
+   "source": "https://docs.lightburnsoftware.com/latest/Reference/CutSettingsEditor/FillMode/",
+   "source_title": "Fill Mode — LightBurn 2.2 User Guide",
+   "read": "2027-01-01",
+   "note": "LightBurn adds moves at the beginning and end of each scan line with the laser off. Its guide says, “You need a little more space on either side of the engraving.” The requirement applies to the span the raster actually scans. Show traversal moves in Preview to see the added path. A 90° fill scans vertically and needs that extra travel on Y."
+  },
+  {
+   "product": "LaserPecker LX2 40W",
+   "label": "Stock processing area and remaining X travel",
+   "value": "500 × 305 mm, with 0 mm of published X margin",
+   "source": "https://support.laserpecker.net/hc/en-us/articles/14258288874383-LX2-Processing-Area",
+   "source_title": "LX2 Processing Area — LaserPecker Support Center",
+   "read": "2027-01-01",
+   "note": "LaserPecker gives the main beam an effective X range of 0–500 mm. A 500 mm horizontal fill uses the entire published range before adding overscan."
+  },
+  {
+   "product": "LaserPecker LX2 40W",
+   "label": "Overscan in LaserPecker Design Space",
+   "value": "Additional head travel at both ends of a filled scan line",
+   "source": "https://support.laserpecker.net/hc/en-us/articles/14362346473743-LX2-Processing-Modes",
+   "source_title": "LX2 Processing Modes — LaserPecker Support Center",
+   "read": "2027-01-01",
+   "note": "LaserPecker lists overscan for Fill and Image Engraving and says “higher speeds require a longer distance.” There is no single clearance figure for every job."
+  },
+  {
+   "product": "WeCreat Vision Pro 45W",
+   "label": "Stock working area and remaining X travel",
+   "value": "500 × 320 mm, with 0 mm of published X margin",
+   "source": "https://uk.wecreat.com/products/wecreat-vision-pro",
+   "source_title": "WeCreat Vision Pro 45W Diode Laser Engraver & Cutter",
+   "read": "2027-01-01",
+   "note": "WeCreat gives the exact metric working area here. The US listing gives the rounded 19.7 × 12.6 in working area and a larger physical bed. https://wecreat.com/products/wecreat-vision-pro"
+  },
+  {
+   "product": "Aliencell X1 Lite 40W",
+   "label": "Working area by installed platform",
+   "value": "610 × 465 mm with slats or honeycomb, 593 × 465 mm on the base plate",
+   "source": "https://wiki.aliencell.com/docs/x1/processing-modes/",
+   "source_title": "Processing Mode (X1 & X1 Lite) — Aliencell Wiki",
+   "read": "2027-01-01",
+   "note": "Aliencell Space applies an X origin offset when the slats are removed. A 500 mm design leaves 110 mm of total X travel on slats or honeycomb, or 93 mm on the base plate. Aliencell specifies the base plate for engraving and calls for slats or honeycomb when cutting through."
+  },
+  {
+   "product": "Snapmaker Ray 40W",
+   "label": "Working area and remaining long-axis travel",
+   "value": "400 × 600 mm, with 100 mm of total margin along the 600 mm axis",
+   "source": "https://www.snapmaker.com/en-US/snapmaker-ray-20w-40w-laser-engraver-and-cutter-with-air-assist/specs/",
+   "source_title": "Snapmaker Ray — Specs",
+   "read": "2027-01-01",
+   "note": "The sign's 500 mm dimension must run along the 600 mm axis for this comparison. Snapmaker lists LightBurn support."
+  },
+  {
+   "product": "Sculpfun S40 MAX 48W",
+   "label": "Working area and remaining long-axis travel",
+   "value": "830 × 800 mm, with 330 mm of total margin along the 830 mm axis",
+   "source": "https://www.sculpfun.com/products/sculpfun-s40-max-48w-laser-engraver-cutting-machine-830-800mm-engraving-area-one-click-auto-focus?variant=45243676065970",
+   "source_title": "Sculpfun S40 MAX 48W Laser Engraver Cutting Machine",
+   "read": "2027-01-01",
+   "note": "The maker's US-plug variant was available at $1,149.00 in the store verifier. Margin is 830 minus 500 mm."
+  },
+  {
+   "product": "iKier K40 Max 48W",
+   "label": "Working area and remaining long-axis travel",
+   "value": "850 × 800 mm, with 350 mm of total margin along the 850 mm axis",
+   "source": "https://www.ikier.com/products/ikier-k40-max?variant=50731838865728",
+   "source_title": "iKier K40 Max 48W Large-Area Diode Laser Engraver & Cutter",
+   "read": "2027-01-01",
+   "note": "The maker's machine-only variant was available at $1,019.00 in the store verifier. iKier labels its two power modes 40–48 W for cutting and 20–24 W for engraving in the spec table."
+  },
+  {
+   "product": "AtomStack A70 Max 70W",
+   "label": "Working area and remaining long-axis travel",
+   "value": "850 × 800 mm, with 350 mm of total margin along the 850 mm axis",
+   "source": "https://atomstack.com/products/atomstack-a70-max",
+   "source_title": "A70 Max 70W Laser Cutter with 850×800mm Area — AtomStack",
+   "read": "2027-01-01",
+   "note": "The maker lists this area for both engraving and cutting. Its US-plug machine-only variant 51539192021265 was available at $1,639.00 in the store verifier."
+  },
+  {
+   "product": "Aliencell X1 Lite 40W",
+   "label": "US store price",
+   "value": "$1,199.99 USD",
+   "source": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver?variant=46434371010594",
+   "source_title": "Aliencell X1 Lite Diode Laser Cutter and Engraver",
+   "read": "2027-01-01",
+   "note": "40W / X1 Lite & Air Assist Pro, available in the maker's variant data read with storecheck."
+  },
+  {
+   "product": "LaserPecker LX2 40W",
+   "label": "US store price",
+   "value": "$1,849.00 USD",
+   "source": "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter?variant=68437615968553",
+   "source_title": "LaserPecker LX2 Enclosed Laser Cutter & Engraver",
+   "read": "2027-01-01",
+   "note": "40W / No Add / Standard Bundle, available in the maker's variant data read with storecheck. No 2 W IR head in this variant."
+  },
+  {
+   "product": "WeCreat Vision Pro 45W",
+   "label": "US store price",
+   "value": "$1,850.00 USD",
+   "source": "https://wecreat.com/products/wecreat-vision-pro?variant=49941318598953",
+   "source_title": "WeCreat Vision Pro 45W Diode Laser Cutter Engraver",
+   "read": "2027-01-01",
+   "note": "Vision Pro 45W Basic Pack, available in the maker's variant data read with storecheck."
+  }
+ ],
+ "unsourced": [
+  "An exact maximum width for a horizontal fill at a specified speed on the LX2, Vision Pro or X1 Lite. The maker guides and the named LX2 and Vision Pro tests explain working area or describe smaller jobs. The documented areas support the travel comparison without establishing a hands-on result for a full-width raster. Read 2027-01-01. https://support.laserpecker.net/hc/en-us/articles/14362346473743-LX2-Processing-Modes , https://support.wecreat.com/hc/en-us/articles/9633347845519-Instructions-on-Direct-LightBurn-Connection-with-Wecreat-Laser , https://wiki.aliencell.com/docs/x1/processing-modes/ , https://www.tomshardware.com/maker-stem/laserpecker-lx2-review-large-scale-dual-laser-cutter , https://www.tomshardware.com/maker-stem/wecreat-vision-pro-45-watt-review",
+  "The saved answer's RobotShop USA price and current availability for the Snapmaker Ray 40W. The US listing was inaccessible. Snapmaker's lifecycle notice names the model as end-of-life and says official sales depend on remaining inventory. Read 2027-01-01. https://www.robotshop.com/products/snapmaker-ray-40w-laser-engraver-cutter-w-air-assist , https://www.snapmaker.com/blog/so-long-and-thanks-for-all-the-wonderful/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
