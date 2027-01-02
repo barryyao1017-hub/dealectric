@@ -34,7 +34,7 @@
   "rows": [
    {
     "slug": "qidi-plus5",
-    "model": "QIDI Plus5 Standard",
+    "model": "Plus5",
     "cells": {
      "return_window": "14 days from delivery in the detailed policy. FAQ says 30.",
      "opened": "Warranty statement requires unopened, unactivated and new.",
@@ -135,5 +135,18 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "the answer recommends 'QIDI Plus5' but the table's first row is 'QIDI QIDI Plus5 Standard': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Changed the first row’s model from “QIDI Plus5 Standard” to “Plus5” so the brand-prefixed name matches the recommended “QIDI Plus5”. QIDI US lists the product as “QIDI Plus5 3D Printer” and the standalone variant as “Plus5 / Standard”. Source https://us.qidi3d.com/products/plus5, read 2027-01-01."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": true,
+  "g": 1580
+ }
 }
