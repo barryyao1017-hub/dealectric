@@ -20438,6 +20438,24 @@ PRODUCTS = [
  "ship_notes": ['AGM’s store terms say orders dispatch within seven days, excluding legal holidays. Read 2027-01-01.', 'AGM’s shipping guide lists free UPS shipping in the US with an estimated transit time of 1–7 business days. The estimate excludes some remote areas. Read 2027-01-01.'],
  "caveats": ['AGM’s band list omits T-Mobile’s 600 MHz Extended Range bands, LTE 71 and 5G n71. Buyers can check the exact unit’s IMEI with T-Mobile before switching.', 'AGM’s warranty excludes accidents, misuse and damage from improper liquid exposure.', 'AGM advertises Buds 8 earbuds as a limited-time gift with purchase.']},
 
+{"slug": 'agm-h-max',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM H Max 4G Rugged Phone, 8 GB + 256 GB, 10,000 mAh',
+ "model": 'H Max',
+ "url": 'https://www.agmmobile.com/products/agm-h-max',
+ "price": 169.0,
+ "list_price": 299.0,
+ "verified": '2027-01-01',
+ "specs": [('US activation', '4G LTE only. Buyers should check the exact phone’s IMEI with their carrier before ordering.'), ('LTE bands', '1/2/3/4/5/7/8/12/17/18/19/20/25/26/28A/28B/38/39/40/41/66'), ('Battery and charging', '10,000 mAh typical, with 10 W USB-C charging listed by AGM’s US store'), ('Dust, water and drops', 'IP68 for dust and immersion, IP69K for high-pressure water jets, and MIL-STD-810H. AGM’s H Max product page for Europe cites drops up to 1.5 m onto concrete.'), ('Weight and size', '324 g (11.4 oz) and 172.55 × 79.6 × 15.65 mm, up to 17 mm thick, per AGM’s US listing'), ('Memory', '8 GB physical RAM and 256 GB storage, with microSD expansion'), ('SIM and microSD', 'Two nano-SIMs with dual standby. AGM’s US listing shows a dedicated microSD slot.'), ('Cameras', 'Visible-light cameras only, with a 13 MP main camera, 2 MP macro camera and 5 MP front camera'), ('Display and software', '6.56-inch HD+ display, 90 Hz, Android 14'), ('US store price', '$169.00 for 8 GB + 256 GB, with a $299.00 compare-at price, read 2027-01-01')],
+ "warranty": 'One-year limited hardware warranty from delivery for defects in materials or workmanship, valid in the original country or region of purchase (read 2027-01-01).',
+ "returns": 'AGM’s refund policy allows 15 calendar days from delivery to request a return for a manufacturing defect. AGM reimburses eligible return shipping for manufacturer-caused defects. Its separate guarantee terms specify reporting the issue within 7 days for AGM-paid return shipping (read 2027-01-01).',
+ "summary": 'The $169 AGM H Max is a rugged 4G Android phone with a 10,000 mAh battery, 8 GB of RAM and 256 GB of storage. AGM’s US store lists it at 324 g. TechRadar’s Mark Pickavance measured 31 hours 32 minutes in PCMark’s battery test on the 4 GB + 128 GB model.',
+ "fit": 'It suits buyers who want a low-cost work or trail phone for calls, messages and maps, and whose carrier accepts the exact handset. The AGM X7 Pro is a better fit for buyers who need built-in thermal imaging.',
+ "ship_notes": ['AGM’s US shipping guide estimates 1–7 business days with free UPS shipping where offered. Remote areas can fall outside that estimate (read 2027-01-01).', 'AGM’s store guarantee lists dispatch within 7 days, excluding legal holidays (read 2027-01-01).', 'The 4 GB + 128 GB option is sold out (read 2027-01-01).'],
+ "caveats": ['T-Mobile uses LTE band 71 for part of its Extended Range coverage, and the H Max omits it. AT&T’s tested-device list omits the H Max. Buyers on T-Mobile, AT&T or Verizon should use their carrier’s device checker before ordering.', 'AGM gives different figures for weight, charging and the card tray. Its US listing gives 324 g, 10 W and a dedicated microSD slot. Its 8 GB + 256 GB spec sheet gives 265 g, 18 W and a microSD slot shared with a nano-SIM.', 'The 8 GB + 256 GB spec sheet lists a manual and warranty card in the box. Buyers should supply their own carrier nano-SIM and any microSD card they want to use.', 'TechRadar’s 4 GB + 128 GB test unit topped out at 1080p at 30 fps for standard video.', 'AGM’s limited warranty excludes accidental damage and damage from improper exposure to liquid, sand or dirt (read 2027-01-01).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
