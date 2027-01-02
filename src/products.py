@@ -21623,6 +21623,23 @@ PRODUCTS = [
  "ship_notes": ['An offer was live on the exact Amazon US listing on 2027-01-01.'],
  "caveats": ['Order the HWK2 separately to enable ignition-off time-lapse recording.', 'Jon L. Jacobi’s PCWorld review unit defaulted to 1440p at the rear. Select 4K in the settings if you want the highest rear resolution.']},
 
+{"slug": 'creality-k2',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality K2 Enclosed CoreXY 3D Printer (Without CFS)',
+ "model": 'K2 (Without CFS)',
+ "url": 'https://store.creality.com/products/k2-combo-3d-printer?country=US&currency=USD&variant=52658084020589',
+ "price": 399,
+ "verified": '2027-01-01',
+ "specs": [('US variant', 'K2 (Without CFS), variant 52658084020589'), ('Rated build volume', '260 × 260 × 260 mm (17.58 L)'), ('Machine dimensions', '404 × 436 × 545 mm (W × D × H)'), ('Wall clearance', 'Creality’s manual specifies at least 100 mm between the machine and the wall'), ('Chamber', 'Passive enclosure')],
+ "warranty": 'Creality lists a 12-month standard machine warranty. Some parts have shorter coverage. Read 2027-01-01.',
+ "returns": 'Request an eligible return within 14 calendar days starting the day after receipt. Condition, packaging and shipping terms apply. Read 2027-01-01.',
+ "summary": 'The standalone K2 has a 260 mm cube build envelope and a rear-mounted spool holder.',
+ "fit": 'Choose it for upright parts that need more than the Q2’s 256 mm of rated print height and fit within the K2’s 260 mm rating.',
+ "ship_notes": ['Creality’s US product data listed the standalone K2 as out of stock with an estimated January 20, 2027 restock. Checked 2027-01-01.'],
+ "caveats": ['Allow room for the rear spool and for opening the front door when measuring the installation.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
