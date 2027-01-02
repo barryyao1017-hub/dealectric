@@ -20330,6 +20330,24 @@ PRODUCTS = [
  "ship_notes": ["AGM's store terms say orders ship within 7 days, excluding legal holidays (2027-01-01).", "AGM's Shipping Guide lists free US UPS shipping with an estimated transit time of 1–7 business days where offered. Some remote destinations fall outside that estimate (2027-01-01)."],
  "caveats": ["AGM sells this US version for T-Mobile. Buyers can check the exact phone's IMEI with T-Mobile before transferring service.", "AGM's US store specifies two cards at a time, either two nano-SIMs or one nano-SIM and one microSD. Buyers who need both SIMs and expanded storage together should check the tray with AGM before ordering.", "AGM's quick-start guide calls for fully closing the USB and SIM tray seals before water exposure. The built-in battery is non-removable, and charging is wired only.", 'The box includes the phone, a 10 W wall charger, a USB-C cable, the manual, a SIM eject tool and stickers. Buyers supply their own SIM and optional microSD card.']},
 
+{"slug": 'agm-h6-pro',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM H6 Pro Rugged Smartphone, 6 GB + 128 GB, US T-Mobile Only',
+ "model": 'H6 Pro',
+ "url": 'https://www.agmmobile.com/products/agm-h6-pro',
+ "price": 199.0,
+ "list_price": 259.99,
+ "verified": '2027-01-01',
+ "specs": [('US carrier', 'T-Mobile only, 4G LTE'), ('LTE bands', '1/2/3/4/5/7/8/12/17/18/19/20/25/26/28A/28B/38/39/40/41/66'), ('Battery and charging', '5,000 mAh typical, 4,900 mAh minimum. Built-in battery with 10 W USB-C charging (5 V / 2 A). AGM lists a 2.3-hour charge time.'), ('Dust, water and drops', 'IP68 for dust and immersion, IP69K for hot, high-pressure water jets, and MIL-STD-810H for drop and shock testing'), ('Weight and dimensions', '248 g with battery. 171.9 × 79.6 × 11.65 mm, with a maximum thickness of 12.73 mm.'), ('Software and processor', 'Android 16, octa-core Unisoc T7250 (T615)'), ('Memory and SIM tray', '6 GB RAM, 128 GB storage, and a dedicated microSD slot for cards up to 256 GB alongside two nano-SIM slots'), ('Display', '6.56-inch HD+, 720 × 1612'), ('Cameras', '50 MP main camera, 2 MP macro camera, and 8 MP front camera'), ('US store price', '$199.00, with a $259.99 compare-at price (2027-01-01)')],
+ "warranty": 'AGM provides a one-year limited hardware warranty from delivery for direct purchases, redeemable in the original country or region of purchase. Accidental damage, misuse, and improper liquid exposure are excluded (2027-01-01).',
+ "returns": 'AGM’s refund policy allows 15 calendar days from delivery to request a return for a manufacturing defect. Its store terms also cover items that arrive different from their description and specify a 7-day window for AGM-paid return shipping (2027-01-01).',
+ "summary": 'The $199 AGM H6 Pro is a rugged Android 16 phone for T-Mobile LTE, with a 5,000 mAh battery in a 248 g body that measures 12.73 mm at its thickest point. In Daily Geek Show’s hands-on test, Antoine went three days between charges in everyday use, including nights and periods on standby.',
+ "fit": 'It suits T-Mobile shoppers who want a rugged phone they can carry in a pocket for work or weekends outdoors. Shoppers who need built-in thermal imaging or a larger battery should pick the AGM X7 Pro, which has a thermal camera and a 10,000 mAh battery.',
+ "ship_notes": ['AGM’s store terms say orders dispatch within 7 days, excluding legal holidays (2027-01-01).', 'AGM’s shipping guide lists free US UPS shipping with an estimated transit time of 1–7 business days. The estimate excludes some remote areas (2027-01-01).'],
+ "caveats": ['The US model is designated for T-Mobile only and tops out at 4G LTE. Buyers can check the exact handset’s IMEI with T-Mobile before moving their number.', 'The H6 Pro lacks a thermal camera and wireless charging. The camera flash doubles as the flashlight.', 'AGM’s dust and water ratings apply under specified test conditions.', 'AGM lists a 10 W wall adapter, USB-C data cable, manual, leather case, and screen protector in the US box. A carrier SIM and microSD card are separate.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
