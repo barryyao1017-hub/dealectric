@@ -20631,6 +20631,23 @@ PRODUCTS = [
  "ship_notes": ['Black 18 GB + 512 GB US-plug variant 51285071200481 was available on 2027-01-01. Blackview listed the wireless charging stand as an included gift.', 'On 2027-01-01 Blackview listed typical processing of 2–7 business days before shipping, with separate terms for preorders.'],
  "caveats": ['Choose this model for its included stand. The advertised 80 W applies to Blackview’s charging setup.']},
 
+{"slug": 'blackview-rock-3',
+ "brand": 'Blackview',
+ "program": 'awin:blackview',
+ "category": 'rugged-phone',
+ "name": 'Blackview ROCK 3 Thermal Imaging 4G Rugged Phone, 8 GB + 256 GB, Black, US Plug',
+ "model": 'ROCK 3',
+ "url": 'https://store.blackview.hk/en-us/products/rock-3-price?variant=48654677704929',
+ "price": 407.99,
+ "verified": '2027-01-01',
+ "specs": [('US variant', 'Factory-unlocked 4G LTE, black, US plug'), ('Battery and charging', '10,000 mAh, up to 27 W wired input and 15 W wireless input, per Blackview'), ('Thermal camera', '160 × 120 thermal resolution and −15 to 550 °C detection range, per Blackview'), ('Memory and storage', '8 GB physical RAM and 256 GB storage'), ('Weight and size', '388 g, 181 × 82 × 18.1 mm, per Blackview')],
+ "warranty": 'Blackview lists a one-year manufacturer warranty for hardware defects under normal use.',
+ "returns": 'Blackview lists a 30-day return window for unused items in their original packaging.',
+ "summary": 'A 4G rugged phone with a built-in thermal camera and 15 W wireless charging.',
+ "fit": 'For shoppers whose carrier accepts the handset and who want thermal imaging and pad charging on 4G.',
+ "ship_notes": ['The black 8 GB + 256 GB US-plug variant was in stock on 2027-01-01.', 'Blackview listed free tracked international shipping on eligible orders on 2027-01-01.'],
+ "caveats": ['Check the handset’s IMEI with your carrier before ordering.', 'Blackview advertises 18 hours of web use. That figure comes from the maker.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
