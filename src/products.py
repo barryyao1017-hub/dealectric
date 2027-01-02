@@ -21397,6 +21397,23 @@ PRODUCTS = [
  "ship_notes": ['The exact 256 GB bundle was in stock at Vantrue US on 2027-01-01. Vantrue advertises free US shipping on the bundle page and posted a holiday shipping-delay notice.'],
  "caveats": ['The included hardwire kit needs a vehicle fuse-box connection for ignition-triggered parking mode.']},
 
+{"slug": 'vantrue-voltage-display-obd-cable',
+ "brand": 'Vantrue',
+ "program": 'awin:vantrue',
+ "category": 'dash-cam',
+ "name": 'Vantrue Voltage Display OBD Cable, USB-C',
+ "model": 'Voltage Display OBD Cable',
+ "url": 'https://www.vantrue.com/products/voltage-display-obd-cable?variant=47519388369205',
+ "price": 29.99,
+ "verified": '2027-01-01',
+ "specs": [('Variant', 'Vantrue variant 47519388369205 lists the N2X'), ('Connection', 'Vehicle OBD port to USB-C camera'), ('Display', 'LED readout for live battery voltage and the cutoff setting'), ('Cutoff settings', '11.6, 12.0 or 12.4 V for 12 V vehicles. Vantrue lists 23.6, 24.0 or 24.4 V for 24 V vehicles.')],
+ "warranty": 'Up to 24 months through Vantrue.',
+ "returns": 'Vantrue lists a 30-day return window.',
+ "summary": 'A plug-in alternative for powering a compatible Vantrue camera in parking mode and checking the vehicle battery voltage.',
+ "fit": 'For an N2X owner who wants to use the vehicle’s OBD port for parking power.',
+ "ship_notes": ['In stock at Vantrue on 2027-01-01.'],
+ "caveats": ['Uses the vehicle’s OBD port.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
