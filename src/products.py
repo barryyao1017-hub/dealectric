@@ -20733,6 +20733,24 @@ PRODUCTS = [
  "ship_notes": ['The Basic variant showed in stock on the US storefront on 2027-01-01.', 'LONGER lists free flat-rate US shipping over $49. https://www.longer.net/pages/shipping-policy (read 2027-01-01).'],
  "caveats": ['The Dual-Axis Extension is sold separately from the Basic set.', 'LONGER classifies the Nano Duo as Class 4. https://support.longer.net/blogs/nano-duo/nano-duo-laser-engraver-user-manual (read 2027-01-01).']},
 
+{"slug": 'xtool-f2-15w-5w-amazon',
+ "brand": 'xTool',
+ "program": 'amazon:us',
+ "asin": 'B0G1LDYYC3',
+ "category": 'laser-engraver',
+ "name": 'xTool F2 Portable Dual Laser Engraver, 15 W Blue Diode and 5 W Infrared',
+ "model": 'F2',
+ "url": 'https://www.amazon.com/dp/B0G1LDYYC3',
+ "price": None,
+ "verified": '2027-01-01',
+ "specs": [('Wood laser', '15 W average optical output, 445 ± 15 nm blue diode'), ('Metal laser', '5 W average optical output, 1064 ± 5 nm infrared'), ('Stock field', '115 × 115 mm'), ('Positioning', '50 MP camera, autofocus and laser selection by design layer')],
+ "warranty": '12 months on F2 main parts under xTool’s warranty terms for eligible purchases (read 2027-01-01, https://www.xtool.com/pages/aftersale-policies).',
+ "returns": 'Check the return window on the Amazon offer before buying. xTool limits its published 30-day return policy to purchases from its official online store. For help with a return, select “Return or refund” on xTool’s support form (read 2027-01-01, https://www.xtool.com/pages/aftersale-policies and https://support.xtool.com/submit-ticket).',
+ "summary": 'Both lasers are installed, and xTool Studio can assign them to separate layers in one design.',
+ "fit": 'Camera-guided wood engraving and bare-metal surface marking on small pieces in a professional workspace.',
+ "ship_notes": [],
+ "caveats": ['xTool classifies the F2 as Class 4 and specifies professional use (read 2027-01-01, https://support.xtool.com/article/2639).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
