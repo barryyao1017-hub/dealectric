@@ -21605,6 +21605,24 @@ PRODUCTS = [
  "ship_notes": ['In stock at DDPAI US on 2027-01-01. DDPAI’s US shipping policy lists free shipping on orders of $100 or more.'],
  "caveats": ['The base variant requires a separate hardwire kit for parking monitoring.']},
 
+{"slug": 'miofive-s1-ultra-64gb-amazon',
+ "brand": 'Miofive',
+ "program": 'amazon:us',
+ "asin": 'B0D2KTJWG6',
+ "category": 'dash-cam',
+ "name": 'Miofive S1 Ultra Dual 4K Dash Cam with 64 GB microSD Card',
+ "model": 'S1 Ultra, 64 GB',
+ "url": 'https://www.amazon.com/dp/B0D2KTJWG6',
+ "price": None,
+ "verified": '2027-01-01',
+ "specs": [('Recorded views', 'Two simultaneous views, facing the road ahead and behind'), ('Front recording', '3840 × 2160 at 30 fps, per Miofive'), ('Rear recording', 'Up to 3840 × 2160 at 24 fps, per Miofive'), ('Memory card', '64 GB microSD included'), ('Parking power', 'Miofive HWK2 USB-C fuse-box kit, sold separately')],
+ "warranty": 'Miofive lists an 18-month limited warranty and a six-month extension for eligible official-store purchases. https://www.miofive.com/pages/warranty-policy (read 2027-01-01)',
+ "returns": 'Miofive directs Amazon buyers to Amazon’s return process. https://www.miofive.com/policies/refund-policy (read 2027-01-01)',
+ "summary": 'A windshield-mounted camera and a separate rear-road camera record at up to 4K simultaneously. Jon L. Jacobi published rear 4K driving footage for PCWorld.',
+ "fit": 'For drivers who want front and rear road recording and are keeping their existing rearview mirror.',
+ "ship_notes": ['An offer was live on the exact Amazon US listing on 2027-01-01.'],
+ "caveats": ['Order the HWK2 separately to enable ignition-off time-lapse recording.', 'Jon L. Jacobi’s PCWorld review unit defaulted to 1440p at the rear. Select 4K in the settings if you want the highest rear resolution.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
