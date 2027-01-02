@@ -9,54 +9,6 @@
  ],
  "products": [
   {
-   "slug": "azdome-pg17-max",
-   "brand": "AZDOME",
-   "program": "goaffpro:azdome",
-   "category": "dash-cam",
-   "name": "AZDOME PG17 Max 12-inch Mirror Dash Cam, 4K Front + 1440p Rear",
-   "model": "PG17 Max",
-   "url": "https://www.azdomevip.com/products/azdome-pg17-max-4k-mirror-dash-cam",
-   "price": 159.99,
-   "verified": "2027-01-01",
-   "specs": [
-    [
-     "Variant",
-     "Front and rear kit with 64 GB microSD card"
-    ],
-    [
-     "Views",
-     "One forward road view and one rear road view"
-    ],
-    [
-     "Default simultaneous video",
-     "3840 × 2160 front and 2560 × 1440 rear, both at 30 fps"
-    ],
-    [
-     "Display",
-     "12-inch touchscreen mirror"
-    ],
-    [
-     "Rear camera",
-     "IP68, per AZDOME"
-    ],
-    [
-     "Parking power",
-     "AZDOME's US store specifies a separately sold 3-lead USB-C hardwire kit with 3 A output"
-    ]
-   ],
-   "warranty": "12-month limited warranty for quality-related defects, read 2027-01-01. https://www.azdomevip.com/policies/refund-policy",
-   "returns": "30 days from receipt. Change-of-mind returns require the unused item and original packaging and accessories. Read 2027-01-01. https://www.azdomevip.com/policies/refund-policy",
-   "summary": "A digital rearview mirror with a 1440p rear camera and a single forward recording.",
-   "fit": "For drivers who want a large live rear view and blind-spot and lane-change alerts.",
-   "ship_notes": [
-    "In stock at AZDOME on 2027-01-01.",
-    "AZDOME typically dispatches in 1–2 business days. Shipping origin depends on stock and destination. Policy read 2027-01-01. https://www.azdomevip.com/policies/shipping-policy"
-   ],
-   "caveats": [
-    "With blind-spot detection and lane-change assistance enabled, the manual says front recording switches to 1440p."
-   ]
-  },
-  {
    "slug": "rexing-m2",
    "brand": "Rexing",
    "program": "awin:rexing",
@@ -327,5 +279,20 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product azdome-pg17-max already exists"
+  ],
+  "log": [
+   "Removed the duplicate azdome-pg17-max record from products based on the supplied validation error dated 2027-01-02. Retained its comparison row referencing the existing product slug. All other draft content and sources remain unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-02",
+  "pass": false,
+  "errors": [
+   "build: page products lists (DLC-429; fix with python3.12 tools/pagelist.py fill <page slug>):\n  best-rexing-dash-cam-hot-weather-temperature-ratings: products list leaves out rexing-m2\n"
+  ]
+ }
 }

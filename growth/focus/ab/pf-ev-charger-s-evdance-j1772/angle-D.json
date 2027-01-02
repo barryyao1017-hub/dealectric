@@ -1,0 +1,100 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that EVDANCE’s two 24 A dryer-outlet options differ in equipment grounding: NEMA 10-30 has no equipment-ground contact, while NEMA 14-30 has a separate ground.",
+ "standout": 3,
+ "standout_why": "EVDANCE’s saved 16–40 A lineup page lists both dryer plugs at 5.76 kW and calls for a grounded circuit, but leaves the wiring difference unstated. Its cited J1772 collection discusses ground-fault protection in general. The cited Flux 40 A, 32 A and 12/16 A pages cover their own outlet options, and the U.S. DOT guide explains charging levels. The missing distinction changes the recommendation for a shopper with a dryer outlet. All were read 2027-01-01. https://www.evdances.com/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a, https://www.evdances.com/collections/j1772-chargers, https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-j1772-portable-ev-charger-wifi-enabled, https://www.evdances.com/products/evdance-240v-32a-j1772-portable-home-2-in-1-ev-charger, https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-j1772-nacs-portable-ev-charger, https://www.transportation.gov/rural/ev/toolkit/ev-basics/charging-speeds",
+ "decides": "For a J1772 EV or plug-in hybrid with a suitable, grounded, dedicated 30 A NEMA 14-30 circuit, pick EVDANCE’s 24 A 14-30 model. A legacy three-prong NEMA 10-30 receptacle has no equipment ground. If that is the only 240 V outlet, have a licensed electrician assess the circuit before buying for it. The 24 A rating and a matching plug leave EVDANCE’s stated grounding requirement unresolved. The Flux 12/16 A offers a fallback on a suitable grounded household outlet if 12 A meets the shopper’s charging needs.",
+ "candidates": [
+  "EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger",
+  "EVDANCE Level 2 NEMA 10-30 24 A J1772 Portable EV Charger",
+  "EVDANCE Flux Level 1 & 2 12/16 A J1772 Portable EV Charger",
+  "EVDANCE Level 2 NEMA 14-50 32 A J1772 Portable EV Charger",
+  "EVDANCE Flux Level 2 NEMA 14-50 40 A J1772 Portable EV Charger"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Legacy NEMA 10-30R receptacle",
+   "value": "30 A, 125/250 V, 3 wires, no equipment-ground contact",
+   "source": "https://leviton.com/products/5054",
+   "source_title": "Leviton 5054 30 Amp Surface Mount Receptacle",
+   "read": "2027-01-01",
+   "note": "Leviton classifies this receptacle as “Non-Grounding.” EVDANCE also identifies its three contacts as hot, hot and neutral in its separate NEMA 10-30 FAQ, read 2027-01-01. https://www.evdances.com/collections/nema-10-30p"
+  },
+  {
+   "product": "general",
+   "label": "NEMA 14-30R receptacle",
+   "value": "30 A, 125/250 V, 4 wires with separate neutral and equipment ground",
+   "source": "https://leviton.com/products/55054-p00",
+   "source_title": "Leviton 55054-P00 NEMA 14-30R Surface Mount Receptacle",
+   "read": "2027-01-01",
+   "note": "Leviton’s wiring diagram shows separate W and G terminals. The four-prong shape identifies the receptacle design. Verify the actual installation separately. https://leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/55054_Instruction_Sheet_EnFrSp.pdf#page=1"
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 10-30 24 A J1772 Portable EV Charger",
+   "label": "Outlet requirement and rated output",
+   "value": "24 A at 240 V, 5.76 kW, with a stated grounded-outlet requirement",
+   "source": "https://www.evdances.com/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 10-30 24A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "The setup instructions say “connect the charger to a properly grounded outlet.” The model FAQ gives the 24 A maximum. Shopify storecheck showed the Plug & Play variant 51589517705538 in stock at $239.95 USD."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger",
+   "label": "Outlet requirement and rated output",
+   "value": "24 A at 240 V, 5.76 kW, with a NEMA 14-30 plug",
+   "source": "https://www.evdances.com/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "EVDANCE lists settings of 10, 16, 20 and 24 A. Shopify storecheck showed variant 51597869449538 in stock at $239.95 USD, the same store price as the standalone 10-30 Plug & Play variant."
+  },
+  {
+   "product": "general",
+   "label": "Continuous-current ceiling",
+   "value": "24 A on a 30 A breaker, 32 A on 40 A, and 40 A on 50 A",
+   "source": "https://productinfo.se.com/0100db2301_elecdistfunddesignguide/0100db2301-electrical-distribution-fundamentals-design-guide/English/0100DB2301%20Electrical%20Distribution%20Fundamentals%20Design%20Guide%20(bookmap)_DD00648155.xml/$/ElectricalVehicleCharging-7C73A2B9",
+   "source_title": "Schneider Electric Electrical Distribution Fundamentals Design Guide: Electrical Vehicle Charging",
+   "read": "2027-01-01",
+   "note": "Schneider sizes Level 2 breaker protection at 125% or more of rated charging current. Divide the breaker rating by 1.25. The receptacle and car’s onboard AC charger are separate limits."
+  },
+  {
+   "product": "EVDANCE Flux Level 1 & 2 12/16 A J1772 Portable EV Charger",
+   "label": "Grounded household or 240 V alternative",
+   "value": "12 A at 120 V with the included NEMA 5-15 adapter, or up to 16 A at 240 V on NEMA 6-20",
+   "source": "https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-j1772-nacs-portable-ev-charger",
+   "source_title": "EVDANCE Flux Level 1 & 2 J1772 Portable EV Charger 12A/16A",
+   "read": "2027-01-01",
+   "note": "EVDANCE specifies a properly grounded outlet and identifies NEMA 6-20 as the direct 240 V connection."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-50 32 A J1772 Portable EV Charger",
+   "label": "Outlet and breaker for full output",
+   "value": "32 A at 240 V, 7.68 kW, NEMA 14-50 on a suitable 40 A circuit",
+   "source": "https://www.evdances.com/products/evdance-240v-32a-j1772-portable-home-2-in-1-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-50 32A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "EVDANCE states the 40 A circuit requirement and calls for a properly grounded outlet."
+  },
+  {
+   "product": "EVDANCE Flux Level 2 NEMA 14-50 40 A J1772 Portable EV Charger",
+   "label": "Outlet and breaker for full output",
+   "value": "40 A at 240 V, 9.6 kW, grounded NEMA 14-50 on a suitable 50 A circuit",
+   "source": "https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-j1772-portable-ev-charger-wifi-enabled",
+   "source_title": "EVDANCE Flux Level 2 NEMA 14-50 40A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "The maker supplies the plug, output and grounding requirement. The 50 A breaker comes from 40 A × 1.25 using the Schneider guide. EVDANCE’s specification table gives a conflicting 20 A figure."
+  }
+ ],
+ "unsourced": [
+  "Exact grounding behavior of the 10-30 J1772 variants, including how they handle an open neutral or a missing equipment-ground path. EVDANCE’s product listing and 10-30 FAQ give general guidance. Its EV-ACS2405UAP PDF opened without readable text in the research tool, and the reviewer search yielded no matching test. Checked 2027-01-01. https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACS2405UAP-J1772_Portable_24A_EV_Charger.pdf?v=1784001277",
+  "An independent Intertek listing that explicitly covers the exact 10-30 J1772 configuration. Checked the maker’s claim, public Intertek directory and exact model searches on 2027-01-01. https://ramuk.intertekconnect.com/webclients/its/dlp/products.nsf/$$search?openform=",
+  "The exact older 40 A J1772 collection URL and both ScienceDirect results were inaccessible on 2027-01-01. The older charger was readable under EVDANCE’s portable collection URL. https://www.evdances.com/collections/portable-ev-chargers/products/evdance-240v-40a-portable-home-2-in-1-electric-vehicle-ev-charger, https://www.sciencedirect.com/science/article/pii/S2772671124003334, https://www.sciencedirect.com/science/article/pii/S2666202722000039"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

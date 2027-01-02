@@ -1,0 +1,179 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that Tom Moloughney’s hardwired EVDANCE Home 50A test unit defaulted to 50 A and had only an app adjustment, so the 48 A continuous ceiling of a 60 A circuit is higher than the charger’s factory-enforced protection for that circuit.",
+ "standout": 3,
+ "standout_why": "The EVDANCE J1772 collection shows the hardwired model’s 50 A rating, while the cited 32 A and Flux 40 A pages and the top-ranked 16–40 A family page cover portable units. The saved answer corrects the Flux 40 A breaker figure but leaves out the hardwired unit’s default and how its current can be limited. The new evidence comes from Mark Kane’s write-up of Tom Moloughney’s State of Charge test. Read 2027-01-01: https://www.evdances.com/collections/j1772-chargers, https://www.evdances.com/products/evdance-240v-32a-j1772-portable-home-2-in-1-ev-charger, https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-j1772-portable-ev-charger-wifi-enabled, https://www.evdances.com/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a, https://evchargingstations.com/chargingnews/evdance-home-50-amp-review/.",
+ "decides": "For an existing 60 A circuit, require an installer-approved, restricted current limit before picking the Home 50A. At its factory default, use Moloughney’s 70 A circuit recommendation for full output. For a suitable NEMA 14-50 on a 50 A circuit, choose the Flux 40A ETL Listed Plug & Play for the lowest checked price among the Flux variants, or its Wi-Fi version for app scheduling. The dedicated 32 A portable makes sense on a verified 40 A circuit. For a plug-in hybrid, match the car as well as the outlet. Toyota’s 2026 RAV4 SE and GR SPORT reach their 7 kW ceiling with the 32 A unit at 240 V, while the 11 kW XSE and Woodland can use the extra power of the 40 A unit. A properly grounded NEMA 14-30 gives the 24 A model its place. A legacy NEMA 10-30 has no equipment-ground contact. For 120 V or a suitable NEMA 6-20, the listed EVDANCE 12/16 A Dual Plug is the lower-cost fit.",
+ "candidates": [
+  "EVDANCE Level 1 & 2 12/16A J1772 Dual Plug",
+  "EVDANCE Flux Level 1 & 2 12/16A J1772 Portable",
+  "EVDANCE Level 2 24A NEMA 14-30 J1772 Portable",
+  "EVDANCE Level 2 24A NEMA 10-30 J1772 Portable",
+  "EVDANCE Level 2 32A NEMA 14-50 J1772 Portable",
+  "EVDANCE Silver 32A NEMA 14-50 J1772 Plug & Play",
+  "EVDANCE 40A Pro NEMA 14-50 J1772 Portable",
+  "EVDANCE Flux 40A NEMA 14-50 J1772 Portable",
+  "EVDANCE Home 32A NEMA 14-50 J1772 Wall-Mount",
+  "EVDANCE Home 40A NEMA 14-50 J1772 Wall-Mount",
+  "EVDANCE Home 50A J1772 Hardwired ACT5002U"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Continuous circuit and AC power comparison",
+   "value": "15 / 20 / 30 / 40 / 50 / 60 A breaker → 12 / 16 / 24 / 32 / 40 / 48 A continuous ceiling",
+   "source": "https://www.epa.gov/greenvehicles/plug-electric-vehicle-charging-details",
+   "source_title": "Plug-in Electric Vehicle Charging: The Details",
+   "read": "2027-01-01",
+   "note": "Divide the breaker rating by 1.25. Keep the breaker, actual receptacle and charger rating, and vehicle’s onboard AC limit separate. Use the lowest applicable ceiling. The table shows nominal AC power before losses, calculated as volts × amps ÷ 1,000."
+  },
+  {
+   "product": "general",
+   "label": "Dryer receptacle grounding",
+   "value": "NEMA 10-30R: 30 A, 3 wires, no equipment-ground contact",
+   "source": "https://leviton.com/products/5207-s10",
+   "source_title": "Leviton 5207-S10 30A Flush Mount Receptacle",
+   "read": "2027-01-01",
+   "note": "The 24 A circuit calculation alone cannot establish that a legacy dryer outlet is suitable for EV charging."
+  },
+  {
+   "product": "EVDANCE Level 1 & 2 12/16A J1772 Dual Plug",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 5-15: 12 A at 120 V, 1.44 kW. NEMA 6-20: 16 A at 240 V, 3.84 kW.",
+   "source": "https://www.evdances.com/products/evdance-portable-tesla-level-1-ev-charger-110v-240v-16-amp-nema-5-15-6-20",
+   "source_title": "EVDANCE Level 1 & 2 J1772 Portable Dual Plug In 12/16A",
+   "read": "2027-01-01",
+   "note": "Use the title and FAQ’s outlet-specific currents. The generic specs grid conflicts with them. Shopify variant 52928086835522 was available. Listed price {price:evdance-level-1-2-nema-6-20-16a-j1772-portable-ev-charger} and recorded cart price {after:evdance-level-1-2-nema-6-20-16a-j1772-portable-ev-charger}. The store banner gives January 28 as the New Year deal end."
+  },
+  {
+   "product": "EVDANCE Flux Level 1 & 2 12/16A J1772 Portable",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 5-15: 12 A at 120 V, 1.44 kW. NEMA 6-20: 16 A at 240 V, 3.84 kW.",
+   "source": "https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-j1772-nacs-portable-ev-charger",
+   "source_title": "EVDANCE Flux Level 1 & 2 J1772 Portable EV Charger 12A/16A",
+   "read": "2027-01-01",
+   "note": "Separate ETL-labelled Shopify variant 51589507187010, available at $139.95 USD. Direct 6-20 connection and included 5-15 adapter. The 120 V calculation gives 1.44 kW from the stated 12 A, while the specs grid prints 1.8 kW. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 2 24A NEMA 14-30 J1772 Portable",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-30: 24 A at 240 V, 5.76 kW",
+   "source": "https://www.evdances.com/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "The maker lists 10, 16, 20 and 24 A settings and delayed start. ETL-labelled variant 51597869449538 was available. Use a suitable grounded 14-30 on a dedicated 30 A circuit. Listed price {price:evdance-level-2-nema-14-30-24a-j1772} and recorded cart price {after:evdance-level-2-nema-14-30-24a-j1772}."
+  },
+  {
+   "product": "EVDANCE Level 2 24A NEMA 10-30 J1772 Portable",
+   "label": "Nominal product rating",
+   "value": "NEMA 10-30: 24 A at 240 V, 5.76 kW",
+   "source": "https://www.evdances.com/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 10-30 24A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "The maker calls for a grounded outlet, so leave this off the shortlist for an ordinary ungrounded 10-30. Use the variant’s 24 A rating. The page also repeats 40 A and 14-50 copy. ETL-labelled Plug & Play variant 51589517705538 was available at {price:evdance-level-2-nema-10-30-24a-j1772}, with recorded cart price {after:evdance-level-2-nema-10-30-24a-j1772}. ETL-labelled Wi-Fi variant 51589517672770 was available at $249.95 USD. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 2 32A NEMA 14-50 J1772 Portable",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50 on a 40 A circuit: 32 A at 240 V, 7.68 kW",
+   "source": "https://www.evdances.com/products/evdance-240v-32a-j1772-portable-home-2-in-1-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-50 32A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "The maker explicitly specifies a properly rated 40 A circuit and current steps of 10, 16, 20, 24 and 32 A. ETL-advertised variant 52927423840578 was available at $266.95 USD. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Silver 32A NEMA 14-50 J1772 Plug & Play",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50: 32 A at 240 V, 7.68 kW",
+   "source": "https://www.evdances.com/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a",
+   "source_title": "EVDANCE Level 1–2 J1772 Portable EV Charger 16A–40A",
+   "read": "2027-01-01",
+   "note": "Shopify variant 55473130078530 was available at $229.95 USD. Separate orderable variant from the $266.95 ETL-advertised 32 A model. Exact safety listing was not established."
+  },
+  {
+   "product": "EVDANCE 40A Pro NEMA 14-50 J1772 Portable",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50 on a 50 A circuit: 40 A at 240 V, 9.60 kW",
+   "source": "https://www.evdances.com/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a",
+   "source_title": "EVDANCE Level 1–2 J1772 Portable EV Charger 16A–40A",
+   "read": "2027-01-01",
+   "note": "Shopify showed both variants available. Plug & Play 55473219830082 is the listed {price:evdance-portable-40a-pro-j1772-plug-and-play} with recorded cart price {after:evdance-portable-40a-pro-j1772-plug-and-play}. Wi-Fi 55473219797314 was $239.95 USD. The Plug & Play Pro costs $37.00 less at the store than the dedicated 32 A model. The exact Pro safety listing was not established, so use the separately labelled Flux for the certification-based pick."
+  },
+  {
+   "product": "EVDANCE Flux 40A NEMA 14-50 J1772 Portable",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50 on a 50 A circuit: 40 A at 240 V, 9.60 kW",
+   "source": "https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-j1772-portable-ev-charger-wifi-enabled",
+   "source_title": "EVDANCE Flux Level 2 NEMA 14-50 40A J1772 Portable EV Charger",
+   "read": "2027-01-01",
+   "note": "Shopify showed both ETL-labelled variants available. Plug & Play 54968351392066 was $239.95 USD and Wi-Fi 50541602570562 was $249.95 USD. They have the same power ceiling. The Wi-Fi version adds app controls. The maker’s 20 A specs-grid entry conflicts with EPA’s 50 A circuit example for 40 A charging. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Home 32A NEMA 14-50 J1772 Wall-Mount",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50 on a 40 A circuit: 32 A at 240 V, 7.68 kW",
+   "source": "https://www.evdances.com/products/evdance-home-level-2-ev-charger-nema-14-50-j1772-wall-mounted-plug-in-32a",
+   "source_title": "EVDANCE Home Level 2 J1772 Wall-Mounted Plug-In 32A",
+   "read": "2027-01-01",
+   "note": "The maker specifies a 40 A breaker and 6–32 A adjustment. Variant 54504352907586 was available at $339.95 USD. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Home 40A NEMA 14-50 J1772 Wall-Mount",
+   "label": "Nominal AC ceiling by receptacle",
+   "value": "NEMA 14-50 on a 50 A circuit: 40 A at 240 V, 9.60 kW",
+   "source": "https://www.evdances.com/products/evdance-flux-pro-home-level-2-nema-14-50-40a-j1772-ev-charger-wifi-enabled-etl-certified",
+   "source_title": "EVDANCE Home Level 2 J1772 Wall-Mounted Plug-In 40A",
+   "read": "2027-01-01",
+   "note": "Use the maker’s 50 A breaker entry, which agrees with the EPA calculation. The description also gives a conflicting 40 A breaker figure. Variant 52824059445570 was available at $339.95 USD. It costs the same as the 32 A wall-mount and needs the larger circuit for full output."
+  },
+  {
+   "product": "EVDANCE Home 50A J1772 Hardwired ACT5002U",
+   "label": "Advertised nominal AC power and store variant",
+   "value": "Hardwired: 50 A at 240 V, 12.00 kW",
+   "source": "https://www.evdances.com/products/evdance-home-level-2-ev-charger-j1772-wall-mounted-hardwired-in-50a",
+   "source_title": "EVDANCE Home Level 2 J1772 Wall-Mounted Hardwired 50A",
+   "read": "2027-01-01",
+   "note": "J1772 variant 52927214551362 was available at $389.95 USD. The specs grid says 50 A breaker and the FAQ says 60 A. Neither figure supports a 50 A continuous draw under the EPA’s 125% sizing rule. The New Year deal banner ends January 28."
+  },
+  {
+   "product": "EVDANCE Home 50A J1772 Hardwired ACT5002U",
+   "label": "Table footnote: factory setting versus circuit ceiling",
+   "value": "50 A factory default on the tested unit. A 60 A circuit permits 48 A continuous, or 11.52 kW at 240 V.",
+   "source": "https://evchargingstations.com/chargingnews/evdance-home-50-amp-review/",
+   "source_title": "EVDance Home 50-Amp Review: Decent Smart Home Charging Station",
+   "read": "2027-01-01",
+   "note": "Mark Kane’s coverage of Tom Moloughney’s State of Charge test reports app-only current adjustment and a 70 A circuit for full output. The 48 A figure is circuit arithmetic. Use it as an installation rating only if a qualified installer verifies a suitable restricted setting and the locally adopted code permits it. NFPA’s restricted-adjustment material was read 2027-01-01 at https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P12_FD_PIResponses.pdf#page=175."
+  },
+  {
+   "product": "general",
+   "label": "Vehicle-side check: 2026 Toyota RAV4 Plug-in Hybrid",
+   "value": "SE / GR SPORT: 7 kW AC via J1772. XSE / Woodland: 11 kW AC via the AC contacts of CCS1.",
+   "source": "https://pressroom.toyota.com/the-next-adventure-begins-2026-rav4-arrives-this-winter/",
+   "source_title": "The Next Adventure Begins: 2026 RAV4 Arrives this Winter",
+   "read": "2027-01-01",
+   "note": "At 240 V, the 24 / 32 / 40 A EVDANCE units yield nominal ceilings of 5.76 / 7.00 / 7.00 kW on the 7 kW grades, and 5.76 / 7.68 / 9.60 kW on the 11 kW grades. These are calculated upper bounds, with suitable circuits assumed."
+  },
+  {
+   "product": "general",
+   "label": "Vehicle-side check: 2027 Toyota RAV4 Plug-in Hybrid",
+   "value": "All grades: native NACS inlet and 11 kW onboard AC charging",
+   "source": "https://pressroom.toyota.com/2027-toyota-rav4-builds-on-a-fully-electrified-formula-with-new-woodland-capability-and-expanded-charging-convenience/",
+   "source_title": "2027 Toyota RAV4 Builds on a Fully Electrified Formula",
+   "read": "2027-01-01",
+   "note": "The Toyota model-year change removes the 2027 RAV4 plug-in hybrid from the direct-fit J1772 shortlist."
+  }
+ ],
+ "unsourced": [
+  "An installer-restricted 48 A limit and its behavior after a reset on the exact ACT5002U. The US listing gives conflicting breaker figures, the exact J1772 manual linked at https://www.evdances.com/pages/user-manuals did not open, and State of Charge reported a 50 A default and app-only adjustment.",
+  "Exact independent Intertek directory records for the EVDANCE variants, particularly Silver 32A and 40A Pro. EVDANCE’s store labels and manual index were checked, and Intertek’s ETL directory link from https://www.intertek.com/directories/ did not load.",
+  "The Volt/current table for every selectable 120 V setting on the two 12/16 A products. The US store grids conflict with their outlet-specific copy, and the indexed 16 A manual identifies the screen-equipped model. The comparison uses only the 12 A and 16 A outlet ceilings.",
+  "Saved-search coverage limits. The old standalone 40 A page at https://www.evdances.com/collections/j1772-chargers/products/evdance-240v-40a-portable-home-2-in-1-electric-vehicle-ev-charger was inaccessible and its canonical Shopify product lookup returned 404. Several lower-ranked journal and PDF results were blocked or returned a browser check. The gap comparison rests on the accessible cited and top-ranked pages."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

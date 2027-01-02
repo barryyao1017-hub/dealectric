@@ -1,0 +1,137 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that EVDANCE’s 24 A NACS and J1772 manuals say the charger can allow charging after detecting an improperly grounded outlet, which it signals with a flashing red light.",
+ "standout": 3,
+ "standout_why": "The cited [EV Chargers collection](https://www.evdances.com/collections/ev-chargers), [10-30 NACS listing](https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-10-30-24a-tesla-portable-ev-charger), and [14-30 J1772 listing](https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger) cover grounding or protection in general. The [Level 1–2 NACS listing](https://www.evdances.com/products/evdance-level-2-nacs-portable-ev-charger-16a-40a), [Buyer’s Guide](https://www.evdances.com/pages/buyers-guide), [14-30 collection](https://www.evdances.com/collections/nema-14-30p), and [14-30 explainer](https://www.evdances.com/blogs/blog/understanding-the-nema-14-30-plug-for-ev-charging-a-complete-guide) also omit the manual’s warning that the unit can charge despite an improper ground. All seven pages were read 2027-01-02. That detail matters because a successful charging session cannot clear the grounding question on a legacy outlet.",
+ "decides": "A three-prong NEMA 10-30 receptacle has no equipment-ground contact. If that is the shopper’s outlet, hold the purchase of either 10-30 charger and have an electrician assess the circuit for a grounded charging connection under the locally adopted code. If the shopper has a properly grounded NEMA 14-30 circuit verified for the exact unit, choose the 14-30 version that matches the car’s AC inlet, NACS or J1772. Verify the exact unit’s circuit requirements before purchase because EVDANCE’s manuals and storefront give conflicting breaker figures.",
+ "candidates": [
+  "EVDANCE Level 2 NEMA 14-30 24 A NACS Portable EV Charger",
+  "EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger",
+  "EVDANCE Level 2 NEMA 10-30 24 A NACS Portable EV Charger",
+  "EVDANCE Level 2 NEMA 10-30 24 A J1772 Portable EV Charger",
+  "EVDANCE Level 1–2 NACS Portable EV Charger, 24 A NEMA 14-30 and 10-30 variants",
+  "EVDANCE Level 1–2 J1772 Portable EV Charger, 24 A NEMA 10-30 Wi-Fi"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "NEMA 10-30 equipment grounding",
+   "value": "3 contacts, 0 equipment-ground contacts",
+   "source": "https://hubbellcdn.com/catalogpage/WDK_A-46_CatalogPage.pdf#page=1",
+   "source_title": "Hubbell Wiring Device-Kellems Straight Blade Devices",
+   "read": "2027-01-02",
+   "note": "Hubbell classifies both NEMA 10-30R and 10-30P as three-wire, non-grounding devices."
+  },
+  {
+   "product": "general",
+   "label": "Grounding and continuous current for portable EV charging",
+   "value": "Grounding-type receptacle required under 2023 NEC §625.44(A). A 30 A breaker permits up to 24 A continuous under §625.41.",
+   "source": "https://d3n9y02raazwpg.cloudfront.net/villageofschaumburg/2748b7d4-0a72-11f0-ab6a-005056a89546-c65667e2-02c2-4dbf-be80-58914c4ade4f-1750110807.pdf#page=33",
+   "source_title": "NFPA 70 (2023), Article 625, Electric Vehicle Power Transfer System",
+   "read": "2027-01-02",
+   "note": "Section 625.44(A)(3) requires a grounding-type connection in this portable charger class. Section 625.41 gives 30 A ÷ 1.25 = 24 A. Apply the locally adopted edition and the exact product instructions."
+  },
+  {
+   "product": "general",
+   "label": "Legacy dryer grounding provision",
+   "value": "NEC §250.140(B) permits qualifying appliance frames on certain existing circuits to use the grounded conductor",
+   "source": "https://www.nfpa.org/api/files?path=%2Ffiles%2FAboutTheCodes%2F70%2F70_A2022_NEC_P05_SD_SRStatements.pdf#page=46",
+   "source_title": "NFPA 70 Second Revision No. 8053, Frames of Ranges and Clothes Dryers",
+   "read": "2027-01-02",
+   "note": "The conditions apply to the named cooking appliances and clothes dryers. The provision gives no basis for treating a legacy dryer connection as a grounding-type outlet for portable EV charging."
+  },
+  {
+   "product": "EVDANCE EV-ACS2405T (APP), NACS",
+   "label": "Improper-ground indication and charging behavior",
+   "value": "Flashing red. Charging can still be allowed.",
+   "source": "https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACS2405T-Tesla_Portable_24A_EV_Charger.pdf?v=1784001278",
+   "source_title": "EVDANCE Level 1/2 Electric Vehicle Charger for Tesla, EV-ACS2405T (APP) User Manual",
+   "read": "2027-01-02",
+   "note": "PDF pages 3 and 4 show both dryer plug versions and require a properly grounded outlet. Page 8 identifies flashing red as an improperly grounded outlet and says charging can be allowed when the vehicle is connected. This is documented behavior for the APP model."
+  },
+  {
+   "product": "EVDANCE EV-ACS2405U (APP), J1772",
+   "label": "Improper-ground indication and charging behavior",
+   "value": "Flashing red. Charging can still be allowed.",
+   "source": "https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACS2405UAP-J1772_Portable_24A_EV_Charger.pdf?v=1784001277",
+   "source_title": "EVDANCE Level 1/2 Electric Vehicle Charger, EV-ACS2405U (APP) User Manual",
+   "read": "2027-01-02",
+   "note": "PDF pages 3 and 4 show both dryer plug versions and require a properly grounded outlet. Page 7 gives the same flashing-red behavior as the NACS manual. Both spec tables rate the chargers at 24 A at 240 V and print a 32 A breaker requirement. The US 14-30 J1772 product page separately says dedicated 20 A."
+  },
+  {
+   "product": "EVDANCE EV-ACS2405T and EV-ACS2405U",
+   "label": "Independent ETL directory match",
+   "value": "Both model numbers appear in Intertek’s UL 2594 listing under the EVDANCE trade name",
+   "source": "https://ramuk.intertekconnect.com/webclients/its/dlp/products.nsf/4c8700f3b75987a08525777700583333/9af124402120a5e386258edb0035ecf4?OpenDocument",
+   "source_title": "Intertek ETL Listed Directory, Shenzhen Yongchuangcheng Technology, UL 2594",
+   "read": "2027-01-02",
+   "note": "The public record lists the base model numbers. Use the unit label and exact plug configuration to match a retail variant to the listing."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-30 24 A NACS Portable EV Charger",
+   "label": "US store price by variant",
+   "value": "$229.95 USD Plug & Play, $239.95 USD Wi-Fi",
+   "source": "https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A NACS Portable EV Charger | ETL Certification",
+   "read": "2027-01-02",
+   "note": "Shopify variants 50913494663490 and 51350701506882, both orderable and labeled ETL Listed by the store. The New Year Deal banner says it ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger",
+   "label": "US store price",
+   "value": "$239.95 USD",
+   "source": "https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A J1772 Portable EV Charger | ETL Certification",
+   "read": "2027-01-02",
+   "note": "Shopify variant 51597869449538 was orderable, with ETL Listed as its sole variant label. The New Year Deal banner says it ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 10-30 24 A NACS Portable EV Charger",
+   "label": "US store price",
+   "value": "$249.95 USD",
+   "source": "https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-10-30-24a-tesla-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 10-30 24A NACS Portable EV Charger | ETL Certification",
+   "read": "2027-01-02",
+   "note": "Shopify variant 51344794976578 was orderable and labeled ETL Listed. The listing requires a properly grounded outlet and its FAQ also markets the charger as a direct fit for a legacy three-prong outlet. The New Year Deal banner says it ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 10-30 24 A J1772 Portable EV Charger",
+   "label": "US store price by variant",
+   "value": "$239.95 USD Plug & Play, $249.95 USD Wi-Fi",
+   "source": "https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 10-30 24A J1772 Portable EV Charger | ETL Certification",
+   "read": "2027-01-02",
+   "note": "Shopify variants 51589517705538 and 51589517672770, both orderable and labeled ETL Listed by the store. The New Year Deal banner says it ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 1–2 NACS Portable EV Charger, 24 A NEMA 14-30 and 10-30 variants",
+   "label": "US store price by variant",
+   "value": "$219.95 USD Plug & Play or $229.95 USD Wi-Fi for either dryer plug",
+   "source": "https://www.evdances.com/products/evdance-level-2-nacs-portable-ev-charger-16a-40a",
+   "source_title": "EVDANCE Level 1–2 NACS Portable EV Charger | 16A–24A",
+   "read": "2027-01-02",
+   "note": "Shopify variants 55358892835138 and 55358892802370 for 14-30, and 55358637113666 and 55358637080898 for 10-30, in Plug & Play and Wi-Fi order. All four were orderable. The store advertises up to 5.76 kW for each 24 A option. The New Year Deal banner says it ends January 28."
+  },
+  {
+   "product": "EVDANCE Level 1–2 J1772 Portable EV Charger, 24 A NEMA 10-30 Wi-Fi",
+   "label": "US store price",
+   "value": "$229.95 USD",
+   "source": "https://www.evdances.com/collections/nema-14-30p/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a",
+   "source_title": "EVDANCE Level 1–2 J1772 Portable EV Charger | 16A–40A",
+   "read": "2027-01-02",
+   "note": "Shopify variant 55473129947458 was orderable. The store requires a grounded dedicated circuit and advertises up to 5.76 kW for this option. The New Year Deal banner says it ends January 28."
+  }
+ ],
+ "unsourced": [
+  "Exact grounding circuitry and fault response by retail variant, including Plug & Play firmware. EVDANCE’s APP manuals describe the indicator and possible charging behavior, while the product pages and Plug & Range coverage leave the circuit design and variant behavior unresolved.",
+  "Exact breaker requirement EVDANCE intends for each 24 A dryer SKU. Both APP manuals print 32 A, the US storefront mixes in a dedicated 20 A requirement, and Plug & Range documents the same conflict.",
+  "A retail-SKU-to-Intertek match covering each wall plug and connectivity variant, and a hardware comparison between the overlapping Level 1–2 and Level 2 listings. The sources checked were EVDANCE’s US variant data and manual index, Intertek’s public model record, and Plug & Range’s documentation review."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

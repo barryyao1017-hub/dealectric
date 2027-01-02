@@ -12,7 +12,7 @@
   "title": "Polar Cooler noise: How much louder is it, and is it worth it for PLA?",
   "h1": "How much louder is the Polar Cooler, and is it worth using for PLA?",
   "desc": "Two reviews measured a 4–6 dB increase with the QIDI Max4 Polar Cooler running. See when ventilation is enough for PLA and when to try the cooler.",
-  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The QIDI Max4 ran 4–6 dB louder with the Polar Cooler on in two reviews (59 to 63 dB and 56 to 62 dB). For everyday PLA, ventilate with the cooler off. Try it to chill the filament path if enclosed PLA prints keep clogging from heat creep.</p>",
+  "answer": "<p class=\"lead\">We recommend the <strong>QIDI Max4 Standard</strong> for PLA. It includes a Polar Cooler, which made the printer 4–6 dB louder in two reviews (59 to 63 dB and 56 to 62 dB). For everyday PLA, ventilate with the cooler off. Try it to chill the filament path if enclosed PLA prints keep clogging from heat creep. {buy:qidi-max4}</p>",
   "columns": [
    [
     "noise",
@@ -142,5 +142,21 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "the answer recommends 'No product recommended' but the table's first row is 'QIDI QIDI Max4 Standard': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Updated only the lead answer to explicitly recommend the first-row QIDI Max4 Standard and link to {buy:qidi-max4}. Verified the included Polar Cooler at https://us.qidi3d.com/products/max4 and the 4–6 dB increase at https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/ and https://androidpctv.com/qidi-max4-review/ on 2027-01-01."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": false,
+  "errors": [
+   "intro doesn't open with Short answer",
+   "buy token in the answer line"
+  ]
+ }
 }

@@ -89,41 +89,6 @@
    "caveats": [
     "The included XT60 lead fits the connector type on the P300. Check the input voltage limit before making the connection."
    ]
-  },
-  {
-   "slug": "renogy-e-flex-100w-n-type-portable-solar-panel",
-   "brand": "Renogy",
-   "program": "impact:renogy",
-   "category": "solar-panel",
-   "name": "Renogy E.Flex 100 W N-Type Portable Solar Panel",
-   "model": "RPP100EF-SE-US, US variant 43178649321587",
-   "url": "https://www.renogy.com/products/renogy-e-flex-200w-portable-solar-panel?variant=43178649321587",
-   "price": 124.99,
-   "verified": "2027-01-01",
-   "specs": [
-    [
-     "Rated power",
-     "100 W"
-    ],
-    [
-     "Open-circuit voltage",
-     "23.40 V in the RPP100EF-SE manual"
-    ],
-    [
-     "Working voltage and current",
-     "20.16 V and 4.96 A in the RPP100EF-SE manual"
-    ]
-   ],
-   "warranty": "Two years for materials and workmanship on RPP100EF-SE (https://www.renogy.com/pages/warranty-policy, read 2027-01-01).",
-   "returns": "Contact Renogy within 30 days of receipt. Returns require authorization and original packaging, and the item must be unused, undamaged and unmodified (https://www.renogy.com/policies/refund-policy, read 2027-01-01).",
-   "summary": "Folding 100 W panel with 6.60 V of nominal headroom against a 30 V limit for the RPP100EF-SE revision.",
-   "fit": "An alternative for an existing station owner who can check the delivered model label and match the solar lead.",
-   "ship_notes": [
-    "Renogy’s US store showed the 100 W selection as backordered on 2027-01-01 and says it ships when back in stock."
-   ],
-   "caveats": [
-    "The US product header shows RPP100EF-SE-US and the listing also links a G2 manual. Use the electrical ratings for the model printed on the delivered panel. ManualsLib also hosts a second RPP100EF-SE manual revision that lists 21.6 V open circuit and 7.28 lb, the weight Renogy’s US listing shows for the 100 W panel."
-   ]
   }
  ],
  "page": {
@@ -182,7 +147,7 @@
    },
    {
     "brand": "Luvknit",
-    "model": "Luvknit 100 W Foldable",
+    "model": "100 W Foldable",
     "url": "https://luvknit.com/products/luvknit-portable-solar-panel-100w",
     "cells": {
      "voltage": "21.6 V open circuit, 8.4 V below",
@@ -194,7 +159,7 @@
    },
    {
     "brand": "FlexSolar",
-    "model": "FlexSolar S100 100 W Foldable",
+    "model": "S100 100 W Foldable",
     "url": "https://flexsolarenergies.com/products/s100?variant=53843654213816",
     "cells": {
      "voltage": "20–27 V DC output range, as labeled by FlexSolar",
@@ -321,5 +286,20 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product renogy-e-flex-100w-n-type-portable-solar-panel already exists"
+  ],
+  "log": [
+   "Removed the duplicate renogy-e-flex-100w-n-type-portable-solar-panel record from products based on the supplied validation error. Retained its comparison row referencing the existing product slug. All other draft content is unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": false,
+  "errors": [
+   "fastloop check:       results rank  share  shown  /go/  must1  must2\nab-pf-solar-kit-100w-folding-0101p      12    1   3207   3087  ok    ok     ok   \nab-pf-solar-kit-100w-folding-0101p      12    3   1852   1801  ok    ok     ok   \nab-pf-solar-kit-100w-folding-0101p      12    6   1309   1312  ok    CUT    CUT  \nFAIL:\n- ab-pf-solar-kit-100w-folding-0101p30-q01 rank 6: 'Get the folding SE100 with the ALLPOWERS' cut\n- ab-pf-solar-kit-100w-folding-0101p30-q01 rank 6: '5.52 V below the 30 V solar input limit' cut\n"
+  ]
+ }
 }

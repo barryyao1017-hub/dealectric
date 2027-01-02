@@ -1,0 +1,144 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the stock LONGER Ray5 10W uses the laser head’s power-on position as its default origin, so the same LightBurn file can land in a different spot on a fixed jig after a restart unless the operator re-establishes zero.",
+ "standout": 2,
+ "standout_why": "Beam & Scan (https://beamandscan.com/10w-laser-engraver/) and Culturera (https://www.culturera.com/en/stories/best-first-laser-engraver-for-beginners) flag the missing switches. LONGER’s cited product page (https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w?variant=53468397764971) also carries Michael Dowling’s account of needing matching firmware for a switch retrofit. The Creality thread (https://www.reddit.com/r/CraftBenchTalk/comments/1wto1ts) describes its switches finding home. All were read 2027-01-01. The new fact is where the stock Ray5 sets zero on startup and what that means for reusing a jig.",
+ "decides": "Keep the Creality CR-Laser Falcon 10W as the pick for a workshop that leaves a jig in place between batches. Its stock X/Y switches give it a fixed physical reference when it homes. The Ray5 10W remains a candidate for individually positioned jobs or for a buyer willing to set zero by hand or install and configure the optional switches. Sources read 2027-01-01 include Creality’s manual at https://botland.store/attachment/5578-cr-laser-falconpdf#page=8 and LONGER’s support guide at https://support.longer.net/blogs/ray5-10w/fix-ray5-10w-homing-failure.",
+ "candidates": [
+  "Creality CR-Laser Falcon 10W",
+  "LONGER Ray5 10W",
+  "Carverall K15 Pro 12W",
+  "AtomStack Swift 12W",
+  "ACMER P1 S Pro 10W",
+  "SCULPFUN S10 10W"
+ ],
+ "findings": [
+  {
+   "product": "LONGER Ray5 10W",
+   "label": "Stock startup origin",
+   "value": "0 factory-installed X/Y homing switches",
+   "source": "https://support.longer.net/blogs/ray5-10w/fix-ray5-10w-homing-failure",
+   "source_title": "Fix Ray5 10W Homing Failure",
+   "read": "2027-01-01",
+   "note": "LONGER says stock homing is disabled. The default user origin at startup is where the head already sits, unless the operator sets a custom origin. LONGER defines the mechanical origin by the X and Y switch triggers."
+  },
+  {
+   "product": "general",
+   "label": "LightBurn positioning against a fixed jig",
+   "value": "Fixed X/Y origin at (0, 0) for Absolute Coordinates",
+   "source": "https://docs.lightburnsoftware.com/latest/Reference//CoordinatesOrigin/",
+   "source_title": "Coordinates and Job Origin – LightBurn 2.2 User Guide",
+   "read": "2027-01-01",
+   "note": "LightBurn maps the layout to the physical work area from that origin. Its developer specifies manual homing for machines without homing switches when using Absolute Coordinates."
+  },
+  {
+   "product": "LONGER Ray5 10W",
+   "label": "Homing retrofit configuration",
+   "value": "2 firmware builds for newer mainboards, V1.1 and V1.2",
+   "source": "https://support.longer.net/blogs/ray5-10w/limit-switch-installation-for-ray5-10w",
+   "source_title": "Limit Switch Installation for Ray5 10W",
+   "read": "2027-01-01",
+   "note": "LONGER’s installation guide calls for matching firmware to the newer board revision after installing the X/Y switches. It calls for both a firmware and configuration file update on older Ray5 10W units."
+  },
+  {
+   "product": "LONGER Ray5 10W",
+   "label": "US homing hardware price",
+   "value": "$15.99 USD",
+   "source": "https://www.longer.net/products/limit-switches-for-longer-ray5",
+   "source_title": "Limit Switches for Longer RAY5",
+   "read": "2027-01-01",
+   "note": "Shopify variant 53261438943595, the in-stock 3-pin kit that LONGER lists for the Ray5 10W."
+  },
+  {
+   "product": "LONGER Ray5 10W",
+   "label": "US Basic Set price",
+   "value": "$239.99 USD",
+   "source": "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w?variant=53261437960555",
+   "source_title": "Longer Ray5 Laser Engraver 5W/10W/20W",
+   "read": "2027-01-01",
+   "note": "In-stock 10W Basic Set. The machine and $15.99 switch kit total $255.98 before tax, shipping and any other accessories."
+  },
+  {
+   "product": "Creality CR-Laser Falcon 10W",
+   "label": "Stock homing hardware",
+   "value": "2 limit switches, one each on X and Y",
+   "source": "https://botland.store/attachment/5578-cr-laser-falconpdf#page=8",
+   "source_title": "CR-Laser Falcon User Manual – Creality Wiki",
+   "read": "2027-01-01",
+   "note": "Creality identifies the X switch at the left end of travel and the Y switch at the control-box end."
+  },
+  {
+   "product": "Creality CR-Laser Falcon 10W",
+   "label": "Observed homing",
+   "value": "Homes at the start of engraving",
+   "source": "https://drucktipps3d.de/creality-cr-laser-falcon-10w-lasergravierer/",
+   "source_title": "Creality CR-Laser Falcon 10W Lasergravierer",
+   "read": "2027-01-01",
+   "note": "Drucktipps3D reviewer alfrank observed this behavior and used absolute positioning. An affiliate agency supplied the review unit."
+  },
+  {
+   "product": "Creality CR-Laser Falcon 10W",
+   "label": "US machine price",
+   "value": "$184.00 USD",
+   "source": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+   "source_title": "Creality Falcon 10W CR-Laser Engraver and Cutter",
+   "read": "2027-01-01",
+   "note": "In-stock sale price against a $379.00 comparison price. Creality lists a 400 × 415 mm working area."
+  },
+  {
+   "product": "Carverall K15 Pro 12W",
+   "label": "Documented Home command",
+   "value": "Moves the head to the lower-left corner",
+   "source": "https://m.media-amazon.com/images/I/A1yWb5vPgJL.pdf",
+   "source_title": "Carverall K15 Pro User Manual",
+   "read": "2027-01-01",
+   "note": "Carverall documents using Home in the software before engraving. This is evidence of the commanded move."
+  },
+  {
+   "product": "Carverall K15 Pro 12W",
+   "label": "US open-frame machine price",
+   "value": "$193.19 USD",
+   "source": "https://www.carverall.com/products/k15-pro-laser-engraver?variant=51037661299003",
+   "source_title": "Carverall K15 Pro Mini Portable Laser Engraver",
+   "read": "2027-01-01",
+   "note": "In-stock US-plug 12W bare-machine variant. Carverall lists a 300 × 200 mm working area."
+  },
+  {
+   "product": "AtomStack Swift 12W",
+   "label": "Stock limit-switch wiring",
+   "value": "Limit-switch cables connected during assembly",
+   "source": "https://m.media-amazon.com/images/I/91wCcYRjQVL.pdf#page=1",
+   "source_title": "AtomStack Swift User Manual",
+   "read": "2027-01-01",
+   "note": "Assembly step 5 identifies the limit-switch cables alongside the motor and laser cables."
+  },
+  {
+   "product": "ACMER P1 S Pro 10W",
+   "label": "Stock origin-return hardware",
+   "value": "2 limit switches, one each on X and Y",
+   "source": "https://acmerlaser.com/products/acmer-p1-s-pro-laser-engraving-machine?variant=47027956613346",
+   "source_title": "ACMER P1 S pro Best Budget Laser Engraver",
+   "read": "2027-01-01",
+   "note": "ACMER’s series-wide hardware description says the X/Y switches let the head return to its original position."
+  },
+  {
+   "product": "SCULPFUN S10 10W",
+   "label": "US store availability",
+   "value": "US warehouse variant unavailable",
+   "source": "https://www.sculpfun.com/products/sculpfun-s10-laser-engraver-machine",
+   "source_title": "SCULPFUN S10 10W Desktop Laser Engraver Machine",
+   "read": "2027-01-01",
+   "note": "Shopify variant 42442031300786 was unavailable. The product description identifies limit-switch functionality as a motherboard upgrade provision."
+  }
+ ],
+ "unsourced": [
+  "Measured X/Y homing repeatability in millimeters across power cycles. Checked the Creality, LONGER and Carverall store pages and manuals above, the Drucktipps3D Falcon test and Notebookcheck’s Ray5 test at https://www.notebookcheck.net/The-Longer-RAY5-10-W-is-a-great-starter-engraver-now-on-sale-for-US-450.677146.0.html on 2027-01-01. The sources describe homing behavior without reporting a measured registration tolerance."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

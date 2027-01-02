@@ -1,0 +1,90 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that EVDANCE’s Home 50 A hardwired manuals cap branch-circuit protection at 60 A and pair that breaker with 48 A of charging, leaving the advertised 50 A without a documented installation under the 80% continuous-load rule.",
+ "standout": 3,
+ "standout_why": "The cited Home 50 A page advertises 12 kW, lists a 50 A breaker in its specs, and recommends 60 A in its FAQ. The Flux Pro wall and Flux portable pages cover the 40 A options, while the T40 page distinguishes its 40 A plug-in and 50 A hardwired variants. The saved results omit the Home 50 A manuals’ explicit 60 A breaker ceiling. That ceiling changes the pick for a buyer paying for the advertised 50 A. All pages were read 2027-01-02. [Home 50 A](https://www.evdances.com/products/evdance-home-level-2-ev-charger-j1772-wall-mounted-hardwired-in-50a) · [Flux Pro wall](https://www.evdances.com/products/evdance-flux-pro-home-level-2-nema-14-50-40a-j1772-ev-charger-wifi-enabled-etl-certified) · [Flux J1772 portable](https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-j1772-portable-ev-charger-wifi-enabled) · [Flux NACS portable](https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-tesla-portable-ev-charger-wifi-enabled) · [T40 wall](https://www.evdances.com/products/evdance-t40-level-2-ev-charger-nema-14-50-nacs-wall-mounted-40a-etl-certification)",
+ "decides": "Choose the 40 A Flux portable that matches the car’s inlet if you already have a suitable dedicated 50 A NEMA 14-50 circuit. If you need more than 40 A, buy the Home hardwired model only after the installer verifies a current limit for the exact unit that satisfies local code. The manual’s 60 A ceiling supports at most 48 A under the continuous-load rule, or 11.52 kW at 240 V before the car’s own limit. Treat the full 12 kW as an advertised maximum until EVDANCE supplies installation instructions that support it.",
+ "candidates": [
+  "EVDANCE Home 50 A hardwired J1772 (ACT5002U)",
+  "EVDANCE Home 50 A hardwired NACS (ACT5002T)",
+  "EVDANCE Flux Pro 40 A J1772 plug-in wall charger",
+  "EVDANCE Flux 40 A J1772 portable, ETL Listed / Wi-Fi Enabled",
+  "EVDANCE Flux 40 A NACS portable, ETL Listed"
+ ],
+ "findings": [
+  {
+   "product": "EVDANCE Home 50 A hardwired J1772 (ACT5002U)",
+   "label": "Manufacturer installation limit",
+   "value": "48 A maximum output on a 60 A breaker, with 60 A maximum branch-circuit protection",
+   "source": "https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACT5002U-J1772_Wall_Mount_50A_EV_Charger.pdf?v=1783998612",
+   "source_title": "EVDANCE 50A Flexible Amperage AC Charging Station User Manual, ACT5002U",
+   "read": "2027-01-02",
+   "note": "Printed page 5 pairs 48 A output with a 60 A breaker. Page 11 sets the 60 A protection ceiling. Page 3 gives a selectable output range of 6–50 A."
+  },
+  {
+   "product": "EVDANCE Home 50 A hardwired NACS (ACT5002T)",
+   "label": "Manufacturer installation limit",
+   "value": "48 A maximum output on a 60 A breaker, with 60 A maximum branch-circuit protection",
+   "source": "https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACT5002T-Tesla_Wall_Mount_50A_EV_Charger.pdf?v=1783998618",
+   "source_title": "EVDANCE 50A Flexible Amperage AC Charging Station User Manual, ACT5002T",
+   "read": "2027-01-02",
+   "note": "The NACS manual independently gives the same breaker table on printed page 5 and the same protection ceiling on page 11."
+  },
+  {
+   "product": "general",
+   "label": "Continuous-load circuit sizing",
+   "value": "125% of maximum load, or 62.5 A minimum overcurrent protection for a continuous 50 A load",
+   "source": "https://productinfo.se.com/0100db2301_elecdistfunddesignguide/0100db2301-electrical-distribution-fundamentals-design-guide/English/0100DB2301%20Electrical%20Distribution%20Fundamentals%20Design%20Guide%20%28bookmap%29_DD00648155.xml/%24/ElectricalVehicleCharging-7C73A2B9",
+   "source_title": "Schneider Electric Electrical Distribution Fundamentals Design Guide, Electrical Vehicle Charging",
+   "read": "2027-01-02",
+   "note": "The guide reproduces NEC 625.41 and 625.42. At 240 V, 60 A ÷ 1.25 = 48 A and 48 A × 240 V = 11.52 kW. Section 625.42(B) specifies restricted access for qualifying current adjustments. The installer must apply the locally adopted code."
+  },
+  {
+   "product": "EVDANCE Home 50 A hardwired J1772 (ACT5002U)",
+   "label": "Factory output setting and user adjustment",
+   "value": "50 A factory setting on Tom Moloughney’s review unit, with user-adjustable current in the app",
+   "source": "https://evchargingstations.com/chargerreviews/evdance-home-50a/",
+   "source_title": "EVDance Home 50A EV Charging Station Review",
+   "read": "2027-01-02",
+   "note": "Moloughney reports that the unit he tested lacks a hard current limit. His suggested 70 A circuit for full output exceeds the manufacturer manuals’ 60 A protection ceiling."
+  },
+  {
+   "product": "EVDANCE Flux Pro 40 A J1772 plug-in wall charger",
+   "label": "Circuit at full output",
+   "value": "40 A and 9.6 kW at 240 V on a dedicated 50 A NEMA 14-50 circuit",
+   "source": "https://www.evdances.com/products/evdance-flux-pro-home-level-2-nema-14-50-40a-j1772-ev-charger-wifi-enabled-etl-certified",
+   "source_title": "EVDANCE Home Level 2 EV Charger NEMA 14-50 J1772 Wall-mounted Plug In – 40A",
+   "read": "2027-01-02",
+   "note": "The specs and FAQ give 50 A for full output. The description elsewhere on the page says 40 A breaker."
+  },
+  {
+   "product": "EVDANCE Flux 40 A J1772 portable, ETL Listed / Wi-Fi Enabled",
+   "label": "Circuit at full output",
+   "value": "40 A and 9.6 kW at 240 V with a NEMA 14-50 plug and 50 A breaker",
+   "source": "https://cdn.shopify.com/s/files/1/0809/1975/7122/files/EV-ACS4002UAP-J1772_Portable_40A_EV_Charger.pdf?v=1784001277",
+   "source_title": "EVDANCE Level 2 Electric Vehicle Charger User Manual, EV-ACS4002U (APP)",
+   "read": "2027-01-02",
+   "note": "The manual’s product specifications give the input plug and breaker for the app-equipped model."
+  },
+  {
+   "product": "EVDANCE Flux 40 A NACS portable, ETL Listed",
+   "label": "Circuit at full output",
+   "value": "40 A and 9.6 kW at 240 V on a dedicated 50 A NEMA 14-50 circuit",
+   "source": "https://www.evdances.com/products/evdance-flux-level-2-nema-14-50-40a-tesla-portable-ev-charger-wifi-enabled",
+   "source_title": "EVDANCE Flux Level 2 NEMA 14-50 40A NACS Portable EV Charger",
+   "read": "2027-01-02",
+   "note": "The FAQ specifies the dedicated 50 A circuit for full output. The spec table elsewhere on the page says 40 A circuit."
+  }
+ ],
+ "unsourced": [
+  "Manufacturer-approved instructions for continuous 50 A charging on ACT5002U or ACT5002T. The US product pages advertise 50 A, the exact manuals cap protection at 60 A, and Moloughney’s 70 A recommendation is independent of EVDANCE.",
+  "A restricted-access 48 A commissioning setting for current ACT5002U and ACT5002T units. The model-specific app guide documents a user-facing current setting, and Moloughney reports no hard current limit on his test unit. The general EVDANCE lineup FAQ mentions DIP switches without tying them to either exact model. [App guide](https://cdn.shopify.com/s/files/1/0809/1975/7122/files/50A_Wall-Mounted_Smart_Charger_APP_Guide.pdf?v=1792996724) · [Lineup FAQ](https://www.evdances.com/pages/best-choice-series), read 2027-01-02."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
