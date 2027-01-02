@@ -20366,6 +20366,24 @@ PRODUCTS = [
  "ship_notes": ['AGM’s store terms say orders dispatch within seven days, excluding legal holidays. Read 2027-01-01.', 'AGM’s shipping guide lists free US UPS shipping with an estimated transit time of 1–7 business days. Remote areas can fall outside that estimate. Read 2027-01-01.'],
  "caveats": ['T-Mobile buyers should check the exact handset’s IMEI with the carrier before transferring a line. AGM’s published LTE band table is labeled for Europe.', 'The battery is built in and charging is wired only. A microSD card takes the place of the second nano-SIM.', 'The box includes the phone, a 10 W wall charger, a USB-C cable, a manual, a SIM eject tool and stickers. The buyer supplies the SIM and any microSD card.', 'AGM’s quick-start guide calls for fully closing the USB-C and headphone covers and the SIM tray seal before water exposure.']},
 
+{"slug": 'agm-m9',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM M9 Rugged 4G Dual-SIM Phone with Fast Dial, US T-Mobile Version',
+ "model": 'M9',
+ "url": 'https://www.agmmobile.com/products/agm-m9-rugged-4g',
+ "price": 49.0,
+ "list_price": None,
+ "verified": '2027-01-01',
+ "specs": [('US network', 'US T-Mobile Version, 4G LTE bands 2, 4, 5, 7, 8, 12, 17 and 28A'), ('Battery', 'Removable 1,000 mAh battery, typical capacity, with 5 V/1 A USB-C charging'), ('Dust and water protection', 'IP68 for dust and immersion, IP69K for high-pressure water jets'), ('Drop protection', 'MIL-STD-810H, with a 1.8 m drop rating stated by AGM for the M9 4G'), ('Weight and dimensions', '131 g with battery. 141.3 × 59.0 × 16.5 mm, up to 18.95 mm at the thickest point'), ('Display and keypad', '2.4-inch 240 × 320 QVGA display, large text, backlit keys and speed dial'), ('SIM and storage', 'Two nano-SIM slots and a separate microSD slot for cards up to 128 GB'), ('Rear camera', '2 MP'), ('Software', 'ThreadX'), ('US store price', '$49.00 for the US T-Mobile version')],
+ "warranty": 'AGM’s one-year limited warranty starts at delivery and covers hardware defects in materials or workmanship. It applies in the original country or region of purchase and excludes accidental damage and improper liquid exposure. Read 2027-01-01.',
+ "returns": 'AGM’s Refund Policy allows 15 calendar days from delivery to request a return for a manufacturing defect. Its Terms of Service also allow claims for items that differ from their description and specify a seven-day window from receipt for AGM-paid return shipping. Read 2027-01-01.',
+ "summary": 'The $49 AGM M9 is a rugged 4G keypad phone for calls and texts on T-Mobile, with speed dial, a removable 1,000 mAh battery and a 131 g body. AGM rates it IP68 and IP69K for dust and water protection. PlanHub’s Julien Junet reported that calls and texts worked properly during a week of trying the M9 and another basic phone.',
+ "fit": 'It suits T-Mobile shoppers who want an inexpensive work or backup phone with physical keys and quick access to saved contacts. Shoppers who need Android apps or thermal video should choose the AGM X7 Pro Thermal Imaging Rugged Smartphone, which runs Android 16 and captures thermal images at 25 fps.',
+ "ship_notes": ['AGM’s store terms say orders ship within seven days of placement, excluding legal holidays. Read 2027-01-01.', 'The delivery guide linked from the listing estimates 1–7 business days for free US UPS shipping where offered. Some remote areas fall outside that estimate. Read 2027-01-01.'],
+ "caveats": ['T-Mobile’s compatibility checker uses the individual phone’s IMEI. AGM’s US band list omits T-Mobile’s 600 MHz LTE band 71, which can limit coverage in areas that rely on it.', 'AGM says VoLTE availability depends on the SIM and area. Picture messaging depends on the carrier’s APN settings, and only one SIM can handle calls or data at a time.', 'Both battery covers and the USB-C port cover must be fully closed for water protection. The speaker can sound quieter after immersion until it dries.', 'The box includes the handset, removable battery, 5 V/1 A charger, USB-C cable and manual. A microSD card is separate.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
