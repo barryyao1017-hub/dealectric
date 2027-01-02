@@ -187,7 +187,7 @@ questions are chosen afterwards, from what ChatGPT's own search shows is weakest
 1. **Seed chat**: one plain ChatGPT chat on the line's question. Its cited rival pages are what the angles compare against.
    The openness gate does not drop a seed: an answered seed can still have open side questions.
 2. **Six angles** (`angles <run>`): the same six angle agents (Codex Sol), unchanged.
-3. **Probe list** (`probes <run>`, Codex Astra): from the six reports, the seed chat and our pages in the cluster, a list
+3. **Probe list** (`probes <run>`, Codex Sol): from the six reports, the seed chat and our pages in the cluster, a list
    of `DLX_PF_PROBES` (default 8) shopper questions, each answered by one angle's sourced finding (standout 2+), each
    one a different search ChatGPT would run, none answered by a page of ours, and each with a product we link as an
    honest pick.

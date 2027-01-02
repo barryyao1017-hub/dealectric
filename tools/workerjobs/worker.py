@@ -3,12 +3,15 @@
 first, and on Claude with the same job package when Codex is out of usage (Barry, 2026-12-12). The master (the Claude
 scheduled task and its scripts) decides, edits, builds and commits; the worker only runs a job and returns its answer.
 
-Tiers (Barry 12-12: cheap models gather, mid models research and draft, the top model settles mistakes and disputes):
-    gather    Codex GPT-<latest>-Terra   then Claude Haiku (latest)
-    research  Codex GPT-<latest>-Sol     then Claude Opus (latest)
-    judge     Codex GPT-<latest>-Astra   then Claude Fable (latest; Opus stands in while Fable is out of usage)
-The newest Codex model of each family is read from ~/.codex/models_cache.json; Claude's short names (haiku,
-fable) resolve in the installed CLI; Opus is named in full (OPUS below), so a new Opus needs an edit there.
+Tiers (Barry 2027-01-02: every job one model level down, because usage ran out; store reads stay on Terra until Luna
+passes a side-by-side on a day's reads):
+    check     Codex GPT-<latest>-Luna    then Claude Haiku    small yes/no and labelling jobs
+    gather    Codex GPT-<latest>-Terra   then Claude Haiku    store reads
+    research  Codex GPT-<latest>-Terra   then Claude Sonnet
+    judge     Codex GPT-<latest>-Sol     then Claude Opus     also the page fact-check, one level above the writer
+(2026-12-12 to 2027-01-02: gather Terra/Haiku, research Sol/Opus, judge Astra/Fable.)
+The newest Codex model of each family is read from ~/.codex/models_cache.json; Claude's short name (haiku) resolves in
+the installed CLI; Opus and Sonnet are named in full (OPUS, SONNET below), so a new one needs an edit there.
 
 The worker gets no memory and no project context, on either engine: one job package (the WORKER preamble, the caller's
 prompt, the files it names) in an empty job folder under ~/.config/dealectric-worker/jobs/, the only place it may
@@ -55,9 +58,10 @@ CLAUDE_HOLD = HOME / "claude-hold.json"
 FABLE_PAUSE = ROOT / "growth" / "storecheck" / "fable-paused.json"
 CODEX_HOME = Path.home() / ".codex"
 
-CODEX_FAMILY = {"gather": "terra", "research": "sol", "judge": "astra"}
+CODEX_FAMILY = {"check": "luna", "gather": "terra", "research": "terra", "judge": "sol"}   # Barry 2027-01-02: one level down
 OPUS = "claude-opus-5-6"   # by full name (Barry 12-22): the installed CLI's short name "opus" still meant 5.5
-CLAUDE_ALIAS = {"gather": "haiku", "research": OPUS, "judge": "fable"}
+SONNET = "claude-sonnet-5-6"
+CLAUDE_ALIAS = {"check": "haiku", "gather": "haiku", "research": SONNET, "judge": OPUS}   # Barry 2027-01-02: no Fable in worker jobs
 TIER_OF_MODEL = [("haiku", "gather"), ("sonnet", "gather"), ("opus", "research"), ("fable", "judge")]
 
 CODEX_CAP_S = 2700   # Barry 12-13: a Codex job is cut at 45 min (12-12: good research jobs took 6 min median, 40 max)
@@ -103,7 +107,7 @@ def codex_model(tier: str) -> str:
                     best, bestv = m["slug"], v
     except (OSError, ValueError):
         pass
-    return best or {"terra": "gpt-6.1-terra", "sol": "gpt-6.2-sol", "astra": "gpt-6.3-astra"}[fam]
+    return best or {"luna": "gpt-6-luna", "terra": "gpt-6.1-terra", "sol": "gpt-6.2-sol", "astra": "gpt-6.3-astra"}[fam]
 
 
 def _until(f: Path) -> str | None:
@@ -121,6 +125,36 @@ def _until(f: Path) -> str | None:
 
 def codex_out() -> str | None:
     return _until(CODEX_OUT)
+
+
+def codex_used() -> int | None:
+    """Percent of Codex's weekly allowance used, as the Codex CLI reports it (no model call); None when it can't be read."""
+    import threading
+    try:
+        p = subprocess.Popen(["codex", "app-server"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+    except OSError:
+        return None
+    t = threading.Timer(40, p.kill)
+    t.start()
+
+    def send(o: dict) -> None:
+        p.stdin.write(json.dumps(o) + "\n")
+        p.stdin.flush()
+    try:
+        send({"id": 1, "method": "initialize", "params": {"clientInfo": {"name": "dealectric-worker", "version": "1"}}})
+        for line in p.stdout:
+            d = json.loads(line)
+            if d.get("id") == 1:
+                send({"method": "initialized"})
+                send({"id": 2, "method": "account/rateLimits/read", "params": None})
+            elif d.get("id") == 2:
+                return int(d["result"]["rateLimits"]["primary"]["usedPercent"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    finally:
+        t.cancel()
+        p.kill()
+    return None
 
 
 def claude_held() -> str | None:
@@ -145,9 +179,7 @@ def claude_first() -> bool:
 
 
 def claude_model(tier: str) -> str:
-    if tier == "judge" and (fable_out() or no_fable()):
-        return OPUS   # Opus stands in while Fable is out of usage (Barry 12-12) or in a .dlx-no-fable checkout (12-20)
-    return CLAUDE_ALIAS[tier]
+    return CLAUDE_ALIAS[tier]   # the judge is Opus everywhere since 2027-01-02, so Fable's pause changes nothing here
 
 
 def tier_for(model: str | None) -> str:
@@ -210,7 +242,7 @@ def _first_json(msg: str):
 
 def _codex(job: Path, prompt: str, o: dict, tier: str, timeout: int, env: dict) -> dict:
     model = codex_model(tier)
-    effort = o.get("effort") or ("medium" if tier == "gather" else "high")
+    effort = o.get("effort") or ("medium" if tier in ("check", "gather") else "high")
     tools = (o.get("tools") or "").strip()
     shell = bool(tools) and "Bash" in tools or any(a.startswith("Bash") for a in o["allowed"])
     web = "WebSearch" in tools or "WebFetch" in tools or any(a.startswith("Web") for a in o["allowed"])
@@ -275,8 +307,7 @@ def _claude(job: Path, cmd: list[str], prompt: str, tier: str, timeout: int, env
     except subprocess.TimeoutExpired:
         d = {"is_error": True, "result": f"timed out after {timeout} s"}
     msg = str(d.get("result") or "")
-    stand_in = " (Opus standing in for Fable)" if tier == "judge" and model == OPUS else ""
-    return {**d, "engine": "claude", "model": model + stand_in, "limit": bool(d.get("is_error") and LIMIT.search(msg)),
+    return {**d, "engine": "claude", "model": model, "limit": bool(d.get("is_error") and LIMIT.search(msg)),
             "secs": round(time.time() - t0)}
 
 
@@ -299,7 +330,7 @@ def _rec(kind: str, row) -> None:
 def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", outputs: dict | None = None, label: str = "",
         timeout: int = 3600, env: dict | None = None, cwd=None, **kw) -> subprocess.CompletedProcess:
     """Run one model job. `cmd` is the caller's `claude -p ... --output-format json` command. With DLX_WORKER unset this
-    is subprocess.run(cmd, ...). `tier`: gather | research | judge (default: from the command's model). `engine`: auto
+    is subprocess.run(cmd, ...). `tier`: check | gather | research | judge (default: from the command's model). `engine`: auto
     (Codex, then Claude) or claude (the master's own checks, which stay on Claude). `outputs`: {path the prompt names:
     path to copy the file to}; the worker writes it in its job folder."""
     if not on():
@@ -416,7 +447,7 @@ def summary(day: str | None = None) -> str:
 
 def status() -> str:
     lines = [f"DLX_WORKER {'on' if on() else 'off'} in this shell"]
-    for t in ("gather", "research", "judge"):
+    for t in ("check", "gather", "research", "judge"):
         c, k = f"Codex {codex_model(t)}", f"Claude {claude_model(t)}"
         lines.append(f"  {t:9} {k:24} then {c}" if claude_first() else f"  {t:9} {c:22} then {k}")
     lines.append(f"  Codex out: {codex_out() or 'no'}; Claude held: {claude_held() or 'no'}; Fable out: {fable_out() or 'no'}; "
@@ -430,6 +461,8 @@ if __name__ == "__main__":
         print(status())
     elif a[0] == "summary":
         print(summary(a[1] if len(a) > 1 else None))
+    elif a[0] == "codex-used":
+        print(codex_used())
     elif a[0] == "hold-claude":
         CLAUDE_HOLD.parent.mkdir(parents=True, exist_ok=True)
         CLAUDE_HOLD.write_text(json.dumps({"why": " ".join(a[1:]) or "master reserve",

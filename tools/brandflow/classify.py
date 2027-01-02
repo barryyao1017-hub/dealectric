@@ -80,7 +80,7 @@ def _line(r: dict) -> str:
 def _ask(rows: list[dict], web: bool) -> dict:
     import abpage
     p = PROMPT % {"known": ", ".join(known_slugs()), "web": WEB if web else "", "rows": "\n".join(_line(r) for r in rows)}
-    out = abpage.claude(p, tools=web, timeout=2400, tier="gather", label="brandflow-classify" + ("-web" if web else ""))
+    out = abpage.claude(p, tools=web, timeout=2400, tier="check", label="brandflow-classify" + ("-web" if web else ""))
     got = {}
     for x in out.get("rows") or []:
         if isinstance(x, dict) and x.get("k") and x.get("e") in ("yes", "no", "unsure"):

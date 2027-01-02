@@ -155,11 +155,50 @@ def gate(cid: str, with_demand: bool = True) -> list[dict]:
     return out
 
 
+def code_rank(items: list[dict]) -> dict:
+    """{line id: 0..3}: how close a queued line is to a code a brand issued to Dealectric alone (Barry 2027-01-02: lines we
+    hold an exclusive code for are built first). 0 our first pick has one; 1 another of our picks has one; 2 the brand
+    has one but the product has no record yet, so the code is unproven on it; 3 none. Read live from
+    src/coupons.json, so a retired code stops counting."""
+    import json
+    codes = [c for c in json.loads((C.ROOT / "src" / "coupons.json").read_text())["codes"]
+             if c.get("exclusive") and c.get("publish") and c.get("result") == "works"]
+    recs = {p["slug"]: p for p in C.records()}
+    brands = {c["brand"] for c in codes}
+    hosts = {_host(p["url"]): p["brand"] for p in recs.values() if p["brand"] in brands and "amazon." not in _host(p.get("url") or "")}
+
+    def has(slug: str) -> bool:
+        p = recs[slug]
+        return any(c["brand"] == p["brand"] and (not c.get("slugs") or slug in c["slugs"])
+                   and (not c.get("categories") or p.get("category") in c["categories"]) for c in codes)
+    maps: dict = {}
+    out = {}
+    for i in items:
+        cid = i["cluster"]
+        if cid not in maps:
+            maps[cid] = {x["id"]: x for x in (C.jload(C.MAPS / f"{cid}.json") or {"lines": []})["lines"]}
+        line = maps[cid].get(i.get("line")) or {}
+        ours = line.get("ours") or [o.strip() for o in str((i.get("gate") or {}).get("ours") or "").split(",") if o.strip()]
+        held = [o in recs and has(o) for o in ours]
+        named = (line.get("product") or {}).get("brand") in brands or any(o.startswith("http") and _host(o) in hosts for o in ours)
+        out[i["id"]] = 0 if held and held[0] else 1 if any(held) else 2 if named else 3
+    return out
+
+
 def pick(n: int, cluster: str | None = None) -> list[dict]:
-    """The next n queued lines. Across clusters the build budget is split 70/20/10 between proven, adjacent and new
+    """The next n queued lines: lines with a code issued to us alone first (code_rank, Barry 2027-01-02), the learning
+    loop's orders ahead inside each rank; then, for what is left, as before. Across clusters the build budget is split 70/20/10 between proven, adjacent and new
     clusters (best score first inside each); whatever a tier leaves unused goes to the best of the rest."""
     q = (C.jload(C.QUEUE) or {"items": []})["items"]
     queued = [i for i in q if i["status"] == "queued" and (cluster is None or i["cluster"] == cluster)]
+    rank = code_rank(queued)
+    coded = sorted((i for i in queued if rank[i["id"]] < 3), key=lambda i: (rank[i["id"]], not i.get("order"), -i["score"]))[:n]
+    if len(coded) >= n:
+        return coded
+    return coded + _pick_rest(n - len(coded), [i for i in queued if rank[i["id"]] == 3], cluster)
+
+
+def _pick_rest(n: int, queued: list[dict], cluster: str | None) -> list[dict]:
     if cluster:
         return queued[:n]
     tiers = {cid: c.get("tier", "new") for cid, c in C.clusters().items()}

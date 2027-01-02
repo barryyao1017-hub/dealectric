@@ -454,9 +454,9 @@ def _research(slug: str, new_page: bool, force: bool, d: Path) -> dict:
     if force or not ver or not ver.get("draft"):
         ver = claude(verify_prompt({k: v for k, v in comp.items() if k != "_meta"}), slots=WRITE_SLOTS,
                      tier="judge", label=f"verify-{slug}"[:60],
-                     # Barry 12-12: verify runs on the worker's judge tier (Codex Astra, then Fable/Opus) while this week's
-                     # Claude usage is nearly gone; back on Claude by itself from 2026-12-17, when Claude's weekly limits reset
-                     engine="claude" if _dt.date.today() >= _dt.date(2026, 12, 17) and os.environ.get("DLX_JUDGE_NO_CLAUDE") != "1" else "auto")
+                     # Barry 2027-01-02: the fact-check runs on the worker (Codex Sol, one level above the writer, then Opus);
+                     # on Claude Fable 192 checks used half a week's Fable allowance in 7 hours (01-01)
+                     engine="auto")
         jsave(d / "verify.json", ver)
     if not ver.get("draft"):
         return {"slug": slug, "status": "error", "reason": "verifier returned no draft: " + str(ver.get("reason"))[:200]}
@@ -528,7 +528,7 @@ def pick_check(draft: dict) -> list[str]:
               "\n\nIts comparison table's rows, in order:\n" + "\n".join(f"{i + 1}. {n}" for i, n in enumerate(names)) +
               '\n\nWhich product does the answer recommend overall? Is it row 1? Reply with ONE JSON object: '
               '{"pick": "<product the answer recommends>", "is_row_1": true|false}')
-    r = claude(prompt, tools=False, timeout=600, tier="gather", label="pick-check")
+    r = claude(prompt, tools=False, timeout=600, tier="check", label="pick-check")
     if r.get("status") == "error" or "is_row_1" not in r:
         return []   # the check couldn't run; don't block on it
     return [] if r["is_row_1"] else [f"the answer recommends {r.get('pick')!r} but the table's first row is {names[0] if names else '-'!r}: "

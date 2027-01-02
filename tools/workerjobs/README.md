@@ -8,20 +8,27 @@ Claude scheduled tasks are the **master**.
   research, a page reread, page-flow research. It has no memory and no project context. It writes only to its job
   folder, and it never commits, builds or publishes.
 - **Master:** the scheduled task and its scripts. It decides, edits records and pages, builds, commits and publishes.
-  It also runs its own checks of the worker on Claude: the reader audit, research verify, the blind page audit and a
-  20-page sample of the page rereads.
+  It also runs its own checks of the worker on Claude: the reader audit, the blind page audit and a 20-page sample of
+  the page rereads. Research verify moved to the worker on 2027-01-02 (Barry).
 
 ## Tiers
 
-Barry 12-12: cheap models gather, mid models research and draft, the top model settles mistakes and disputes. The
-latest version of each family is used.
+Barry 2027-01-02: every job is one model level below the 12-12 set-up, because usage ran out. Store reads are the
+exception: they stay on Terra until Luna passes a side-by-side on one day's reads. The fact-check sits one level above the
+writer. The latest version of each family is used. (12-12 to 01-02: gather Terra/Haiku, research Sol/Opus, judge
+Astra/Fable, research verify on Claude Fable.)
+
+Codex prices per 1M tokens (OpenAI rate card, read 2027-01-02): Astra 200 in / 1,000 out, Sol 50 / 250, Terra 25 / 125,
+Luna 2.5 / 12.5. Luna against Terra on 2027-01-02, compared with the run's saved verdicts: openness 85 and 88 of 90 the
+same, pick check 14 and 13 of 16 right.
 
 | Tier | First | Fallback | Jobs |
 |---|---|---|---|
-| gather | Codex GPT-*-Terra | Claude Haiku | store reads; openness check; pick check |
-| research | Codex GPT-*-Sol | Claude Opus | alternatives; page rereads; product records; shopper choices; decision maps; research angles and compose |
-| judge | Codex GPT-*-Astra | Claude Fable (Opus while Fable is out, and always in a checkout with `.dlx-no-fable`) | disagreement judge; code audit; fixes after a failed validation; research verify until 2026-12-17 (Barry 12-12: Claude's week nearly used up) |
-| master's checks | Claude Fable (Opus while out; the worker store check runs them on Opus, Barry 12-20) | none | reader audit; 9c blind audit; research verify again from 2026-12-17 |
+| check | Codex GPT-*-Luna | Claude Haiku | openness check; pick check; harvest labels; brand classification |
+| gather | Codex GPT-*-Terra | Claude Haiku | store reads |
+| research | Codex GPT-*-Terra | Claude Sonnet | alternatives; page rereads; product records; shopper choices; decision maps; research angles and compose |
+| judge | Codex GPT-*-Sol | Claude Opus | research verify (the page fact-check); probe questions; fixes after a failed validation; disagreement judge; code audit; brand-flow terms judge |
+| master's checks | Claude Opus | none | reader audit; 9c blind audit |
 
 ## How a job runs
 
@@ -56,6 +63,10 @@ latest version of each family is used.
   - The master runs `worker.py hold-claude` when its weekly usage is at 95% or more (Barry 12-23; was 75%). Claude then takes no worker jobs,
     so the master keeps its reserve.
   - `release-claude` undoes it.
+- **Codex reserve (Barry 2027-01-01):** the page flow starts no new line once Codex has 20% of its week left
+  (`DLX_CODEX_RESERVE`); what is in research finishes and publishes. `worker.py codex-used` prints the percent used.
+- **Publish hold:** while `~/.config/dealectric-worker/hold-publish` exists, the page flow's pipeline drafts but does not
+  publish; deleting the file publishes what is waiting. For reading drafts after a model change.
 - **Job log:** every job is a line in `~/.config/dealectric-worker/jobs.jsonl`.
   - `python3.12 tools/workerjobs/worker.py summary [DAY]` gives the per-day line for the reports.
   - `python3.12 tools/workerjobs/worker.py status` shows the models per tier and the switches.
@@ -70,7 +81,7 @@ latest version of each family is used.
   - no page-reread cap;
   - rival row links weekly (Mondays);
   - the 20-page sample;
-  - Opus standing in while Fable is out.
+  - Opus for the checks (no Fable).
 - **Trial:** from 2026-12-12 for a few days, then Barry compares. Going back means resuming the paused tasks
   (`dealectric-daily-store-check`, `dealectric-page-flow`) and pausing these two. Without `.dlx-worker` the scripts
   behave as before.

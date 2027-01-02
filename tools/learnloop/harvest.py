@@ -528,7 +528,7 @@ def label(domains: set[str]) -> dict:
     cache = jl(LABELS, {}) or {}
     todo = sorted(d for d in domains if d and d != ME and d not in cache)
     for i in range(0, len(todo), 120):
-        res = A.claude(LABEL_PROMPT + "\n".join(todo[i:i + 120]), tools=False, timeout=900, tier="gather", label="harvest-labels")
+        res = A.claude(LABEL_PROMPT + "\n".join(todo[i:i + 120]), tools=False, timeout=900, tier="check", label="harvest-labels")
         cache.update({k.lower().removeprefix("www."): v for k, v in res.items() if not k.startswith("_") and isinstance(v, str)})
         LABELS.write_text(json.dumps(cache, indent=0, sort_keys=True) + "\n")
     return cache

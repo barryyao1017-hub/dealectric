@@ -480,6 +480,18 @@ def store_check_published(date: str) -> str | None:
 
 # ---------------------------------------------------------------- pipeline (Barry 12-12)
 
+HOLD_PUBLISH = Path.home() / ".config" / "dealectric-worker" / "hold-publish"
+
+
+def codex_reserve() -> str | None:
+    """Barry 2027-01-01: no new line once Codex has DLX_CODEX_RESERVE percent (default 20) of its week left; what is
+    already in research finishes and publishes. An unreadable figure never stops a run (the worker's own limit does)."""
+    sys.path.insert(0, str(ROOT / "tools" / "workerjobs"))
+    import worker as W
+    used, keep = W.codex_used(), int(os.environ.get("DLX_CODEX_RESERVE") or 20)
+    return f"codex reserve: {100 - used}% of the week left" if used is not None and 100 - used <= keep else None
+
+
 def pipeline_on() -> bool:
     """The continuous pipeline replaces the batches of six whenever the worker is on (tools/workerjobs/worker.py) or
     DLX_PF_PIPELINE=1; research depth is unchanged (six angles, compose, verify per page)."""
@@ -668,7 +680,7 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
                 state["chats_stop"] = "usage: " + usage_out()[:200]
                 break
             seed_stop = (f"clock: no line starts after {stop_at:%H:%M}" if stop_at and _dt.datetime.now() >= stop_at else
-                         f"cap: --pages {cap}" if cap and state["planned"] >= cap else None)
+                         f"cap: --pages {cap}" if cap and state["planned"] >= cap else codex_reserve())
             if seed_stop:
                 if AF.on():   # angle-first: no new seed, but the seeds in research still get their probe chats
                     state["no_seeds"], state["seed_stop"] = True, seed_stop
@@ -718,6 +730,8 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
         with lock:
             n_ready, busy = len(researched), state["in_research"]
         drained = state["chats_done"] and busy == 0
+        if n_ready and HOLD_PUBLISH.exists():   # Barry 2027-01-02: drafts are read before they go live; deleting the file publishes them
+            continue
         if n_ready and (n_ready >= publish_n or time.time() - last >= publish_s or drained):
             with lock:
                 group, researched[:] = list(researched), []

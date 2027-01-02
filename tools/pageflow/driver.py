@@ -378,7 +378,7 @@ def keep(run: str) -> dict:
                   "feature in the title (a general 'best X' roundup is not dedicated; a page for another number or feature is not).\n"
                   "ours = true when a dealectric.com result answers this same question.\n\n" + json.dumps(todo, ensure_ascii=False)
                   + '\n\nYour whole reply is ONE JSON object: {"<folder>": {"coverage": 0.0-1.0, "dedicated": ["<domain: title>"], "ours": false, "why": "<one sentence>"}}')
-        out = A.claude(prompt, tools=False, timeout=900, tier="gather", label="openness")
+        out = A.claude(prompt, tools=False, timeout=900, tier="check", label="openness")
         for f in todo:
             v = out.get(f) if isinstance(out.get(f), dict) else None
             if v is None:
