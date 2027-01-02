@@ -20597,6 +20597,23 @@ PRODUCTS = [
  "ship_notes": ['US pre-order open as of 2027-01-01. QIDI estimates shipment about three months after order placement and full payment.', 'QIDI shows any applicable shipping fees at final payment, per terms read 2027-01-01.'],
  "caveats": ['QIDI asks you to pay the full $799 balance within seven days of receiving its payment email. The $30 deposit is separate.']},
 
+{"slug": 'qidi-box-hub-and-signal-cable-plus5-max4',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI BOX Hub and Signal Cable for Plus5 and Max4',
+ "model": 'PLUS5/MAX4 (MAX4037)',
+ "url": 'https://us.qidi3d.com/products/qidi-box-hub-and-signal-cable?variant=51871487361344',
+ "price": 35.99,
+ "verified": '2027-01-01',
+ "specs": [('US variant', 'PLUS5/MAX4, SKU MAX4037, variant 51871487361344'), ('Filament path', 'The selector combines multiple feed paths into one output and monitors for tangles.'), ('Included signal cable', 'Connects the hub to the printer.')],
+ "warranty": "1 year from the date you receive the printer under QIDI's warranty statement; consumables such as nozzles, hotends and build plates are excluded.",
+ "returns": 'QIDI US lists 14 days from receipt for eligible returns, with original packaging and all parts. Read 2027-01-01.',
+ "summary": 'The Plus5/MAX4 selector and cable specified by QIDI for a multi-Box Plus5 setup.',
+ "fit": 'Buy a set if you lack the matching selector and cable. QIDI also specifies this set for adapting a Plus4 or Q2 Box to the Plus5.',
+ "ship_notes": ['QIDI US marked MAX4037 sold out on 2027-01-01.', 'QIDI Global listed the matching set in stock at $34.99 on 2027-01-01. Its listing specifies dispatch from China.'],
+ "caveats": ['For multiple QIDI Boxes on a Plus5, you also need the separate PLUS5/Q2/MAX4 Expansion Kit.', 'Select the PLUS5/MAX4 hub and cable. The PLUS4 and Q2 versions are for different printer models.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
