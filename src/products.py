@@ -20976,6 +20976,23 @@ PRODUCTS = [
  "ship_notes": ['JJNSOLAR advertises free local shipping on this listing (read 2027-01-01).', 'The store quotes one business day for order processing and typical delivery in 5–8 business days for in-stock items. Orders require a street address and may arrive in separate parcels depending on availability (read 2027-01-01).'],
  "caveats": ['The panel supplies DC solar power. Battery storage and AC outlets require a separate power station or battery and inverter setup. A standalone battery setup also needs a compatible charge controller.', 'The receiving station’s solar input must accommodate the panel’s voltage, current and connector. The included plug adapters cover the connector fit.', 'JJNSOLAR rates the panel at 400 W under standard test conditions. Weak sunlight, heat, shade and a poor angle can reduce output. Extra output from the rear depends on light reaching that side.']},
 
+{"slug": 'revopoint-inspire-2-premium-3d-scanner',
+ "brand": 'Revopoint',
+ "program": 'awin:revopoint',
+ "category": '3d-scanner',
+ "name": 'Revopoint INSPIRE 2 3D Scanner with Mobile Kit II',
+ "model": 'INSPIRE 2 Premium Edition',
+ "url": 'https://store.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2?variant=46715541946603',
+ "price": 566,
+ "verified": '2027-01-01',
+ "specs": [('US store variant', 'INSPIRE 2 Premium Edition, variant 46715541946603'), ('Included mobile hardware', 'Phone holder, 4,000 mAh power bank, quick-release plate and 2-in-1 mobile cable'), ('Minimum scan volume', '20 × 20 × 20 mm across the scanner’s modes (Revopoint)'), ('Fused point distance', '0.1 mm (Revopoint’s scanner-wide rating)'), ('Phone scanning', 'Full-field infrared structured light in Revo Scan'), ('Laser scanning', '11 infrared laser lines. A computer hosts the scan, and Revo Mirror can display it on the phone.')],
+ "warranty": 'Revopoint lists two years for the scanner and one year for accessories. Read 2027-01-01. https://www.revopoint3d.com/pages/warranty',
+ "returns": 'Revopoint accepts eligible direct-store returns within 30 calendar days of receipt. Read 2027-01-01. https://www.revopoint3d.com/pages/return-policy',
+ "summary": 'The Premium Edition bundles the phone mount and power supply for direct full-field infrared scanning.',
+ "fit": 'For small-object structured-light scanning with a compatible phone and an included portable power supply.',
+ "ship_notes": ['The Revopoint US store marked the Premium Edition low stock on 2027-01-01.'],
+ "caveats": ['Multi-line infrared laser capture requires a computer.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
