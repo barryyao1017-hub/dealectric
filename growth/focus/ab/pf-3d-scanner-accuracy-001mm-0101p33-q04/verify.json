@@ -1,0 +1,174 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "D",
+  "why_angle": "The cited AESUB and 3DMakerpro pages give coating thickness and scanner accuracy. The missing fit calculation is that coating both a shaft and its mating bore with AESUB Blue can make their diametral clearance look 0.032–0.060 mm smaller.",
+  "slug": "scanning-spray-shaft-diameter-001mm",
+  "must": [
+   "3DMakerpro Seal",
+   "0.016–0.030 mm bigger"
+  ],
+  "products": [],
+  "page": {
+   "title": "How much does 3D scanning spray add to a shiny shaft’s diameter?",
+   "h1": "How much bigger will a shiny metal shaft scan with scanning spray?",
+   "desc": "AESUB Blue can add 0.016–0.030 mm to scanned shaft diameter. See how the coating affects a mating bore and what a 0.01 mm scanner rating tells you.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> With AESUB Blue scanning spray, a shiny metal shaft can scan 0.016–0.030 mm bigger before scanner error because the coat adds 8–15 microns per side. Use the 3DMakerpro Seal for shape and measure the bare shaft with a micrometer for fit.</p>",
+   "columns": [
+    [
+     "blue_bias",
+     "Diameter added by Blue before scanner error"
+    ],
+    [
+     "accuracy",
+     "Maker-rated accuracy"
+    ],
+    [
+     "size",
+     "Maker object size or capture field"
+    ],
+    [
+     "detail",
+     "Maker resolution or point spacing"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-seal-3d-scanner",
+     "model": "3DMakerpro Seal (Standard)",
+     "cells": {
+      "blue_bias": "+0.016–0.030 mm (1.6–3× its rating)",
+      "accuracy": "0.010 mm (3DMakerpro)",
+      "size": "10–300 mm typical objects, 100 × 75 mm per capture",
+      "detail": "0.050 mm resolution"
+     }
+    },
+    {
+     "slug": "3dmakerpro-turtle-series-s-module",
+     "model": "3DMakerpro Turtle S Module (Standard, sold out Jan 1)",
+     "cells": {
+      "blue_bias": "+0.016–0.030 mm (1.6–3× its rating)",
+      "accuracy": "0.010 mm single-frame (3DMakerpro)",
+      "size": "10–300 mm typical objects, 160 × 120 mm per capture",
+      "detail": "0.050 mm resolution"
+     }
+    },
+    {
+     "brand": "SHINING 3D",
+     "model": "AutoScan Inspec2",
+     "url": "https://3dwonders.com/products/autoscan-inspec2?variant=52012236079273",
+     "cells": {
+      "blue_bias": "+0.016–0.030 mm (1.6–3× its rating)",
+      "accuracy": "0.010 mm (SHINING 3D)",
+      "size": "140 × 90 × 80 mm desktop field",
+      "detail": "0.050 mm point spacing",
+      "price": "$9,999 (3D Wonders, 2027-01-01)"
+     }
+    },
+    {
+     "brand": "SHINING 3D",
+     "model": "OptimScan Q12 HD",
+     "url": "",
+     "cells": {
+      "blue_bias": "+0.016–0.030 mm (4–7.5× its small-field rating)",
+      "accuracy": "0.004 mm small field, 0.010 mm large field (SHINING 3D)",
+      "size": "80 × 50 mm small field, 220 × 150 mm large field",
+      "detail": "0.020 mm small field, 0.054 mm large field",
+      "price": "US dealer quote (Rev1, 2027-01-01)"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>Use 0.01 mm as the cutoff for the maker ratings in this table. It is also a useful line for the shaft itself because even the low end of AESUB Blue’s calculated diameter increase exceeds 0.01 mm before the scanner adds any error.</p><ul><li><strong>AESUB Blue on a shaft.</strong> 2 × 8–15 µm = 16–30 µm, or +0.016–0.030 mm. A bare 20.000 mm shaft would measure 20.016–20.030 mm from the coating alone.</li><li><strong>AESUB Orange on a shaft.</strong> 2 × 2–6 µm = 4–12 µm, or +0.004–0.012 mm. It is the thinner option if a light, even coat gives you enough coverage.</li><li><strong>A 0.010 mm allowance for the coating alone.</strong> 10 µm ÷ 2 = 5 µm per side for an even coat. At that thickness, the coating uses the entire allowance before scanner error.</li><li><strong>How the Blue layer compares with the ratings.</strong> 0.016–0.030 mm ÷ 0.010 mm = 1.6–3×. The same layer ÷ 0.004 mm = 4–7.5× in the Q12 HD’s small field.</li></ul><table><thead><tr><th>Your job</th><th>Which fits</th></tr></thead><tbody><tr><td>Capture a small shaft’s shape for CAD</td><td>The Seal Standard is the consumer pick. The Turtle S takes a wider single capture and was sold out at 3DMakerpro’s US store on January 1.</td></tr><tr><td>Size a bearing seat or mating shaft</td><td>Measure the bare shaft with an outside micrometer at the seat. Use that diameter in CAD and the scan for the surrounding shape.</td></tr><tr><td>Repeat small-part scans at a bench</td><td>The AutoScan Inspec2 has a built-in three-axis turntable. At 3D Wonders, the scanner and perpetual Inspect license are separate line items. $9,999 + $4,900 = $14,899 at the January 1 listings.</td></tr><tr><td>Optically inspect a feature that fits an 80 × 50 mm field</td><td>The OptimScan Q12 HD has the tightest maker rating here in its small field. Rev1 sells it by quote. Check its readings against a reference on the actual feature and finish.</td></tr></tbody></table><p>3DMakerpro lists the Seal’s New Year sale through January 8. Dealectric does not test units.</p><h2>What happens if you spray the shaft and the bore?</h2><p>The scanner sees the matte surface. On a shaft, that surface sits farther from the center. Inside a bore it sits closer to the center, so a bore coated evenly with Blue reads 0.016–0.030 mm smaller from the coating alone. Diametral clearance is bore diameter minus shaft diameter. If you coat both parts, the two effects add up to an apparent clearance loss of 0.016 + 0.016 = 0.032 mm at the low end and 0.030 + 0.030 = 0.060 mm at the high end, before scanner error. These estimates assume both opposing walls of each feature are captured while coated, with no coating correction.</p><p>AESUB advises applying the thinnest even coat that gives a uniform matte surface. The actual thickness depends on how you apply it. For a tight fit, measure the bare shaft first and use that reference to check the scanned diameter.</p><h2>Not recommended</h2><p>A sprayed Seal mesh is a poor basis for accepting a shaft to a 0.01 mm tolerance. Alex Tyrer-Jones at 3D Printing Industry measured 0.020 mm absolute error on X and Z and a Y dimension 0.160 mm short in a turntable scan of a 15 × 20 × 25 mm block. That was a separate block test. The Seal Lite is a lower-cost option for shape work with a 0.020 mm maker accuracy rating. The Revopoint MetroX Pro also falls outside this table. Revopoint lists 0.010 mm single-frame precision and 0.020 mm single-frame accuracy.</p>",
+   "sources": [
+    [
+     "AESUB lists Blue at 8–15 µm per coated surface and Orange at 2–6 µm. The shaft, bore and fit calculations use those published thicknesses. Read 2027-01-01.",
+     "https://aesub.com/products/scanning-sprays/"
+    ],
+    [
+     "AESUB explains the surface offset, the effect of uneven application and how to check the coating against a reference. Read 2027-01-01.",
+     "https://aesub.com/knowledgebase/how-thick-is-a-scanning-spray-layer-and-does-it-affect-accuracy/"
+    ],
+    [
+     "The Seal Standard’s US price, 0.010 mm rated accuracy, 0.050 mm resolution, 10–300 mm typical object range and 100 × 75 mm capture field. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal?variant=40638302093381"
+    ],
+    [
+     "3DMakerpro’s New Year sale runs through January 8. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/collections/new-year"
+    ],
+    [
+     "Alex Tyrer-Jones and the 3D Printing Industry team measured 0.020 mm absolute errors on X and Z and −0.160 mm on Y on a 15 × 20 × 25 mm block in turntable mode. Read 2027-01-01.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/"
+    ],
+    [
+     "Turtle S Standard US price and sold-out status, 0.010 mm single-frame lab accuracy, 0.050 mm resolution, 10–300 mm typical object range and 160 × 120 mm capture field. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/turtle-series-s-combo?variant=45567288508485"
+    ],
+    [
+     "The AutoScan Inspec2’s 0.010 mm rated accuracy, 140 × 90 × 80 mm field, 0.050 mm point spacing and built-in three-axis turntable. Read 2027-01-01.",
+     "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-system/autoscan-inspec2"
+    ],
+    [
+     "3D Wonders lists the exact AutoScan Inspec2 desktop scanner for $9,999 in the US. Read 2027-01-01.",
+     "https://3dwonders.com/products/autoscan-inspec2"
+    ],
+    [
+     "3D Wonders lists the perpetual SHINING3D Inspect license separately at $4,900. Read 2027-01-01.",
+     "https://3dwonders.com/products/shining3d-inspect"
+    ],
+    [
+     "The Q12 HD is rated at 0.004 mm accuracy and 0.020 mm point spacing in its 80 × 50 mm field, and 0.010 mm accuracy and 0.054 mm point spacing in its 220 × 150 mm field. Read 2027-01-01.",
+     "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd"
+    ],
+    [
+     "US dealer Rev1 lists the OptimScan Q12 HD by quote. Read 2027-01-01.",
+     "https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12-q9-hd"
+    ],
+    [
+     "3DMakerpro rates Seal Lite accuracy at 0.020 mm. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal-lite"
+    ],
+    [
+     "Revopoint lists 0.010 mm single-frame precision and 0.020 mm single-frame accuracy for the MetroX Pro. Read 2027-01-01.",
+     "https://www.revopoint3d.com/products/3d-laser-scanner-metrox"
+    ]
+   ]
+  },
+  "unsourced": [
+   "The supplied Seal catalog snapshot predates the sale. The US maker listing and Storecheck showed $419 on 2027-01-01, and the supplied same-day one-item cart test recorded $404 with ECTRIC15. The renderer’s catalog price was outside this job’s write scope. https://store.3dmakerpro.com/products/seal?variant=40638302093381",
+   "The Amazon checker returned an amount for Seal ASIN B0D4ZL1J4R, but the listing page could not be opened to verify the seller, variant and buy-box offer on 2027-01-01. The Amazon amount was omitted. https://www.amazon.com/dp/B0D4ZL1J4R",
+   "A fixed US price for the OptimScan Q12 HD was omitted. Checked SHINING 3D’s product page and Rev1’s quote listing on 2027-01-01. https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12-q9-hd"
+  ]
+ },
+ "checked": 41,
+ "changed": [],
+ "removed": [
+  {
+   "where": "sources[13] (Mitutoyo outside micrometers page)",
+   "why": "The page loaded (twice, plus the parent micrometers category page) but the readable content is only site navigation; it never mentions outside micrometers or external measurement, so it does not hold the claim. The after-section sentence advising an outside micrometer carries no figure and was kept."
+  }
+ ],
+ "log": [
+  "AESUB scanning-sprays page re-read 2027-01-01: Blue 8–15 µm, Orange 2–6 µm confirmed; all derived shaft, bore, clearance and ratio arithmetic re-checked and correct.",
+  "AESUB knowledgebase re-read: surface offset, uneven-application noise, reference-artifact check and thinnest-even-coat advice all present.",
+  "store.3dmakerpro.com/products/seal: not re-read as a page (HTTP 429 on five attempts). Storecheck read the Shopify listing today: $419 (compare $699), in stock, text '0.01mm accuracy'. 0.050 mm resolution, 10–300 mm typical objects and 100 × 75 mm single capture confirmed on MatterHackers' US listing and 0.01/0.05 mm also in the 3D Printing Industry review, read 2027-01-01. Figures kept.",
+  "store.3dmakerpro.com/collections/new-year: not re-read (HTTP 429). The store home page, read 2027-01-01, shows 'New Year Sale · Dec 31 – Jan 8'. Figure kept.",
+  "Turtle S page re-read: 0.01 mm 'Single-frame, lab conditions', 0.05 mm resolution, 10–300 mm, 160 × 120 mm, Standard $699 sold out; Storecheck agrees ($699, unavailable).",
+  "Seal Lite: page returned HTTP 429, but Storecheck read the listing text today: 'Industry leading 0.02mm accuracy', $215. Figure kept.",
+  "3D Printing Industry review re-read: Alex Tyrer-Jones byline, 15 × 20 × 25 mm block, 0.02 mm on X and Z, −0.16 mm on Y. Confirmed.",
+  "SHINING 3D AutoScan Inspec2 page re-read: Accuracy 0.01 mm, Field of view 140 × 90 × 80 mm, Point distance 0.05 mm, 3-axis rotation, 'Automatic Desktop 3D Scanner'. Confirmed.",
+  "3dwonders.com/products/autoscan-inspec2: page HTTP 429, but Storecheck read variant 52012236079273 'Autoscan Inspec2' at $9,999, available. Confirmed.",
+  "3dwonders.com/products/shining3d-inspect: Perpetual License $4,900 (Storecheck shows it available; the fetch-service render showed it unavailable). $9,999 + $4,900 = $14,899 re-checked.",
+  "SHINING 3D OptimScan Q12/Q9 HD page re-read: 220 × 150 mm and 80 × 50 mm fields, 0.01 mm / 0.004 mm accuracy, Q12 HD point distance 0.054 mm / 0.02 mm. Confirmed.",
+  "Rev1 page re-read: no sticker price, 'quoted to your application', Auburn Hills, Michigan, authorized US reseller. Confirmed.",
+  "revopoint3d.com MetroX page: not re-read (HTTP 429 on four attempts across www and global domains). Retailer copies Spool3D and Swing Design, read 2027-01-01, both state MetroX Pro single-frame precision up to 0.01 mm and single-frame accuracy up to 0.02 mm. Figures kept.",
+  "Mitutoyo source removed; see removed."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 72,
+  "cost_usd_list": 2.7024646499999996
+ }
+}

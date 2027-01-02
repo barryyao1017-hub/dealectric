@@ -1,0 +1,190 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "E",
+  "why_angle": "The cited study and saved answer already give the staircase measurements. This page turns the Moose’s +0.81 mm local deviation into a fit decision by showing that it exceeds an illustrative ±0.50 mm surface tolerance by 0.31 mm, and explains how to use the scan to rebuild a sharp edge.",
+  "slug": "best-3d-scanner-100-mm-part-sharp-steps-edges",
+  "must": [
+   "pick the 3DMakerpro Moose",
+   "0.10 mm versus 0.66 mm",
+   "+0.81 mm locally"
+  ],
+  "products": [],
+  "page": {
+   "title": "Best 3D scanner for copying a 100 mm part with sharp edges",
+   "h1": "Which 3D scanner is more accurate for copying a 100 mm part with sharp steps and edges?",
+   "desc": "Compare finished scans of the same 100 mm staircase and see when a sharp step needs to be measured and rebuilt in CAD.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> To copy a 100 mm part with sharp steps and edges, pick the 3DMakerpro Moose. On the same printed staircase, surface-deviation standard deviation was 0.10 mm versus 0.66 mm for the Revopoint POP 3 Plus. The Moose still reached +0.81 mm locally.</p>",
+   "columns": [
+    [
+     "geometry",
+     "Staircase result or other geometry evidence"
+    ],
+    [
+     "size",
+     "Maker-rated object size"
+    ],
+    [
+     "spacing",
+     "Maker-rated resolution or point spacing"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-moose-3d-scanner",
+     "model": "3DMakerpro Moose (Standard)",
+     "cells": {
+      "geometry": "Staircase: 0.10 mm SD, +0.81 mm maximum positive deviation",
+      "size": "15–1,500 mm typical",
+      "spacing": "0.07 mm resolution"
+     }
+    },
+    {
+     "slug": "revopoint-pop-3-plus",
+     "model": "Revopoint POP 3 Plus (Standard Edition)",
+     "cells": {
+      "geometry": "Staircase: 0.66 mm SD, +6.99 mm maximum positive deviation",
+      "size": "20 × 20 × 20 mm minimum to 2 m cube",
+      "spacing": "0.05 mm fused point distance"
+     }
+    },
+    {
+     "slug": "3dmakerpro-seal-3d-scanner",
+     "model": "3DMakerpro Seal (Standard)",
+     "cells": {
+      "geometry": "15 × 20 × 25 mm block: −0.16 mm on Y (3D Printing Industry)",
+      "size": "10–300 mm typical",
+      "spacing": "0.05 mm resolution"
+     }
+    },
+    {
+     "slug": "3dmakerpro-seal-lite-3d-scanner",
+     "model": "3DMakerpro Seal Lite (Standard)",
+     "cells": {
+      "geometry": "Ceramic figurine: slightly less good than the Seal, still excellent (Fabbaloo)",
+      "size": "10–300 mm typical",
+      "spacing": "0.07 mm resolution"
+     }
+    },
+    {
+     "slug": "creality-otter-lite-basic",
+     "model": "Creality Otter Lite Basic (Wired)",
+     "cells": {
+      "geometry": "0.05 mm accuracy at 100 mm (Creality lab rating)",
+      "size": "20 × 20 × 20 mm minimum",
+      "spacing": "0.10–2 mm resolution"
+     }
+    },
+    {
+     "slug": "revopoint-range-3-pro-3d-scanner",
+     "model": "Revopoint RANGE 3 Pro",
+     "cells": {
+      "geometry": "0.05 mm laser or 0.15 mm VCSEL at 100 mm (calculated from Revopoint lab ratings)",
+      "size": "20 × 20 × 20 mm minimum to 4 m cube",
+      "spacing": "0.10 mm fused point distance"
+     }
+    },
+    {
+     "slug": "revopoint-inspire-2-3d-scanner",
+     "model": "Revopoint INSPIRE 2 (Standard Edition)",
+     "cells": {
+      "geometry": "0.06 mm at 100 mm with marker tracking (calculated from Revopoint lab rating)",
+      "size": "20 × 20 × 20 mm minimum to 2 m cube",
+      "spacing": "0.10 mm fused point distance"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>At 100 mm, Kersten, Marsmann and Przybilla’s printed staircase gives you a direct comparison at the size of your part, with five sharp steps that are each 20 mm high and deep. All the listed scanners cover a 100 mm staircase under their makers’ size guidance. The Creality Sermoon P1S’s infrared mode falls outside this use because Creality starts it at 150 × 150 × 150 mm.</p><ul><li><strong>Spread across the mesh:</strong> 0.66 ÷ 0.10 = 6.6. The POP 3 Plus had 6.6 times the Moose’s standard deviation in this test.</li><li><strong>Local fit check:</strong> 0.81 − 0.50 = 0.31 mm. If your drawing allows ±0.50 mm of surface deviation, the Moose’s largest positive deviation in this test is 0.31 mm outside that band.</li><li><strong>RANGE 3 Pro lab ratings at 100 mm:</strong> 0.03 + 0.2 × 0.100 = 0.05 mm in laser mode, and 0.05 + 1 × 0.100 = 0.15 mm in VCSEL mode.</li><li><strong>INSPIRE 2 lab rating at 100 mm:</strong> 0.05 + 0.1 × 0.100 = 0.06 mm with marker tracking.</li></ul><table><thead><tr><th>What you need to copy</th><th>What to use</th></tr></thead><tbody><tr><td>Overall shape of a 100 mm stepped part</td><td>Use the Moose mesh as a CAD reference.</td></tr><tr><td>A shoulder or step that locates a mating part</td><td>Measure the step from the face the part seats against. Rebuild the edge where the CAD faces meet.</td></tr><tr><td>A smaller part where fine surface detail matters</td><td>Consider the Seal. 3DMakerpro rates it for 10–300 mm objects at 0.05 mm resolution.</td></tr></tbody></table><h2>What the staircase scan measured</h2><p>The researchers aligned each finished mesh to a ZEISS ATOS 5 reference scan and measured the distances between surfaces. Standard deviation describes how much those distances vary across the mesh. The Moose’s distances ran from −0.55 to +0.81 mm. The POP 3 Plus ran from −7.09 to +6.99 mm. Those are local surface differences from one test, so measure the actual height and depth of each step that controls fit.</p><p>Revopoint lists 0.05 mm fused point distance for the POP 3 Plus. The study used a 0.10 mm setting to generate its partial point clouds in Revo Scan 5. The comparison describes the finished meshes from that workflow. Even the MetroX shared the Moose’s 0.10 mm standard deviation while reaching −7.08 mm locally. Check both the spread and the extremes when judging a scan for fit.</p><p>Dealectric does not test units. 3DMakerpro lists its US New Year sale for the Moose Standard, Seal and Seal Lite through January 8, 2027.</p><h2>Not recommended</h2><p>Skip the POP 3 Plus for copying sharp steps if you’re choosing between these two scanners. Kersten and colleagues observed pronounced rounding and a tendency to undersize the staircase. If you already have one, use the mesh to position features in CAD and measure the faces and steps that determine fit on the original part.</p>",
+   "sources": [
+    [
+     "Kersten, Marsmann and Przybilla, sections 3.2 and 4. The 100 × 100 × 100 mm PLA staircase, its five 20 mm steps, the reference scan and point-cloud processing. Read 2027-01-01.",
+     "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf"
+    ],
+    [
+     "Kersten, Marsmann and Przybilla, section 5.4, Figure 9 and Table 5. Finished-mesh spread, local deviations and edge rounding for the Moose, POP 3 Plus and MetroX. Read 2027-01-01.",
+     "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf#page=6"
+    ],
+    [
+     "3DMakerpro US, Moose Standard price, typical object size and 0.07 mm resolution. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/moose"
+    ],
+    [
+     "Revopoint US, POP 3 Plus Standard Edition price, scan volume and 0.05 mm fused point distance. Read 2027-01-01.",
+     "https://www.revopoint3d.com/products/portable-3d-scanner-pop3"
+    ],
+    [
+     "3DMakerpro US, Seal Standard price, typical object size and 0.05 mm resolution. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal"
+    ],
+    [
+     "3DMakerpro US, Seal Lite Standard price, typical object size and 0.07 mm resolution. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal-lite"
+    ],
+    [
+     "Alex Tyrer-Jones and 3D Printing Industry, measured Seal error on the reference block. Read 2027-01-01.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/"
+    ],
+    [
+     "Kerry Stevenson, Fabbaloo, Seal and Seal Lite comparison on the same ceramic figurine. Read 2027-01-01.",
+     "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-seal-3d-scanner-part-3"
+    ],
+    [
+     "Creality US, Otter Lite Basic Wired variant and price. Read 2027-01-01.",
+     "https://store.creality.com/products/otter-lite-3d-scanner"
+    ],
+    [
+     "Creality Otter Lite Basic manual, minimum scan volume, resolution and lab accuracy at 100 mm. Read 2027-01-01.",
+     "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/otter/creality_otter_lite_basic_manual-en.pdf#page=7"
+    ],
+    [
+     "Revopoint US, RANGE 3 Pro price, scan volume, point distance and separate volumetric formulas for laser and VCSEL modes. Read 2027-01-01.",
+     "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner?variant=67754452910445"
+    ],
+    [
+     "Revopoint US, INSPIRE 2 Standard Edition price, scan volume, point distance and marker-tracking volumetric formula. Read 2027-01-01.",
+     "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2"
+    ],
+    [
+     "Creality, Sermoon P1S infrared minimum scan volume of 150 × 150 × 150 mm. Read 2027-01-01.",
+     "https://www.creality.com/products/sermoon-p1s"
+    ],
+    [
+     "3DMakerpro US, New Year sale dates and eligible Moose Standard, Seal and Seal Lite offers. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/collections/new-year"
+    ]
+   ]
+  },
+  "unsourced": [
+   "The study’s section 5.4, Figure 9 and Table 5 report mesh-to-reference distances without a table of individual step-height errors for the Moose and POP 3 Plus. Checked 2027-01-01 at https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf.",
+   "Fresh ECTRIC15 stacking at the New Year prices. The maker’s US sale page and product variants supplied the public prices on 2027-01-01. The supplied link-price snapshots predate these offers. https://store.3dmakerpro.com/collections/new-year",
+   "The supplied Angle F report ends mid-sentence before its candidate list and price rows. The table uses existing product slugs with candidates checked against the dated US maker listings in the sources."
+  ]
+ },
+ "checked": 46,
+ "changed": [
+  {
+   "where": "rows[3].cells.geometry (Seal Lite)",
+   "was": "Ceramic figurine: slightly less detail than the Seal (Fabbaloo)",
+   "now": "Ceramic figurine: slightly less good than the Seal, still excellent (Fabbaloo)",
+   "why": "Fabbaloo Part 3 (read 2027-01-01 via text proxy after a direct 403) says the Seal Lite result on the same Hummel figurine was 'slightly less good, but still excellent'; it does not specifically say less detail."
+  }
+ ],
+ "removed": [],
+ "log": [
+  "Study PDF: direct fetch returned only binary; read via r.jina.ai text proxy of the same ISPRS URL on 2027-01-01. Confirmed 100 × 100 × 100 mm PLA staircase, five 20 mm steps, ZEISS ATOS 5 reference, Revo Scan 5 with 0.1 mm for POP 3 Plus (0.05 mm for MetroX), Geomagic Wrap comparison. Table 5: POP 3 Plus SD 0.66, +6.99/−7.09; MetroX SD 0.10, +0.96/−7.08; Moose SD 0.10, +0.81/−0.55. Paper states POP 3 Plus 'exhibited distinct rounding' and 'systematic under-dimensioning'.",
+  "3DMakerpro Moose/Seal/Seal Lite pages: direct fetch HTTP 429; read via storecheck.py and r.jina.ai on 2027-01-01. Moose Standard $454 (was $699), 0.07 mm resolution, typical object sizes 15–1500 mm. Seal $419 (was $699), 0.05 mm resolution, 10–300 mm. Seal Lite $215 (was $359), 0.07 mm resolution, 10–300 mm. New Year Sale shown Dec 31 – Jan 8 (December 31, 2026 to January 8, 2027); collection lists Moose Standard 35% off, Seal 40% off, Seal Lite 40% off.",
+  "Revopoint pages: direct fetch HTTP 429; read via storecheck.py and r.jina.ai on 2027-01-01. POP 3 Plus Standard $526, 0.05 mm fused point distance, 20 × 20 × 20 mm to 2 × 2 × 2 m. RANGE 3 Pro $436, 0.1 mm fused point distance, 20 × 20 × 20 mm to 4 × 4 × 4 m, laser 0.03 mm + 0.2 mm × L, VCSEL 0.05 mm + 1 mm × L. INSPIRE 2 Standard $494, 0.1 mm fused point distance, 20 × 20 × 20 mm to 2 × 2 × 2 m, 0.05 mm + 0.1 mm × L with marker tracking. All four arithmetic lines in the after-section recomputed and correct.",
+  "Creality Otter Lite Basic manual PDF: not re-read (exceeded fetch size limit of 10 MB). Same figures confirmed on Creality's US product page https://www.creality.com/products/creality-cr-scan-otter-lite-3d-scanner on 2027-01-01: Otter Lite accuracy 0.05mm@100mm (lab, 100 mm sphere pair), 3D resolution 0.1-2mm, min. scan volume 20mm x 20mm x 20mm. store.creality.com lists 'Otter Lite Basic(Wired)' at $399.",
+  "Creality Sermoon P1S page read 2027-01-01: NIR structured light scanning range 150 × 150 × 150 mm – 2000 × 2000 × 2000 mm. Page calls the mode 'NIR Structured Light'; the draft's 'infrared mode' wording kept.",
+  "3D Printing Industry review read 2027-01-01: author Alex Tyrer-Jones; 15 x 20 x 25 mm block, 0.02 mm on X and Z, −0.16 mm on Y.",
+  "Fabbaloo Part 3: direct fetch and ?p=217489 both HTTP 403; read via r.jina.ai. Byline not shown in the proxied copy; search index credits Kerry Stevenson. Source line kept as recorded.",
+  "Prices are not in any cell; all rows carry slugs, so Dealectric's daily records govern price and code."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 59,
+  "cost_usd_list": 2.1120239999999995
+ }
+}

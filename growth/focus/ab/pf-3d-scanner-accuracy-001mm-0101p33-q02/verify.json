@@ -1,0 +1,193 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "A",
+  "why_angle": "The cited pages give the 100 mm turntable limit and the Seal’s frame dimensions, but leave out the 125 mm frame diagonal and the empty-turntable initialization step. Those details explain why a 150 mm span needs overlapping views and how to capture them without holding the scanner.",
+  "slug": "150-mm-part-multi-axis-turntable-scan",
+  "must": [
+   "Use the Seal on a tripod",
+   "100 mm maximum object size",
+   "125 mm frame diagonal"
+  ],
+  "products": [],
+  "page": {
+   "title": "Can a multi-axis turntable automatically scan a 150 mm part?",
+   "h1": "Can I scan a 150 mm part automatically with a multi-axis turntable?",
+   "desc": "The multi-axis turntable tops out at 100 mm. Here’s how to scan a 150 mm part with the same scanner on a tripod and when a different setup makes sense.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> A 150 mm part exceeds the 100 mm maximum object size for an automatic scan on the 3DMakerpro Seal’s multi-axis turntable. Use the Seal on a tripod with a larger motorized turntable. Its 125 mm frame diagonal means you’ll need overlapping views.</p>",
+   "columns": [
+    [
+     "fit",
+     "Fit for a 150 mm part"
+    ],
+    [
+     "setup",
+     "Capture and processing"
+    ],
+    [
+     "accuracy",
+     "Maker-rated accuracy"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-seal-3d-scanner",
+     "model": "3DMakerpro Seal Standard",
+     "cells": {
+      "fit": "10–300 mm typical objects. Optional Multi-Axis Turntable caps objects at 100 mm.",
+      "setup": "Handheld or tripod with a separate turntable. Align and export in desktop JMStudio.",
+      "accuracy": "0.01 mm"
+     }
+    },
+    {
+     "brand": "Artec 3D",
+     "model": "Artec Micro II Standard",
+     "url": "https://www.artec3d.com/portable-3d-scanners/artec-micro",
+     "cells": {
+      "fit": "Automatic capture for parts up to 200 × 200 × 150 mm and 2 kg.",
+      "setup": "Built-in turntable.",
+      "accuracy": "0.005 mm",
+      "price": "$24,240 (maker, 2027-01-01)"
+     }
+    },
+    {
+     "slug": "3dmakerpro-turtle-series-s-module",
+     "model": "3DMakerpro Turtle S Module Standard",
+     "cells": {
+      "fit": "10–300 mm typical objects. A 160 × 120 mm frame can cover a 150 mm span along its long side.",
+      "setup": "Handheld with desktop JMStudio or the optional Control Pad. Standard was sold out at the maker on 2027-01-01.",
+      "accuracy": "0.01 mm"
+     }
+    },
+    {
+     "brand": "SHINING 3D",
+     "model": "OptimScan Q12 HD",
+     "url": "",
+     "cells": {
+      "fit": "220 × 150 mm large field fits a 150 mm face along its long side. Ask the dealer to check clearance for the whole part.",
+      "setup": "Fixed scanner with an optional automatic dual-axis turntable. The dealer quotes the configuration.",
+      "accuracy": "0.010 mm in the large field and 0.004 mm in the 80 × 50 mm field",
+      "price": "Dealer quote (Rev1 Technologies, 2027-01-01)"
+     }
+    },
+    {
+     "brand": "SHINING 3D",
+     "model": "AutoScan Inspec2",
+     "url": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-system/autoscan-inspec2",
+     "cells": {
+      "fit": "140 × 90 × 80 mm field. A straight-on 150 mm span exceeds its widest stated dimension.",
+      "setup": "Built-in three-axis turntable with UltraScan. Inspect reporting software is available separately.",
+      "accuracy": "0.01 mm",
+      "price": "$9,999 (3D Wonders, 2027-01-01)"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>For this part, 150 mm is the size that changes the setup. It fits 3DMakerpro’s 10–300 mm typical range for the Seal and exceeds the optional turntable’s 100 mm cap. The comparison uses 0.01 mm or better as a maker-rated accuracy cutoff. Alex Tyrer-Jones and the 3D Printing Industry team measured 0.02 mm absolute error on X and Z and a 0.16 mm shortfall on Y in a 15 × 20 × 25 mm turntable block test. Dealectric does not test units.</p><ul><li>The part exceeds the accessory limit by 150 − 100 = 50 mm.</li><li>The Seal’s nominal 100 × 75 mm frame has a diagonal of √(100² + 75²) = 125 mm. A straight 150 mm span exceeds that diagonal by 150 − 125 = 25 mm when presented parallel to the frame.</li><li>The AutoScan Inspec2 and separate Inspect license total $9,999 + $4,900 = $14,899 at 3D Wonders on January 1, 2027.</li></ul><table><thead><tr><th>What you want to do</th><th>Setup that fits</th></tr></thead><tbody><tr><td>Keep the Seal stationary</td><td>Use a tripod and a motorized single-axis turntable that can support and rotate the part. Reposition the part between passes to expose hidden faces.</td></tr><tr><td>Reach faces a fixed angle misses</td><td>Use the Seal’s handheld Easy Scan mode and keep the surface about 180–280 mm from the scanner.</td></tr><tr><td>Buy a one-click desktop setup at the 0.01 mm cutoff</td><td>The Artec Micro II is the pick for automated capture if the fixtured part fits its 200 × 200 × 150 mm envelope and 2 kg limit.</td></tr></tbody></table><h2>How to scan a 150 mm part with the Seal on a tripod</h2><ol><li>In desktop JMStudio, choose Table Scan. Set the tripod so the part is centered in the preview, then remove the part and run Initial to scan the empty turntable.</li><li>Keep the turntable in place, put the part back in the center and start the scan. Reorient the part and use Append for a second view. Leave some of the same geometry visible in both passes so you have a common area to align.</li><li>Use Align to join the views, then mesh and export the model. For faces the tripod cannot see, capture an additional handheld pass.</li></ol><p>The Seal Standard includes the scanner, charger and cable. Allow for the tripod and larger turntable if you need both. The New Year price shown for the scanner runs through January 8.</p><h2>Not recommended</h2><p>Skip the Seal’s optional Multi-Axis Turntable for this 150 mm part. The Seal Lite shares the accessory’s 100 mm cap and its 0.02 mm maker accuracy falls outside the table’s cutoff. Revopoint’s MetroX Pro lists 0.01 mm single-frame precision and rates volumetric accuracy at 0.020 + 0.040 × 0.150 = 0.026 mm over 150 mm.</p><p>If 0.1 mm maker-rated accuracy suits your work, the EinScan-SE V2 is a lower-cost desktop option for automatic rotation. The maker lists a 200 × 200 × 200 mm turntable scan volume and a 5 kg load limit. EINSTAR listed it at $1,199 on January 1, 2027.</p>",
+   "sources": [
+    [
+     "3DMakerpro Multi-Axis Turntable compatibility with Seal and Seal Lite and 100 mm maximum object size. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/multi-axis-turntable"
+    ],
+    [
+     "Seal Standard kit contents, 10–300 mm typical object range, 100 × 75 mm frame, 180–280 mm working distance, and Seal and Seal Lite accuracy ratings. The US store listed the Seal at $419 and a same-variant cart test with ECTRIC15 gave $404 before tax and shipping. Read and cart-tested 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal?variant=40638302093381"
+    ],
+    [
+     "3DMakerpro’s New Year sale lists the Seal at $419 and runs through January 8. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/collections/new-year"
+    ],
+    [
+     "3DMakerpro’s desktop JMStudio instructions for Table Scan, initializing with an empty turntable, appending views, aligning data and exporting. Read 2027-01-01.",
+     "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+    ],
+    [
+     "Alex Tyrer-Jones and the 3D Printing Industry team report the Seal turntable setup and dimensional errors on the 15 × 20 × 25 mm reference block. Read 2027-01-01.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/"
+    ],
+    [
+     "Turtle S Standard’s $699 US listing and sold-out status, 10–300 mm typical object range, 160 × 120 mm frame, 0.01 mm accuracy and Control Pad option. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/turtle-series-s-combo?variant=45567288508485"
+    ],
+    [
+     "Artec Micro II one-click capture, 200 × 200 × 150 mm object envelope, 2 kg limit, 0.005 mm accuracy and $24,240 Standard package. Read 2027-01-01.",
+     "https://www.artec3d.com/portable-3d-scanners/artec-micro"
+    ],
+    [
+     "Rev1 Technologies lists the OptimScan Q12 HD’s two fields and their maker ratings, optional dual-axis turntable and configuration-based US quotes. Read 2027-01-01.",
+     "https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12-q9-hd"
+    ],
+    [
+     "SHINING 3D AutoScan Inspec2’s 0.01 mm rating, 140 × 90 × 80 mm field of view, three-axis turntable and UltraScan software. Read 2027-01-01.",
+     "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-system/autoscan-inspec2"
+    ],
+    [
+     "AutoScan Inspec2 hardware at $9,999 from 3D Wonders. Read 2027-01-01.",
+     "https://3dwonders.com/products/autoscan-inspec2"
+    ],
+    [
+     "SHINING3D Inspect perpetual license at $4,900 from 3D Wonders. Read 2027-01-01.",
+     "https://3dwonders.com/products/shining3d-inspect?variant=47051774984361"
+    ],
+    [
+     "Revopoint MetroX Pro’s 0.01 mm single-frame precision and volumetric accuracy formula. Read 2027-01-01.",
+     "https://www.revopoint3d.com/products/3d-laser-scanner-metrox"
+    ],
+    [
+     "EINSTAR’s $1,199 US offer for the EinScan-SE V2. Read 2027-01-01.",
+     "https://www.einstar.com/products/einscan-se-v2-desktop-3d-scanner"
+    ],
+    [
+     "SHINING 3D’s EinScan-SE V2 brochure specifies 0.1 mm accuracy, a 200 × 200 × 200 mm turntable scan volume and a 5 kg turntable load limit. Read 2027-01-01.",
+     "https://3d.nice-cdn.com/upload/file/EinScan_SE-SP_V2_EN.pdf#page=4"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Seal whole-part error at 150 mm. Checked the US listing, 3DMakerpro’s Seal manual and the named 3D Printing Industry review on 2027-01-01. The published reference-block test used a 25 mm longest side. https://store.3dmakerpro.com/products/seal https://wiki.3dmakerpro.com/en/3d-scanner/hardware/seal-and-seal-lite/manual.html https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "OptimScan Q12 HD turntable clearance for a specific 150 mm part and fixed US kit price. Checked the maker’s optical and turntable specifications and Rev1’s dealer page on 2027-01-01. Rev1 prices by configuration. https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12-q9-hd",
+   "Seal Amazon seller and buy box. The Amazon checker returned the listing title on 2027-01-01, but the page was inaccessible for seller and offer verification. The page uses the US maker offer. https://www.amazon.com/dp/B0D4ZL1J4R",
+   "The supplied Seal record carries the December 31 price. The January 1 store price and same-variant cart-tested price are documented in the sources. https://store.3dmakerpro.com/products/seal?variant=40638302093381",
+   "Artec Micro II Standard package software term. The maker’s page would not render for the verifier on 2027-01-01. CADTech USA’s Artec price list and Printstock place the five-year Artec Studio subscription in the $32,940 Premium Pack, not the $24,240 Standard package, so the Studio claim was dropped from the setup cell. https://www.cadtechusa.com/artec_pricing.html https://printstock.io/printers/artec-micro-ii"
+  ]
+ },
+ "checked": 54,
+ "changed": [
+  {
+   "where": "rows[1].cells.setup (Artec Micro II Standard)",
+   "was": "Built-in turntable. Standard package includes five years of Artec Studio.",
+   "now": "Built-in turntable.",
+   "why": "The maker's page returned empty content to the verifier. Two readable dealer pages (CADTech USA price list, Printstock) read 2027-01-01 put the five-year Artec Studio subscription in the $32,940 Premium Pack; neither lists Studio for the $24,240 Standard scanner. Claim contradicted by readable pages, so it was removed rather than replaced."
+  },
+  {
+   "where": "sources[6] description (Artec Micro II)",
+   "was": "Artec Micro II one-click capture, 200 × 200 × 150 mm object envelope, 2 kg limit, 0.005 mm accuracy and $24,240 Standard package with five years of Artec Studio. Read 2027-01-01.",
+   "now": "Artec Micro II one-click capture, 200 × 200 × 150 mm object envelope, 2 kg limit, 0.005 mm accuracy and $24,240 Standard package. Read 2027-01-01.",
+   "why": "Dropped the Studio-term claim to match the corrected cell. Remaining figures in this description were confirmed 2027-01-01 at MatterHackers (starting price $24,240, 5 microns, 200 × 200 × 150 mm and 2 kg FAQ, one-click workflow) and Hawk Ridge Systems (200 x 200 x 150 mm, max object weight 2 kg, 5 micron accuracy)."
+  },
+  {
+   "where": "unsourced",
+   "was": "4 entries",
+   "now": "5 entries",
+   "why": "Added a note recording what was looked for on the Artec Studio term and why the claim was dropped."
+  }
+ ],
+ "removed": [],
+ "log": [
+  "Verified 2027-01-01 via storecheck (Shopify JSON): Multi-Axis Turntable max object 100mm, compatible Seal/Seal Lite, $199 sold out; Seal $419 (compare $699) available; Seal Lite 0.02mm accuracy; Turtle Series S Module Standard $699 sold out, Control Pad (Optional) $1,299 listed; AutoScan Inspec2 $9,999; SHINING3D Inspect Perpetual License $4,900; EinScan-SE V2 $1,199 at EINSTAR; MetroX Pro Standard $1,088 listed.",
+  "Verified 2027-01-01 by opening: Rev1 OptimScan Q12 HD (220 × 150 mm at 0.01 mm, 80 × 50 mm at 0.004 mm, optional dual-axis turntable, quote-priced); SHINING 3D Inspec2 (0.01 mm, 140 × 90 × 80 mm, 3-axis, UltraScan, Inspect listed separately); 3D Printing Industry review (Alex Tyrer-Jones, 15 × 20 × 25 mm block, 0.02 mm X and Z, -0.16 mm Y, turntable mode); JMStudio desktop wiki (Table Scan, empty-turntable initializing, Append, Align, Fusion mesh, Export, Easy Scan); 3DMakerpro store homepage banner 'New Year Sale · Dec 31 – Jan 8' with Seal $419; EINSTAR specs page (≤0.1 mm, turntable 200×200×200 mm, 5 kg load); MatterHackers Seal listing (0.01 mm, 100x75mm, 180-280mm, 10-300mm, box: scanner, PD65W charger, data cable; Seal Lite 0.02mm); 3DJake Turtle S (up to 0.01 mm, 160 x 120 mm, approx. 10–300 mm, Control Pad optional); spool3d.ca and 3DJake MetroX Pro tables (single-frame precision up to 0.01 mm, volumetric 0.02 mm + 0.04 mm × L (m)). Arithmetic checked: √(100²+75²)=125, 150−100=50, 150−125=25, 9999+4900=14899, 0.020+0.040×0.150=0.026.",
+  "not re-read: https://store.3dmakerpro.com/products/seal?variant=40638302093381 page body (HTTP 429 on every attempt); price and variant confirmed via storecheck, specs via MatterHackers and the 3DMakerpro wiki manual. The ECTRIC15 cart test ($404) was not re-run.",
+  "not re-read: https://store.3dmakerpro.com/collections/new-year (HTTP 429); the store homepage banner confirmed the Dec 31 – Jan 8 window and $419 Seal price on 2027-01-01.",
+  "not re-read: https://store.3dmakerpro.com/products/turtle-series-s-combo page body (HTTP 429); price and sold-out status via storecheck, specs via 3DJake.",
+  "not re-read: https://www.artec3d.com/portable-3d-scanners/artec-micro (page renders empty to the fetcher, JS-only); figures confirmed via MatterHackers, Hawk Ridge Systems and CADTech USA except the Studio term, which readable dealer pages contradicted.",
+  "not re-read: https://www.revopoint3d.com/products/3d-laser-scanner-metrox page body (HTTP 429); MetroX Pro figures confirmed via spool3d.ca and 3DJake spec tables; MetroX Pro listing and price confirmed via storecheck.",
+  "not re-read: https://3d.nice-cdn.com/upload/file/EinScan_SE-SP_V2_EN.pdf (fetcher returned unparsed binary); the three figures were confirmed on EINSTAR's EinScan-SE V2 specs page.",
+  "not re-read: https://www.einstar.com/products/einscan-se-v2-desktop-3d-scanner page body (HTTP 429); $1,199 confirmed via storecheck on the same store."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 103,
+  "cost_usd_list": 3.4767315500000007
+ }
+}

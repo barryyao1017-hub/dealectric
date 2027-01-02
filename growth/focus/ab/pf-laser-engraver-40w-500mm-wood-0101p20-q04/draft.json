@@ -1,0 +1,179 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited LightBurn guides explain why a filled engraving needs overscan. WeCreat’s working-area guide supplies the model-specific dimensions, so the page can show exactly how much scan travel the Vision Pro has left and how an off-center logo uses it.",
+ "slug": "500-mm-laser-bed-460-mm-logo-overscan",
+ "must": [
+  "Aliencell X1 Lite 40W",
+  "20 mm at each end"
+ ],
+ "products": [],
+ "page": {
+  "title": "Is a 500 mm laser bed enough for a 460 mm filled logo with overscan?",
+  "h1": "Is a 500 mm laser bed enough to engrave a 460 mm filled logo on wood?",
+  "desc": "A centered 460 mm fill leaves 20 mm of overscan room per end on a 500 mm laser axis. Compare usable travel and check your engraving moves before buying.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The WeCreat Vision Pro 45W fits a centered 460 mm filled logo on wood if overscan stays within 20 mm at each end of its 500 mm travel. For more room, pick the Aliencell X1 Lite 40W, with 75 mm per end on slats.</p>",
+  "columns": [
+   [
+    "overscan",
+    "Room per end for a centered 460 mm fill"
+   ],
+   [
+    "travel",
+    "Maker-rated usable travel"
+   ],
+   [
+    "enclosure",
+    "Enclosure in the priced setup"
+   ],
+   [
+    "laser",
+    "Optical output"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "wecreat-vision-pro-45w",
+    "model": "WeCreat Vision Pro 45W Basic Pack",
+    "cells": {
+     "overscan": "20 mm",
+     "travel": "500 × 320 mm",
+     "enclosure": "Class 1 auto-lifting enclosure, included",
+     "laser": "45 W diode"
+    }
+   },
+   {
+    "slug": "aliencell-x1-lite-40w",
+    "model": "Aliencell X1 Lite 40W with Air Assist Pro",
+    "cells": {
+     "overscan": "75 mm on slats or honeycomb; 66.5 mm on the bare base",
+     "travel": "610 × 465 mm on slats or honeycomb; 593 × 465 mm on the bare base",
+     "enclosure": "Class 1, included",
+     "laser": "40 W diode"
+    }
+   },
+   {
+    "slug": "laserpecker-lx2-40w",
+    "model": "LaserPecker LX2 40W Standard Bundle",
+    "cells": {
+     "overscan": "20 mm",
+     "travel": "500 × 305 mm",
+     "enclosure": "Class 1, included",
+     "laser": "40 W diode"
+    }
+   },
+   {
+    "brand": "Snapmaker",
+    "model": "Ray 40W with Air Assist",
+    "url": "https://www.snapmaker.com/en-US/snapmaker-ray-20w-40w-laser-engraver-and-cutter-with-air-assist",
+    "cells": {
+     "overscan": "70 mm along the 600 mm axis",
+     "travel": "400 × 600 mm",
+     "enclosure": "Class 1 enclosure with exhaust, sold separately",
+     "laser": "40 W diode",
+     "price": "$799.00 (STEMfinity, 2027-01-01)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>500 mm is the breakpoint for this comparison because a centered 460 mm horizontal fill has 40 mm of usable travel left for the laser head to speed up and slow down with the beam off. LightBurn calls that extra motion overscanning. Check the machine’s working area in the orientation you plan to use.</p><ul><li>WeCreat Vision Pro and LaserPecker LX2: (500 − 460) ÷ 2 = 20 mm per end.</li><li>Aliencell X1 Lite on slats: (610 − 460) ÷ 2 = 75 mm per end.</li><li>Aliencell X1 Lite on the bare base: (593 − 460) ÷ 2 = 66.5 mm per end.</li><li>Snapmaker Ray along its long axis: (600 − 460) ÷ 2 = 70 mm per end.</li></ul><table><thead><tr><th>Your use</th><th>Which fits</th></tr></thead><tbody><tr><td>You already have a Vision Pro</td><td>Keep it if the full scan path fits. Check that the blank, framing moves and hold-downs clear the head.</td></tr><tr><td>You’re buying for more overscan room</td><td>The X1 Lite 40W is the regular-stock pick. It includes the enclosure, exhaust hardware and Air Assist Pro, and costs less than either 500 mm enclosed model in the table.</td></tr><tr><td>You also cut thick pine</td><td>Denise Bertacchi at Tom’s Hardware cut through 20 mm pine on the LX2 in six passes at 12 mm/s and 100% power with air assist. Three passes fell short in her test. The LX2 has the same 20 mm per-end fill allowance as the Vision Pro.</td></tr><tr><td>You want a wider LightBurn setup on closeout</td><td>The Ray takes the logo along its 600 mm axis if the job fits across 400 mm. STEMfinity’s $799.00 machine + Snapmaker’s $269.00 enclosure = $1,068.00 before tax and shipping, read 2027-01-01. Snapmaker has retired the Ray, so availability depends on remaining stock.</td></tr></tbody></table><h2>Check overscan on the Vision Pro</h2><p>With WeCreat’s USB LightBurn profile, open Preview and enable <strong>Show traversal moves</strong>. Check both ends of the horizontal scan at your intended speed and overscan setting. An 18 mm overscan on each end uses 460 + 2 × 18 = 496 mm, leaving just 2 mm per end when centered. Shift the logo 5 mm to clear a hold-down and the tighter end has only 20 − 5 = 15 mm available.</p><p>If the scan goes out of bounds, reduce the engraving speed and preview again. A 90° LightBurn fill moves the overscan to the 320 mm axis, so check the logo’s height plus both turnarounds against that limit. Dealectric does not test units.</p><h2>Not recommended</h2><p>Skip the stock xTool S1 40W if you’re shopping for 500 mm of usable travel. xTool specifies a 608 mm-wide physical bed and a 498 mm-wide working area. A centered 460 mm fill would have (498 − 460) ÷ 2 = 19 mm per end.</p>",
+  "sources": [
+   [
+    "LightBurn documents the beam-off acceleration moves, speed and overscan settings, traversal preview, out-of-bounds behavior and 90° scan angle. Read 2027-01-01.",
+    "https://docs.lightburnsoftware.com/latest/Reference/CutSettingsEditor/FillMode/"
+   ],
+   [
+    "WeCreat specifies 500 × 320 mm of usable travel for the Vision Pro 45W. Read 2027-01-01.",
+    "https://support.wecreat.com/hc/en-us/articles/12939177599887-Working-Area-of-WeCreat-Lasers"
+   ],
+   [
+    "WeCreat’s US Basic Pack variant, 45 W diode, Class 1 auto-lifting enclosure and dated store price. Read 2027-01-01.",
+    "https://wecreat.com/products/wecreat-vision-pro?variant=49941318598953"
+   ],
+   [
+    "WeCreat’s documented direct USB LightBurn setup for the Vision Pro. Read 2027-01-01.",
+    "https://support.wecreat.com/hc/en-us/articles/9633347845519-Instructions-on-Direct-LightBurn-Connection-with-Wecreat-Laser"
+   ],
+   [
+    "Aliencell’s exact 40W Air Assist Pro variant, US price, availability, Class 1 rating and software status. Read 2027-01-01.",
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver?variant=46434371010594"
+   ],
+   [
+    "Aliencell’s work area by platform and base-plate engraving mode. Read 2027-01-01.",
+    "https://wiki.aliencell.com/docs/x1/processing-modes/"
+   ],
+   [
+    "LaserPecker specifies 500 × 305 mm of processing travel on the LX2. Read 2027-01-01.",
+    "https://support.laserpecker.net/hc/en-us/articles/14258288874383-LX2-Processing-Area"
+   ],
+   [
+    "LaserPecker’s US 40W Standard Bundle, Class 1 enclosure and dated store price. Read 2027-01-01.",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter?variant=68437615968553"
+   ],
+   [
+    "Denise Bertacchi’s LX2 test on 20 mm pine, including pass count, power and speed. Read 2027-01-01.",
+    "https://www.tomshardware.com/maker-stem/laserpecker-lx2-review-large-scale-dual-laser-cutter"
+   ],
+   [
+    "Snapmaker’s Ray working area, 40 W optical module and LightBurn support. Read 2027-01-01.",
+    "https://www.snapmaker.com/en-US/snapmaker-ray-20w-40w-laser-engraver-and-cutter-with-air-assist/specs/"
+   ],
+   [
+    "STEMfinity’s in-stock Ray 40W with Air Assist closeout price. Read 2027-01-01.",
+    "https://stemfinity.com/products/snapmaker-ray-40w-laser-engraver-and-cutter"
+   ],
+   [
+    "Snapmaker’s US price for the separate Class 1 Ray enclosure with built-in exhaust. Read 2027-01-01.",
+    "https://us.snapmaker.com/products/enclosure-for-snapmaker-ray"
+   ],
+   [
+    "Snapmaker’s Ray end-of-life announcement and remaining-inventory terms. Read 2027-01-01.",
+    "https://www.snapmaker.com/blog/so-long-and-thanks-for-all-the-wonderful/"
+   ],
+   [
+    "xTool’s physical bed and usable working-area dimensions for the S1. Read 2027-01-01.",
+    "https://www.xtool.com/pages/xtool-s1-the-best-laser-engraver-for-beginners"
+   ]
+  ]
+ },
+ "unsourced": [
+  "An exact full-width engraving speed for a 460 mm Vision Pro fill. WeCreat’s US listing, manual and Andrew Sink’s review establish the machine setup and work area. None reports the overscan distance for that job at a specified speed. Read 2027-01-01. https://wecreat.com/products/wecreat-vision-pro?variant=49941318598953 | https://support.wecreat.com/hc/en-us/article_attachments/12467774009487 | https://www.tomshardware.com/maker-stem/wecreat-vision-pro-45-watt-review",
+  "The Impact-tracked US destination for the LX2. The tracked URL was unavailable in the job materials. The exact public US and global 40W Standard Bundle variants were in stock and matched in price on 2027-01-01. https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter?variant=68437615968553 | https://global.laserpecker.net/products/laserpecker-lx2-laser-cutter?variant=71910941720689",
+  "An exact Amazon offer for the complete Snapmaker Ray 40W with Air Assist. The model search returned other laser engravers when the candidate listings were opened on 2027-01-01. https://www.amazon.com/s?k=Snapmaker+Ray+40W+engraver"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "LightBurn documentation overscanning fill engraving speed acceleration out of bounds overscan percentage"
+ ],
+ "query": "Is a 500 mm laser bed enough to engrave a 460 mm wide filled logo on a wood sign, or do I need extra room for overscan?",
+ "verified_changes": 0,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "Snapmaker Ray 40W with Air Assist",
+   "brand": "Snapmaker",
+   "model": "Ray 40W with Air Assist",
+   "asin": null
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 3,
+ "fix_pass": {
+  "errors": [
+   "product aliencell-x1-lite-40w already exists",
+   "the answer recommends 'WECREAT WeCreat Vision Pro 45W Basic Pack' but the table's first row is 'Aliencell Aliencell X1 Lite 40W with Air Assist Pro': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Removed the duplicate aliencell-x1-lite-40w product record identified by the supplied validation error. Retained its comparison row using the existing slug. Verified the bundle on 2027-01-01 at https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver?variant=46434371010594",
+   "Moved the WeCreat Vision Pro 45W Basic Pack to the first comparison row to match the answer’s recommendation. Verified the model and working area on 2027-01-01 at https://wecreat.com/products/wecreat-vision-pro?variant=49941318598953 and https://support.wecreat.com/hc/en-us/articles/12939177599887-Working-Area-of-WeCreat-Lasers"
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": false,
+  "errors": [
+   "the answer recommends 'Aliencell Aliencell X1 Lite 40W with Air Assist Pro' but the table's first row is 'WECREAT WeCreat Vision Pro 45W Basic Pack': the pick must be the first row (add its row, sourced, if it is missing)"
+  ]
+ }
+}

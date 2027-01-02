@@ -38,7 +38,7 @@
     ]
    ],
    "warranty": "Polymaker lists one year.",
-   "returns": "",
+   "returns": "Amazon purchases follow the seller’s return policy. Polymaker’s 40-day filament guarantee excludes the PolyDryer.",
    "summary": "A single-spool filament dryer with a removable box for sealed storage between prints.",
    "fit": "For a one-color PLA setup that needs a heated dryer and sealed storage.",
    "ship_notes": [
@@ -141,6 +141,10 @@
     "https://shop.polymaker.com/products/filament-dryer?variant=43078512181305"
    ],
    [
+    "Polymaker US. Amazon orders follow the seller’s return policy, and the 40-day filament guarantee excludes the PolyDryer, read 2027-01-01.",
+    "https://shop.polymaker.com/policies/refund-policy"
+   ],
+   [
     "Polymaker. Confirms the matching Amazon listing and explains the powered feed-through and detachable storage box, read 2027-01-01.",
     "https://polymaker.com/polymaker-polydryer-your-ultimate-3d-filament-drying-storage-solution/"
    ],
@@ -187,5 +191,21 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "polymaker-polydryer-us-kit-amazon: missing returns"
+  ],
+  "log": [
+   "Filled the PolyDryer returns field and added Polymaker’s US refund policy to the page sources. Polymaker directs Amazon purchases to the seller’s return policy and excludes the PolyDryer from its 40-day filament guarantee. Source https://shop.polymaker.com/policies/refund-policy, read 2027-01-01."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": false,
+  "errors": [
+   "copy says guaranteed or addresses AI",
+   "banned wording: guarantee"
+  ]
+ }
 }

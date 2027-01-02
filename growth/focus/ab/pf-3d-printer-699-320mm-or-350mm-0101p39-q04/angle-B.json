@@ -1,0 +1,115 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the 350 mm Anycubic fits nine 110 × 110 mm part footprints in a single grid versus four on the 320 mm QIDI, using 5 mm gaps and 5 mm edge margins.",
+ "standout": 2,
+ "standout_why": "The saved answer mentions batch printing in general. The QIDI US specs and Anycubic US and global listings give the dimensions, Tom’s Hardware tests the Plus5, Beam & Scan compares the Plus4 with the P2S, and the Reddit thread discusses the size trade-off. None gives the nine-versus-four layout. The layout turns 30 mm of extra width into a concrete batch decision for this part size. Compared on 2027-01-01: https://us.qidi3d.com/pages/qidi-plus5-techspecs, https://us.anycubic3d.com/products/kobra-s1-max?variant=52972248334655, https://store.anycubic.com/collections/fdm-printer/products/kobra-s1-max, https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review, https://beamandscan.com/compare/bambu-lab-p2s-vs-qidi-plus4/, https://www.reddit.com/r/3DPrinterComparison/comments/1y61p6w/anycubic_kobra_s1_max_vs_qidi_plus_5/.",
+ "decides": "At the same $699 US store price, pick the Anycubic for recurring batches like this or one-piece jobs that need its larger envelope. In the example, nine copies take one plate load on the Anycubic and three on the QIDI. Pick the QIDI if your jobs fit its envelope and your filament profile needs a nozzle setpoint above the Anycubic’s 350 °C ceiling and within the QIDI’s 370 °C rating. The batch counts are calculated from geometry. Dealectric did not test either printer.",
+ "candidates": [
+  "QIDI Plus5",
+  "Anycubic Kobra S1 Max"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus5",
+   "label": "US printer-only price",
+   "value": "$699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Plus5 / Standard, variant 52704701088064. In stock. QIDI estimates dispatch from its US warehouse within 3 business days after processing. The supplied Dealectric record carries {after:qidi-plus5} from its 2026-12-30 cart test on this variant."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "US printer-only price",
+   "value": "$699.00 USD",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Anycubic Kobra S1 Max – Anycubic US Store",
+   "read": "2027-01-01",
+   "note": "Kobra S1 Max / None, variant 53692819177791. In stock with an estimated dispatch of 24 hours. The page labels this a New Year Sale."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Price of the variant cited in the saved answer",
+   "value": "$762.00 USD",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max?variant=52972248334655",
+   "source_title": "Anycubic Kobra S1 Max – Anycubic US Store",
+   "read": "2027-01-01",
+   "note": "Variant 52972248334655 selects Kobra S1 Max / 4KG ASA."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Amazon US printer-only price",
+   "value": "$699.99 USD",
+   "source": "https://www.amazon.com/dp/B0GSN2JK49",
+   "source_title": "Anycubic Kobra S1 Max FDM 3D Printer Only, Fully-Enclosed CoreXY System",
+   "read": "2027-01-01",
+   "note": "The Amazon listing was read with the project’s amzcheck tool. It is $699.99 − $699.00 = $0.99 above the maker’s US price read the same day."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Square part footprints per plate",
+   "value": "4 parts per plate",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "floor((320 − 5) ÷ (110 + 5))² = 4. The example uses 110 × 110 mm total footprints including any brim or support, with 5 mm gaps and at least 5 mm at the edges. A centered 2 × 2 grid clears QIDI’s default 9 × 13 mm cutter exclusion."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Square part footprints per plate",
+   "value": "9 parts per plate",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Anycubic Kobra S1 Max – Anycubic US Store",
+   "read": "2027-01-01",
+   "note": "floor((350 − 5) ÷ (110 + 5))² = 9 under the same spacing assumptions. The OrcaSlicer 0.4 mm profile lists the full 350 × 350 mm square with no bed exclusion, read 2027-01-01 at https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Anycubic/machine/Anycubic%20Kobra%20S1%20Max%200.4%20nozzle.json. The layout assumes single-material printing with no purge tower."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Purchase price per liter of nominal build volume",
+   "value": "$22.75 USD/L",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "$699 ÷ (320 × 320 × 300 ÷ 1,000,000) = $22.75/L at the printer-only store price."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Purchase price per liter of nominal build volume",
+   "value": "$16.30 USD/L",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Anycubic Kobra S1 Max – Anycubic US Store",
+   "read": "2027-01-01",
+   "note": "$699 ÷ (350 × 350 × 350 ÷ 1,000,000) = $16.30/L at the printer-only store price."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Rated active chamber and nozzle ceilings",
+   "value": "65 °C chamber, 370 °C nozzle",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Maker ratings. Denise Bertacchi documented ASA and PPS-CF prints on the Plus5 at Tom’s Hardware, read 2027-01-01 at https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Rated active chamber and nozzle ceilings",
+   "value": "65 °C chamber, 350 °C nozzle",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Anycubic Kobra S1 Max – Anycubic US Store",
+   "read": "2027-01-01",
+   "note": "Maker ratings. 3DVision documented a hands-on ABS print, read 2027-01-01 at https://3dtoday.ru/blogs/3dvision-su/bolsaya-pecat-obzor-anycubic-kobra-s1-max."
+  }
+ ],
+ "unsourced": [
+  "A matched print-quality, elapsed-time, or wall-energy comparison for the same model and settings. The manufacturer specs, Anycubic manual, Denise Bertacchi’s Plus5 review and 3DVision’s S1 Max review did not supply a common test.",
+  "A calendar end date for the two $699 store offers. The QIDI listing and Anycubic listing and sale page did not state one for these variants. The Anycubic listing showed a countdown associated with its filament promotion.",
+  "A new 2027-01-01 cart result for DEALCTRIC5 on the Plus5. The brief supplies the 2026-12-30 exact-product cart result."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

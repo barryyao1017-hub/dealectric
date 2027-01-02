@@ -1,0 +1,208 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "A",
+  "why_angle": "3D Printing Industry and Beam & Scan already give the Seal’s reference-block deviations, so the measurements themselves are established. This page applies those signed deviations to a pass/fail tolerance check and shows how the measured shortfall could turn clearance into interference on a small printed part.",
+  "slug": "small-part-3d-scanner-001-mm-accuracy",
+  "must": [
+   "Pick the 3DMakerpro Seal for capturing shape",
+   "0.02 mm on X and Z and −0.16 mm on Y"
+  ],
+  "products": [],
+  "page": {
+   "title": "How close is a small-part 3D scan to 0.01 mm accuracy?",
+   "h1": "How close does a small-part 3D scan get to 0.01 mm accuracy?",
+   "desc": "An independent reference-block test shows how far a finished scan missed 0.01 mm accuracy and what to measure before 3D printing a part that has to fit.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> In an independent small-part scan, 3D Printing Industry measured 0.02 mm on X and Z and −0.16 mm on Y, outside 0.01 mm on all three axes. Pick the 3DMakerpro Seal for capturing shape and measure mating features separately before 3D printing.</p>",
+   "columns": [
+    [
+     "dimensions",
+     "Measured deviation or maker accuracy"
+    ],
+    [
+     "size",
+     "Maker’s object-size guide"
+    ],
+    [
+     "capture",
+     "Light and color capture"
+    ],
+    [
+     "setup",
+     "Setup for a small part"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-seal-3d-scanner",
+     "model": "3DMakerpro Seal Standard",
+     "cells": {
+      "dimensions": "0.02 mm on X and Z, −0.16 mm on Y on a 15 × 20 × 25 mm block (3D Printing Industry). Maker claim: 0.01 mm.",
+      "size": "10–300 mm typical",
+      "capture": "Blue structured light, 24-bit color, 0.05 mm minimum point spacing",
+      "setup": "JMStudio on Windows or Mac. Tripod and turntable sold separately."
+     }
+    },
+    {
+     "slug": "3dmakerpro-moose-3d-scanner",
+     "model": "3DMakerpro Moose Standard",
+     "cells": {
+      "dimensions": "0.03 mm maker accuracy. Kersten et al. measured 0.10–0.19 mm surface-deviation standard deviations on four larger objects.",
+      "size": "15–1,500 mm typical",
+      "capture": "Blue LED structured light, 24-bit color, 0.07 mm resolution",
+      "setup": "JMStudio on Windows or Mac. Tripod and turntable are included in Premium."
+     }
+    },
+    {
+     "brand": "OpenScan",
+     "model": "OpenScan Mini prebuilt, stock IMX519 and polarizer",
+     "url": "https://openscan.eu/products/openscan-mini-pre-build-1",
+     "cells": {
+      "dimensions": "−0.030 mm diameter error on a nominal 20 mm sphere after scaling with a separate reference sphere (OpenScan’s Thomas Megel).",
+      "size": "Approximately 90 × 90 × 90 mm maximum",
+      "capture": "Color photogrammetry with a cross-polarized ring light",
+      "setup": "Included Raspberry Pi controls the camera. Reconstruct with OpenScan Cloud or local software. Includes an EU-plug power supply.",
+      "price": "$474 (maker, 2027-01-01)"
+     }
+    },
+    {
+     "slug": "creality-pika-3d-scanner",
+     "model": "Creality Pika",
+     "cells": {
+      "dimensions": "+0.044, +0.065 and −0.191 mm on a merged blue-laser block scan (Ronald van Leeuwen, 3DPrinting.com). Maker claim: up to 0.03 mm in blue laser.",
+      "size": "Minimum 10 × 10 × 10 mm in blue laser, 50 × 50 × 50 mm in near-infrared",
+      "capture": "Color mapping in both modes. Finest rated spacing is 0.10 mm in blue laser and 0.15 mm in near-infrared.",
+      "setup": "Tripod, turntable and markers included. Use a compatible computer or phone."
+     }
+    },
+    {
+     "slug": "revopoint-inspire-3-3d-scanner",
+     "model": "Revopoint INSPIRE 3",
+     "cells": {
+      "dimensions": "Maker volumetric rating in multi-line laser mode: 0.03 mm + 0.1 mm × object length in metres.",
+      "size": "10 × 10 × 10 mm to 2 × 2 × 2 m across modes",
+      "capture": "RGB camera. Fused point distance of 0.05 mm in full-field structured light and 0.10 mm in laser or VCSEL.",
+      "setup": "Revo Scan 6 with a compatible computer or phone. Mini turntable, tripod, battery grip and phone holder included."
+     }
+    },
+    {
+     "slug": "revopoint-mini-2-3d-scanner",
+     "model": "Revopoint MINI 2 Standard Edition",
+     "cells": {
+      "dimensions": "Up to 0.05 mm single-frame accuracy and 0.02 mm single-frame precision (Revopoint).",
+      "size": "10 × 10 × 10 mm minimum",
+      "capture": "Blue structured light with an RGB camera and up to 0.02 mm fused point spacing",
+      "setup": "Mini turntable included. Revo Scan supports compatible Windows, Mac, Android and iOS devices."
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>Use ±0.01 mm as the cutoff only if the part actually has to fit within one hundredth of a millimetre. Color is a separate buying decision. 3DMakerpro rates the Seal and Seal Lite for the same 10–300 mm range, but the Seal records 24-bit color and the Lite records grayscale.</p><p>Alex Tyrer-Jones and the 3D Printing Industry team scanned one 15 × 20 × 25 mm block in turntable mode and compared the finished scan with the known dimensions. Their 0.02 mm errors on X and Z were twice the advertised figure. Y came out 0.16 mm short.</p><ul><li>X and Z error versus the claim: 0.02 ÷ 0.01 = 2×.</li><li>Absolute Y error versus the claim: |−0.16| ÷ 0.01 = 16×.</li><li>All three spans exceeded 0.01 mm. At ±0.05 mm, the two 0.02 mm errors pass and the 0.16 mm error fails.</li><li>Suppose a slot needs 0.10 mm of clearance and the scan makes it 0.16 mm too narrow. With the mating part held to size, 0.10 − 0.16 = −0.06 mm of clearance, or 0.06 mm of interference before printing.</li></ul><table><thead><tr><th>What you’re printing</th><th>How to use the scan</th></tr></thead><tbody><tr><td>A cap or housing with room to adjust</td><td>Use the Seal for the outer shape. Check the mounting dimensions on the original.</td></tr><tr><td>A clip, threaded insert or tight-fitting replacement</td><td>Measure each mating feature directly and rebuild it in CAD. Print and measure a small test fit before running the full part.</td></tr><tr><td>A part that must hold ±0.01 mm</td><td>Use a gauge suited to the feature and tolerance to check both the original and the finished print.</td></tr></tbody></table><h2>What to measure before you print</h2><p>3DMakerpro lists 0.01 mm accuracy without giving the test conditions on the Seal’s product page. Its 0.05 mm minimum point spacing describes how closely the scanner samples the surface. Precision describes how closely repeated measurements agree. The block test measured dimensional error for one finished scan. Before printing, check the exported mesh against the original at each mating feature. Tyrer-Jones’s team found too little usable detail in the screw threads and hex socket of a scanned handlebar-end protector and called for CAD work.</p><p>For a color-capable setup, compare the kit price and the smallest part you need to scan. The Seal is the first pick if you already have a compatible computer and want to capture the shape of small objects. Add a tripod and turntable if you want a tabletop setup. 3DMakerpro advertises its New Year sale through January 8. The Moose starts at 15 mm and is useful when you also scan beyond the Seal’s 300 mm typical limit. OpenScan’s prebuilt Mini is a tabletop option if the object fits its roughly 90 mm cube and you are comfortable scaling and reconstructing photos. Its US-dollar listing is for the stock-lens kit with an EU plug, before delivery.</p><p>The Pika includes its turntable and can use blue laser on objects down to Creality’s 10 mm-per-side minimum. Van Leeuwen’s caliper comparison used a larger block than the Seal test, so the two tests show how individual dimensions can vary without establishing a head-to-head ranking. The INSPIRE 3 includes a battery grip and phone holder. Its maker’s multi-line laser formula gives 0.03 + 0.1 × 0.025 = 0.0325 mm at 25 mm. That figure is a maker rating for that mode. The MINI 2 offers finer rated point spacing and sits above $700 at Revopoint’s January 1 sale price. Dealectric does not test units.</p><h2>Not recommended</h2><p>Leave out the Seal Lite if you need to preserve the original colors. It covers the same stated object sizes as the Seal and captures monochrome texture. For a part with a ±0.01 mm fit requirement, buy a scanner only if you also need its shape capture and can verify the dimensions separately.</p>",
+   "sources": [
+    [
+     "Alex Tyrer-Jones, 3D Printing Industry. Seal turntable reference-block dimensions and axis errors, plus the thread and hex-socket test. Read 2027-01-01.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/"
+    ],
+    [
+     "3DMakerpro Seal Standard, variant 40638302093381. US store $419 sale, $699 regular, advertised through January 8. Maker accuracy, minimum point spacing, color, object size and JMStudio setup. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal"
+    ],
+    [
+     "3DMakerpro Seal Lite Standard, variant 40668717580357. US store $215 sale, $359 regular. The 10–300 mm range and monochrome capture. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/seal-lite"
+    ],
+    [
+     "3DMakerpro Moose Standard, variant 44612441440325. US store $454 sale, $699 regular, advertised through January 8. Color, rated size and geometry specifications, and the Premium kit contents. Read 2027-01-01.",
+     "https://store.3dmakerpro.com/products/moose"
+    ],
+    [
+     "Thomas Kersten, Malte Marsmann and Heinz-Jürgen Przybilla. Moose surface-distance standard deviations versus the ZEISS ATOS 5 reference in the paper’s comparison tables. Read 2027-01-01.",
+     "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf"
+    ],
+    [
+     "OpenScan’s USD storefront. $474 for the prebuilt stock IMX519 and polarizer kit, variant 60274190516569, with Raspberry Pi and EU-plug power supply. Read 2027-01-01.",
+     "https://shop.com/products/9566517952857/openscan-mini-pre-build?variantId=60274190516569"
+    ],
+    [
+     "OpenScan Mini. Scan volume, cross-polarized photography and cloud or local processing. Read 2027-01-01.",
+     "https://openscan.eu/pages/openscan-mini"
+    ],
+    [
+     "OpenScan’s Thomas Megel. OpenScanCloud returns the mesh with PNG files holding the color information, which backs the color capture cell. Read 2027-01-01.",
+     "https://blog.openscan.eu/posts/openscancloud-added-texture-little-christmas-promo/"
+    ],
+    [
+     "OpenScan’s Thomas Megel. Scaled sphere test. Twice the fitted 9.985 mm radius gives a 19.970 mm diameter, 0.030 mm below the nominal 20 mm. Read 2027-01-01.",
+     "https://blog.openscan.eu/posts/chasing-microns-openscan-mini-accuracy-test-part-2/"
+    ],
+    [
+     "Creality Pika. Mode-specific size and resolution, color mapping, host compatibility and included hardware. Read 2027-01-01.",
+     "https://www.creality.com/products/creality-pika"
+    ],
+    [
+     "Creality US Pika base listing, $699. Read 2027-01-01.",
+     "https://store.creality.com/products/creality-pika-3d-scanner"
+    ],
+    [
+     "Creality US Pika flash-sale listing, $629. Read 2027-01-01.",
+     "https://store.creality.com/products/flash-sale-pika-3d-scanner"
+    ],
+    [
+     "Ronald van Leeuwen, 3DPrinting.com. Pika blue-laser block scan and caliper comparison. Read 2027-01-01.",
+     "https://3dprinting.com/reviews/creality-pika-review/"
+    ],
+    [
+     "Revopoint INSPIRE 3 base kit, variant 69210091946219. US store $664 sale, $699 regular. Laser volumetric formula, point spacing by mode, object range and box contents. Read 2027-01-01.",
+     "https://store.revopoint3d.com/products/inspire3-portable-hybrid-3d-scanner"
+    ],
+    [
+     "Revopoint MINI 2 Standard Edition, variant 44567344218347. US store $746 sale, $829 regular. Single-frame accuracy and precision, fused point spacing, color, size and turntable. Read 2027-01-01.",
+     "https://store.revopoint3d.com/products/industry-3d-scanner-mini"
+    ]
+   ]
+  },
+  "unsourced": [
+   "A repeatability range for the Seal on the same reference block and the dimensional error of a print made from that specific mesh. The Seal product page, JMStudio desktop manual and 3D Printing Industry review provide the maker rating, the export workflow and the scan comparison. Checked 2027-01-01. https://store.3dmakerpro.com/products/seal | https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html | https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "January 1 affiliate-code totals on the new sale prices. The maker listings establish the dated store prices in the sources. The supplied renderer records have earlier store prices and code checks. No fresh cart result was obtained for the sale prices. https://store.3dmakerpro.com/products/seal | https://store.3dmakerpro.com/products/moose | https://store.creality.com/products/flash-sale-pika-3d-scanner",
+   "A delivered US total for the prebuilt OpenScan Mini. OpenScan’s US-dollar listing gives the kit subtotal, and its shipping policy says import charges are handled with shipping. Checked 2027-01-01. https://shop.com/products/9566517952857/openscan-mini-pre-build?variantId=60274190516569 | https://blog.openscan.eu/posts/ordering-from-the-us-no-hidden-fees-no-surprises/"
+  ]
+ },
+ "checked": 82,
+ "changed": [
+  {
+   "where": "sources[4] label (Kersten paper)",
+   "was": "Thomas Kersten, Felix Marsmann and Heinz-Jürgen Przybilla",
+   "now": "Thomas Kersten, Malte Marsmann and Heinz-Jürgen Przybilla",
+   "why": "The ISPRS Archives article page (read 2027-01-01) lists the authors as Thomas P. Kersten, Malte Marsmann and Heinz-Jürgen Przybilla."
+  },
+  {
+   "where": "sources (new entry inserted after the OpenScan Mini page source)",
+   "was": "no source backed the word 'Color' in the OpenScan Mini capture cell; the openscan.eu Mini page does not mention color or texture",
+   "now": "added Thomas Megel's OpenScanCloud texture post (blog.openscan.eu, 22 Dec 2021), which states the cloud returns the mesh plus PNG files containing the color information",
+   "why": "The cell 'Color photogrammetry with a cross-polarized ring light' needed a maker source for color capture; the Mini page only covers the cross-polarized ring light and cloud or local processing."
+  }
+ ],
+ "removed": [],
+ "log": [
+  "Seal (store.3dmakerpro.com, read via storecheck and a proxy fetch, 2027-01-01): $419 sale / $699 regular, variant 40638302093381; spec table 0.01 mm accuracy, 0.05 mm resolution and '0.05mm minimum point spacing', Blue light, 24-bit color camera, typical object sizes 10-300mm, Windows 10/11 64-bit and macOS 12/13; box is scanner, PD65W charger and data cable only, turntable and Smart Grip sold separately; page gives no test conditions for the 0.01 mm figure. New Year Sale countdown on the product page; the store homepage states 'Dec 31 – Jan 8'. All cells and after-section claims confirmed.",
+  "3D Printing Industry review (Alex Tyrer-Jones, 8 Feb 2024): 15 × 20 × 25 mm cuboid in Turntable mode, 0.02 mm on X and Z, −0.16 mm on Y, advertised 0.01 mm; screw threads and 'allen key port' lacked detail and the model 'would have to be further processed on a CAD software'. Confirmed. Byline is Tyrer-Jones alone; the after-section's 'and the 3D Printing Industry team' is left as written since the review is published by the outlet.",
+  "Seal Lite (store.3dmakerpro.com via proxy, plus storecheck): $215 / $359, variant 40668717580357; 0.02 mm, 0.07 mm, Blue light, 'Mono textures', 10-300mm. Confirms the 10–300 mm range and grayscale/monochrome claims.",
+  "Moose (store.3dmakerpro.com via proxy, plus storecheck): $454 / $699, variant 44612441440325; 0.03 mm accuracy, 0.07 mm resolution, Blue LED, 24-bit color textures, 15-1500mm, Windows 10/11 and macOS 12/13/14; Standard has no tripod or turntable, Premium adds basic turntable, tripod and carry bag. New Year Sale Dec 31 – Jan 8. Confirmed.",
+  "Kersten, Marsmann, Przybilla (ISPRS Archives XLIX-B1-2026, PDF read via a text-extraction proxy because WebFetch could not parse the PDF directly): Moose standard deviations vs ATOS 5 are 0.13 mm (Einstein bust, 160 mm), 0.19 mm (Testy, 380 mm), 0.10 mm (staircase, 100 mm cube), 0.10 mm (Moai, 140 mm) and 0.60 mm (granite plate, 300 × 300 mm). The cell's '0.10–0.19 mm ... on four larger objects' matches the four non-plate objects; note that the fifth object, the granite plate, gave 0.60 mm and is not reflected in the cell.",
+  "OpenScan USD listing (shop.com): not re-read. Direct fetches returned HTTP 429 on five attempts and a proxy fetch returned Shop's own 429 error page. The $474 figure is kept as the research agents recorded it today. For context, the openscan.eu store (read via storecheck) lists the same variant 60274190516569 'no macro (stock imx519 + polarizer)' at 440 in the store's default currency with Arducam IMX519, Polarizer Module, Raspberry Pi 4 2GB and a 12V 2.5A EU power supply, which confirms the kit contents and EU plug.",
+  "OpenScan Mini page (openscan.eu/pages/openscan-mini): 'Scan objects up to ~9x9x9cm', built-in ring light with cross polarisation, Raspberry Pi control, OpenScan Cloud or local processing. Confirmed. The page does not mention color, so a texture source was added (see changed).",
+  "Megel sphere test (blog.openscan.eu, part 2): r_2 = 9.985 mm for the nominal 10 mm radius sphere, scaled using the 25 mm sphere, cross-polarization setup. 2 × 9.985 = 19.970 mm, −0.030 mm. Confirmed.",
+  "Creality Pika (creality.com): blue laser up to 0.03 mm, NIR up to 0.1 mm; resolution 0.1–2 mm blue laser, 0.15–2 mm NIR; minimum volume 10 × 10 × 10 mm blue laser, 50 × 50 × 50 mm NIR; color mapping Yes; Windows, macOS, Android and iOS hosts; box includes tripod, turntable and markers. Confirmed. Creality US store: base listing $699, flash-sale listing $629 with $699 compare-at (WebFetch, 2027-01-01). Confirmed. Note storecheck.py returned HTTP 404 for both store.creality.com listings, so they were read through WebFetch instead.",
+  "Van Leeuwen, 3DPrinting.com: 1-2-3 block (25.4 × 50.8 × 76.2 mm), one merged blue-laser scan, deviations +0.044, +0.065 and −0.191 mm versus caliper averages. Confirmed, and the block is larger than the Seal test block.",
+  "Revopoint INSPIRE 3 (store.revopoint3d.com via storecheck and a proxy fetch): $664 / $699, variant 69210091946219; 0.03 mm + 0.1 mm × L (m) in multi-line laser mode; fused point distance 0.05 mm full-field, 0.1 mm multi-line laser, 0.1 mm VCSEL; 10 × 10 × 10 mm to 2 × 2 × 2 m; 1.3 MP RGB camera; Revo Scan 6 on Windows, macOS, Android, iOS; box includes mini turntable, tripod, 5000 mAh battery grip and magnetic phone holder. 0.03 + 0.1 × 0.025 = 0.0325 mm arithmetic checked. Confirmed.",
+  "Revopoint MINI 2 (store.revopoint3d.com via storecheck): $746 / $829, variant 44567344218347 'MINI 2 Standard Edition'. Spec table not re-read on the Revopoint store page (HTTP 429 on two fetches); read instead from MatterHackers' Standard Edition listing (2027-01-01): single-frame accuracy up to 0.05 mm, single-frame precision up to 0.02 mm, point distance up to 0.02 mm, Class 1 blue light, 2 MP RGB camera, minimum 10 × 10 × 10 mm, Windows 10/11, macOS 11+, Android, iOS, mini turntable included in Standard. 3D Printing Industry's spec article (Ada Shaikhnag) gives the same figures. 'Sits above $700' matches $746.",
+  "JMStudio desktop wiki page loads and has macOS and Windows install sections; exports OBJ, STL, PLY and rscan. OpenScan 'ordering from the US' post loads and says duties and import taxes are handled by OpenScan via DHL DDP with no payment on delivery.",
+  "Amazon not checked: no Amazon sources in the draft."
+ ],
+ "_meta": {
+  "model": "fable",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 98,
+  "cost_usd_list": 3.92077865
+ }
+}

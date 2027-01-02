@@ -1,0 +1,139 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that QIDI’s standalone Polar Cooler fits the Q2, Plus5 and Max4 and that QIDI caps the PLA chamber temperature at 45 °C even with the cooler running.",
+ "standout": 3,
+ "standout_why": "The saved results establish the case for ventilation. Prusa explains heat creep, SparkLab shows how to vent the X1 Carbon, and the Bambu P2S, H2D and H2C manuals describe their built-in airflow. CNC Kitchen tested that approach on the H2D. All3DP covers the QIDI Plus4, and Spool3D gives a 30–35 °C target for low-temperature filament on Creality’s K2 Pro and K2 Plus. None of those pages gives the QIDI cooler pairing and its 45 °C limit, which together decide whether the accessory fits and whether it serves the shopper’s intended chamber setting. Read 2027-01-01: https://help.prusa3d.com/article/extrusion-stopped-mid-print-heat-creep_1948, https://sparklab.unbc.ca/courses/bambu-lab-x1c/bambu-lab-x1c-intermediate/bambu-lab-x1c-intermediate-printing-with-an-enclosed-3d-printer/, https://csm.bblcdn.com/hub/9425242c00344b0e801b6179f9a243aa.pdf, https://www.addisonlibrary.org/sites/default/files/2026-03/User%20Manual%20-%20Bambu%20Lab%20H2D.pdf, https://www.igo3d.com/mediafiles/Sonstiges/Bambu%20Lab/H2C/3D%20Printing%20User%20Manual%20-%20H2C.pdf, https://cnckitchen.com/blog/i-tested-the-bambu-lab-h2d-and-its-more-than-i-expected, https://all3dp.com/1/best-enclosed-3d-printers/, https://spool3d.ca/news/3d-printer-heat-creep-pla-petg-enclosure/.",
+ "decides": "Pick the standard QIDI Q2 if the shopper wants chamber heat for other materials and can vent the printer for PLA. QIDI’s stock PLA instructions are to switch off chamber heat, open the front door and remove the top cover. Choose the Q2 Polar Cooler Bundle if the shopper specifically wants to run PLA with chamber heat on within QIDI’s 45 °C limit. A PLA plan that requires a chamber hotter than 45 °C falls outside QIDI’s guidance for the accessory. Read 2027-01-01: https://qidi3d.com/blogs/news/open-vs-enclosed-3d-printers-guide, https://us.qidi3d.com/products/qidi-q2, https://us.qidi3d.com/products/qidi-polar-cooler.",
+ "candidates": [
+  "QIDI Q2",
+  "QIDI Q2 Polar Cooler Bundle",
+  "QIDI Plus5",
+  "QIDI Max4",
+  "QIDI Q3D",
+  "QIDI Plus4",
+  "QIDI Q2C"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "Standalone US fit and PLA limit",
+   "value": "Q2, Plus5 and Max4. Maximum PLA chamber setting with active chamber heating and the cooler on is 45 °C.",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "QIDI rates the outlet air at 5–10 °C. The hose sends that air to the extruder’s cold side and filament feed path. The 45 °C figure applies to the chamber."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock PLA configuration",
+   "value": "Chamber heater off, front door open and top cover removed.",
+   "source": "https://qidi3d.com/blogs/news/open-vs-enclosed-3d-printers-guide",
+   "source_title": "Enclosed vs Open 3D Printers: Which Do You Need? — QIDI",
+   "read": "2027-01-01",
+   "note": "QIDI gives this setup for printing PLA on its actively heated enclosed printers and links to its door-open wiki instructions."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Base-printer PLA experience",
+   "value": "6 months of use, with PLA accounting for most jobs.",
+   "source": "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+   "source_title": "Qidi Q2 3D printer review — TechRadar",
+   "read": "2027-01-01",
+   "note": "Alastair Jennings tested the base single-filament Q2 and reported reliable PLA printing. He did not give a chamber-temperature trace or a controlled comparison with the cooler."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Firmware with documented cooler control",
+   "value": "Q2 firmware V1.1.1 includes Polar Cooler control.",
+   "source": "https://github.com/QIDITECH/QIDI_Q2/blob/Q2_V1.1.1/config/gcode_macro.cfg",
+   "source_title": "QIDITECH QIDI_Q2 V1.1.1 — gcode_macro.cfg",
+   "read": "2027-01-01",
+   "note": "QIDI’s tagged file reads the saved cooler setting at print start. The V1.1.0 file also contains this control, so the presence of the code does not establish the minimum retail firmware version. Read 2027-01-01: https://github.com/QIDITECH/QIDI_Q2/blob/Q2_V1.1.0/config/gcode_macro.cfg."
+  },
+  {
+   "product": "QIDI Q2 Polar Cooler Bundle",
+   "label": "US bundle step",
+   "value": "$549 USD for the Q2 and cooler versus $449 USD for the standard Q2. The cooler adds $100 USD at the listed bundle price.",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Storecheck variants 52712456880448 and 50968342233408 were both available. The $549 selection is the Q2 Polar Cooler Bundle without the QIDI Box. QIDI says the cooler ships separately within 1 month."
+  },
+  {
+   "product": "QIDI Polar Cooler",
+   "label": "US standalone price",
+   "value": "$199 USD before discounts.",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Storecheck showed the PLUS5/MAX4/Q2 In Stock variant 51593342222656 as available. The US listing identifies it as SKU KT01 and states that the pre-order option ships within a month."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Polar Cooler fit with active chamber heat",
+   "value": "Optional Polar Cooler. PLA chamber setting of 45 °C or lower with the cooler installed.",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "QIDI advises setting the chamber about 10 °C below the filament’s softening temperature. It also warns that hotter chamber air reduces part-cooling effectiveness on bridges and overhangs."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Observed cooler connections",
+   "value": "Air hose to the toolhead inlet, control cable to the left rear connector, separate 12 V power and Polar Cooler enabled in QIDI Studio.",
+   "source": "https://www.lesimprimantes3d.fr/test-qidi-plus5-polar-cooler-20261008/",
+   "source_title": "Qidi Plus5, le test avec Polar Cooler — Les Imprimantes 3D",
+   "read": "2027-01-01",
+   "note": "Reviewer jcjames_13009 installed the unit and identified the right rear connector as the QIDI Box port. The reviewer also printed PLA before receiving the cooler and opened the top glass for ventilation."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Polar Cooler fit and current US package",
+   "value": "1 Polar Cooler included as a gift with Max4 Standard and Max4 Combo. Maximum recommended PLA chamber setting with the cooler is 45 °C.",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "QIDI lists a separate cooler shipment within 1 month. Its FAQ distinguishes the 45 °C PLA limit from the printer’s 65 °C chamber heater rating."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Factory-documented Polar Cooler pairing",
+   "value": "Optional on Q3D. Offered in the Q3D + Polar Cooler and Q3D Combo + Polar Cooler packages.",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "The maker’s FAQ describes the cooler as optional. The US preorder table lists $679 USD total for variant 68128259014976 and $829 USD total for variant 68128259146048. Each total includes a $30 refundable deposit. QIDI estimates dispatch approximately 3 months after order placement and full payment."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Standalone US cooler listing",
+   "value": "Outside the US accessory listing’s Q2, Plus5 and Max4 fit list.",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "QIDI names the Plus5 specifically. The Plus4 product page describes its actively heated chamber and gives no Polar Cooler pairing. Read 2027-01-01: https://us.qidi3d.com/products/plus4-3d-printer."
+  },
+  {
+   "product": "QIDI Q2C",
+   "label": "Standalone US cooler listing",
+   "value": "Outside the US accessory listing’s Q2, Plus5 and Max4 fit list.",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler — QIDI US Store",
+   "read": "2027-01-01",
+   "note": "The accessory listing names the Q2. QIDI separately identifies the Q2C as the enclosed version without a dedicated chamber heater. Read 2027-01-01: https://qidi3d.com/blogs/news/qidi-3d-printer-comparison."
+  }
+ ],
+ "unsourced": [
+  "Q3D retrofit interchangeability with US standalone SKU KT01, any Q3D-specific bracket or cable, whether the cooler serves both nozzles, and a Q3D-specific PLA chamber cap. Checked the US cooler listing, Q3D product page and Q3D FAQ on 2027-01-01. https://us.qidi3d.com/products/qidi-polar-cooler, https://us.qidi3d.com/products/q3d, https://us.qidi3d.com/pages/qidi-q3d-faq.",
+  "An explicit QIDI statement about physical incompatibility with the Plus4 or Q2C. The official US cooler fit list omits both models. Checked their US product pages and the Q2C FAQ on 2027-01-01. https://us.qidi3d.com/products/qidi-polar-cooler, https://us.qidi3d.com/products/plus4-3d-printer, https://us.qidi3d.com/products/q2c, https://uk.qidi3d.com/pages/qidi-q2c-faq.",
+  "Minimum retail firmware and exact Q2 and Max4 installation hardware. The QIDI Wiki connection pages and Q2 firmware history opened without readable body text on 2027-01-01. The Q2 retail release tag and its configuration establish the presence of cooler control, while the community mirror describes a V1.1.1 change without establishing a minimum. https://wiki.qidi3d.com/en/polar-cooler, https://wiki.qidi3d.com/en/extruder-cooler/how-to-connect-extruder-cooler-to-max4, https://wiki.qidi3d.com/en/Q2/firmware-release-history, https://github.com/QIDITECH/QIDI_Q2/releases/tag/Q2_V1.1.1, https://github.com/qidi-community/q2-wiki/releases.",
+  "Two saved comparison pages could not be read at their supplied URLs on 2027-01-01: the mirrored Prusa CORE One L PDF and the Prusa forum enclosure thread. Prusa’s own CORE One L product page and launch article were readable. https://3d.nice-cdn.com/upload/file/prusa3d_manual_core_one_l_100_en.pdf, https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-general-discussion-announcements-and-releases/enclosure-question-2/?language=it, https://www.prusa3d.com/p/core-one-l/, https://blog.prusa3d.com/think-big-print-big-introducing-the-prusa-core-one-l_124294/."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

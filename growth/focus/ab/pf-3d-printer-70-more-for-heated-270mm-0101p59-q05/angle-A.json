@@ -1,0 +1,88 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that a solid 175 × 175 mm plate aligned with the bed edges clears the QIDI Q2’s default print area but overlaps the MakeBuddy Smart5’s cutter exclusion, even though the Smart5 is rated for 180 × 180 mm.",
+ "standout": 2,
+ "standout_why": "Read 2027-01-01. Raise3D, QIDI and Sovol explain when chamber heat helps. 3D Printed Decor and 3DSettings give the Q2’s rated dimensions. The 23 saved results omit the Smart5’s cutter exclusion and what it does to the fit of a near-full-bed part. [Raise3D](https://www.raise3d.com/academy/3d-printer-heated-chamber/) [QIDI chamber guide](https://qidi3d.com/blogs/news/temperature-controlled-chamber) [Sovol](https://www.sovol3d.com/blogs/news/do-you-need-a-heated-chamber-3d-printer-a-practical-guide-for-abs-asa-nylon-and-pc) [3D Printed Decor](https://3dprinteddecor.com/best-3d-printer-with-heated-chamber/) [3DSettings](https://3dsettings.com/best-3d-printers/enclosed-for-abs-asa/)",
+ "decides": "Pay the $70 US-store premium if you regularly print broad one-piece parts, even in PLA, or want active chamber heat for larger ABS and ASA prints. For small PLA and PETG projects, keep the Smart5 and save the money. For a part near either machine’s advertised limit, check the footprint in the slicer with the intended brim. [QIDI Q2 US store](https://us.qidi3d.com/products/qidi-q2?variant=50968342233408) [Smart5 US store](https://us.qidi3d.com/products/smart5) [Smart5 hands-on test](https://www.smartzone.de/qidi-makebuddy-smart5-test/) [Sovol chamber guide](https://www.sovol3d.com/blogs/news/do-you-need-a-heated-chamber-3d-printer-a-practical-guide-for-abs-asa-nylon-and-pc), all read 2027-01-01.",
+ "candidates": [
+  "QIDI MakeBuddy Smart5",
+  "QIDI Q2",
+  "Bambu Lab P1S"
+ ],
+ "findings": [
+  {
+   "product": "QIDI MakeBuddy Smart5",
+   "label": "Rated build envelope and default corner exclusion",
+   "value": "180 × 180 × 180 mm (5.83 L nominal), with an 11 × 22 mm corner excluded by default",
+   "source": "https://us.qidi3d.com/products/smart5",
+   "source_title": "MakeBuddy Smart5 – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "A solid, axis-aligned 175 mm square leaves only 5 mm of placement slack in either direction, so it cannot clear the published corner exclusion. This is a geometric fit check before any brim. QIDI’s user guide calls for removing the cutter bracket and updating QIDI Studio settings to use the full plate. [Smart5 user guide](https://device.report/manual/21113342), read 2027-01-01."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Rated build envelope and chamber setpoint",
+   "value": "270 × 270 × 256 mm (18.66 L nominal), with active chamber heat up to 65 °C",
+   "source": "https://us.qidi3d.com/products/qidi-q2?variant=50968342233408",
+   "source_title": "Enclosed 3D Printer | Easy Setup & High Precision – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "The two makers’ rated envelopes give a 3.20× volume ratio using the actual 256 mm Q2 height. The 65 °C figure is QIDI’s rated setpoint ceiling."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Default cutter exclusion",
+   "value": "Approximately 11 × 16 mm at the front-left corner",
+   "source": "https://sfmth.github.io/3d_printing_info/printers/qidiq2.html",
+   "source_title": "QIDI Q2 printer guide | 3D Printing Info",
+   "read": "2027-01-01",
+   "note": "The guide documents QIDI Studio’s exclusion for the cutter stopper. A 175 mm square can be placed well clear of it. A solid, axis-aligned 265 mm square leaves just 5 mm of placement slack and overlaps the exclusion. Both are geometric checks before a brim."
+  },
+  {
+   "product": "QIDI MakeBuddy Smart5",
+   "label": "Hands-on check of the default profile",
+   "value": "11 × 22 mm published exclusion visible in QIDI Studio",
+   "source": "https://www.smartzone.de/qidi-makebuddy-smart5-test/",
+   "source_title": "QIDI MakeBuddy Smart5 3D-Drucker im Test",
+   "read": "2027-01-01",
+   "note": "Holger Becker saw the front-right exclusion in the slicer and reported an even first layer on a grid covering much of the plate. The dimensions come from QIDI’s specification."
+  },
+  {
+   "product": "Bambu Lab P1S",
+   "label": "Rated build envelope and default slicer height",
+   "value": "256 × 256 × 256 mm rated, with a 250 mm default printable height",
+   "source": "https://bambulab-us.myshopify.com/products/p1s",
+   "source_title": "Bambu Lab P1S 3D Printer",
+   "read": "2027-01-01",
+   "note": "Bambu Studio reserves the top 6 mm by default. Bambu also says the deployed cutter stopper occupies part of the plate. This is a passive-enclosure comparison. [3D Printed Decor](https://3dprinteddecor.com/best-3d-printer-with-heated-chamber/), read 2027-01-01."
+  },
+  {
+   "product": "QIDI MakeBuddy Smart5",
+   "label": "US store price before code",
+   "value": "$379.00",
+   "source": "https://us.qidi3d.com/products/smart5",
+   "source_title": "MakeBuddy Smart5 – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Dealectric slug qidi-makebuddy-smart5. Smart5 / Standard, variant 68060293267776, in stock. QIDI says it ships from its US warehouse within three business days after processing."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US store price before code",
+   "value": "$449.00",
+   "source": "https://us.qidi3d.com/products/qidi-q2?variant=50968342233408",
+   "source_title": "Enclosed 3D Printer | Easy Setup & High Precision – QIDI US Store",
+   "read": "2027-01-01",
+   "note": "Dealectric slug qidi-q2. Q2 / Standard / In Stock, variant 50968342233408. QIDI says it ships from its US warehouse within three business days after processing."
+  }
+ ],
+ "unsourced": [
+  "Exact Q2 printable Z height with the current default retraction settings. I checked the QIDI US specs, QIDI Wiki’s build-volume guide, the 3D Printing Info guide and Alastair Jennings’s TechRadar review. The US listing gives the rated height, and the build-volume guide describes a retraction buffer. https://us.qidi3d.com/products/qidi-q2?variant=50968342233408 https://wiki.qidi3d.com/en/Q2/print-volume-limitations https://sfmth.github.io/3d_printing_info/printers/qidiq2.html https://www.techradar.com/pro/qidi-q2-3d-printer-review. Checked 2027-01-01.",
+  "Current P1S price through the catalog’s Bambu Lab US link. That URL returned HTTP 404, and the maker’s alternate Shopify listing carried a different price from the supplied catalog. https://us.store.bambulab.com/products/p1s https://bambulab-us.myshopify.com/products/p1s. Checked 2027-01-01."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

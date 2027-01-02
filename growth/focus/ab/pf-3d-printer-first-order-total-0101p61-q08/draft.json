@@ -1,0 +1,136 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "The cited reviews give the Plus5 readings by phase. This page shows that one minute at the measured chamber-heating peak would use as much energy as about 4.9 minutes of PLA printing, and adds a comparison with the K2 Pro Combo’s measured startup and PLA draw.",
+ "slug": "qidi-plus5-heat-up-vs-pla-printing-watts",
+ "must": [
+  "QIDI Plus5",
+  "875 W with the nozzle, bed and chamber heating together"
+ ],
+ "products": [],
+ "page": {
+  "title": "How many watts does a 3D printer draw at heat-up and while printing PLA?",
+  "h1": "How many watts does a 3D printer draw when it first heats up compared with printing PLA?",
+  "desc": "The QIDI Plus5 drew 657 W heating the nozzle and bed, briefly reached 875 W with chamber heat, and settled to about 180 W while printing PLA.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Smartzone measured the QIDI Plus5 at a brief 875 W with the nozzle, bed and chamber heating together, 657 W with just the nozzle and bed heating, and about 180 W while printing PLA. The Plus5 is $664.05 with DEALCTRIC5 (cart-tested 2026-12-30).</p>",
+  "columns": [
+   [
+    "draw",
+    "Measured power draw"
+   ],
+   [
+    "build",
+    "Build volume"
+   ],
+   [
+    "chamber",
+    "Active chamber rating"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-plus5",
+    "model": "QIDI Plus5 Standard",
+    "cells": {
+     "draw": "875 W briefly with chamber heat, 657 W heating nozzle and bed, ~180 W printing PLA (Smartzone)",
+     "build": "320 × 320 × 300 mm",
+     "chamber": "65 °C"
+    }
+   },
+   {
+    "slug": "creality-k2-pro-combo",
+    "model": "Creality K2 Pro Combo with one CFS",
+    "cells": {
+     "draw": "977 W heating nozzle and bed, 151 W printing PLA at 225 °C nozzle and 55 °C bed (Igor’s Lab)",
+     "build": "300 × 300 × 300 mm",
+     "chamber": "60 °C"
+    }
+   },
+   {
+    "slug": "qidi-q2-combo",
+    "model": "QIDI Q2 Combo Standard",
+    "cells": {
+     "draw": "185.6 W average across heat-up and printing (China-Gadgets)",
+     "build": "270 × 270 × 256 mm",
+     "chamber": "65 °C"
+    }
+   },
+   {
+    "slug": "qidi-max4-combo",
+    "model": "QIDI Max4 Combo with Polar Cooler",
+    "cells": {
+     "draw": "244.1 W average during PLA printing (China-Gadgets)",
+     "build": "390 × 390 × 340 mm",
+     "chamber": "65 °C"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>The Plus5 Standard is the pick here. The nozzle and bed heating reading is the closer match for a PLA job with chamber heat off. The chamber-on reading shows how much higher the draw can go when all three heaters are running.</p><ul><li><strong>Nozzle and bed heat-up:</strong> 657 W ÷ 180 W ≈ 3.7 times the PLA printing draw.</li><li><strong>Heat-up with chamber heat:</strong> 875 W ÷ 180 W ≈ 4.9 times the PLA printing draw. At a constant 875 W, one minute would use as much energy as about 4.9 minutes at 180 W. Smartzone described the peak as brief.</li><li><strong>Four hours of PLA printing:</strong> 0.180 kW × 4 h = 0.72 kWh at Smartzone’s reading, before adding warm-up energy.</li></ul><table><thead><tr><th>What you’re planning</th><th>Which reading to use</th></tr></thead><tbody><tr><td>Starting a Plus5 PLA job with chamber heat off</td><td>657 W while the nozzle and bed heat together in Smartzone’s test.</td></tr><tr><td>Starting a job with active chamber heat</td><td>875 W was Smartzone’s brief all-heater reading. Check your unit’s electrical label for power planning.</td></tr><tr><td>Estimating electricity for a long PLA print</td><td>Use about 180 W for the printing phase at Smartzone’s reading. To include warm-up, log kWh from a cold start through the end of the job.</td></tr></tbody></table><h2>What changes when the chamber heater comes on</h2><p>Holger Becker at Smartzone recorded 657 W with the nozzle and bed heating together. Enabling the dedicated chamber heater brought the brief reading to 875 W. BadMadSam at iXBT measured similar values with a wall meter: 660 W for nozzle and bed heat-up, 870 W with chamber heating added, and 178–207 W during PLA printing. Thommy at China-Gadgets averaged 201.8 W during a PLA print on the standalone Plus5.</p><p>QIDI lists 190 W for steady PLA printing and 500 W for steady ABS printing at 25 °C room temperature. Its rated power line lists 150 W + 550 W for chamber heat + 500 W for the bed, which adds up to 1,200 W. QIDI describes about three to five minutes at maximum power during initial bed heating. The reviews give readings at specific points in the warm-up, so a whole-job energy estimate needs the time spent at each load.</p><p>Tim Kutzner at Igor’s Lab measured 151 W during PLA printing on the K2 Pro Combo and 977 W during simultaneous nozzle and bed heat-up. Across the two tests, that’s 320 W more during nozzle and bed heat-up (977 − 657) and 29 W less during PLA printing (180 − 151). The reviewers used separate test setups. The Q2 Combo’s 185.6 W is an average across heat-up and printing, so use it as an energy reference for that run.</p><p>Dealectric does not test units.</p>",
+  "sources": [
+   [
+    "Holger Becker at Smartzone measured 657 W heating nozzle and bed, briefly 875 W with chamber heat added, and about 180 W printing PLA. Read 2027-01-01.",
+    "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/"
+   ],
+   [
+    "QIDI US lists Plus5 build volume, active chamber rating, rated power components, steady PLA and ABS draw at 25 °C, and its bed heat-up note. Read 2027-01-01.",
+    "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "QIDI’s Plus5 technical data sheet gives regional input voltages and directs owners to the voltage label next to the power socket. Read 2027-01-01.",
+    "https://cdn.shopify.com/s/files/1/0587/5282/7532/files/Plus5-TDS.pdf?v=1784625062"
+   ],
+   [
+    "QIDI US Plus5 Standard, variant 52704701088064, was $699 in stock, with dispatch within three business days of processing. Read 2027-01-01.",
+    "https://us.qidi3d.com/products/plus5"
+   ],
+   [
+    "BadMadSam at iXBT measured 660 W heating nozzle and bed, 870 W with chamber heat, and 178–207 W printing PLA. Read 2027-01-01.",
+    "https://www.ixbt.com/live/3d-modelling/obzor-3d-printera-qidi-plus5-370-c-na-sople-i-65-c-v-kamere-proveryaem-vozmozhnosti.html"
+   ],
+   [
+    "Thommy at China-Gadgets measured an average of 201.8 W during PLA printing on the standalone Plus5. Read 2027-01-01.",
+    "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/"
+   ],
+   [
+    "Tim Kutzner at Igor’s Lab measured 977 W heating nozzle and bed and 151 W printing PLA with the nozzle at 225 °C and bed at 55 °C. Read 2027-01-01.",
+    "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/"
+   ],
+   [
+    "Creality lists the original one-CFS K2 Pro Combo, variant 52578880225645, at $799 with a 300 mm cube build volume and a 60 °C active chamber rating. Read 2027-01-01.",
+    "https://store.creality.com/products/k2-pro-combo-3d-printer"
+   ],
+   [
+    "Thommy at China-Gadgets measured 185.6 W on average across Q2 Combo heat-up and printing. Read 2027-01-01.",
+    "https://www.china-gadgets.de/qidi-q2-combo-test/"
+   ],
+   [
+    "QIDI US Q2 Combo Standard, variant 51320453333312, was $599 in stock, with dispatch within three business days of processing. The listing gives the build volume and chamber rating. Read 2027-01-01.",
+    "https://us.qidi3d.com/products/qidi-q2?variant=51320453333312"
+   ],
+   [
+    "Thommy at China-Gadgets measured 244.1 W on average during a Max4 PLA print. Read 2027-01-01.",
+    "https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/"
+   ],
+   [
+    "QIDI US Max4 Combo with Polar Cooler, variant 51271374111040, was $1,199 in stock. QIDI lists dispatch within one to three business days of processing and says the cooler ships separately within one month. The listing gives the build volume and chamber rating. Read 2027-01-01.",
+    "https://us.qidi3d.com/products/max4?variant=51271374111040"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Plus5 cold-start kWh and a wall-meter series explicitly identified as the US voltage variant. QIDI’s US specifications and PDF give ratings, and Smartzone, iXBT and Tom’s Hardware were checked for a named test on 2027-01-01. https://us.qidi3d.com/pages/qidi-plus5-techspecs https://cdn.shopify.com/s/files/1/0587/5282/7532/files/Plus5-TDS.pdf?v=1784625062 https://www.smartzone.de/qidi-plus-5-3d-drucker-test/ https://www.ixbt.com/live/3d-modelling/obzor-3d-printera-qidi-plus5-370-c-na-sople-i-65-c-v-kamere-proveryaem-vozmozhnosti.html https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+  "Current US dispatch estimate for the original K2 Pro Combo with one CFS. The variant feed marked it available on 2027-01-01, and the store page still displayed an elapsed Dec 29–31 window. https://store.creality.com/products/k2-pro-combo-3d-printer"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "QIDI Plus5 power consumption watts heating PLA printing Plus 5 Qidi"
+ ],
+ "query": "How many watts does a QIDI Plus5 draw when it first heats up compared with printing PLA?",
+ "verified_changes": 1,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 4
+}

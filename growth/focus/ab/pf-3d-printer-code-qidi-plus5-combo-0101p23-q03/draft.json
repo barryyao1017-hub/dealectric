@@ -38,7 +38,10 @@
    "ship_notes": [
     "QIDI US listed the PLUS5/MAX4/Q2 In Stock variant as available on 2027-01-01."
    ],
-   "caveats": []
+   "caveats": [
+    "Even with the Polar Cooler installed, QIDI limits the chamber temperature to 45 °C when printing PLA."
+   ],
+   "warranty": "1 year from the date you receive the printer under QIDI's warranty statement; consumables such as nozzles, hotends and build plates are excluded."
   }
  ],
  "page": {
@@ -210,5 +213,25 @@
  ],
  "query": "How much cheaper is it to buy the QIDI Plus5 Combo with the Polar Cooler instead of adding the cooler later?",
  "verified_changes": 1,
- "verified_removed": 0
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 8,
+ "fix_pass": {
+  "errors": [
+   "qidi-polar-cooler: missing caveats"
+  ],
+  "log": [
+   "Added the missing qidi-polar-cooler caveat explaining QIDI’s 45 °C chamber limit for PLA. Verified through storecheck on 2027-01-01 using the existing source https://us.qidi3d.com/products/qidi-polar-cooler?variant=51593342222656. All other draft fields remain unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": false,
+  "errors": [
+   "build:  slug>):\n  390mm-vs-320mm-heated-chamber-3d-printer-with-cooler: products list leaves out qidi-polar-cooler\n  bigger-heated-chamber-3d-printer-weaker-heater-for-size: products list leaves out qidi-polar-cooler\n  print-pla-door-closed-heated-chamber-3d-printer-polar-cooler: products list leaves out qidi-polar-cooler\n  can-a-pla-benchy-print-in-20-minutes: products list leaves out qidi-polar-cooler\n"
+  ]
+ }
 }

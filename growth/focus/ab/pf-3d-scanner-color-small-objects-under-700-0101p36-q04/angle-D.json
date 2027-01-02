@@ -1,0 +1,138 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the 3DMakerpro Seal’s desktop JMStudio workflow records paint colors in Geometry mode only if “Color scanning” is checked before capture.",
+ "standout": 2,
+ "standout_why": "The Seal listing and The Printer Review’s guide and review identify the 24-bit camera. 3DPrinting.com and BuildNReview compare geometric detail, while FirstPrintCheck, Beam & Scan and 3D Printer World discuss surface preparation or color results. None explains the Seal’s capture-time checkbox or how it differs from applying color to the mesh afterward. The Revopoint brochure, MINI 2 listing and scanning guide address Revopoint hardware and lighting. Compared on 2027-01-01 against https://store.3dmakerpro.com/products/seal, https://theprinterreview.com/buying-guides/best-3d-scanners-for-small-objects, https://theprinterreview.com/reviews/3dmakerpro-seal-review, https://3dprinting.com/scanners/best-small-format-3d-scanners/, https://buildnreview.com/en/compare/revopoint-mini-2-vs-nova3d-seal-3d-scanner/, https://firstprintcheck.com/comparisons/best-3d-scanner-for-coins-miniatures-and-jewelry/, https://beamandscan.com/best-3d-scanner-for-small-objects/, https://www.3dprinterworld.com/revopoint-mini-2-review/, https://download.revopoint3d.com/support/download/brochure/revopoint-brochure-collection-en-v2.3-.pdf#page=12, https://store.revopoint3d.com/products/industry-3d-scanner-mini and https://global.revopoint3d.com/apps/geo/blogs/blog/how-to-3d-scan-any-object.",
+ "decides": "Keep the Seal as the pick for painted tabletop miniatures. It meets the budget and has finer maker-rated point spacing than the Pika’s blue-laser mode. For a sculpted figure scanned in Geometry mode, enable “Color scanning” before capture, then run “Texture Mapping” on the fused mesh. A geometry-only pass contains no original paint colors for JMStudio to map. The Seal Lite’s monochrome camera rules it out for this use. Maker sources read 2027-01-01 are https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html, https://store.3dmakerpro.com/products/seal, https://store.3dmakerpro.com/products/seal-lite and https://www.creality.com/products/creality-pika.",
+ "candidates": [
+  "3DMakerpro Seal",
+  "3DMakerpro Seal Lite",
+  "3DMakerpro Moose",
+  "Creality Pika",
+  "Revopoint MINI 2",
+  "OpenScan Mini"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Capture-time color requirement",
+   "value": "“Color scanning” checked in Geometry mode",
+   "source": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html",
+   "source_title": "3DMakerpro Wiki — JMStudio Desktop",
+   "read": "2027-01-01",
+   "note": "3DMakerpro says that if the box is unchecked, “the color information of the model will not be captured.” Texture stitching mode requires color and captures it automatically. The subsequent Texture Mapping step applies the captured color to the fused mesh."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Native color and small-object resolution",
+   "value": "24-bit color texture, 0.05 mm minimum point spacing, 10–300 mm typical object size",
+   "source": "https://store.3dmakerpro.com/products/seal",
+   "source_title": "3DMakerpro Seal: Vibrant Color & Fine Detail for Miniature Scanning",
+   "read": "2027-01-01",
+   "note": "Maker figures. The texture camera supplies color separately from the blue structured-light geometry capture. 3DMakerpro says reflective surfaces may require scanning spray."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "US store price",
+   "value": "$419 USD sale, $699 USD regular",
+   "source": "https://store.3dmakerpro.com/products/seal",
+   "source_title": "3DMakerpro Seal: Vibrant Color & Fine Detail for Miniature Scanning",
+   "read": "2027-01-01",
+   "note": "The maker’s New Year sale lists Jan 8 as the end date. Shopify product data marked the scanner available, while the storefront text contained both a sold-out label and an add-to-cart button. B&H independently showed stock."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "B&H price and availability",
+   "value": "$419 USD, in stock",
+   "source": "https://www.bhphotovideo.com/c/product/1959166-REG/3dmakerpro_seal_3d_scanner.html",
+   "source_title": "3DMakerPro Seal 3D Scanner — B&H Photo",
+   "read": "2027-01-01",
+   "note": "B&H’s SEAL listing showed the price under Year End Savings."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Observed texture-mapping limit",
+   "value": "Approximately 1,300 frames captured, full texture map failed on one clay sculpture",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "3D Printing Industry — Review: 3DMakerpro Seal",
+   "read": "2027-01-01",
+   "note": "Alex Tyrer-Jones reported successful geometry capture and STL export. He attributed the failed full texture map to object-size limits in JMStudio and identified PC processing power as a possible additional constraint. The test establishes no numerical cutoff for miniature scans."
+  },
+  {
+   "product": "3DMakerpro Seal Lite",
+   "label": "Texture camera limit",
+   "value": "Monochrome texture, 10–300 mm typical object size",
+   "source": "https://store.3dmakerpro.com/products/seal-lite",
+   "source_title": "3DMakerpro Seal Lite: High-Precision 3D Scanner",
+   "read": "2027-01-01",
+   "note": "The manufacturer lists the same typical object-size range as for the Seal. The Lite’s monochrome capture cannot preserve paint colors through the native workflow."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Native color and small-object resolution",
+   "value": "24-bit color texture, 0.07 mm resolution, 15–1,500 mm typical object size, $454 USD for Standard",
+   "source": "https://store.3dmakerpro.com/products/moose",
+   "source_title": "3DMakerpro Moose Scanner — Versatile for Medium Objects",
+   "read": "2027-01-01",
+   "note": "Maker specifications and Shopify Standard variant price for the Dec 31–Jan 8 New Year sale. The Moose covers a broader size range and has coarser maker-rated resolution than the Seal."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Native color by scan mode",
+   "value": "Both modes support color texture. Blue laser starts at 10 × 10 × 10 mm with 0.10 mm finest point spacing. NIR starts at 50 × 50 × 50 mm with 0.15 mm finest point spacing.",
+   "source": "https://m.media-amazon.com/images/I/B1C7amE9E2L.pdf#page=25",
+   "source_title": "Creality Pika User Manual — Equipment Specifications",
+   "read": "2027-01-01",
+   "note": "Creality’s table explicitly lists color in both columns. The maker product page agrees on the current size floors. Use the blue-laser mode for a figure below the NIR minimum."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "US price and separate photo-texture workflow",
+   "value": "$699 USD, phone or DSLR photo import for AI Retexturing",
+   "source": "https://store.creality.com/products/creality-pika-3d-scanner",
+   "source_title": "Creality Pika 3D Scanner — Creality US Store",
+   "read": "2027-01-01",
+   "note": "Creality says the software can map imported photos onto the scanned model. That gives the Pika a separate source for surface color alongside native capture."
+  },
+  {
+   "product": "Revopoint MINI 2",
+   "label": "Color conditions and US store price",
+   "value": "$746 USD Standard Edition sale, $829 USD regular",
+   "source": "https://store.revopoint3d.com/products/industry-3d-scanner-mini",
+   "source_title": "Revopoint MINI 2: Blue Light High-Precision 3D Scanner",
+   "read": "2027-01-01",
+   "note": "Revopoint describes separate depth and RGB cameras and fill LEDs for color. The maker’s Standard Edition was above the $700 cap."
+  },
+  {
+   "product": "OpenScan Mini",
+   "label": "Photo-based color capture",
+   "value": "Cross-polarized ring light, approximately 9 × 9 × 9 cm scan volume",
+   "source": "https://openscan.eu/pages/openscan-mini",
+   "source_title": "OpenScan Mini — OpenScan",
+   "read": "2027-01-01",
+   "note": "OpenScan uses cross-polarization to suppress reflections in the source photos. Local photogrammetry software or OpenScan Cloud turns those photos into a model."
+  },
+  {
+   "product": "OpenScan Mini",
+   "label": "Elektor kit listing",
+   "value": "€389 including VAT",
+   "source": "https://www.elektor.com/products/openscan-mini-3d-scanner",
+   "source_title": "OpenScan Mini 3D Scanner — Elektor",
+   "read": "2027-01-01",
+   "note": "Elektor lists a DIY kit with a 16 MP camera, Raspberry Pi, printed parts and an EU-plug power supply. The page displays a euro price."
+  }
+ ],
+ "unsourced": [
+  "The exact JMStudio object-size cutoff for full Seal texture mapping. The maker listing gives the geometry scan range, the desktop manual describes the mapping step, and Alex Tyrer-Jones’s review reports a failure without giving the sculpture’s dimensions.",
+  "A controlled comparison of paint-color fidelity on the same 28–32 mm miniature. The manufacturer pages, manuals and named hands-on reviews provided capture specifications and examples on different objects.",
+  "A current US-dollar price for the complete OpenScan Mini kit delivered to a US buyer. OpenScan’s store and shipping policy and Elektor’s listing show euro prices or delivery terms.",
+  "A current MINI 2 Standard Amazon buy-box price and seller. The listing was inaccessible in the browser, and the price tool’s result did not establish the buy-box seller."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the standard OptimScan Q12 has 4.4 times the single-shot area at a sub-0.01 mm rating and is rated at 0.005 mm on a 150 × 100 mm face, where the Q12 HD needs its 0.010 mm mode for a single shot.",
+ "standout": 2,
+ "standout_why": "SHINING 3D’s Structured Light Metrology 3D Scanner Selection Guide lists both families’ fields of view and ratings side by side, but leaves the area ratio and the 150 × 100 mm buying decision to the reader (https://blog.shining3d.com/blog/Structured-Light-Metrology-3D-Scanner-Selection-Guide.html, read 2027-01-01). The cited Q12 HD page and ChatGPT’s answer give the HD mode split (https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd, read 2027-01-01). ScannerFacts already gives the Seal’s raw errors, so those support the budget verdict rather than supply the gap (https://scannerfacts.com/tests/handheld/, read 2027-01-01).",
+ "decides": "For a 150 × 100 mm face that needs single-shot capture, the standard OptimScan Q12 is the stronger industrial candidate on SHINING 3D’s ratings. For a face that fits 80 × 50 mm, the Q12 HD has the tighter rating and finer point spacing. The Seal is the budget pick for small-object modelling under the maker’s 0.01 mm claim. Alex Tyrer-Jones’s block test missed ±0.010 mm on all three axes, so use a validated measurement workflow for pass/fail inspection.",
+ "candidates": [
+  "3DMakerpro Seal",
+  "3DMakerpro Turtle S Module",
+  "SHINING 3D OptimScan Q12",
+  "SHINING 3D OptimScan Q9",
+  "SHINING 3D OptimScan Q12 HD",
+  "SHINING 3D OptimScan Q9 HD",
+  "SHINING 3D AutoScan Inspec2",
+  "3DMakerpro Seal Lite",
+  "Revopoint MetroX Pro",
+  "Revopoint MetroY Pro",
+  "Revopoint MetroY Ultra",
+  "Creality Raptor Pro",
+  "SCANOLOGY KSCAN-E"
+ ],
+ "findings": [
+  {
+   "product": "SHINING 3D OptimScan Q12",
+   "label": "Single-shot area at a sub-0.01 mm maker rating versus Q12 HD",
+   "value": "4.4×",
+   "source": "https://blog.shining3d.com/blog/Structured-Light-Metrology-3D-Scanner-Selection-Guide.html",
+   "source_title": "Structured Light Metrology 3D Scanner Selection Guide",
+   "read": "2027-01-01",
+   "note": "(160 × 110) ÷ (80 × 50) = 4.4. The small modes are rated 0.005 mm for the standard Q12 and 0.004 mm for the Q12 HD. These are field-of-view areas."
+  },
+  {
+   "product": "SHINING 3D OptimScan Q12",
+   "label": "Maker rating in the mode that fits a 150 × 100 mm face in one shot",
+   "value": "0.005 mm",
+   "source": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12/q9",
+   "source_title": "SHINING 3D OptimScan Q12/Q9 technical specifications",
+   "read": "2027-01-01",
+   "note": "150 × 100 mm fits the 160 × 110 mm small field, which has 0.040 mm point spacing on the Q12. The example assumes a flat face presented squarely to the scanner at the specified working distance."
+  },
+  {
+   "product": "SHINING 3D OptimScan Q9",
+   "label": "Maker rating in the mode that fits the same face",
+   "value": "0.005 mm",
+   "source": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12/q9",
+   "source_title": "SHINING 3D OptimScan Q12/Q9 technical specifications",
+   "read": "2027-01-01",
+   "note": "150 × 100 mm fits the 160 × 110 mm small field. The Q9 has 0.050 mm point spacing in that mode."
+  },
+  {
+   "product": "SHINING 3D OptimScan Q12 HD",
+   "label": "Maker rating in the mode that fits the same face",
+   "value": "0.010 mm",
+   "source": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd",
+   "source_title": "SHINING 3D OptimScan Q12/Q9 HD technical specifications",
+   "read": "2027-01-01",
+   "note": "150 × 100 mm exceeds the 80 × 50 mm small field and fits the 220 × 150 mm large field. Q12 HD point spacing is 0.054 mm in large mode and 0.020 mm in the 0.004 mm small mode."
+  },
+  {
+   "product": "SHINING 3D OptimScan Q9 HD",
+   "label": "Maker rating in the mode that fits the same face",
+   "value": "0.010 mm",
+   "source": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-scanner/optimscan-q12-q9-hd",
+   "source_title": "SHINING 3D OptimScan Q12/Q9 HD technical specifications",
+   "read": "2027-01-01",
+   "note": "150 × 100 mm exceeds the 80 × 50 mm small field and fits the 220 × 150 mm large field. Q9 HD point spacing is 0.060 mm in large mode and 0.030 mm in the 0.004 mm small mode."
+  },
+  {
+   "product": "SHINING 3D AutoScan Inspec2",
+   "label": "Straight-on field width shortfall on the same face",
+   "value": "10 mm",
+   "source": "https://www.shining3d.com/metrology-solutions/high-precision-3d-inspection-system/autoscan-inspec2",
+   "source_title": "SHINING 3D AutoScan Inspec2 technical data",
+   "read": "2027-01-01",
+   "note": "150 − 140 = 10 mm. The maker states a 140 × 90 × 80 mm field, 0.010 mm accuracy and 0.050 mm point spacing. This is a straight-on fit check."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Single-shot field area and maker rating",
+   "value": "7,500 mm² at a stated 0.010 mm accuracy",
+   "source": "https://store.3dmakerpro.com/products/seal",
+   "source_title": "3DMakerpro Seal 3D Scanner",
+   "read": "2027-01-01",
+   "note": "100 × 75 = 7,500 mm². The maker lists 0.050 mm resolution and typical object sizes of 10–300 mm."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Block dimensions within ±0.010 mm in the independent review",
+   "value": "0 of 3 axes",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "3D Printing Industry review of the 3DMakerpro Seal by Alex Tyrer-Jones",
+   "read": "2027-01-01",
+   "note": "Count of absolute errors ≤0.010 mm among 0.020, 0.160 and 0.020 mm = 0. Tyrer-Jones scanned a 15 × 20 × 25 mm block in turntable mode. The three axes came from one block test."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Largest block error versus the shopper’s threshold",
+   "value": "16×",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "3D Printing Industry review of the 3DMakerpro Seal by Alex Tyrer-Jones",
+   "read": "2027-01-01",
+   "note": "|−0.160 mm| ÷ 0.010 mm = 16. This was the Y-axis discrepancy in the turntable test."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "US Standard scanner price after cart-tested ECTRIC15",
+   "value": "$404.00 USD",
+   "source": "https://store.3dmakerpro.com/products/seal?variant=40638302093381",
+   "source_title": "3DMakerpro Seal 3D Scanner US store",
+   "read": "2027-01-01",
+   "note": "$419.00 − $15.00 = $404.00 before tax and shipping. A fresh one-item US cart accepted the exact variant and showed the discount. The store lists $699.00 regular and advertises its New Year sale through Jan 8."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Phone-capture hardware at listed US prices",
+   "value": "$718.00 USD before discounts",
+   "source": "https://store.3dmakerpro.com/products/smart-grip",
+   "source_title": "3DMakerpro Smart Grip",
+   "read": "2027-01-01",
+   "note": "$419.00 Seal + $299.00 Smart Grip = $718.00 with a compatible phone the buyer supplies. The maker lists OTG support and Android 10+ or iOS 15+. The two-item total uses separately read store prices."
+  },
+  {
+   "product": "3DMakerpro Turtle S Module",
+   "label": "Single-shot area versus Seal at the same maker accuracy and resolution ratings",
+   "value": "2.56×",
+   "source": "https://store.3dmakerpro.com/products/turtle",
+   "source_title": "3DMakerpro Turtle 3D Scanner specifications",
+   "read": "2027-01-01",
+   "note": "(160 × 120) ÷ (100 × 75) = 2.56. The S Module retains the Seal’s 0.010 mm accuracy claim, 0.050 mm resolution and typical 10–300 mm object range."
+  },
+  {
+   "product": "3DMakerpro Turtle S Module",
+   "label": "US Standard listing",
+   "value": "$699.00 USD, sold out",
+   "source": "https://store.3dmakerpro.com/products/turtle-series-s-combo?variant=45567288508485",
+   "source_title": "3DMakerpro Turtle Series S Module Standard",
+   "read": "2027-01-01",
+   "note": "The exact US Standard variant was unavailable in the maker’s variant data. The maker also listed the S Module as unavailable on the shared Turtle product page."
+  },
+  {
+   "product": "3DMakerpro Seal Lite",
+   "label": "US store savings versus Seal before codes",
+   "value": "$204.00 USD",
+   "source": "https://store.3dmakerpro.com/products/seal-lite",
+   "source_title": "3DMakerpro Seal Lite 3D Scanner US store",
+   "read": "2027-01-01",
+   "note": "$419.00 − $215.00 = $204.00. Both have a 100 × 75 mm field and a typical 10–300 mm object range. The Lite is a shape-scanning alternative outside the strict cutoff at 0.020 mm stated accuracy and 0.070 mm resolution."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Maker volumetric rating at 150 mm",
+   "value": "0.026 mm",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX and MetroX Pro US product specifications",
+   "read": "2027-01-01",
+   "note": "0.020 + 0.040 × 0.150 = 0.026 mm. The 0.010 mm spec is single-frame precision. Single-frame accuracy is rated 0.020 mm."
+  },
+  {
+   "product": "Revopoint MetroY Pro",
+   "label": "Maker volumetric rating at 150 mm",
+   "value": "0.026 mm",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY and MetroY Pro US product specifications",
+   "read": "2027-01-01",
+   "note": "0.020 + 0.040 × 0.150 = 0.026 mm. This is a comparison outside the strict cutoff."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Maker volumetric rating at 150 mm",
+   "value": "0.021 mm",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra US product specifications",
+   "read": "2027-01-01",
+   "note": "0.015 + 0.040 × 0.150 = 0.021 mm. Its 0.010 mm specification is single-frame precision. Single-frame accuracy is rated 0.015 mm."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Observed CMM Edition ball-plate spacing error",
+   "value": "0.0033 mm",
+   "source": "https://www.3dheaven.de/testberichte/revopoint-metro-y-ultra-cmm-edition",
+   "source_title": "3DHeaven MetroY Ultra CMM Edition test",
+   "read": "2027-01-01",
+   "note": "96.7358 − 96.7325 = 0.0033 mm. 3DHeaven reported one sphere-centre spacing using Revo Metro’s verification function and a test limit of 0.013 mm."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Maker blue-laser volumetric rating at 150 mm",
+   "value": "0.032 mm",
+   "source": "https://cdn.creality.com/ow/official/14a79cfd-a143-481c-b5a6-85c3ce6bf859.pdf#page=3",
+   "source_title": "Creality Raptor Pro user manual",
+   "read": "2027-01-01",
+   "note": "0.020 + 0.080 × 0.150 = 0.032 mm. This is a comparison outside the strict cutoff."
+  },
+  {
+   "product": "SCANOLOGY KSCAN-E",
+   "label": "Maker volumetric rating at 150 mm with external MSCAN-L15 photogrammetry",
+   "value": "0.0168 mm",
+   "source": "https://www.3d-scantech.com/how-accurate-3d-scanner-part-tolerance/",
+   "source_title": "SCANOLOGY guide to scanner accuracy for part tolerance",
+   "read": "2027-01-01",
+   "note": "0.015 + 0.012 × 0.150 = 0.0168 mm. This is a comparison outside the strict cutoff."
+  },
+  {
+   "product": "SCANOLOGY KSCAN-E",
+   "label": "Maker volumetric rating at 150 mm with integrated photogrammetry",
+   "value": "0.01725 mm",
+   "source": "https://www.3d-scantech.com/how-accurate-3d-scanner-part-tolerance/",
+   "source_title": "SCANOLOGY guide to scanner accuracy for part tolerance",
+   "read": "2027-01-01",
+   "note": "0.015 + 0.015 × 0.150 = 0.01725 mm. SCANOLOGY gives the integrated system a different coefficient from the external MSCAN-L15 setup."
+  },
+  {
+   "product": "general",
+   "label": "Preliminary measurement capability target for a ±0.010 mm part tolerance",
+   "value": "±0.0025 mm",
+   "source": "https://www.3d-scantech.com/how-accurate-3d-scanner-part-tolerance/",
+   "source_title": "SCANOLOGY guide to scanner accuracy for part tolerance",
+   "read": "2027-01-01",
+   "note": "0.010 mm ÷ 4 = 0.0025 mm using SCANOLOGY’s preliminary 4:1 screening rule. An inspection decision requires validation for the feature, setup and acceptance rule."
+  }
+ ],
+ "unsourced": [
+  "A whole-object error formula or test protocol for the Seal and Seal Lite. Checked both US product pages, the shared 3DMakerpro manual, the maker brochure and the named Seal reviews. The reviews provide individual measurements for the Seal.",
+  "A usable numeric real-part accuracy result for the exact Turtle S Module. Checked the US store specifications and All3DP’s Turtle review. The named video test page did not open in the browser tool.",
+  "Fixed US prices for the OptimScan Q12, Q9, Q12 HD, Q9 HD and AutoScan Inspec2. The maker pages offer demos and US reseller Rev1 provides configuration-specific quotes. Checked https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12, https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/optimscan-q12-q9-hd and https://rev1tech.com/shop/3d-scanning/metrology-3d-scanners/autoscan-inspec-2 on 2027-01-01."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
