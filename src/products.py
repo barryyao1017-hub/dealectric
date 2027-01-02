@@ -20420,6 +20420,24 @@ PRODUCTS = [
  "ship_notes": ['AGM’s store terms say orders dispatch within 7 days, excluding legal holidays. Read 2027-01-01.', 'AGM’s shipping guide lists free US UPS shipping with an estimated transit time of 1–7 business days where offered. The estimate excludes some remote areas. Read 2027-01-01.'],
  "caveats": ['T-Mobile’s bring-your-own-device checker can verify activation eligibility for the individual phone’s IMEI before a shopper moves service.', 'The shared tray takes two nano-SIMs or one nano-SIM and a microSD card.', 'The US package list includes the phone, a wired power adapter, a USB cable, a SIM ejector tool and an AGM sticker. A wireless charging pad and microSD card are separate purchases.', 'AGM’s manual specifies charging between 5 °C and 40 °C (41 °F to 104 °F) and directs owners to close the USB-C port cover after wired charging.', 'AGM’s limited warranty excludes accidental damage and damage from improper liquid exposure. Read 2027-01-01.']},
 
+{"slug": 'agm-x7',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM X7 5G Rugged Smartphone, 6 GB + 256 GB, 10,000 mAh, US T-Mobile Only',
+ "model": 'X7',
+ "url": 'https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone',
+ "price": 399.0,
+ "list_price": None,
+ "verified": '2027-01-01',
+ "specs": [('US carrier', 'T-Mobile only'), ('SIM', 'eSIM and dual nano-SIM with dual standby'), ('Battery and charging', '10,000 mAh rated capacity, 33 W USB-C Power Delivery, wireless charging'), ('Rugged protection', 'IP68 for dust and immersion, IP69K for high-pressure hot-water jets, MIL-STD-810H for ruggedness'), ('Weight and size', '370 g with battery, 177.5 × 82.8 × 16.0 mm, 18.1 mm at the thickest point'), ('Display', '6.72-inch 1080 × 2400, 120 Hz, 650 nits typical'), ('Memory and storage', '6 GB RAM, 256 GB storage, microSD expansion'), ('Processor and software', 'MediaTek MTK7300 5G, Android 16'), ('LTE bands', '1/2/3/4/5/7/8/12/17/18/19/20/26/28A/28B/38/39/40/41/66'), ('Standalone 5G bands', 'n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n66/n77/n78'), ('US store price', '$399.00 for the 6 GB + 256 GB T-Mobile variant')],
+ "warranty": 'AGM gives the original hardware a one-year limited warranty from delivery for defects in materials or workmanship. Coverage applies in the original country or region of purchase. Read 2027-01-01.',
+ "returns": 'AGM’s refund policy gives buyers 15 calendar days from delivery to request a return for a manufacturing defect. AGM pays return shipping for qualifying defects, and its Terms of Service specify a seven-day window from receipt for AGM-paid return shipping. Read 2027-01-01.',
+ "summary": 'The AGM X7 is a $399 rugged 5G Android phone for T-Mobile with eSIM, a 10,000 mAh battery, 33 W wired charging and wireless charging. It weighs 370 g and measures 18.1 mm at its thickest point. In his hands-on review, Belozerov compared the X7’s speaker with the POCO F8 Ultra’s and tested video stabilization and autofocus.',
+ "fit": 'The X7 suits T-Mobile customers who want eSIM and wireless charging for field work or camping. Buyers who put battery capacity first and can carry a 629 g phone may prefer the OUKITEL WP63 with its 20,000 mAh battery.',
+ "ship_notes": ['AGM’s store terms say orders dispatch within seven days, excluding legal holidays. Read 2027-01-01.', 'AGM’s shipping guide lists free UPS shipping in the US with an estimated transit time of 1–7 business days. The estimate excludes some remote areas. Read 2027-01-01.'],
+ "caveats": ['AGM’s band list omits T-Mobile’s 600 MHz Extended Range bands, LTE 71 and 5G n71. Buyers can check the exact unit’s IMEI with T-Mobile before switching.', 'AGM’s warranty excludes accidents, misuse and damage from improper liquid exposure.', 'AGM advertises Buds 8 earbuds as a limited-time gift with purchase.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
