@@ -20993,6 +20993,23 @@ PRODUCTS = [
  "ship_notes": ['The Revopoint US store marked the Premium Edition low stock on 2027-01-01.'],
  "caveats": ['Multi-line infrared laser capture requires a computer.']},
 
+{"slug": '3dmakerpro-smart-grip',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "category": '3d-scanner',
+ "name": '3DMakerpro Smart Grip mobile scanning accessory',
+ "model": 'Smart Grip',
+ "url": 'https://store.3dmakerpro.com/products/smart-grip',
+ "price": 299,
+ "verified": '2027-01-01',
+ "specs": [('US store variant', 'Default Title, Shopify variant 40628709916741'), ('Battery and weight', '6,200 mAh, 4 hours of scanning rated by 3DMakerpro, 552 g'), ('Android', 'Android 10 or later, at least 4 GB RAM and more than 2 GB free storage. 3DMakerpro recommends 8 GB RAM.'), ('iPhone', 'iOS 15 or later. 3DMakerpro recommends iPhone 12 or newer.'), ('Phone connection', 'The maker calls for USB OTG support and compatibility with third-party OTG cables.'), ('Workflow', 'JMStudio Mobile captures and saves the scan. Desktop JMStudio handles guest-mode calibration, mesh processing and STL export.')],
+ "warranty": '3DMakerpro lists a 12-month accessory warranty for defects in materials or workmanship. Read 2027-01-01. https://store.3dmakerpro.com/pages/return-policy',
+ "returns": 'The direct-store policy covers manufacturing defects reported within 14 calendar days of receipt. Personal returns may incur shipping and return fees. Read 2027-01-01. https://store.3dmakerpro.com/pages/return-policy',
+ "summary": 'Battery-powered phone mount and cable interface for taking Seal scans on location and finishing them in desktop JMStudio.',
+ "fit": 'Best for Seal owners who regularly capture parts away from a computer and can make the STL later.',
+ "ship_notes": ['The US store’s default variant showed available in Shopify product data on 2027-01-01. https://store.3dmakerpro.com/products/smart-grip', 'The maker estimates 5–10 business days for delivery from its US warehouse and lists free US shipping on orders over $150. Read 2027-01-01. https://store.3dmakerpro.com/pages/shipping-policy'],
+ "caveats": ['Guest mode or an unbound scanner needs the desktop calibration QR code before mobile capture.', 'The phone and computer must be on the same Wi-Fi network for the documented scan transfer.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
