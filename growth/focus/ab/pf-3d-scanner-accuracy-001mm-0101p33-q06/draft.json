@@ -33,6 +33,16 @@
   ],
   "rows": [
    {
+    "slug": "3dmakerpro-seal-lite-3d-scanner",
+    "model": "Seal Lite",
+    "cells": {
+     "spacing": "0.07 mm",
+     "size": "10–300 mm typical objects, 100 × 75 mm per frame",
+     "setup": "USB to a computer running JMStudio",
+     "accuracy": "0.02 mm"
+    }
+   },
+   {
     "slug": "3dmakerpro-seal-3d-scanner",
     "model": "3DMakerpro Seal Standard",
     "cells": {
@@ -169,5 +179,18 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 2
+ "linkable_rows": 2,
+ "fix_pass": {
+  "errors": [
+   "the answer recommends '3DMakerpro Seal Lite' but the table's first row is '3DMakerpro 3DMakerpro Seal Standard': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Added the recommended 3DMakerpro Seal Lite as the first comparison row using its existing catalog slug. Verified 0.07 mm point spacing, 10–300 mm typical object size, 100 × 75 mm capture field, USB and JMStudio setup, and 0.02 mm accuracy against the maker’s US listing already included in the page sources. Read 2027-01-01. https://store.3dmakerpro.com/products/seal-lite?variant=40668717580357"
+  ]
+ },
+ "gate": {
+  "date": "2027-01-01",
+  "pass": true,
+  "g": 1633
+ }
 }
