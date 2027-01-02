@@ -20614,6 +20614,23 @@ PRODUCTS = [
  "ship_notes": ['QIDI US marked MAX4037 sold out on 2027-01-01.', 'QIDI Global listed the matching set in stock at $34.99 on 2027-01-01. Its listing specifies dispatch from China.'],
  "caveats": ['For multiple QIDI Boxes on a Plus5, you also need the separate PLUS5/Q2/MAX4 Expansion Kit.', 'Select the PLUS5/MAX4 hub and cable. The PLUS4 and Q2 versions are for different printer models.']},
 
+{"slug": 'blackview-xplore-6',
+ "brand": 'Blackview',
+ "program": 'awin:blackview',
+ "category": 'rugged-phone',
+ "name": 'Blackview XPLORE 6 5G Rugged Phone, Black, 18 GB + 512 GB, US Plug',
+ "model": 'XPLORE 6',
+ "url": 'https://store.blackview.hk/en-us/products/xplore-6?variant=51285071200481',
+ "price": 1199,
+ "verified": '2027-01-01',
+ "specs": [('Battery', '12,000 mAh silicon-carbon battery'), ('Charging input', 'Up to 120 W wired or 80 W on Blackview’s wireless charging stand, per Blackview'), ('Reverse charging', '10 W output, per Blackview'), ('Configuration', 'Black, 18 GB physical RAM, 512 GB storage, US plug'), ('Network', 'Unlocked 5G and 4G. Check the handset’s IMEI with your carrier.')],
+ "warranty": 'One year for hardware manufacturing defects under normal use, per Blackview.',
+ "returns": 'Contact Blackview within 14 days of delivery for a change-of-mind return, per Blackview’s refund policy. Send the phone back in its original packaging with all accessories and show it is in the same condition as delivered. Cosmetic imperfections or missing parts carry a 20% restocking charge, and you pay return shipping.',
+ "summary": 'A 12,000 mAh 5G rugged phone with wireless charging on Blackview’s own stand.',
+ "fit": 'For shoppers who want a 12,000 mAh 5G phone and can use the included charging stand.',
+ "ship_notes": ['Black 18 GB + 512 GB US-plug variant 51285071200481 was available on 2027-01-01. Blackview listed the wireless charging stand as an included gift.', 'On 2027-01-01 Blackview listed typical processing of 2–7 business days before shipping, with separate terms for preorders.'],
+ "caveats": ['Choose this model for its included stand. The advertised 80 W applies to Blackview’s charging setup.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
