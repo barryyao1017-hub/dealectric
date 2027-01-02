@@ -20384,6 +20384,24 @@ PRODUCTS = [
  "ship_notes": ['AGM’s store terms say orders ship within seven days of placement, excluding legal holidays. Read 2027-01-01.', 'The delivery guide linked from the listing estimates 1–7 business days for free US UPS shipping where offered. Some remote areas fall outside that estimate. Read 2027-01-01.'],
  "caveats": ['T-Mobile’s compatibility checker uses the individual phone’s IMEI. AGM’s US band list omits T-Mobile’s 600 MHz LTE band 71, which can limit coverage in areas that rely on it.', 'AGM says VoLTE availability depends on the SIM and area. Picture messaging depends on the carrier’s APN settings, and only one SIM can handle calls or data at a time.', 'Both battery covers and the USB-C port cover must be fully closed for water protection. The speaker can sound quieter after immersion until it dries.', 'The box includes the handset, removable battery, 5 V/1 A charger, USB-C cable and manual. A microSD card is separate.']},
 
+{"slug": 'agm-m11',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM M11 Rugged 4G Keypad Phone, Wi-Fi Hotspot, 4,000 mAh, US T-Mobile Only',
+ "model": 'M11',
+ "url": 'https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone',
+ "price": 79.0,
+ "list_price": 89.0,
+ "verified": '2027-01-01',
+ "specs": [('US carrier', 'T-Mobile only, 4G LTE'), ('US LTE bands', '2, 4, 5, 7, 12, 17, 28A/28B, 66 and 71'), ('Hotspot', 'Shares 4G LTE over 2.4 GHz Wi-Fi'), ('Battery', '4,000 mAh typical, removable, 5 V / 2 A USB-C charging'), ('Reverse charging', '5 V / 1 A output through the built-in USB-C cable'), ('Protection', 'IP68 for dust and immersion, IP69K for high-pressure water jets, MIL-STD-810H'), ('Size and weight', '149.5 × 68.0 × 21.0 mm, 21.5 mm maximum thickness, 225 g with battery'), ('Display and controls', '2.8-inch 240 × 320 non-touch display with a backlit physical keypad'), ('SIM and storage', 'Two nano-SIM slots plus a separate microSD slot for cards up to 128 GB'), ('Rear camera', '0.3 MP with flash, per the US listing'), ('US store price', '$79.00, with $89.00 shown as the compare-at price on 2027-01-01')],
+ "warranty": 'AGM’s one-year limited warranty starts at delivery and covers defects in materials or workmanship in the original hardware. AGM excludes damage from external causes such as impacts and flooding. Read 2027-01-01.',
+ "returns": 'AGM’s refund policy gives buyers 15 calendar days from delivery to request a return for a manufacturing defect. Its guarantee also covers items that differ from their description and says AGM pays return shipping for eligible issues reported within 7 days of receipt. Read 2027-01-01.',
+ "summary": 'The $79 AGM M11 is a rugged T-Mobile 4G keypad phone with a Wi-Fi hotspot, a removable 4,000 mAh battery and a built-in USB-C cable for topping up other devices. It weighs 225 g with the battery and measures up to 21.5 mm thick. Androidphoria’s Julio Torres reported more than a week of use with charge still remaining in his hands-on test.',
+ "fit": 'It suits T-Mobile shoppers who want physical keys for calls and texts, occasional Wi-Fi sharing and emergency USB-C power in a backup or work phone. The AGM X7 Pro is a better fit for shoppers who need Android apps or a thermal camera.',
+ "ship_notes": ['AGM’s store guarantee says orders ship within 7 days, excluding legal holidays. Read 2027-01-01.', 'The product-linked shipping guide estimates 1–7 business days for free US UPS shipping where offered. Some remote areas fall outside that estimate. Read 2027-01-01.'],
+ "caveats": ['Buyers can check the unit’s IMEI with T-Mobile before moving a line. AGM says voice over LTE depends on the SIM and area, and picture messaging depends on the carrier’s APN settings.', 'The two nano-SIMs can stay on standby, with one SIM at a time handling calls or data. The M11 runs ThreadX and offers services such as YouTube and TikTok through Cloud Phone.', 'The battery doors and USB-C port cover must be fully closed for water resistance. Reverse charging has to be enabled in the menu again after a restart.', 'The US box includes the removable battery, a 5 V / 2 A wall charger, a USB-C cable and the manual. A SIM, microSD card, headphones and charging cradle are outside the listed box contents.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
