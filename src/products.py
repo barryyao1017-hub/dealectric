@@ -20546,6 +20546,23 @@ PRODUCTS = [
  "ship_notes": ['LaserPecker lists free shipping from a US warehouse for this order. Its US shipping policy allows up to 2 business days for processing and estimates delivery in 3–7 business days. Read 2027-01-01.', 'The US store ships to street addresses in the contiguous United States. P.O. boxes and APO, FPO and DPO addresses are excluded. Read 2027-01-01.'],
  "caveats": ['The infrared head, smoke purifier, honeycomb bed, riser, rotary extension and conveyor are separate purchases for this bundle.', 'LaserPecker says transparent acrylic needs a surface coating for engraving and lists clear acrylic as unsuitable for diode cutting. Its safety guide excludes PVC and vinyl.', 'LaserPecker reserves camera positioning and curved-surface engraving for Design Space. Its LightBurn guide warns that a job can start with a cover open and that pause and stop commands can be delayed.', 'The US return policy requires promotional bundles to be returned as a complete set. Read 2027-01-01.']},
 
+{"slug": 'qidi-box-expansion-kit-plus5-q2-max4',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI BOX Expansion Kit for PLUS5/Q2/MAX4',
+ "model": 'BOX033',
+ "url": 'https://us.qidi3d.com/products/qidi-box-expansion-kit?variant=51381788541248',
+ "price": 39.99,
+ "verified": '2027-01-01',
+ "specs": [('US variant', 'PLUS5/Q2/MAX4, SKU BOX033, variant 51381788541248'), ('Expansion capacity', 'Connects up to four QIDI Boxes for up to 16 colors, per QIDI'), ('Filament routing', 'Two 7-into-1 connectors, twelve 1,600 mm PTFE tubes, two 50 mm PTFE tubes and one tube sheath'), ('Signal cable', 'One 2 m QIDI BOX hub signal cable')],
+ "warranty": 'QIDI classifies PTFE tubes and fittings as consumables. It may replace them for manufacturing defects at its discretion while the printer is under warranty.',
+ "returns": 'QIDI US accepts eligible returns within 14 days of receipt. Keep the original packaging and all included parts.',
+ "summary": 'The Q2-compatible kit connects multiple QIDI Boxes to the same printer. Buy the extra Box separately.',
+ "fit": 'Choose this variant to add a second Box to a Q2 Combo for eight automatic filament slots.',
+ "ship_notes": ['QIDI US listed the PLUS5/Q2/MAX4 variant as sold out on 2027-01-01.', 'QIDI Global listed the same kit in stock from China on 2027-01-01. Shipping varies by destination and customs fees may apply.'],
+ "caveats": ['The PLUS4 variant is incompatible with the Q2.', 'A separate QIDI BOX Adapter Kit serves a different purpose. It adapts a Box purchased for another printer model.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
