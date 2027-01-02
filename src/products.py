@@ -20922,6 +20922,24 @@ PRODUCTS = [
  "ship_notes": ['The exact 40W / X1 & Air Assist Pro variant was in stock on 2027-01-01.', 'Aliencell lists free standard shipping to eligible addresses in the contiguous US and a 7–12 business-day standard delivery estimate, read 2027-01-01. https://shop.aliencell.com/policies/shipping-policy'],
  "caveats": ['Aliencell documents a smaller red-crosshair framing boundary in LightBurn and lists LightBurn camera support as under development. Read 2027-01-01. https://wiki.aliencell.com/docs/lightburn-new-firmware/']},
 
+{"slug": '3dmakerpro-raven-lidar-scanner',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "category": '3d-scanner',
+ "name": '3DMakerpro Raven LiDAR Scanner (Standard, 1 Camera)',
+ "model": 'Raven',
+ "url": 'https://store.3dmakerpro.com/products/raven?variant=44807809794117',
+ "price": 1274.0,
+ "list_price": 1699.0,
+ "verified": '2027-01-01',
+ "specs": [('Kit price', '$1,274 at the 3DMakerpro US store, reduced from $1,699. ECTRIC15 brings the cart subtotal to $1,259 before tax. The buyer supplies a compatible Windows PC. Price and code checked 2027-01-01.'), ('Surface detection distance', 'From 50 cm to 40 m on 10%-reflective surfaces or 50 m on 80%-reflective surfaces. The quoted 80–100 m is the approximate coverage diameter.'), ('Accuracy by distance (3DMakerpro)', 'About 2 cm from 0.5 to 10 m, 3 cm at 20 m, and 5 cm at 40 m.'), ('Field of view', '360° horizontal × 40° vertical.'), ('Light source', '905 nm near-infrared LiDAR laser, Class 1.'), ('Capture rate', '150,000 points per second.'), ('Field capture', 'The battery-powered scanner captures and previews scans on its 3.9-inch touchscreen. The included grip is rated for about two hours.'), ('Transfer, cleanup and export', 'Transfer scans over the scanner’s Wi-Fi hotspot, with a USB drive, or with a card reader. Free RayStudio on a Windows 11 or later PC handles cleanup and export. The listed minimum is an Intel Core i7, 32 GB RAM and an NVIDIA RTX 3060 with 8 GB VRAM.'), ('Output formats', 'LAS, PCD, PLY, OBJ, E57 and XYZ.'), ('Color camera', 'One 12 MP camera for color capture.'), ('In the box', 'Scanner, one battery grip, holder base, silicone protective cover, 128 GB microSD card, power adapter and cables, mounting hardware and manual.')],
+ "warranty": '3DMakerpro lists a 24-month limited warranty for the Standard scanner, 12 months for accessories, and lifetime support. The buyer should keep proof of purchase. Policy read 2027-01-01.',
+ "returns": 'The US store’s refund policy lists manufacturing defects within 14 calendar days of delivery, items that differ from their description within 14 calendar days of purchase, and transit damage reported immediately. It limits refunds to regular-priced items. Buyers may owe shipping costs for returns for personal reasons. Policy read 2027-01-01.',
+ "summary": 'The Raven Standard is a handheld LiDAR scanner for mapping rooms, buildings and small outdoor sites. 3DMakerpro rates it at about 2 cm accuracy at 10 m, with a 40–50 m detection radius and a 40° vertical field of view. In five office measurements, scanner retailer 3DVision recorded differences of 2–5 mm against laser rangefinder readings over distances from about 7 to 34 m.',
+ "fit": 'Beam and Scan picks the Raven for rooms, buildings and small sites. It suits buyers who want walk-through point clouds and already have a compatible Windows PC. For small parts and figurines, including workflows on macOS 12 or 13, the 3DMakerpro Seal is rated for objects from 10 to 300 mm.',
+ "ship_notes": ['The store’s US warehouse policy lists dispatch in 2–5 business days and estimated delivery in 5–10 days. US orders over $150 qualify for free shipping. Remote areas may cost more and take longer, and express couriers generally require a street address. Read 2027-01-01.', 'Accessories may arrive in a separate parcel because of production timing or customs. Read 2027-01-01.'],
+ "caveats": ['RayStudio desktop is Windows-only, and Gaussian splatting requires an NVIDIA GPU. The Standard camera lacks HDR. LiDAR geometry capture works in darkness, but low light limits color point clouds and Gaussian splats.', '3DMakerpro recommends operating between 0 and 35 °C (32–95 °F).', 'The buyer supplies the computer and, for card-based transfer, a card reader. The hard carrying case and RTK positioning hardware come with the Max RTK kit. An external 360° camera and its mount are separate purchases.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
