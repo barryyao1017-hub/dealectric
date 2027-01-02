@@ -1,468 +1,753 @@
 {
  "cluster": "portable-monitor",
- "summary": "Before shoppers choose a model, they settle three things: whether the laptop's USB-C port carries video (ChatGPT asked in 6 of 6 chats), how sharp the screen needs to be (1080p against 2560×1600), and a searched price tier (under $50, $100, $150, $200 or $300). Only then do touch, refresh rate, a built-in stand, OLED, or a laptop-attached extender split the picks. Since 2026-12-01 prices have moved in both directions: OLED below $200 is now an AOC 16T40D at $199.99 because the ASUS MQ16FC rose to $279, the Arzopa Z1RC (2560×1600) fell to $126.99, the Lenovo L15 hit a low of $119.99 (Kotaku, Dec 4), touch now starts at $139.99 (Arzopa A1T), and KYY's 18.5-inch triple and quad extenders are due on Amazon US this month.",
+ "summary": "Shoppers first need to know how many independent displays their device can run, which ports carry video, and whether they can install a driver. Size, layout, and budget narrow the field before shoppers trade sharper text, smoother motion, touch, or OLED against weight and price. Since December 8, ANYKING added QHD versions of the P9 and P9 Pro and listed two more extenders, while FOPO added folding dual displays that bring two 2560 × 1600 panels to $359.99.",
  "axes": [
   {
    "id": "video",
-   "label": "Whether the laptop's USB-C port can send video, or the screen needs HDMI plus power or a driver",
-   "kind": "fit",
-   "unit": "",
-   "rank": 1,
-   "why": "ChatGPT asked about it in all 6 of 6 chats. PCMag names DisplayPort Alt Mode over USB-C and up to 65 W of power delivery for its HP and ASUS picks, and calls out the MSI MP165 E6 as one of the few with a full-size HDMI port. Wired notes that most portable monitors run from a laptop's USB-C port.",
-   "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://www.wired.com/story/best-portable-monitors/"
-   ],
-   "breakpoints": [
-    {
-     "value": "USB-C with DisplayPort Alt Mode or Thunderbolt",
-     "why": "One cable carries video and power. PCMag says the HP 514pn's USB-C ports 'both support DisplayPort over USB Alternate Mode and provide up to 65 watts'.",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
-    },
-    {
-     "value": "driver or adapter required",
-     "why": "Xebec says its $59 Tri-Screen 3 Mac Adapter is 'required for all Mac users' because Apple does not support MST, and it needs the DisplayLink driver. KYY's 18.5-inch X90K/X90P work only 'after the KYY display driver is installed'.",
-     "source": "https://www.thexebec.com/products/tri-screen-3-adapter"
-    }
-   ]
-  },
-  {
-   "id": "resolution",
-   "label": "Resolution (how sharp text looks)",
-   "kind": "number",
-   "unit": "px",
-   "rank": 2,
-   "why": "Wired advises: 'Don't just consider the size of the screen, also consider its resolution.' RTINGS faults the Lenovo M14t Gen2 because 'lower resolution and pixel density mean poorer text clarity'. ChatGPT split its picks at 1080p, 2240×1400 and 2560×1600.",
-   "sources": [
-    "https://www.wired.com/story/best-portable-monitors/",
-    "https://www.rtings.com/monitor/reviews/best/portable"
-   ],
-   "breakpoints": [
-    {
-     "value": "1920x1080 / 1920x1200",
-     "why": "The budget norm. PCMag's best budget pick (MSI MP165 E6) and RTINGS' best budget pick (Dell P1425, 1920×1200) sit here.",
-     "source": "https://www.rtings.com/monitor/reviews/best/portable"
-    },
-    {
-     "value": "2560x1440 / 2560x1600",
-     "why": "Wired's best overall pick (Arzopa Z3FC, 2560×1440) and PCMag's best overall pick (HP 514pn, 2560×1600) both sit here. Arzopa sells 2560×1600 for $126.99 (Z1RC) today.",
-     "source": "https://www.arzopa.com/products/z1rc-2k-portable-monitor"
-    },
-    {
-     "value": "3840x2160",
-     "why": "RTINGS' best portable monitor (espresso Pro 15) and PCMag's best for creative pros (ViewSonic VX1655-4K-OLED, $449.99 on Amazon today) are 4K.",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
-    }
-   ]
-  },
-  {
-   "id": "price",
-   "label": "Price",
-   "kind": "price",
-   "unit": "$",
-   "rank": 3,
-   "why": "Google completes 'best portable monitor under' with 100, 200, $50, $300 and 150. ChatGPT split picks at under $100, about $105–$133, about $165–$252 and about $312.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+"
-   ],
-   "breakpoints": [
-    {
-     "value": "50",
-     "why": "A searched tier ('best portable monitor under $50'). Today's prices in it were not re-read.",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+"
-    },
-    {
-     "value": "100",
-     "why": "A searched tier. PCMag's best budget pick, the MSI Pro MP165 E6, is $79.99 on Amazon today. The ASUS MB169CK is $99.42.",
-     "source": "https://www.amazon.com/dp/B0FV4S4YV9"
-    },
-    {
-     "value": "150",
-     "why": "A searched tier. Wired's best overall pick (Arzopa Z3FC, $141.99 at Arzopa), a 2560×1600 screen (Arzopa Z1RC, $126.99) and touch (Arzopa A1T, $139.99) all fit under it today.",
-     "source": "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor"
-    },
-    {
-     "value": "200",
-     "why": "A searched tier. OLED (AOC 16T40D, $199.99 on Amazon) and two-screen units (Arzopa E1, $189.99 at Arzopa) start under it.",
-     "source": "https://www.amazon.com/dp/B0H814RGHQ"
-    },
-    {
-     "value": "300",
-     "why": "A searched tier. PCMag's best overall pick (HP 514pn, $249 on Amazon), its best touch pick (Lenovo M14t Gen2, $299) and the ASUS MQ16FC OLED ($279) all fit under it.",
-     "source": "https://www.amazon.com/dp/B0GS7QLWJC"
-    }
-   ]
-  },
-  {
-   "id": "size",
-   "label": "Screen size against the laptop and the bag",
-   "kind": "number",
-   "unit": "in",
-   "rank": 4,
-   "why": "Google suggests 'best 14 inch portable monitor' and 'best portable monitor for travel'. RTINGS says they are 'usually about the same size as a laptop screen', and Wired warns that 'size also means heft'.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+14+inch+portable+monitor",
-    "https://www.rtings.com/monitor/reviews/best/portable"
-   ],
-   "breakpoints": [
-    {
-     "value": "14",
-     "why": "The travel size. PCMag's best overall pick (HP 514pn) and best touch pick (Lenovo M14t Gen2), and RTINGS' best budget pick (Dell P1425), are all 14-inch.",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
-    },
-    {
-     "value": "15.6-16.1",
-     "why": "The work size. Wired's best overall pick (16.1-inch Z3FC) and its touch pick (16-inch TD1656) are here.",
-     "source": "https://www.wired.com/story/best-portable-monitors/"
-    },
-    {
-     "value": "17.3",
-     "why": "Gaming and big-screen. PCMag's best portable gaming pick (NexiGo NG17FGQ) is 17.3-inch, and Google suggests 'laptop screen extender for 17 inch laptop'.",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
-    }
-   ]
-  },
-  {
-   "id": "layout",
-   "label": "Freestanding, attached to the laptop lid, stacked above it, or two screens in one unit",
+   "label": "Which ports run the screens and whether they need a driver",
    "kind": "feature",
    "unit": "",
-   "rank": 5,
-   "why": "ChatGPT asked 'freestanding or attached?' in 2 of 6 chats. Wired says the Asus and Xebec designs attach to the laptop, so they need no separate stand and little desk space. Google suggests 'best laptop screen extender for travel/macbook air/17 inch laptop'.",
+   "rank": 1,
+   "why": "Macworld tested native and software-assisted setups separately on the Trio 3 Pro. The supplied ChatGPT sample asked about the host device in all six chats.",
    "sources": [
-    "https://www.wired.com/story/best-portable-monitors/",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=laptop+screen+extender+for+"
+    "https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
+    "https://www.displayport.org/displayport-over-usb-c/",
+    "https://anyking.com/pages/anyking-support"
    ],
    "breakpoints": [
     {
-     "value": "stacked above the laptop",
-     "why": "Few products do it. Wired names the espresso Lite 15's magnetic stand. Xebec sells the Snap ($609). Mobile Pixels sells the Duex Float 2 Pro ($247.99).",
-     "source": "https://www.thexebec.com/products/snap"
+     "value": "USB-C video and sufficient power",
+     "why": "A video-capable port and cable can carry picture and power together over DisplayPort Alt Mode.",
+     "source": "https://www.displayport.org/displayport-over-usb-c/"
     },
     {
-     "value": "attached to the lid",
-     "why": "Wired lists the Xebec Tri-Screen 3 ($699 at Xebec today) as a two-panel clip-on. Lid size and hinge load decide fit.",
+     "value": "HDMI video plus separate power",
+     "why": "This is the direct fallback for a laptop whose USB-C port lacks video. Touch can require an additional USB data connection.",
      "source": "https://www.wired.com/story/best-portable-monitors/"
     },
     {
-     "value": "two screens in one freestanding unit",
-     "why": "Wired's best multiscreen pick and PCMag's best premium dual-screen pick are the ASUS ZenScreen Duo OLED ($545.69 on Amazon). PCMag's mainstream dual-screen pick is the ViewSonic VG1457.",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
+     "value": "One USB connection for two independent screens",
+     "why": "The implementation decides compatibility. The P9 Ultra requires USB graphics software. The ViewSonic VG1457 uses MST and only its lower display extends on macOS.",
+     "source": "https://www.viewsonic.com/us/products/monitors/portable-monitors/vg1457.html"
     }
    ]
   },
   {
    "id": "screens",
-   "label": "How many screens an extender adds: one, two or three",
+   "label": "Independent screens added while the laptop display stays on",
    "kind": "number",
    "unit": "screens",
-   "rank": 6,
-   "why": "ChatGPT asked 'one added screen or two?' in 2 of 6 chats and told shoppers to check the laptop's external-display limit, particularly on a Mac.",
+   "rank": 2,
+   "why": "WIRED and Macworld distinguish single monitors, dual-panel devices and three-panel workstations. The existing Dealectric traffic favors questions about how many screens actually work.",
    "sources": [
-    "https://support.apple.com/en-us/111867"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html",
+    "https://support.apple.com/en-us/111867",
+    "https://support.apple.com/en-us/117373",
+    "https://support.apple.com/en-us/122212"
    ],
    "breakpoints": [
     {
      "value": "1",
-     "why": "Apple's MacBook Air (M2, 2022) specs list 'One external display', so a second added screen needs a driver-based link.",
-     "source": "https://support.apple.com/en-us/111867"
+     "why": "M1 and M2 Airs have one native external output. An M3 Air can run a second native external display when its lid is shut.",
+     "source": "https://support.apple.com/en-us/117373"
     },
     {
      "value": "2",
-     "why": "Apple's MacBook Air (13-inch, M4, 2025) specs list 'Up to two external displays'.",
-     "source": "https://support.apple.com/en-us/122209"
+     "why": "Apple lists two external displays alongside the built-in display on M4 and M5 Airs, subject to the display configuration.",
+     "source": "https://support.apple.com/en-us/122212"
+    },
+    {
+     "value": "3",
+     "why": "Three added screens make four active displays with the laptop panel. The ANYKING Z3 explicitly adds three and requires a driver and external power.",
+     "source": "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "US price for the exact configuration",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "Budget came up in all six supplied ChatGPT chats. Google US autocomplete returned under-$100, $150, $200 and $300 searches, as well as a $50 lead.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+",
+    "https://www.techradar.com/news/best-portable-monitor"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "Search demand meets a practical 1080p office tier with native USB-C video, HDMI and a built-in stand.",
+     "source": "https://www.arzopa.com/products/a1-15-6-fhd-1080p-portable-monitor"
+    },
+    {
+     "value": "150",
+     "why": "At this cap there are distinct choices for 1600p text, QHD high refresh, OLED or touch.",
+     "source": "https://www.arzopa.com/"
+    },
+    {
+     "value": "200",
+     "why": "This admits both a 16-inch 1200p OLED and a freestanding two-panel unit.",
+     "source": "https://www.bestbuy.com/product/aoc-16t40d-16-oled-wuxga1920x1200-portable-60hz-usb-c-monitor-black/JX9GSKPTK9"
+    },
+    {
+     "value": "300",
+     "why": "This is a searched cap that now admits two clipped-on 1440p screens as well as premium singles.",
+     "source": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design"
+    },
+    {
+     "value": "600",
+     "why": "For extenders that add three screens, this is an observed shopping cap with multiple qualifying products, including two with three 16:10 panels from FOPO.",
+     "source": "https://www.fopomonitor.com/products/fopo-s980-triple-laptop-screen-extender"
+    }
+   ]
+  },
+  {
+   "id": "layout",
+   "label": "Where the added screen sits and what supports it",
+   "kind": "fit",
+   "unit": "",
+   "rank": 4,
+   "why": "Macworld compared lid-mounted and independently supported designs. WIRED separates clip-on extenders from freestanding dual units. The supplied traffic puts above-laptop layouts among this cluster’s most visited questions.",
+   "sources": [
+    "https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html",
+    "https://www.wired.com/story/best-portable-monitors/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Above the laptop",
+     "why": "The second screen occupies vertical space. Verify whether the stand rests on the desk or the unit uses the lid for support.",
+     "source": "https://www.macworld.com/article/2961577/mobile-pixels-duex-float-2-pro-review-portable-screen.html"
+    },
+    {
+     "value": "Attached to the lid",
+     "why": "The clip or magnets must fit the laptop and the hinge must carry the load.",
+     "source": "https://www.mobilepixels.us/products/duex-ds-series"
+    },
+    {
+     "value": "Two screens in a freestanding unit",
+     "why": "A single enclosure and stand support both added panels on the desk.",
+     "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-duo-oled-mq149cd/"
+    },
+    {
+     "value": "Detachable screens with independent support",
+     "why": "The panels can be placed away from the laptop and repositioned individually.",
+     "source": "https://www.fopomonitor.com/products/fopo-s9g-dual-screen-extender"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Panel diagonal and the laptop sizes an extender fits",
+   "kind": "fit",
+   "unit": "in",
+   "rank": 5,
+   "why": "RTINGS separates compact 14-inch work screens from larger displays, and Tom’s Hardware has a 17-inch gaming pick. A panel’s diagonal and the laptop size the frame accepts are separate figures.",
+   "sources": [
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender"
+   ],
+   "breakpoints": [
+    {
+     "value": "14",
+     "why": "Compact singles are available in this size, and compact two-panel extenders fit some laptops in the same size class.",
+     "source": "https://www.fopomonitor.com/products/fopo-s7-dual-14-portable-monitor-extender"
+    },
+    {
+     "value": "15.6–16.1",
+     "why": "This is the mainstream work size in the reviews. It includes 16-inch 16:10 screens and 16.1-inch 16:9 gaming screens.",
+     "source": "https://www.wired.com/story/best-portable-monitors/"
+    },
+    {
+     "value": "17.3",
+     "why": "This is an actual large-panel size and an upper laptop-fit boundary on some extender frames.",
+     "source": "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender"
+    }
+   ]
+  },
+  {
+   "id": "resolution",
+   "label": "Native pixels per panel",
+   "kind": "number",
+   "unit": "px",
+   "rank": 6,
+   "why": "RTINGS uses text clarity to distinguish picks, and WIRED’s overall and touch picks sit at 1440p and 1600p respectively.",
+   "sources": [
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.wired.com/story/best-portable-monitors/"
+   ],
+   "breakpoints": [
+    {
+     "value": "1920 × 1080 / 1920 × 1200",
+     "why": "At the same pixel width and scaling, 1200p adds 120 vertical pixels for work.",
+     "source": "https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG"
+    },
+    {
+     "value": "2240 × 1400",
+     "why": "This is an actual per-panel resolution for a compact dual extender, independently used by Macworld.",
+     "source": "https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html"
+    },
+    {
+     "value": "2560 × 1440 / 2560 × 1600",
+     "why": "The first is 16:9 QHD and the second is 16:10. Both now occur on two-panel products at materially different prices.",
+     "source": "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor"
+    },
+    {
+     "value": "3840 × 2160",
+     "why": "4K UHD is the premium sharpness tier in RTINGS’ guide.",
+     "source": "https://www.rtings.com/monitor/reviews/best/portable"
     }
    ]
   },
   {
    "id": "touch",
-   "label": "Touchscreen",
+   "label": "Touch, pen, and gestures on the device being used",
    "kind": "feature",
    "unit": "",
    "rank": 7,
-   "why": "ChatGPT asked about touch in 3 of 6 chats, and Google suggests 'portable monitor with touchscreen'. PCMag: 'Touch input is not a given on portable monitors.' Wired: touch 'adds an extra layer of productivity for many users'.",
+   "why": "WIRED tests fingertip and pen input. Maker support pages distinguish Windows touch, macOS single-point input, and macOS gestures enabled by software.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=portable+monitor+with+"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.viewsonic.com/us/td1656-2k.html",
+    "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor"
    ],
    "breakpoints": [
     {
-     "value": "yes",
-     "why": "Touch now starts at $139.99 (Arzopa A1T, 15.6-inch 1080p, at Arzopa). The reviewer-tested touch picks cost $299 (Lenovo M14t Gen2) and $379.93 (ViewSonic TD1656-2K) on Amazon today.",
+     "value": "Single-point tap and drag",
+     "why": "Arzopa describes this as the A1T’s macOS touch mode.",
      "source": "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor"
+    },
+    {
+     "value": "Multitouch or active pen",
+     "why": "A supported OS and digitizer decide which inputs work. ViewSonic requires vTouch for macOS touch feedback.",
+     "source": "https://www.viewsonic.com/us/td1656-2k.html"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight to carry or put on the laptop hinge",
+   "kind": "number",
+   "unit": "lb",
+   "rank": 8,
+   "why": "WIRED gives weight with the cover when available. Macworld treats attachment and hinge load as reasons to choose a different layout.",
+   "sources": [
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "2",
+     "why": "The supplied shopping chats use this travel cutoff, and it separates real configurations. Duex Max DS is 1.8 lb and ANYKING P9 is approximately 2.01 lb.",
+     "source": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design"
     }
    ]
   },
   {
    "id": "refresh",
-   "label": "Refresh rate",
+   "label": "Refresh rate at the intended resolution and input",
    "kind": "number",
    "unit": "Hz",
-   "rank": 8,
-   "why": "ChatGPT split picks at 144 Hz ('smoother games on a budget') and 180 Hz. Google suggests 'best portable monitor for gaming/ps5/switch 2'.",
+   "rank": 9,
+   "why": "Tom’s Hardware tests gaming panels separately from office screens. Sony’s console menu checks 60 Hz and 120 Hz at 1440p.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+for+"
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://www.playstation.com/en-us/support/hardware/ps5-4k-resolution-guide/"
    ],
    "breakpoints": [
     {
-     "value": "120",
-     "why": "The first step above 60 Hz, the rate every RTINGS pick runs at. Mobile Pixels' Duex Float 2 Pro is 2560×1600 at 120 Hz for $247.99.",
+     "value": "60",
+     "why": "This is the office baseline on RTINGS’ portable picks.",
      "source": "https://www.rtings.com/monitor/reviews/best/portable"
     },
     {
-     "value": "144",
-     "why": "ChatGPT's budget gaming split. Upperizon sells 2560×1600 at 144 Hz for $169.98 on Amazon; Arzopa's Z1FC is 1080p 144 Hz from $109.99.",
-     "source": "https://www.amazon.com/dp/B0DT44HPT3"
+     "value": "120",
+     "why": "This is a real console output mode. Input-specific ceilings matter: the GR14BU is rated 120 Hz over USB-C and 100 Hz over HDMI.",
+     "source": "https://uperfect.com/products/14-inch-3k-120hz-oled-touchscreen"
     },
     {
-     "value": "180",
-     "why": "The rate of Wired's best overall pick, the Arzopa Z3FC ($141.99 at Arzopa).",
-     "source": "https://www.wired.com/story/best-portable-monitors/"
+     "value": "144–180",
+     "why": "These are distinct PC gaming tiers in the current value range. Arzopa sells 144 Hz at 1080p and 180 Hz at 1440p.",
+     "source": "https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor"
     },
     {
      "value": "300",
-     "why": "PCMag's best portable gaming pick, the NexiGo NG17FGQ (17.3-inch, 300 Hz).",
-     "source": "https://www.pcmag.com/picks/the-best-portable-monitors"
+     "why": "NexiGo’s NG17FGQ establishes the specialist PC tier. Its US page showed it out of stock.",
+     "source": "https://www.nexigo.com/products/nexigo-300hz-portable-gaming-monitor"
     }
    ]
   },
   {
    "id": "stand",
-   "label": "Built-in adjustable stand instead of a folding cover",
+   "label": "Built-in stand, folding cover, or separate mount",
    "kind": "feature",
    "unit": "",
-   "rank": 9,
-   "why": "'best portable monitor with stand' is the sixth completion of 'best portable monitor'. RTINGS says the LG +view 16's folio stand 'feels cheaper than the Dell's built-in stand'. Wired says the ViewSonic's case-stand combo offers only a couple of viewing angles.",
+   "rank": 10,
+   "why": "Tom’s Hardware favors the A1’s integrated kickstand. RTINGS distinguishes the Dell’s built-in stand from LG’s folio.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+",
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
     "https://www.rtings.com/monitor/reviews/best/portable"
    ],
    "breakpoints": [
     {
-     "value": "built-in stand with portrait mode",
-     "why": "HP says the 514pn's kick-stand 'adapts to landscape or portrait'. Kotaku says the Lenovo L15's display tilts and supports portrait mode. Arzopa's Z1C ($99.99) has a built-in kickstand for portrait and landscape.",
+     "value": "Built-in stand",
+     "why": "The screen stands without a separate cover or mount. Verify supported orientations per model.",
+     "source": "https://www.arzopa.com/products/z1c-16-1-100-srgb-fhd-1080p-portable-monitor"
+    },
+    {
+     "value": "Independent stand or mount",
+     "why": "A separate stand can raise the screen above the laptop. It belongs in the price and weight comparison.",
+     "source": "https://www.digitaltrends.com/home-theater/espresso-lite-15-review/"
+    }
+   ]
+  },
+  {
+   "id": "nits",
+   "label": "Sustained brightness and reflections",
+   "kind": "number",
+   "unit": "cd/m²",
+   "rank": 11,
+   "why": "RTINGS found that the Dell’s matte coating and higher brightness were advantages over the glossy Lenovo in a well-lit room. Tom’s Hardware measured 228 nits on the budget A1.",
+   "sources": [
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.tomshardware.com/best-picks/best-portable-monitors"
+   ],
+   "breakpoints": [
+    {
+     "value": "300",
+     "why": "This is the supplied chats’ indoor buying target and a common maker rating. It is a screening target with no universal visibility guarantee.",
+     "source": "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design"
+    },
+    {
+     "value": "400",
+     "why": "This is a real step in compact matte office displays, with 400-nit ratings on the P1425 and 514pn.",
      "source": "https://www.hp.com/us-en/shop/pdp/hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn"
     }
    ]
   },
   {
    "id": "panel",
-   "label": "OLED or LCD panel",
+   "label": "OLED or IPS LCD",
    "kind": "feature",
    "unit": "",
-   "rank": 10,
-   "why": "Google suggests 'best portable monitor 4k' variants with OLED. PCMag's creative-pro pick and two of its other picks are OLED. ChatGPT offered 4K OLED for photo and video.",
+   "rank": 12,
+   "why": "WIRED tested the contrast and color of OLED alongside ordinary LCD work screens. RTINGS independently emphasizes coating and reflections for bright rooms.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.rtings.com/monitor/reviews/best/portable"
    ],
    "breakpoints": [
     {
      "value": "OLED",
-     "why": "OLED now starts at $199.99 (AOC 16T40D, 1920×1200, Amazon). PCMag's OLED picks cost $279 (ASUS MQ16FC, up from $199 on 2026-12-01) and $449.99 (ViewSonic VX1655-4K-OLED). PCMag notes the MQ16FC's panel 'is not particularly bright'.",
-     "source": "https://www.amazon.com/dp/B0H814RGHQ"
+     "why": "OLED is a panel choice below $150 in 13.3 inches, below $200 in 16-inch 1200p, and below $300 in compact 4K.",
+     "source": "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin"
     }
    ]
-  },
-  {
-   "id": "weight",
-   "label": "Weight carried in the bag",
-   "kind": "number",
-   "unit": "lb",
-   "rank": 11,
-   "why": "ChatGPT used about 1.3 lb, 1.64–1.7 lb, and 2.8 lb with stand (as a drawback). PCMag calls 1.5 lb light for a 15.6–16-inch screen. Wired lists the Z3FC at 1.64 lb and the TD1656 at 2.92 lb with cover.",
-   "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://www.wired.com/story/best-portable-monitors/"
-   ],
-   "breakpoints": []
   },
   {
    "id": "battery",
-   "label": "Built-in battery",
+   "label": "Built-in battery and runtime at the intended settings",
    "kind": "feature",
    "unit": "",
-   "rank": 12,
-   "why": "Google suggests 'portable monitor with built in battery' and 'with battery'. Wired calls the Elecrow CrowView Note's 6000 mAh battery good for about 3 hours, but says wireless battery monitors make little sense for most users. PCMag lists 'No internal battery' as a con on the NexiGo.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=portable+monitor+with+",
-    "https://www.wired.com/story/best-portable-monitors/"
-   ],
-   "breakpoints": [
-    {
-     "value": "yes",
-     "why": "A battery screen does not draw from the laptop. The only reviewer-tested examples are the Elecrow CrowView Note (Wired) and the Acer SpatialLabs ASV15-1B (PCMag, $1,499).",
-     "source": "https://www.wired.com/story/best-portable-monitors/"
-    }
-   ]
-  },
-  {
-   "id": "nits",
-   "label": "Brightness",
-   "kind": "number",
-   "unit": "nits",
    "rank": 13,
-   "why": "PCMag calls the HP 514pn 'one of the brightest portable displays we've tested' and the M14t Gen2 'reasonably bright at 245 nits'. RTINGS marks the M14t down because it 'isn't bright'.",
+   "why": "RTINGS identifies laptop power draw as a general limitation. Shoppers explicitly ask for a display with its own battery, and makers describe runtimes under different conditions.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors"
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.reddit.com/r/computers/comments/1hwwxo0/",
+    "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-go-mb16awp/"
    ],
    "breakpoints": [
     {
-     "value": "400",
-     "why": "HP rates the 514pn at 400 nits, above the 245–300-nit class norm PCMag describes.",
-     "source": "https://www.hp.com/us-en/shop/pdp/hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn"
+     "value": "Built-in battery",
+     "why": "A compatible video link can operate without an external power source while the monitor battery lasts.",
+     "source": "https://uperfect.com/products/wireless-monitor"
+    },
+    {
+     "value": "Runtime at the stated input and settings",
+     "why": "A claim measured in one mode establishes only that mode. ASUS provides a separate wired HDMI runtime for the MB16AWP.",
+     "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-go-mb16awp/"
     }
    ]
   }
  ],
- "rules": "A 'portable monitor' is a freestanding screen. A 'laptop screen extender' attaches to the laptop lid, and a stacked screen sits above the lid. Rank them separately unless a line asks across them. 'USB-C' on a box does not mean one-cable video: the laptop port needs DisplayPort Alt Mode or Thunderbolt. A screen on a driver link (DisplayLink, UsbDisplay, KYY driver) is a different product class, because Xebec states protected video and Mac limits for DisplayLink. Brightness, sRGB and refresh figures from makers' listings are not comparable with reviewers' measurements: Wired measured the Elecrow at 83% sRGB against a 100% claim. Use Wired's measured sRGB and Delta E and PCMag's or RTINGS' observations for any 'tested' claim, and name the outlet. Amazon titles often omit the model number (Arzopa Z1RC on B0CH9XR3G4), so match resolution, size and sRGB before linking. Arzopa's store undercuts its Amazon price by more than 15% on the Z3FC ($141.99 vs $169.99), so that Amazon listing fails the link rule. Touch and OLED price floors moved this week; re-read before quoting.",
+ "rules": "All cited web sources and current US prices were read on 2027-01-01. The earlier map, code tests, coverage and chat observations come from the supplied Dealectric brief. Page researchers count added independent desktops, then give the total with the laptop panel on. The host maker establishes native display limits by chip, ports and lid state. The extender maker or manual establishes MST, USB graphics, driver permissions and separate power. A USB-C connector alone establishes neither video nor power capacity. They record panel diagonal, laptop fit and assembled weight separately, checking clamp width, lid thickness and hinge load where the design attaches. They report native pixels and maximum refresh by input, plus touch behavior by OS and cable. Calibrated tests establish measured brightness, color coverage and accuracy. Gamut volume, peak HDR brightness and battery capacity describe different quantities from coverage, sustained luminance and runtime. Prices use the exact US variant, with checkout offers stated separately only for the tested record. The comparison rankings prioritize the stated use and current store prices. Product entries rank the exact variant alone. Each name and resolution variant in the ANYKING store is represented once.",
  "field": [
   {
-   "product": "Arzopa Z3FC",
-   "brand": "Arzopa",
+   "product": "ANYKING P9 FHD",
+   "brand": "ANYKING",
    "ours": "",
-   "link": "none",
-   "url": "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
-   "price": "$141.99",
-   "price_read": "2026-12-08",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+   "price": "$119.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "2560x1440",
-    "size": "16.1",
-    "refresh": "180",
-    "weight": "1.64 lb (Wired)",
-    "nits": "400 (Arzopa)"
+    "screens": "1",
+    "size": "15.6 in",
+    "resolution": "1920 × 1080",
+    "refresh": "60 Hz",
+    "nits": "330 rated",
+    "weight": "2.01 lb",
+    "video": "Driver-free USB-C video or HDMI with separate power"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P9 QHD",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design?variant=49129237282972",
+   "price": "$139.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "1",
+    "size": "15.6 in",
+    "resolution": "2560 × 1440",
+    "refresh": "60 Hz",
+    "nits": "330 rated",
+    "layout": "Fold-back screen with detachable mounting clips"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P9 Pro FHD",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+   "price": "$209.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in each",
+    "resolution": "1920 × 1080 each",
+    "refresh": "60 Hz",
+    "nits": "330 rated",
+    "video": "Two independent video feeds"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P9 Pro QHD",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348",
+   "price": "$249.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in each",
+    "resolution": "2560 × 1440 each",
+    "refresh": "60 Hz",
+    "nits": "330 rated",
+    "video": "Two independent video feeds"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P9 Ultra",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+   "price": "$249.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in each",
+    "resolution": "1920 × 1080 each",
+    "refresh": "60 Hz",
+    "nits": "330 rated",
+    "video": "One host USB connection with display software. Mac uses InstantView and Screen Recording permission."
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P7",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+   "price": "$189.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in panels, fits 13–17.3 in laptops",
+    "resolution": "1920 × 1080 each",
+    "refresh": "60 Hz",
+    "video": "Two direct feeds, no display driver"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING P7 Pro",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+   "price": "$199.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in panels, fits 13–17.3 in laptops",
+    "resolution": "1920 × 1080 each",
+    "nits": "280 rated",
+    "video": "Driver required. One USB-C data link, or USB-A with external power."
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING S10 Pro",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+   "price": "$259.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "14 in panels, fits 13–17.3 in laptops",
+    "resolution": "1920 × 1080 each",
+    "nits": "300 rated",
+    "video": "Two independent native feeds, or separately sold compatible adapter and driver"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING S12",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+   "price": "$575.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "layout": "Freestanding side-by-side frame",
+    "size": "16 in panels, fits 12–17.3 in laptops",
+    "resolution": "1920 × 1200 each",
+    "nits": "350 rated",
+    "video": "Two independent native feeds. H5 adapter sold separately."
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING S14-F",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender",
+   "price": "$439.98",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "1",
+    "size": "14 in panel, fits 13–17.3 in laptops",
+    "resolution": "1920 × 1200",
+    "nits": "450 rated, matte",
+    "weight": "1.87 lb",
+    "video": "Driver-free USB-C video or HDMI with separate power"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING S15 Plus",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design",
+   "price": "$129.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "1",
+    "layout": "Above laptop with desk-supported rear stand",
+    "size": "15.6 in panel, fits 13–17.3 in laptops",
+    "resolution": "1920 × 1080",
+    "refresh": "60 Hz",
+    "nits": "300 rated"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING M5",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design",
+   "price": "$179.98",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "1",
+    "layout": "Detaches onto included stand for landscape or portrait",
+    "size": "15.6 in",
+    "resolution": "1920 × 1080",
+    "video": "Native USB-C video or HDMI and USB power. M5 utility optional."
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANYKING Z3",
+   "brand": "ANYKING",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation",
+   "price": "$429.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "3",
+    "layout": "Freestanding folding workstation",
+    "size": "15.3 in each",
+    "resolution": "1920 × 1200 each",
+    "refresh": "60 Hz",
+    "video": "Driver and external USB-C PD supply of at least 30 W"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Arzopa A1",
+   "brand": "Arzopa",
+   "ours": "arzopa-a1-15-6-inch-portable-monitor",
+   "link": "program",
+   "url": "https://www.arzopa.com/products/a1-15-6-fhd-1080p-portable-monitor",
+   "price": "$79.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "size": "15.6 in, black variant",
+    "resolution": "1920 × 1080",
+    "stand": "Built-in kickstand",
+    "video": "USB-C or mini HDMI with separate power"
    },
    "tested_by": [
-    "Wired: best overall, 99% sRGB, Delta E 1.10, 13 W, 1.64 lb, https://www.wired.com/story/best-portable-monitors/"
+    "Tom’s Hardware measured a maximum of 228 nits. https://www.tomshardware.com/best-picks/best-portable-monitors"
    ]
   },
   {
-   "product": "Arzopa Z1RC",
+   "product": "Arzopa A1S",
    "brand": "Arzopa",
    "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CH9XR3G4",
-   "price": "$124.99",
-   "price_read": "2026-12-08",
+   "link": "store-no-record",
+   "url": "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+   "price": "$69.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "2560x1600",
-    "size": "16",
-    "weight": "1.7 lb (Arzopa)",
-    "stand": "portrait-capable stand (Arzopa)",
-    "price": "$126.99 at Arzopa"
+    "size": "14 in, black variant",
+    "resolution": "1920 × 1080",
+    "weight": "1.32 lb rated",
+    "refresh": "60 Hz"
    },
    "tested_by": []
   },
   {
-   "product": "Arzopa A1T",
-   "brand": "Arzopa",
-   "ours": "",
-   "link": "none",
-   "url": "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor",
-   "price": "$139.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "touch": "yes",
-    "resolution": "1920x1080",
-    "size": "15.6",
-    "nits": "300 (Arzopa)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "MSI Pro MP165 E6",
+   "product": "MSI PRO MP165 E6",
    "brand": "MSI",
    "ours": "",
    "link": "amazon",
    "url": "https://www.amazon.com/dp/B0FV4S4YV9",
    "price": "$79.99",
-   "price_read": "2026-12-08",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "1920x1080",
-    "size": "15.6",
-    "refresh": "60",
-    "video": "USB-C and full-size HDMI"
+    "size": "15.6 in",
+    "resolution": "1920 × 1080",
+    "refresh": "60 Hz over HDMI or USB-C",
+    "weight": "1.72 lb",
+    "nits": "250 typical rated"
    },
    "tested_by": [
-    "PCMag: Best Budget, Editors' Choice 4.0, https://www.pcmag.com/picks/the-best-portable-monitors"
+    "TechRadar used it on USB-C and evaluated its kickstand and tripod mount. https://www.techradar.com/pro/msi-pro-mp165-e6-portable-monitor-review",
+    "MSI US store also showed $79.99. https://us-store.msi.com/Monitors/Pro-MP165-E6?filter=&limit=60&order=ASC&sort=p.sort_order"
    ]
   },
   {
-   "product": "ASUS ZenScreen MB169CK",
-   "brand": "ASUS",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CPFYVPBG",
-   "price": "$99.42",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "1920x1080",
-    "size": "15.6"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Lenovo L15",
-   "brand": "Lenovo",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0B5GRGCX5",
-   "price": "$119.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "1920x1080",
-    "size": "15.6",
-    "nits": "250",
-    "stand": "height-adjustable, portrait",
-    "weight": "about 1.9 lb (Kotaku)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Upperizon 16-inch 2K 144 Hz",
-   "brand": "Upperizon",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0DT44HPT3",
-   "price": "$169.98",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "2560x1600",
-    "size": "16",
-    "refresh": "144 (USB-C), 120 (HDMI)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Mobile Pixels Fold 15.6\" 1080p",
-   "brand": "Mobile Pixels",
-   "ours": "mobile-pixels-fold-15-6-portable-monitor",
+   "product": "Arzopa Z1RC",
+   "brand": "Arzopa",
+   "ours": "arzopa-z1rc",
    "link": "program",
-   "url": "https://www.mobilepixels.us/products/fold",
-   "price": "$143.99",
-   "price_read": "2026-12-08",
+   "url": "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
+   "price": "$124.98",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "1920x1080",
-    "size": "15.6",
-    "nits": "300",
-    "stand": "magnetic cover kickstand"
+    "size": "16 in",
+    "resolution": "2560 × 1600",
+    "weight": "1.7 lb rated",
+    "stand": "Built-in kickstand"
    },
    "tested_by": []
   },
   {
-   "product": "Mobile Pixels Fold 16\" QHD",
-   "brand": "Mobile Pixels",
-   "ours": "mobile-pixels-fold-16-qhd",
+   "product": "Arzopa Z3FC",
+   "brand": "Arzopa",
+   "ours": "arzopa-z3fc",
    "link": "program",
-   "url": "https://www.mobilepixels.us/products/fold",
-   "price": "$167.99",
-   "price_read": "2026-12-08",
+   "url": "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+   "price": "$139.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "2560x1600",
-    "size": "16",
-    "nits": "220 (Scan listing)",
-    "weight": "1.89 lb"
+    "size": "16.1 in, case included",
+    "resolution": "2560 × 1440",
+    "refresh": "180 Hz maximum",
+    "nits": "400 rated",
+    "stand": "Built-in kickstand"
+   },
+   "tested_by": [
+    "WIRED’s Christopher Null measured 99% sRGB coverage and reported a 1.64 lb display weight. https://www.wired.com/story/best-portable-monitors/"
+   ]
+  },
+  {
+   "product": "Arzopa A3C Pro",
+   "brand": "Arzopa",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+   "price": "$139.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "size": "13.3 in",
+    "panel": "OLED",
+    "resolution": "1920 × 1080",
+    "weight": "1.1 lb rated",
+    "nits": "400 rated"
    },
    "tested_by": []
+  },
+  {
+   "product": "Arzopa E1",
+   "brand": "Arzopa",
+   "ours": "arzopa-e1-15-6-dual-screen",
+   "link": "program",
+   "url": "https://www.arzopa.com/products/arzopa-e1-foldable-dual-screen-portable-monitor",
+   "price": "$189.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "screens": "2",
+    "size": "15.6 in each",
+    "resolution": "1920 × 1080 each",
+    "layout": "Freestanding vertical foldable",
+    "video": "Maker specifies display driver"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Dell P1425",
+   "brand": "Dell",
+   "ours": "dell-pro-14-plus-p1425-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CPGQR617",
+   "price": "$225.38",
+   "price_read": "2027-01-01",
+   "figures": {
+    "size": "14 in",
+    "resolution": "1920 × 1200",
+    "refresh": "60 Hz",
+    "nits": "400 rated, anti-glare",
+    "weight": "1.37 lb with stand",
+    "video": "Dual USB-C DP Alt Mode"
+   },
+   "tested_by": [
+    "RTINGS found the Dell brighter and less reflective than the Lenovo M14t Gen 2. https://www.rtings.com/monitor/reviews/best/portable",
+    "Dell US store lists $259.99 and the specifications. https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG"
+   ]
   },
   {
    "product": "Mobile Pixels Duex Float 2 Pro",
@@ -471,226 +756,17 @@
    "link": "program",
    "url": "https://www.mobilepixels.us/products/duex-float",
    "price": "$247.99",
-   "price_read": "2026-12-08",
+   "price_read": "2027-01-01",
    "figures": {
-    "resolution": "2560x1600",
-    "size": "16",
-    "refresh": "120",
-    "nits": "350",
-    "layout": "stacked above the laptop or freestanding",
-    "stand": "built-in kickstand"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "HP Series 5 Pro 514pn",
-   "brand": "HP",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0GS7QLWJC",
-   "price": "$249.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "2560x1600",
-    "size": "14",
-    "refresh": "75",
-    "nits": "400",
-    "stand": "kick-stand, landscape or portrait",
-    "video": "USB-C Alt Mode, 65 W",
-    "price": "$339.00 at HP"
+    "screens": "1",
+    "layout": "Above laptop, with magnetic or freestanding operation",
+    "size": "16 in",
+    "resolution": "2560 × 1600",
+    "refresh": "120 Hz",
+    "nits": "350 rated"
    },
    "tested_by": [
-    "PCMag: Best Overall, Editors' Choice 4.5, 'one of the brightest portable displays we've tested', https://www.pcmag.com/picks/the-best-portable-monitors"
-   ]
-  },
-  {
-   "product": "Dell Pro 14 Plus P1425",
-   "brand": "Dell",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0F32VXMW9",
-   "price": "$227.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "1920x1200",
-    "size": "14",
-    "stand": "built-in stand",
-    "touch": "no"
-   },
-   "tested_by": [
-    "RTINGS: Best Budget; brighter than the M14t, matte coating, built-in stand, https://www.rtings.com/monitor/reviews/best/portable"
-   ]
-  },
-  {
-   "product": "Lenovo ThinkVision M14t Gen2",
-   "brand": "Lenovo",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0D58LQ7X4",
-   "price": "$299.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "2240x1400",
-    "size": "14",
-    "touch": "yes, 10-point plus stylus",
-    "nits": "245 (PCMag)"
-   },
-   "tested_by": [
-    "PCMag: Best Touch-Screen Productivity, Editors' Choice 4.5, 245 nits, https://www.pcmag.com/picks/the-best-portable-monitors",
-    "RTINGS: Best Mid-Range, https://www.rtings.com/monitor/reviews/best/portable"
-   ]
-  },
-  {
-   "product": "ASUS ZenScreen OLED MQ16FC",
-   "brand": "ASUS",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0G31WC68M",
-   "price": "$279.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "panel": "OLED",
-    "resolution": "1920x1200",
-    "size": "16",
-    "weight": "1.5 lb (PCMag)",
-    "video": "2x USB-C Alt Mode, 65 W"
-   },
-   "tested_by": [
-    "PCMag: Best Mainstream Big-Screen, Editors' Choice 4.0, 'not particularly bright', https://www.pcmag.com/picks/the-best-portable-monitors"
-   ]
-  },
-  {
-   "product": "AOC 16T40D",
-   "brand": "AOC",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0H814RGHQ",
-   "price": "$199.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "panel": "OLED",
-    "resolution": "1920x1200",
-    "size": "16"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "ViewSonic TD1656-2K",
-   "brand": "ViewSonic",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0D4DQCCWR",
-   "price": "$379.93",
-   "price_read": "2026-12-08",
-   "figures": {
-    "touch": "yes",
-    "resolution": "2560x1600",
-    "size": "16",
-    "weight": "2.92 lb with cover (Wired)"
-   },
-   "tested_by": [
-    "Wired: best with touch, 99% sRGB, Delta E 0.79, 12 W, https://www.wired.com/story/best-portable-monitors/",
-    "PCMag: Best Big-Screen Touch, https://www.pcmag.com/picks/the-best-portable-monitors"
-   ]
-  },
-  {
-   "product": "ViewSonic VX1655-4K-OLED",
-   "brand": "ViewSonic",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CDJF17G5",
-   "price": "$449.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "panel": "OLED",
-    "resolution": "3840x2160",
-    "size": "15.6",
-    "weight": "1.5 lb (PCMag)"
-   },
-   "tested_by": [
-    "PCMag: Best for Creative Pros, Editors' Choice 4.5, https://www.pcmag.com/picks/the-best-portable-monitors"
-   ]
-  },
-  {
-   "product": "ASUS ZenScreen Duo OLED MQ149CD",
-   "brand": "ASUS",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B09K6Y85QH",
-   "price": "$545.69",
-   "price_read": "2026-12-08",
-   "figures": {
-    "layout": "two 14-inch screens in one unit",
-    "panel": "OLED",
-    "resolution": "2x 1920x1200",
-    "weight": "2.28 lb (Wired)"
-   },
-   "tested_by": [
-    "Wired: best multiscreen, 100% sRGB, Delta E 1.35, 13 W combined, no extra power needed, https://www.wired.com/story/best-portable-monitors/",
-    "PCMag: Best Premium Dual-Screen, https://www.pcmag.com/picks/the-best-portable-monitors"
-   ]
-  },
-  {
-   "product": "ASUS ZenScreen Duo MB14FCD",
-   "brand": "ASUS",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0H46TGQV1",
-   "price": "$349.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "layout": "two 14-inch screens in one unit",
-    "panel": "IPS",
-    "resolution": "2x 1920x1200"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "espresso Displays Lite 15",
-   "brand": "espresso",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0G76H94SY",
-   "price": "$249.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "resolution": "1920x1080",
-    "size": "15.6",
-    "layout": "magnetic stand, any orientation (Wired)"
-   },
-   "tested_by": [
-    "Wired: also-consider to best overall, draws 5 W, https://www.wired.com/story/best-portable-monitors/"
-   ]
-  },
-  {
-   "product": "Xebec Snap (tri-screen)",
-   "brand": "Xebec",
-   "ours": "",
-   "link": "none",
-   "url": "https://www.thexebec.com/products/snap",
-   "price": "$609.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "layout": "stacked/attached 13-inch screens on a bracket",
-    "video": "DisplayLink splitter on Mac ($39)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Xebec Tri-Screen 3",
-   "brand": "Xebec",
-   "ours": "",
-   "link": "none",
-   "url": "https://www.thexebec.com/products/xebec-tri-screen-3",
-   "price": "$699.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "screens": "2",
-    "layout": "attached to the lid",
-    "video": "$59 Mac Adapter with DisplayLink required on all Macs"
-   },
-   "tested_by": [
-    "Wired: also-consider multiscreen, clips onto the laptop, https://www.wired.com/story/best-portable-monitors/"
+    "Macworld tested the 16-inch display above a MacBook and used the freestanding setup. https://www.macworld.com/article/2961577/mobile-pixels-duex-float-2-pro-review-portable-screen.html"
    ]
   },
   {
@@ -700,40 +776,50 @@
    "link": "program",
    "url": "https://www.mobilepixels.us/products/trio",
    "price": "$407.99",
-   "price_read": "2026-12-08",
+   "price_read": "2027-01-01",
    "figures": {
     "screens": "2",
-    "resolution": "2240x1400 per screen",
-    "video": "two Alt Mode USB-C ports, or one cable with a driver"
+    "size": "14.1 in each, maker fit 15–16 in laptops",
+    "resolution": "2240 × 1400 each",
+    "video": "Two native feeds or one USB link with software. Advertised passthrough up to 65 W."
    },
-   "tested_by": []
+   "tested_by": [
+    "Macworld used it on a 14-inch MacBook Pro and reports 4.13 lb for the unit. https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html"
+   ]
   },
   {
-   "product": "FOPO S7 Dual 14\"",
+   "product": "FOPO S7",
    "brand": "FOPO",
    "ours": "fopo-s7-dual-14-inch-laptop-screen-extender",
    "link": "program",
    "url": "https://www.fopomonitor.com/products/fopo-s7-dual-14-portable-monitor-extender",
-   "price": "$299.99 ($270.00 with FOPO code)",
-   "price_read": "2026-12-08",
+   "price": "$299.99",
+   "price_read": "2027-01-01",
    "figures": {
     "screens": "2",
-    "resolution": "1920x1200 per screen",
-    "video": "driver-free"
+    "size": "14 in each",
+    "resolution": "1920 × 1200 each",
+    "refresh": "60 Hz",
+    "video": "Two independent video feeds"
    },
    "tested_by": []
   },
   {
-   "product": "KYY triple laptop screen extender (No Driver)",
-   "brand": "KYY",
+   "product": "FOPO T05",
+   "brand": "FOPO",
    "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0FWK11JHY",
-   "price": "$239.99",
-   "price_read": "2026-12-08",
+   "link": "store-no-record",
+   "url": "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor?variant=63642714603890",
+   "price": "$359.99",
+   "price_read": "2027-01-01",
    "figures": {
     "screens": "2",
-    "video": "'No Driver' per the Amazon title"
+    "size": "16 in each",
+    "resolution": "2560 × 1600 each",
+    "refresh": "60 Hz",
+    "nits": "250 rated",
+    "weight": "1.55 kg complete unit",
+    "video": "Display driver required"
    },
    "tested_by": []
   }
@@ -742,276 +828,227 @@
   {
    "id": "under-100",
    "ptype": "numbered",
-   "question": "best portable monitor under $100",
+   "shape": "",
+   "question": "What’s the best portable monitor under $100?",
    "axes": {
-    "price": "100"
+    "price": "<100"
    },
-   "why": "$100 is the first-completed price tier in Google's suggestions. PCMag's best budget pick, the MSI Pro MP165 E6, is $79.99 on Amazon today.",
+   "why": "At this cap, 1080p with native video and a usable stand is an attainable baseline.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
+    "https://www.arzopa.com/products/a1-15-6-fhd-1080p-portable-monitor",
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+    "https://us-store.msi.com/Monitors/Pro-MP165-E6?filter=&limit=60&order=ASC&sort=p.sort_order",
     "https://www.amazon.com/dp/B0FV4S4YV9"
    ],
-   "asked": "Google: 'best portable monitor under 100' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+). ChatGPT offered an 'under $100' pick.",
+   "asked": "Google US autocomplete returned under 100. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+",
    "hunch": false,
    "top3": [
     {
-     "product": "MSI Pro MP165 E6",
-     "why": "PCMag Best Budget, Editors' Choice 4.0; 15.6-inch 1080p; full-size HDMI; $79.99"
+     "product": "Arzopa A1",
+     "why": "$79.99. Tested budget pick with 15.6-inch FHD, mini HDMI and integrated stand."
     },
     {
-     "product": "ASUS ZenScreen MB169CK",
-     "why": "15.6-inch 1080p from a major brand, $99.42 on Amazon"
+     "product": "MSI PRO MP165 E6",
+     "why": "$79.99. Same class with full-size HDMI, 250-nit rating and tripod socket."
     },
     {
-     "product": "Arzopa Z1C",
-     "why": "16.1-inch 1080p, 100% sRGB claimed, built-in kickstand for portrait, $99.99 at Arzopa"
+     "product": "Arzopa A1S",
+     "why": "$69.99. The 14-inch, 1.32 lb choice for a smaller bag."
     }
    ],
    "ours": [
+    "arzopa-a1-15-6-inch-portable-monitor",
     "https://www.amazon.com/dp/B0FV4S4YV9",
-    "https://www.amazon.com/dp/B0CPFYVPBG"
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "No partner product is under $100. PCMag also shows the MSI at $69 at Best Buy; read MSI's own US price to confirm the Amazon $79.99 is within 15%. The Arzopa Z1C Amazon listing was not read. The MB169CK rose from $89 (2026-12-01) to $99.42 and is now at the line.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0FV4S4YV9, https://www.amazon.com/dp/B0CPFYVPBG",
-    "demand": 0.034,
-    "value": 0.5,
-    "prior": 1.63,
-    "score": 0.435
-   },
+   "covered_by": "best-portable-monitor-under-100",
+   "notes": "Tom’s Hardware’s 228-nit A1 result puts a limit on bright-room advice. INGNOK YN02D is a $69.99 VESA-ready alternative. https://www.ingnok.com/products/ingnok-yn02d-15-6-fhd-portable-monitor-with-adjustable-stand",
+   "product": {},
    "status": "built",
+   "page": "best-portable-monitor-under-100",
    "run": "2026-12-12-pf-12",
-   "page": "best-portable-monitor-under-100"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "under-150",
    "ptype": "numbered",
-   "question": "best portable monitor under $150",
+   "shape": "",
+   "question": "What’s the best portable monitor under $150?",
    "axes": {
-    "price": "150"
+    "price": "<150"
    },
-   "why": "$150 is a searched tier, and Wired's best overall pick (Arzopa Z3FC, $141.99 at Arzopa) sits under it, as does a 2560×1600 screen (Arzopa Z1RC, $126.99).",
+   "why": "This cap brings attainable QHD high refresh, 1600p productivity and compact OLED into the same comparison.",
    "sources": [
-    "https://www.wired.com/story/best-portable-monitors/",
-    "https://www.arzopa.com/products/z1rc-2k-portable-monitor"
+    "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+    "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+    "https://www.wired.com/story/best-portable-monitors/"
    ],
-   "asked": "Google: 'best portable monitor under 150' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+). ChatGPT's 'about $105–$133 value' split.",
+   "asked": "Google US autocomplete returned under 150, and the supplied chats used that cap for work and gaming. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+",
    "hunch": false,
    "top3": [
     {
      "product": "Arzopa Z3FC",
-     "why": "Wired best overall: 2560×1440 at 180 Hz, 99% sRGB, Delta E 1.10, 1.64 lb; $141.99 at Arzopa"
+     "why": "$139.99. Best mixed-use specification here at 2560 × 1440 and up to 180 Hz, with 99% sRGB coverage in WIRED’s test."
     },
     {
      "product": "Arzopa Z1RC",
-     "why": "2560×1600 16:10, 1.7 lb, portrait stand; $126.99 at Arzopa, $124.99 on Amazon"
+     "why": "$124.98. Taller 2560 × 1600 canvas for work at a lower price."
     },
     {
-     "product": "Lenovo L15",
-     "why": "1080p with a height-adjustable stand and 65 W pass-through; $119.99 on Amazon, its lowest per Kotaku (Dec 4)"
+     "product": "Arzopa A3C Pro",
+     "why": "$139.99. A compact 1.1 lb OLED option for buyers who favor contrast over screen area."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0CH9XR3G4",
-    "https://www.amazon.com/dp/B0B5GRGCX5"
+    "arzopa-z3fc",
+    "arzopa-z1rc",
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin"
    ],
-   "ours_rank": 2,
-   "covered_by": "",
-   "notes": "The Z3FC is $169.99 on Amazon (B0FDL2VR2C), 19.7% over Arzopa's $141.99, so it cannot be linked. Confirm that B0CH9XR3G4 is the Z1RC (its title gives 2560×1600 and 123% sRGB but no model). Our Mobile Pixels Fold 15.6 at $143.99 (1080p, 300 nits, cover stand) places below all three. The Arzopa A1T at $139.99 is the touch pick in this tier.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-12-01",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0CH9XR3G4, https://www.amazon.com/dp/B0B5GRGCX5",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.63,
-    "score": 0.326
-   },
+   "ours_rank": 1,
+   "covered_by": "best-portable-monitor-under-150",
+   "notes": "Send shoppers who need touch to the touch comparison. The A1T is $134.99. https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor",
+   "product": {},
    "status": "built",
+   "page": "best-portable-monitor-under-150",
    "run": "2026-12-14-pf-14",
-   "page": "best-portable-monitor-under-150"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "under-200",
    "ptype": "numbered",
-   "question": "best portable monitor under $200",
+   "shape": "",
+   "question": "What’s the best portable monitor under $200?",
    "axes": {
-    "price": "200"
+    "price": "<200"
    },
-   "why": "$200 is the second-completed tier. Below it, 2560×1600 at 144 Hz (Upperizon, $169.98), OLED (AOC 16T40D, $199.99) and two-screen units (Arzopa E1, $189.99) come in.",
+   "why": "At this cap a shopper can choose a tested fast IPS, a large OLED or a taller work panel.",
    "sources": [
-    "https://www.amazon.com/dp/B0DT44HPT3",
-    "https://www.amazon.com/dp/B0H814RGHQ"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+    "https://www.bestbuy.com/product/aoc-16t40d-16-oled-wuxga1920x1200-portable-60hz-usb-c-monitor-black/JX9GSKPTK9",
+    "https://www.amazon.com/dp/B0H814RGHQ",
+    "https://uperfect.com/products/120hz-gaming-monitor"
    ],
-   "asked": "Google: 'best portable monitor under 200' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+). ChatGPT's 'about $165–$252' split.",
+   "asked": "A shopper explicitly requested a portable monitor under $200. https://www.reddit.com/r/digitalnomad/comments/1yenf95/portable_monitor_suggestions_under_200/",
    "hunch": false,
    "top3": [
     {
      "product": "Arzopa Z3FC",
-     "why": "Wired best overall, 180 Hz 1440p, $141.99"
+     "why": "$139.99. WIRED’s overall pick combines 1440p, high refresh and measured color coverage at the lowest price of these three."
     },
     {
-     "product": "Upperizon 16-inch 2K 144 Hz",
-     "why": "2560×1600 16:10 at 144 Hz over USB-C, $169.98 on Amazon"
+     "product": "AOC 16T40D",
+     "why": "$179.99 at Best Buy and Amazon. A 16-inch 1920 × 1200 OLED for shoppers who favor contrast."
     },
     {
-     "product": "Arzopa Z1RC",
-     "why": "2560×1600, 1.7 lb, $124.99 on Amazon"
+     "product": "UPERFECT GR16DQ",
+     "why": "$189.99. 2560 × 1600 and 120 Hz for shoppers who want a taller sharp work panel with smoother motion."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0DT44HPT3",
-    "https://www.amazon.com/dp/B0CH9XR3G4",
-    "mobile-pixels-fold-16-qhd"
+    "arzopa-z3fc",
+    "uperfect-gr16dq"
    ],
-   "ours_rank": 2,
-   "covered_by": "",
-   "notes": "The Upperizon store price could not be read (storecheck returned nothing). Confirm it is not below $147.81 before linking Amazon. Our Fold 16 QHD ($167.99, 220 nits per Scan) matches the Z1RC's resolution but costs $41 more and is dimmer, so it places fourth. Mention the OLED (AOC 16T40D, $199.99) and the dual-screen Arzopa E1 ($189.99) as branch picks. Mobile Pixels Glance 16\" (1080p, $151.99, no record) does not place.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0DT44HPT3, https://www.amazon.com/dp/B0CH9XR3G4, mobile-pixels-fold-16-qhd",
-    "demand": 0.0,
-    "value": 0.67,
-    "prior": 1.63,
-    "score": 0.437
-   },
+   "ours_rank": 1,
+   "covered_by": "best-portable-monitor-under-200",
+   "notes": "The AOC stays ranked as a rival. Its maker-store price was unavailable for the Amazon eligibility comparison.",
+   "product": {},
    "status": "built",
+   "page": "best-portable-monitor-under-200",
    "run": "2026-12-12-pf-11",
-   "page": "best-portable-monitor-under-200"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "under-300",
    "ptype": "numbered",
-   "question": "best portable monitor under $300",
+   "shape": "",
+   "question": "What’s the best portable monitor under $300?",
    "axes": {
-    "price": "300"
+    "price": "<300"
    },
-   "why": "$300 is a searched tier that today takes in PCMag's best overall pick (HP 514pn, $249 on Amazon), its best touch pick (Lenovo M14t Gen2, $299) and OLED (ASUS MQ16FC, $279).",
+   "why": "This cap adds a tested compact matte work display and a compact 4K OLED while keeping the strong value option.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://www.amazon.com/dp/B0GS7QLWJC"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG",
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "https://uperfect.com/products/macbook-mini-monitor"
    ],
-   "asked": "Google: 'best portable monitor under $300' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+)",
+   "asked": "Google US autocomplete returned under $300. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+",
    "hunch": false,
    "top3": [
     {
-     "product": "HP Series 5 Pro 514pn",
-     "why": "PCMag Best Overall 4.5; 2560×1600, 400 nits, portrait kickstand, 65 W; $249 on Amazon"
+     "product": "Arzopa Z3FC",
+     "why": "$139.99. WIRED’s choice for mixed work and gaming, with 1440p and 180 Hz maximum."
     },
     {
-     "product": "Lenovo ThinkVision M14t Gen2",
-     "why": "PCMag Best Touch 4.5 and RTINGS Best Mid-Range; 2240×1400 touch plus pen; $299"
+     "product": "Dell P1425",
+     "why": "$225.38 on Amazon. RTINGS’ matte 14-inch work pick, with 1920 × 1200 and a built-in stand."
     },
     {
-     "product": "ASUS ZenScreen OLED MQ16FC",
-     "why": "PCMag Best Mainstream Big-Screen; 16-inch OLED, 1.5 lb; $279"
+     "product": "UPERFECT BE133BU",
+     "why": "$279.99. 13.3-inch 3840 × 2160 OLED for fine text and image detail in a compact display."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0GS7QLWJC",
-    "mobile-pixels-duex-float-2-pro"
+    "arzopa-z3fc",
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "uperfect-be133bu"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "HP's own store shows $339, so Amazon's $249 is well inside the rule. Our Duex Float 2 Pro ($247.99, 2560×1600 at 120 Hz, 350 nits) places fourth here, behind the reviewer-tested trio, and leads only if refresh rate is the reader's tie-break. The Dell P1425 ($227.99) is the RTINGS budget alternative.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-12-01",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0GS7QLWJC, mobile-pixels-duex-float-2-pro",
-    "demand": 0.025,
-    "value": 0.67,
-    "prior": 1.63,
-    "score": 0.573
-   },
+   "covered_by": "best-portable-monitor-under-300",
+   "notes": "Dell’s $259.99 direct price independently keeps it inside the cap.",
+   "product": {},
    "status": "built",
+   "page": "best-portable-monitor-under-300",
    "run": "2026-12-11-pf-02",
-   "reason": "run 2026-12-08-pf-06: research ran out of usage",
-   "page": "best-portable-monitor-under-300"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "16in-2560x1600",
    "ptype": "numbered",
-   "question": "best 16 inch portable monitor with 2560x1600 resolution",
+   "shape": "",
+   "question": "What’s the best 16-inch portable monitor with 2560 × 1600 resolution?",
    "axes": {
-    "size": "16",
-    "resolution": "2560x1600"
+    "size": "16 in",
+    "resolution": "2560 × 1600"
    },
-   "why": "RTINGS says the 2560×1600 LG gram +view 16 is sharper than 1920×1200. ChatGPT splits work picks at 2560×1600.",
+   "why": "The exact 16:10 raster gives more native vertical pixels than 2560 × 1440 and makes vague 2K labels avoidable.",
    "sources": [
-    "https://www.rtings.com/monitor/reviews/best/portable"
+    "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
+    "https://uperfect.com/products/120hz-gaming-monitor",
+    "https://uperfect.com/products/2k-144hz-gaming-monitor",
+    "https://www.wired.com/story/best-portable-monitors/"
    ],
-   "asked": "ChatGPT used '2560 × 1600 / 2560 × 1440 (sharper text, more workspace)' to split picks.",
+   "asked": "ChatGPT used 1600p as a productivity split in the supplied sample. WIRED’s touch section explains why it favors the same raster for work. https://www.wired.com/story/best-portable-monitors/",
    "hunch": false,
    "top3": [
     {
-     "product": "Mobile Pixels Duex Float 2 Pro",
-     "why": "2560×1600 at 120 Hz, 350 nits, 100% sRGB, built-in kickstand; $247.99"
-    },
-    {
-     "product": "ViewSonic TD1656-2K",
-     "why": "Wired-tested: 99% sRGB, Delta E 0.79, touch; $379.93"
-    },
-    {
      "product": "Arzopa Z1RC",
-     "why": "Same resolution for $126.99 at Arzopa, 1.7 lb"
+     "why": "$124.98. Cheapest of these exact matches and the straightforward work pick."
+    },
+    {
+     "product": "UPERFECT GR16DQ",
+     "why": "$189.99. Adds 120 Hz and VESA mounting at the same native resolution."
+    },
+    {
+     "product": "UPERFECT GR16EQ",
+     "why": "$199.99. Raises the rated ceiling to 144 Hz for a $10 premium over the GR16DQ."
     }
    ],
    "ours": [
-    "mobile-pixels-duex-float-2-pro",
-    "https://www.amazon.com/dp/B0CH9XR3G4"
+    "arzopa-z1rc",
+    "uperfect-gr16dq",
+    "https://uperfect.com/products/2k-144hz-gaming-monitor"
    ],
    "ours_rank": 1,
    "covered_by": "best-16-inch-portable-monitor-2560x1600",
-   "notes": "ours_rank moves from 2 to 1 because the Float 2 Pro, not the Fold 16 QHD, is our best placement. The Fold 16 QHD now loses to the Z1RC on price ($167.99 vs $126.99) and on brightness (220 nits). Upperizon (144 Hz, $169.98) is the runner-up on refresh.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Confirm supported refresh through the buyer’s specific input before claiming the panel maximum.",
+   "product": {},
    "status": "built",
    "page": "best-16-inch-portable-monitor-2560x1600",
    "run": "2026-11-29-pf-04",
@@ -1020,46 +1057,44 @@
   {
    "id": "120hz",
    "ptype": "numbered",
-   "question": "best portable monitor with 120 Hz or higher refresh rate",
+   "shape": "",
+   "question": "What’s the best portable monitor with 120 Hz or higher refresh?",
    "axes": {
-    "refresh": "120"
+    "refresh": "≥120 Hz"
    },
-   "why": "120 Hz is the first step above the 60 Hz every RTINGS pick runs at. ChatGPT split gaming picks at 144 Hz and 180 Hz.",
+   "why": "120 Hz is a console output mode and a meaningful step for PCs. The monitor still has to accept the intended resolution and refresh through the intended port.",
    "sources": [
-    "https://www.rtings.com/monitor/reviews/best/portable",
-    "https://www.wired.com/story/best-portable-monitors/"
+    "https://www.playstation.com/en-us/support/hardware/ps5-4k-resolution-guide/",
+    "https://www.tomshardware.com/monitors/portable-monitors/arzopa-z3fc-16-1-inch-portable-monitor-review",
+    "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+    "https://www.arzopa.com/products/z2fc-120hz-portable-monitor",
+    "https://uperfect.com/products/120hz-gaming-monitor"
    ],
-   "asked": "Google: 'best portable monitor for gaming', 'for ps5', 'for switch 2' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+for+). ChatGPT's 180 Hz and 144 Hz splits.",
+   "asked": "Google US autocomplete suggests portable monitors for gaming and for consoles. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+",
    "hunch": false,
    "top3": [
     {
      "product": "Arzopa Z3FC",
-     "why": "180 Hz 1440p, Wired best overall, $141.99"
+     "why": "$139.99. Independently tested 2560 × 1440 and 180 Hz maximum gives the strongest mixed PC value."
     },
     {
-     "product": "Upperizon 16-inch 2K 144 Hz",
-     "why": "144 Hz at 2560×1600, $169.98"
+     "product": "Arzopa Z2FC",
+     "why": "$159.99. 15.6-inch 2560 × 1440 at a rated 120 Hz for a smaller screen with the same pixel count."
     },
     {
-     "product": "Mobile Pixels Duex Float 2 Pro",
-     "why": "120 Hz at 2560×1600, 350 nits, stacks above the laptop; $247.99"
+     "product": "UPERFECT GR16DQ",
+     "why": "$189.99. 2560 × 1600 at a rated 120 Hz adds vertical pixels for mixed work and play."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0DT44HPT3",
-    "mobile-pixels-duex-float-2-pro"
+    "arzopa-z3fc",
+    "arzopa-z2fc-15-6-inch-2-5k-120hz-portable-monitor",
+    "uperfect-gr16dq"
    ],
-   "ours_rank": 2,
+   "ours_rank": 1,
    "covered_by": "best-portable-monitor-120hz-or-higher-refresh-rate",
-   "notes": "Partner placement is third (the Float 2 Pro). Amazon's Upperizon holds second, pending the maker price check. The ASUS MB16NCG (155 Hz, 16:10, $265.52) and the 300 Hz NexiGo NG17FGQ (PCMag gaming pick, Amazon listing not found) sit outside the trio.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "The screen’s rated ceiling establishes this line. For a console-only recommendation, verify the console’s 1440p 120 Hz test and HDR or VRR mode on each exact unit.",
+   "product": {},
    "status": "built",
    "page": "best-portable-monitor-120hz-or-higher-refresh-rate",
    "run": "2026-11-29-pf-05",
@@ -1068,395 +1103,323 @@
   {
    "id": "touchscreen",
    "ptype": "finder",
-   "question": "which portable monitor has a touchscreen",
+   "shape": "",
+   "question": "Which portable monitor has a touchscreen?",
    "axes": {
     "touch": "yes"
    },
-   "why": "PCMag: 'Touch input is not a given on portable monitors.' Touch now starts at $139.99 (Arzopa A1T); the tested touch picks cost $299–$380.",
+   "why": "The real choice is touch behavior on the host, with basic touch accessible well below the price of a higher-resolution pen display.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor"
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.viewsonic.com/us/td1656-2k.html",
+    "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor",
+    "https://www.ingnok.com/products/ingnok-15-6-fhd-touchscreen-portable-monitor-with-adjustable-stand"
    ],
-   "asked": "ChatGPT asked about touch in 3 of 6 chats. Google: 'portable monitor with touchscreen' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=portable+monitor+with+)",
+   "asked": "WIRED has a distinct touchscreen buying section and tested fingertip and pen use. https://www.wired.com/story/best-portable-monitors/",
    "hunch": false,
    "top3": [
     {
-     "product": "Lenovo ThinkVision M14t Gen2",
-     "why": "PCMag Editors' Choice 4.5 best touch, RTINGS mid-range; 10-point touch plus pen; $299"
-    },
-    {
      "product": "ViewSonic TD1656-2K",
-     "why": "Wired best touch: 2560×1600, Delta E 0.79; $379.93"
+     "why": "$379.99 direct. WIRED’s pen-and-touch pick with 2560 × 1600 and measured 99% sRGB coverage."
     },
     {
-     "product": "espresso Pro 15",
-     "why": "RTINGS best portable monitor: 4K touch"
+     "product": "Arzopa A1T",
+     "why": "$134.99. 15.6-inch 1080p budget touch with maker-documented single-point Mac tap and drag."
+    },
+    {
+     "product": "INGNOK YN02T",
+     "why": "$129.00. 15.6-inch 1080p multitouch and an adjustable stand for a compatible host."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0D58LQ7X4",
-    "https://www.amazon.com/dp/B0D4DQCCWR"
+    "arzopa-a1t-15-6-inch-fhd-touch-portable-monitor",
+    "ingnok-yn02t"
    ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Lenovo's own US price was not read (the URL guess served laptops). Read it before linking the M14t. The espresso Pro 15 price was not read; Amazon search returned the Pro 17 at $799. The budget branch is the Arzopa A1T at $139.99 (store only; Amazon not checked). No partner product has touch.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0D58LQ7X4, https://www.amazon.com/dp/B0D4DQCCWR",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.67,
-    "score": 0.417
-   },
+   "ours_rank": 2,
+   "covered_by": "which-portable-monitor-has-a-touchscreen",
+   "notes": "Validate the exact seller and new price before adding a ViewSonic Amazon link. The maker requires vTouch for macOS touch feedback.",
+   "product": {},
    "status": "built",
+   "page": "which-portable-monitor-has-a-touchscreen",
    "run": "2026-12-13-pf-31",
-   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-12 (growth/pageflow/runs/2026-12-13-pf-12)",
-   "page": "which-portable-monitor-has-a-touchscreen"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "oled",
    "ptype": "finder",
-   "question": "which portable monitor has an OLED screen",
+   "shape": "",
+   "question": "Which portable monitor has an OLED screen?",
    "axes": {
     "panel": "OLED"
    },
-   "why": "OLED starts at $199.99 (AOC 16T40D) since the ASUS MQ16FC moved from $199 to $279. PCMag's creative pick is the 4K OLED ViewSonic VX1655.",
+   "why": "There are now distinct portable OLED choices below $150, below $200, and below $300 for 4K.",
    "sources": [
-    "https://www.amazon.com/dp/B0G31WC68M",
-    "https://www.pcmag.com/picks/the-best-portable-monitors"
+    "https://www.bestbuy.com/product/aoc-16t40d-16-oled-wuxga1920x1200-portable-60hz-usb-c-monitor-black/JX9GSKPTK9",
+    "https://www.amazon.com/dp/B0H814RGHQ",
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+    "https://uperfect.com/products/macbook-mini-monitor"
    ],
-   "asked": "Google completions of 'best portable monitor 4k' include OLED (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+4k). ChatGPT offered 4K OLED for photo and video.",
+   "asked": "The supplied chats offered OLED as a panel choice and distinguished affordable 1200p from premium 4K. Tom’s Hardware also separates OLED in its recommendations. https://www.tomshardware.com/best-picks/best-portable-monitors",
    "hunch": false,
    "top3": [
     {
-     "product": "ViewSonic VX1655-4K-OLED",
-     "why": "PCMag Best for Creative Pros 4.5; 4K, 1.5 lb; $449.99"
+     "product": "AOC 16T40D",
+     "why": "$179.99. 16-inch 1920 × 1200 at 60 Hz gives the strongest balance of panel area and price here."
     },
     {
-     "product": "ASUS ZenScreen OLED MQ16FC",
-     "why": "PCMag Editors' Choice 4.0; 16-inch 1920×1200, 1.5 lb, 65 W; $279"
+     "product": "Arzopa A3C Pro",
+     "why": "$139.99. 13.3-inch FHD and 1.1 lb rated for lower cost and easier packing."
     },
     {
-     "product": "ASUS ZenScreen Duo OLED MQ149CD",
-     "why": "Wired: 100% sRGB, Delta E 1.35, two screens; $545.69"
+     "product": "UPERFECT BE133BU",
+     "why": "$279.99. 13.3-inch 4K at 60 Hz for buyers prioritizing sharpness."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0CDJF17G5",
-    "https://www.amazon.com/dp/B0G31WC68M"
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+    "uperfect-be133bu"
    ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "PCMag says the MQ16FC 'is not particularly bright' and Lenovo's M14t is 245 nits, so cover brightness. The AOC 16T40D ($199.99) has no named review. ASUS's and ViewSonic's own prices were not read.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0CDJF17G5, https://www.amazon.com/dp/B0G31WC68M",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.67,
-    "score": 0.417
-   },
+   "ours_rank": 2,
+   "covered_by": "which-portable-monitors-have-oled-screens",
+   "notes": "Compare finish and reflections separately from OLED contrast. AOC affiliate eligibility remains unresolved under the maker-price rule.",
+   "product": {},
    "status": "built",
+   "page": "which-portable-monitors-have-oled-screens",
    "run": "2026-12-13-pf-32",
-   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-13 (growth/pageflow/runs/2026-12-13-pf-13)",
-   "page": "which-portable-monitors-have-oled-screens"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "built-in-stand",
    "ptype": "finder",
-   "question": "which portable monitor has a built-in stand instead of a folding cover",
+   "shape": "",
+   "question": "Which portable monitor has a built-in stand instead of a folding cover?",
    "axes": {
-    "stand": "built-in stand with portrait mode"
+    "stand": "built-in"
    },
-   "why": "RTINGS says the LG's folio stand 'feels cheaper than the Dell's built-in stand'. Wired says the ViewSonic's case-stand gives only a couple of angles.",
+   "why": "The built-in stand is usable as part of the display and reduces the pieces needed in a portable setup.",
    "sources": [
-    "https://www.rtings.com/monitor/reviews/best/portable",
-    "https://www.wired.com/story/best-portable-monitors/"
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://www.arzopa.com/products/a1-15-6-fhd-1080p-portable-monitor",
+    "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
+    "https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG",
+    "https://www.amazon.com/dp/B0CPGQR617"
    ],
-   "asked": "Google: 'best portable monitor with stand' is the sixth completion of 'best portable monitor' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+)",
+   "asked": "Google US autocomplete returned portable monitor stand. Tom’s Hardware calls out the A1’s integrated kickstand. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+",
    "hunch": false,
    "top3": [
     {
-     "product": "HP Series 5 Pro 514pn",
-     "why": "Kick-stand for landscape or portrait (HP); PCMag Best Overall; $249"
+     "product": "Arzopa Z1RC",
+     "why": "$124.98. An integrated stand and 16-inch 1600p work panel at a modest price."
     },
     {
-     "product": "Dell Pro 14 Plus P1425",
-     "why": "RTINGS Best Budget with a built-in stand; $227.99"
+     "product": "Arzopa A1",
+     "why": "$79.99. Lower-cost 15.6-inch 1080p setup with a tested integrated kickstand."
     },
     {
-     "product": "Lenovo L15",
-     "why": "Height-adjustable stand with portrait; $119.99"
+     "product": "Dell P1425",
+     "why": "$225.38 on Amazon. A smaller matte 14-inch display with an adjustable integrated stand."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0GS7QLWJC",
-    "https://www.amazon.com/dp/B0F32VXMW9",
-    "mobile-pixels-duex-float-2-pro"
+    "arzopa-z1rc",
+    "arzopa-a1-15-6-inch-portable-monitor",
+    "https://www.amazon.com/dp/B0CPGQR617"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Dell's own price was not read; confirm it before linking the P1425. Our Duex Float 2 Pro has a built-in kickstand (Mobile Pixels) and can be a branch pick for 16-inch. Our Fold uses a cover stand and does not qualify. The Arzopa Z1C ($99.99) is the sub-$100 built-in kickstand.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0GS7QLWJC, https://www.amazon.com/dp/B0F32VXMW9, mobile-pixels-duex-float-2-pro",
-    "demand": 0.0,
-    "value": 0.67,
-    "prior": 1.67,
-    "score": 0.559
-   },
+   "covered_by": "portable-monitor-with-built-in-stand-not-folding-cover",
+   "notes": "Check portrait operation on the exact model and mention whether the cable can clear the desk.",
+   "product": {},
    "status": "built",
+   "page": "portable-monitor-with-built-in-stand-not-folding-cover",
    "run": "2026-12-11-pf-02",
-   "reason": "run 2026-12-08-pf-06: research ran out of usage",
-   "page": "portable-monitor-with-built-in-stand-not-folding-cover"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "built-in-battery",
    "ptype": "finder",
-   "question": "which portable monitor has a built-in battery",
+   "shape": "",
+   "question": "Which portable monitor has a built-in battery?",
    "axes": {
     "battery": "yes"
    },
-   "why": "A battery screen does not draw from the laptop. Wired's Elecrow runs about 3 hours on 6000 mAh, but Wired says wireless battery monitors make little sense for most users.",
+   "why": "Self-power can matter on a train, at a meeting or with an HDMI device. Runtime varies with the input and settings.",
    "sources": [
+    "https://uperfect.com/products/wireless-monitor",
+    "https://uperfect.com/products/battery-portable-monitor-15-6-touch-screen?variant=41063103725640",
+    "https://www.elecrow.com/crowview-note-15-6-all-in-one-portable-monitor-phone-to-laptop-device.html",
+    "https://www.elecrow.com/download/product/DLC44156D/Crowview_Note15.6_User_Manual.pdf#page=12",
     "https://www.wired.com/story/best-portable-monitors/"
    ],
-   "asked": "Google: 'portable monitor with built in battery' and 'portable monitor with battery' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=portable+monitor+with+)",
+   "asked": "A shopper asked for a roughly 14–15-inch portable monitor with its own battery. https://www.reddit.com/r/computers/comments/1hwwxo0/",
    "hunch": false,
    "top3": [
     {
+     "product": "UPERFECT BE156EF",
+     "why": "$179.99. A battery-powered 15.6-inch 1080p monitor with HDMI and wireless options."
+    },
+    {
+     "product": "UPERFECT GR156BF",
+     "why": "$269.99. Adds touch and a rated 120 Hz panel. UPERFECT quotes 3–4 hours without comparable settings."
+    },
+    {
      "product": "Elecrow CrowView Note 15.6",
-     "why": "Wired-tested: 6000 mAh, about 3 h, built-in keyboard; 83% sRGB measured"
-    },
-    {
-     "product": "Acer SpatialLabs View ASV15-1B",
-     "why": "PCMag lists 'Built-in battery' as a pro; $1,499"
-    },
-    {
-     "product": "Unbranded 15.6-inch wireless portable monitor with battery",
-     "why": "Amazon $151.96; no named test"
+     "why": "$159.90 direct. WIRED used the integrated battery, screen, keyboard and trackpad. Best suited to shoppers who want the lapdock layout."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0G2Y2SJC8",
-    "https://www.amazon.com/dp/B0GT7WTLV9"
+    "uperfect-be156ef",
+    "uperfect-gr156bf"
    ],
-   "ours_rank": 3,
+   "ours_rank": 1,
    "covered_by": "",
-   "notes": "Elecrow 15.6 is $189.99 on Amazon against the $160 Wired showed. Read Elecrow's own US price: if it is below $165.21, the Amazon link fails and only the untested unbranded unit can be linked. Low priority: the only linkable honest pick is a lapdock for headless PCs, not a laptop second screen.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0G2Y2SJC8, https://www.amazon.com/dp/B0GT7WTLV9",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.67,
-    "score": 0.251
-   },
+   "notes": "The existing battery pages address specific duration or cable questions. This broader finder has direct demand evidence, but the cluster’s finder traffic argues for lower priority. Quote only runtime with stated settings.",
+   "product": {},
    "status": "built",
+   "page": "portable-monitor-built-in-battery-four-hours-hdmi-gaming",
    "run": "2026-12-19-pf-17",
-   "reason": "run 2026-12-15 paused by Barry 2026-12-16; research kept in its folder",
-   "page": "portable-monitor-built-in-battery-four-hours-hdmi-gaming"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "14-inch-travel",
    "ptype": "numbered",
-   "question": "best 14 inch portable monitor for travel",
+   "shape": "",
+   "question": "What’s the best 14-inch portable monitor for travel?",
    "axes": {
-    "size": "14"
+    "size": "14 in",
+    "weight": "<2 lb where verified"
    },
-   "why": "14-inch is the travel size: PCMag's best overall pick and best touch pick and RTINGS' best budget pick are all 14-inch.",
+   "why": "Fourteen inches fits the compact travel comparison in the guides. The lightest model, the matte office model and the sharper model solve different travel needs.",
    "sources": [
-    "https://www.pcmag.com/picks/the-best-portable-monitors",
-    "https://www.rtings.com/monitor/reviews/best/portable"
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG",
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+    "https://www.hp.com/us-en/shop/pdp/hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn"
    ],
-   "asked": "Google: 'best 14 inch portable monitor' and 'best portable monitor for travel' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+14+inch+portable+monitor). ChatGPT: 14-inch for 'compact, travel, bag space'.",
+   "asked": "The supplied chats use 14 inches for compact travel, and Macworld has a travel-ready MacBook portable monitor guide. https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html",
    "hunch": false,
    "top3": [
     {
-     "product": "HP Series 5 Pro 514pn",
-     "why": "2560×1600, 400 nits, PCMag Best Overall; $249"
+     "product": "Dell P1425",
+     "why": "$225.38 on Amazon. 1.37 lb with stand, matte 1920 × 1200 and tested bright-room performance."
     },
     {
-     "product": "Lenovo ThinkVision M14t Gen2",
-     "why": "Touch plus pen, PCMag 4.5; $299"
+     "product": "Arzopa A1S",
+     "why": "$69.99. 1.32 lb rated and 1080p for low-cost travel."
     },
     {
-     "product": "Dell Pro 14 Plus P1425",
-     "why": "RTINGS Best Budget, matte and bright; $227.99"
+     "product": "HP 514pn",
+     "why": "$339.00 direct. 2560 × 1600 and 400 nits rated for compact, sharper work."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0GS7QLWJC"
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "No partner product is a freestanding 14-inch monitor. The Duex Max DS (14.1-inch) is an attached extender; keep it out of this ranking or show it as a branch. Weights for the HP and Dell were not sourced.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0GS7QLWJC",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.63,
-    "score": 0.407
-   },
+   "covered_by": "best-14-inch-portable-monitor-for-travel",
+   "notes": "The HP Amazon offer required a Business Account. Its generic page price was excluded.",
+   "product": {},
    "status": "built",
+   "page": "best-14-inch-portable-monitor-for-travel",
    "run": "2026-12-13-pf-35",
-   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-16 (growth/pageflow/runs/2026-12-13-pf-16)",
-   "page": "best-14-inch-portable-monitor-for-travel"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "dual-screen-freestanding",
    "ptype": "numbered",
-   "question": "best dual-screen portable monitor with two screens in one unit",
+   "shape": "",
+   "question": "What’s the best portable monitor with two freestanding screens in one unit?",
    "axes": {
-    "layout": "two screens in one freestanding unit"
+    "layout": "freestanding foldable",
+    "screens": "2"
    },
-   "why": "Wired's best multiscreen pick and PCMag's best premium dual-screen pick are the ZenScreen Duo OLED. Wired notes it 'doesn't require additional power'.",
+   "why": "Two panels can share one enclosure and desk stand. The host still has to drive two independent desktops through a supported connection.",
    "sources": [
     "https://www.wired.com/story/best-portable-monitors/",
-    "https://www.pcmag.com/picks/the-best-portable-monitors"
+    "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-duo-oled-mq149cd/",
+    "https://www.amazon.com/dp/B0DHFR5Z7G",
+    "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor",
+    "https://www.arzopa.com/products/arzopa-e1-foldable-dual-screen-portable-monitor",
+    "https://www.tomshardware.com/monitors/portable-monitors/jsaux-flipgo-dual-screen-portable-monitor-review",
+    "https://jsaux.com/products/flipgo-portable-dual-monitor",
+    "https://www.viewsonic.com/us/products/monitors/portable-monitors/vg1457.html"
    ],
-   "asked": "ChatGPT asked 'one added screen or two?' in 2 of 6 chats. Wired and PCMag each run a dual-screen section.",
+   "asked": "WIRED has a dedicated multiscreen category. The existing Dealectric dual-screen page also drew a buy-link click in the supplied ledger. https://www.wired.com/story/best-portable-monitors/",
    "hunch": false,
    "top3": [
     {
      "product": "ASUS ZenScreen Duo OLED MQ149CD",
-     "why": "Wired and PCMag pick; 2× 14-inch OLED, 2.28 lb, 13 W; $545.69"
+     "why": "$599.00 on Amazon. WIRED’s multiscreen pick has two 14-inch 1920 × 1200 OLED panels and weighed 2.28 lb in its review."
     },
     {
-     "product": "ViewSonic VG1457",
-     "why": "PCMag Best Mainstream Dual-Screen 3.5; $337.04 (PCMag's Amazon price)"
+     "product": "FOPO T05",
+     "why": "$359.99. Two 16-inch 2560 × 1600 IPS panels at 60 Hz and 1.55 kg total. Requires a driver."
     },
     {
-     "product": "ASUS ZenScreen Duo MB14FCD",
-     "why": "The IPS version of the Duo, 2× 1920×1200; $349"
+     "product": "Arzopa E1",
+     "why": "$189.99. Lowest-cost pick here with two 15.6-inch 1080p panels and an integrated stand. Requires a driver."
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B09K6Y85QH",
-    "https://www.amazon.com/dp/B0H46TGQV1"
+    "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor?variant=63642714603890",
+    "arzopa-e1-15-6-dual-screen"
    ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Two Amazon listings of the MQ149CD exist (B09K6Y85QH $545.69, B0DHFR5Z7G $590.07); link the cheaper one. Budget branch: Arzopa E1 ($189.99 at Arzopa) and InnoView stacked dual ($179.99 Amazon), neither reviewed. The VG1457's Amazon listing was not read.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-12-01",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B09K6Y85QH, https://www.amazon.com/dp/B0H46TGQV1",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.63,
-    "score": 0.407
-   },
+   "ours_rank": 2,
+   "covered_by": "best-dual-screen-portable-monitor-two-screens",
+   "notes": "JSAUX FlipGo Touch 16 is $499.99 direct for two 1600p panels and touch. ViewSonic VG1457 is $349.99 direct and loses dual Extend on macOS. The ASUS maker-store baseline was unavailable for the Amazon eligibility comparison.",
+   "product": {},
    "status": "built",
+   "page": "best-dual-screen-portable-monitor-two-screens",
    "run": "2026-12-13-pf-36",
-   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-17 (growth/pageflow/runs/2026-12-13-pf-17)",
-   "page": "best-dual-screen-portable-monitor-two-screens"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "stacked-above-laptop",
    "ptype": "finder",
-   "question": "which portable monitor sits above the laptop screen",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which portable monitor sits above my laptop screen?",
    "axes": {
-    "layout": "stacked above the laptop"
+    "layout": "above laptop",
+    "screens": "1"
    },
-   "why": "Few products do it. Wired names the espresso Lite 15's magnetic stand. Xebec's Snap ($609) and Mobile Pixels' Duex Float 2 Pro ($247.99) are built for it.",
+   "why": "An above-laptop display uses desk depth for support while keeping horizontal space open. A native video connection avoids software dependencies.",
    "sources": [
-    "https://www.wired.com/story/best-portable-monitors/",
-    "https://www.thexebec.com/products/snap"
+    "https://www.macworld.com/article/2961577/mobile-pixels-duex-float-2-pro-review-portable-screen.html",
+    "https://www.mobilepixels.us/products/duex-float",
+    "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design",
+    "https://us.espres.so/collections/displays-and-bundles",
+    "https://www.digitaltrends.com/home-theater/espresso-lite-15-review/"
    ],
-   "asked": "Our page drew 9 visits and 3 buy clicks, the best in this cluster.",
+   "asked": "Macworld reviewed the above-laptop Float, and the supplied Dealectric above-laptop page drew 10 visits and three buy-link clicks. https://www.macworld.com/article/2961577/mobile-pixels-duex-float-2-pro-review-portable-screen.html",
    "hunch": false,
    "top3": [
     {
      "product": "Mobile Pixels Duex Float 2 Pro",
-     "why": "16-inch 2560×1600 at 120 Hz, one Alt Mode cable, $247.99"
+     "why": "$247.99. The tested 16-inch 2560 × 1600 screen has an above-laptop mode and 120 Hz capability."
     },
     {
-     "product": "Xebec Snap",
-     "why": "13-inch screens on a bracket, $609; DisplayLink splitter on Mac"
+     "product": "ANYKING S15 Plus",
+     "why": "$129.99. Purpose-built rear stand, 1080p at 60 Hz and native USB-C video or mini HDMI."
     },
     {
-     "product": "espresso Lite 15",
-     "why": "Magnetic stand, any orientation (Wired); $249"
+     "product": "espresso Lite 15 with Stand+",
+     "why": "$249.00. Reviewers used the magnetic stand as an adjustable mount, and the manufacturer includes it with the 15.6-inch FHD screen."
     }
    ],
    "ours": [
-    "mobile-pixels-duex-float-2-pro"
+    "mobile-pixels-duex-float-2-pro",
+    "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design"
    ],
    "ours_rank": 1,
    "covered_by": "best-portable-monitor-above-laptop-screen",
-   "notes": "No change since 12-01 except prices read today.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Add the S15 Plus as the budget alternative. Check desk depth and lid clearance on both supported layouts. espresso availability varies by finish.",
+   "product": {},
    "first_seen": "2026-11-27",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-portable-monitor-above-laptop-screen"
@@ -1465,50 +1428,52 @@
   {
    "id": "two-screens-one-display-mac",
    "ptype": "finder",
-   "question": "which laptop screen extender runs two added screens on a MacBook Air that supports one external display",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which extender adds two screens while my laptop stays open and supports only one external display natively?",
    "axes": {
     "screens": "2",
-    "video": "driver or adapter required"
+    "video": "USB graphics on a one-native-display host"
    },
-   "why": "Apple lists one external display for the M2 Air. Xebec says its adapter is 'required for all Mac users' because Apple does not support MST.",
+   "why": "The native output limit rules out two direct video feeds on these hosts. Supported USB graphics software and install permission are decisive.",
    "sources": [
+    "https://support.apple.com/en-us/111883",
     "https://support.apple.com/en-us/111867",
-    "https://www.thexebec.com/products/tri-screen-3-adapter"
+    "https://support.apple.com/en-us/117373",
+    "https://www.mobilepixels.us/products/trio",
+    "https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops"
    ],
-   "asked": "Google: 'best laptop screen extender for macbook air' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+laptop+screen+extender+)",
+   "asked": "Macworld explicitly discusses standard M1 and M2 buyers. The supplied Dealectric Air extender comparison is one of the cluster’s most visited pages. https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
    "hunch": false,
    "top3": [
     {
      "product": "Mobile Pixels Trio 3 Pro",
-     "why": "2× 2240×1400, one cable with a driver; $407.99"
+     "why": "$407.99. Best-supported Mac buying lead in this comparison, with 2240 × 1400 per side and a reviewer-documented software path."
     },
     {
-     "product": "FOPO S788",
-     "why": "UsbDisplay driver, macOS M1–M3 listed; $450 with code"
+     "product": "ANYKING P9 Ultra",
+     "why": "$249.99. Two 15.6-inch 1080p screens over one data link. ANYKING documents InstantView and Screen Recording permission on a compatible Mac."
     },
     {
-     "product": "Xebec Tri-Screen 3",
-     "why": "$699 plus the $59 DisplayLink Mac Adapter"
+     "product": "ANYKING P7 Pro",
+     "why": "$199.99. Lower-cost dual 1080p with a maker-documented Mac driver and possible extra power."
     }
    ],
    "ours": [
     "mobile-pixels-trio-3-pro",
-    "fopo-s788-16-inch-triple-laptop-screen-extender"
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops"
    ],
    "ours_rank": 1,
    "covered_by": "best-triple-screen-laptop-extender-for-macbook-air",
-   "notes": "Unchanged.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Confirm the exact chip, OS release and software permission before recommending either ANYKING model for a specific Mac. Xebec requires its $59 adapter and DisplayLink for the Tri-Screen 3 on all Macs. https://www.thexebec.com/products/tri-screen-3-adapter",
+   "product": {},
    "first_seen": "2026-11-27",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-triple-screen-laptop-extender-for-macbook-air"
@@ -1517,49 +1482,49 @@
   {
    "id": "two-screens-no-driver",
    "ptype": "finder",
-   "question": "which laptop screen extender adds two screens without installing a driver",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender adds two screens without installing a driver?",
    "axes": {
     "screens": "2",
-    "video": "USB-C with DisplayPort Alt Mode or Thunderbolt"
+    "video": "two native feeds, no extender driver"
    },
-   "why": "Without a driver, each added screen needs its own video-capable USB-C or HDMI link. Driver-based models, like KYY's new 18.5-inch pair, need the maker's driver.",
+   "why": "Where the host can deliver two independent video streams, direct-feed extenders can extend both displays without USB graphics software.",
    "sources": [
-    "https://www.prnewswire.com/news-releases/kyy-unveils-18-5-inch-laptop-screen-extenders-with-two-or-three-displays-302947978.html"
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "https://www.fopomonitor.com/products/fopo-s7-dual-14-portable-monitor-extender",
+    "https://support.apple.com/en-us/122212"
    ],
-   "asked": "ChatGPT asked about USB-C video in 6 of 6 chats and about whether the extender needs a driver in 2 of 6.",
+   "asked": "The supplied chats raised company-managed computers and driver restrictions. Macworld tests the direct-feed versus software choice. https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
    "hunch": false,
    "top3": [
     {
-     "product": "FOPO S7 Dual 14\"",
-     "why": "Driver-free, 2× 1920×1200; $270 with code"
+     "product": "ANYKING P9 Pro QHD",
+     "why": "$249.99. Two direct 2560 × 1440 feeds give the sharpest panels of these three."
     },
     {
-     "product": "FOPO S11 Dual 16\"",
-     "why": "Driver-free, 2× 1920×1200; $360 with code"
+     "product": "ANYKING P7",
+     "why": "$189.99. Two 15.6-inch 1080p screens with no display driver for a compatible two-output host."
     },
     {
-     "product": "KYY triple extender (No Driver)",
-     "why": "$239.99 on Amazon; the driver-free claim is from the title only"
+     "product": "FOPO S7",
+     "why": "$299.99. Compact 14-inch screens with 1920 × 1200 each and direct feed per side."
     }
    ],
    "ours": [
-    "fopo-s7-dual-14-inch-laptop-screen-extender",
-    "fopo-s11-dual-16-inch-laptop-screen-extender"
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "fopo-s7-dual-14-inch-laptop-screen-extender"
    ],
    "ours_rank": 1,
    "covered_by": "best-laptop-screen-extender-without-drivers",
-   "notes": "Check KYY B0FWK11JHY's video path before ranking it.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Specify the required ports and native display limit. A shortcut based only on having two USB-C sockets can produce one active screen.",
+   "product": {},
    "first_seen": "2026-11-27",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-laptop-screen-extender-without-drivers"
@@ -1568,76 +1533,1237 @@
   {
    "id": "detachable-screens",
    "ptype": "finder",
-   "question": "which laptop screen extender has screens that detach and stand on their own",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender has screens that detach and stand on their own?",
    "axes": {
-    "layout": "attached to the lid"
+    "layout": "detachable and independently supported"
    },
-   "why": "A detachable extender works both clipped to the lid and freestanding, which matters to shoppers ChatGPT asked 'freestanding or attached?' (2 of 6 chats).",
+   "why": "Detachment changes where a display can sit. The included stand or rear support decides whether a separate mount is needed.",
    "sources": [
-    "https://www.fopomonitor.com/products/fopo-s9g-dual-screen-extender"
+    "https://www.fopomonitor.com/products/fopo-s9g-dual-screen-extender",
+    "https://anyking.com/products/anyking-s13-15-6-fhd-single-screen-extender-detachable-design",
+    "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design"
    ],
-   "asked": "ChatGPT's freestanding-or-attached choice (2 of 6 chats).",
-   "hunch": true,
+   "asked": "The supplied chats offered detachable screens and independent stands as a distinct choice. Macworld identifies the hinge-load problem that independent support addresses. https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html",
+   "hunch": false,
    "top3": [
     {
-     "product": "FOPO S9G Dual 16\"",
-     "why": "Detachable 2× 16-inch 1920×1200; $360 with code"
+     "product": "FOPO S9G",
+     "why": "$399.99. Two detachable 16-inch 1920 × 1200 displays with rear support brackets."
+    },
+    {
+     "product": "ANYKING S13",
+     "why": "$159.99. One detachable 15.6-inch 1080p screen and a folding stand with height and portrait options."
+    },
+    {
+     "product": "ANYKING M5",
+     "why": "$179.98. One detachable 15.6-inch 1080p screen with an included stand and optional software."
     }
    ],
    "ours": [
-    "fopo-s9g-dual-16-inch-laptop-screen-extender"
+    "fopo-s9g-dual-16-inch-laptop-screen-extender",
+    "anyking-s13-15-6-portable-monitor-stand",
+    "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "No rival with detachable screens was sourced; the finder needs at least two more before it is built.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "For single-display buyers, lead with the S13’s lower store price. The S13 record carried a $112.00 cart-test price with DEALECTRIC10 on 2026-12-30 in the supplied brief. No M5 checkout price is established.",
+   "product": {},
    "first_seen": "2026-11-27",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "fopo-s9g-dual-16-inch-laptop-screen-extender, anyking-s13-15-6-portable-monitor-stand, https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design",
+    "demand": 0.0,
+    "value": 2.15,
+    "prior": 0.31,
+    "score": 1.0,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "extender-two-under-300",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "What’s the best laptop screen extender under $300 that adds two screens?",
+   "axes": {
+    "screens": "2",
+    "price": "<300"
+   },
+   "why": "Under $300 now admits both dual QHD with two direct feeds and dual FHD using one host USB connection.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "https://www.fopomonitor.com/products/fopo-s7-dual-14-portable-monitor-extender"
+   ],
+   "asked": "The supplied chats gave $200–$300 as an initial dual-screen budget. The existing under-$300 extender page drew five visits in the supplied ledger.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 Pro QHD",
+     "why": "$249.99. Best pixel count at this cap with two 2560 × 1440 screens on a host with two native feeds."
+    },
+    {
+     "product": "ANYKING P7",
+     "why": "$189.99. The lower-price driver-free two-screen choice at 1080p per panel."
+    },
+    {
+     "product": "ANYKING P7 Pro",
+     "why": "$199.99. One host USB data link with software offers the lowest price of these three for a one-link setup."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-laptop-screen-extender-under-300",
+   "notes": "P9 Pro FHD is $209.99. P9 Ultra is $249.99 where the buyer needs a documented InstantView path. FOPO S7 is $299.99 for two compact 1200p panels.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
     "passed": false,
-    "failed": "demand",
-    "reason": "a hunch, and no search suggestion completes the question"
+    "failed": "uncovered",
+    "reason": "covered by /best-laptop-screen-extender-under-300"
+   }
+  },
+  {
+   "id": "single-extender-under-150",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "What’s the best laptop screen extender under $150 that adds one screen?",
+   "axes": {
+    "screens": "1",
+    "price": "<150"
+   },
+   "why": "The cap admits both FHD and QHD versions as well as a smaller clip-on model.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+    "https://anyking.com/products/a6-14-laptop-screen-extender-for-13-17-3-laptops-anyking"
+   ],
+   "asked": "The supplied chats include an under-$150 split and single-screen extenders. The existing Dealectric extender page at that cap drew a buy-link click.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 QHD",
+     "why": "$139.99. A 15.6-inch 2560 × 1440 panel for sharper text."
+    },
+    {
+     "product": "ANYKING P9 FHD",
+     "why": "$119.99. The cheapest of the three at 15.6 inches and 330 rated nits."
+    },
+    {
+     "product": "ANYKING A6",
+     "why": "$129.99. 14-inch 1080p and 1.87 lb for shoppers prioritizing lower lid load and verified fit."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design?variant=49129237282972",
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+    "anyking-a6-14-inch-laptop-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-laptop-screen-extender-under-150",
+   "notes": "The A6 record carried $104.00 with DEALECTRIC101 in its supplied 2026-12-30 cart test. That checkout price can change the budget ranking when retested. The S15 Plus is a $129.99 above-laptop option.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-laptop-screen-extender-under-150"
+   }
+  },
+  {
+   "id": "two-screens-one-usb-c",
+   "ptype": "finder",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender adds two displays when I have only one USB-C port?",
+   "axes": {
+    "screens": "2",
+    "video": "one host USB-C port"
+   },
+   "why": "One connector can run two screens through USB graphics on a supported host. A wall-power cable can still be required.",
+   "sources": [
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "https://www.mobilepixels.us/products/trio",
+    "https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
+    "https://www.fopomonitor.com/products/fopo-v6-pro-15-6-inch-dual-laptop-screen-extender-1080p-ips"
+   ],
+   "asked": "The supplied chats used a single host connection to split dual-screen picks, and the existing one-port page drew a visit. Macworld documents the distinction between one and two host connections. https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P7 Pro",
+     "why": "$199.99. Two 1080p screens from one compatible USB data port with its driver. Optional auxiliary power on USB-C."
+    },
+    {
+     "product": "ANYKING P9 Ultra",
+     "why": "$249.99. Two 1080p panels at 330 rated nits and a documented single-link InstantView setup on compatible Macs."
+    },
+    {
+     "product": "Mobile Pixels Trio 3 Pro",
+     "why": "$407.99. Two sharper 2240 × 1400 displays and a reviewed one-cable software path."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "mobile-pixels-trio-3-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-laptop-screen-extender-one-usb-c-port",
+   "notes": "FOPO V6 Pro is $459.99 and also has a driver-based one-USB-C path. Its USB-A fallback requires two plugs.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-laptop-screen-extender-one-usb-c-port"
+   }
+  },
+  {
+   "id": "two-panels-14-inch-laptop",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender fits a 14-inch laptop and adds two screens?",
+   "axes": {
+    "size": "14 in host",
+    "screens": "2"
+   },
+   "why": "A 14-inch host may take a compact native-feed pair or a sharper hinged pair. Published fit and actual shell dimensions govern the choice.",
+   "sources": [
+    "https://www.fopomonitor.com/products/fopo-s7-dual-14-portable-monitor-extender",
+    "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html"
+   ],
+   "asked": "The supplied chats split on 13–14-inch host size, and the existing 14-inch extender page drew six visits. Macworld tested a dual extender on a 14-inch laptop. https://www.macworld.com/article/3085818/mobile-pixels-trio-3-pro-review.html",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOPO S7",
+     "why": "$299.99. Two compact 14-inch 1920 × 1200 panels are proportionate to the host."
+    },
+    {
+     "product": "ANYKING S10 Pro",
+     "why": "$259.99. Two 14-inch 1080p screens and a published 13–17.3-inch laptop fit range."
+    },
+    {
+     "product": "ANYKING P7",
+     "why": "$189.99. Also covers the 14-inch host in its published fit range, with larger 15.6-inch 1080p wings."
+    }
+   ],
+   "ours": [
+    "fopo-s7-dual-14-inch-laptop-screen-extender",
+    "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-laptop-screen-extender-for-14-inch-laptop",
+   "notes": "Use the manufacturer’s supported shells in the main recommendations. The Trio 3 Pro maker fit is 15–16 inches even though Macworld ran it on a 14-inch MacBook Pro.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-laptop-screen-extender-for-14-inch-laptop"
+   }
+  },
+  {
+   "id": "dual-16-inch-extender",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender adds two 16-inch screens?",
+   "axes": {
+    "size": "16 in per panel",
+    "screens": "2"
+   },
+   "why": "At the same 16:10 aspect ratio, two 16-inch panels deliver the same physical area. Panel placement, mounting and native resolution decide between them.",
+   "sources": [
+    "https://www.fopomonitor.com/products/fopo-s9g-dual-screen-extender",
+    "https://www.fopomonitor.com/products/fopo-s11-dual-screen-extender",
+    "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+    "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor"
+   ],
+   "asked": "The supplied chats distinguished larger dual displays and freestanding frames. The existing Dealectric 16-inch extender page drew four visits and two buy-link clicks in the supplied ledger.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOPO S9G",
+     "why": "$399.99. Two detachable side-by-side 1920 × 1200 panels give placement flexibility."
+    },
+    {
+     "product": "ANYKING S12",
+     "why": "$575.00. Two side-by-side 1920 × 1200 displays on a freestanding frame, with 350 rated nits and no clip load on the lid."
+    },
+    {
+     "product": "FOPO S11",
+     "why": "$399.99. Direct video feeds, two 1920 × 1200 panels and 300 rated nits for conventional side mounting."
+    }
+   ],
+   "ours": [
+    "fopo-s9g-dual-16-inch-laptop-screen-extender",
+    "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+    "fopo-s11-dual-16-inch-laptop-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "dual-laptop-screen-extender-most-screen-area",
+   "notes": "Rankings are for side-by-side extenders. FOPO T05 is $359.99 for two stacked 16-inch 1600p panels if the shopper prefers a freestanding vertical layout.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /dual-laptop-screen-extender-most-screen-area"
+   }
+  },
+  {
+   "id": "bright-14-inch-matte",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which 14-inch matte portable monitor rated for at least 400 nits is best for a bright room?",
+   "axes": {
+    "size": "14 in",
+    "nits": "≥400 rated"
+   },
+   "why": "400 nits is a real compact matte product tier. RTINGS found that the tested Dell’s finish made reflections less mirror-like.",
+   "sources": [
+    "https://www.rtings.com/monitor/reviews/best/portable",
+    "https://www.dell.com/en-us/shop/-/apd/-/p1425/6TYGG",
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "https://www.hp.com/us-en/shop/pdp/hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn",
+    "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender"
+   ],
+   "asked": "RTINGS specifically compares compact monitors for well-lit use, and the supplied chats distinguished 300 and 400 nits. https://www.rtings.com/monitor/reviews/best/portable",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Dell P1425",
+     "why": "$225.38 on Amazon. 400 rated nits, matte coating and the strongest independent reflection evidence among these choices."
+    },
+    {
+     "product": "HP 514pn",
+     "why": "$339.00 direct. 400 rated nits with 2560 × 1600 for higher pixel density."
+    },
+    {
+     "product": "ANYKING S14-F",
+     "why": "$439.98. 450 rated nits, matte 1920 × 1200 panel and HDMI fallback for shoppers specifically needing a lid-mounted extender."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0CPGQR617",
+    "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-14-inch-matte-portable-monitor-for-sunny-cafes",
+   "notes": "The S14-F’s 450-nit claim is a maker rating. An independent test would be needed to rank it ahead of the Dell for actual reflections and sustained brightness.",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-14-inch-matte-portable-monitor-for-sunny-cafes"
+   }
+  },
+  {
+   "id": "three-added-under-600",
+   "ptype": "numbered",
+   "order": "O-101",
+   "shape": "",
+   "question": "Which laptop screen extender adds three screens for under $600?",
+   "axes": {
+    "screens": "3",
+    "price": "<600"
+   },
+   "why": "This cap separates three-added-screen workstations from cheaper products marketed as triple because they count the laptop screen.",
+   "sources": [
+    "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation",
+    "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender",
+    "https://www.fopomonitor.com/products/fopo-s980-triple-laptop-screen-extender",
+    "https://www.macworld.com/article/2836233/best-portable-monitors-for-mac.html"
+   ],
+   "asked": "The supplied chats ask whether three added screens are needed, and the existing Dealectric under-$600 comparison drew five visits and two clicks.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING Z3",
+     "why": "$429.99. Three 15.3-inch 1920 × 1200 panels at the lowest store price of these three. Driver and at least 30 W external PD required."
+    },
+    {
+     "product": "FOPO S788",
+     "why": "$499.99. Three larger 16-inch 1920 × 1200 panels with a driver and external power."
+    },
+    {
+     "product": "FOPO S980",
+     "why": "$599.99. Three 15.3-inch 1920 × 1200 panels. Confirm current OS support with FOPO."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation",
+    "fopo-s788-16-inch-triple-laptop-screen-extender",
+    "fopo-s980-15-3-inch-triple-laptop-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-triple-laptop-screen-extender-under-600",
+   "notes": "S780C 14-inch is a smaller $499.99 alternative. Verify the exact driver and platform before recommending it. https://www.fopomonitor.com/products/fopo-s788c-16-inch-triple-laptop-screen-extender",
+   "product": {},
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-triple-laptop-screen-extender-under-600"
+   }
+  },
+  {
+   "id": "anyking-p9-fhd",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the 15.6-inch 1080p fold-back laptop screen extender?",
+   "axes": {
+    "screens": "1",
+    "resolution": "1920 × 1080"
+   },
+   "why": "The P9 FHD is a distinct $119.99 configuration in the single-screen budget line.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design"
+   ],
+   "asked": "O-101 requests coverage of each purchasable ANYKING version. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 FHD",
+     "why": "The exact variant adds one 15.6-inch 1920 × 1080 screen at 60 Hz."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select FHD, variant 47601596301468. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P9 FHD",
+    "url": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+    "variant": "FHD, 47601596301468",
+    "price": "$119.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p9-qhd",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the 15.6-inch 1440p fold-back laptop screen extender?",
+   "axes": {
+    "screens": "1",
+    "resolution": "2560 × 1440"
+   },
+   "why": "The new QHD variant keeps the same size and 60 Hz refresh for $20 above FHD.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design",
+    "https://anyking.com/collections/all/products.json?limit=250"
+   ],
+   "asked": "O-101 requests exact variants, and QHD was a resolution choice in the supplied chats. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 QHD",
+     "why": "The exact variant adds one 2560 × 1440 panel for $139.99."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design?variant=49129237282972"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select QHD explicitly. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P9 QHD",
+    "url": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design?variant=49129237282972",
+    "variant": "QHD, 49129237282972",
+    "price": "$139.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design?variant=49129237282972",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p9-pro-fhd",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the foldable extender with two 15.6-inch 1080p screens and separate video inputs?",
+   "axes": {
+    "screens": "2",
+    "resolution": "1920 × 1080 per panel"
+   },
+   "why": "The FHD P9 Pro is $40 below the QHD version and uses the same two-direct-feed setup.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design"
+   ],
+   "asked": "O-101 requests separate records for the store’s FHD and QHD variants. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 Pro FHD",
+     "why": "$209.99 for two 1080p IPS screens, rated 330 nits per panel."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select FHD, variant 47601630675100. The P7 is the cheaper basic native-feed competitor. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P9 Pro FHD",
+    "url": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+    "variant": "FHD, 47601630675100",
+    "price": "$209.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p9-pro-qhd",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the foldable laptop screen extender with two 15.6-inch 1440p screens?",
+   "axes": {
+    "screens": "2",
+    "resolution": "2560 × 1440 per panel"
+   },
+   "why": "Two native 1440p panels now fit below the $300 budget tier.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design",
+    "https://anyking.com/collections/all/products.json?limit=250"
+   ],
+   "asked": "O-101 requests each purchasable version. The supplied chats identified sharper dual screens as a buying choice. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 Pro QHD",
+     "why": "$249.99 for two 2560 × 1440 panels with independent video feeds."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The store handle still contains FHD. Use the QHD variant. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P9 Pro QHD",
+    "url": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348",
+    "variant": "QHD, 49129237512348",
+    "price": "$249.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design?variant=49129237512348",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p9-ultra",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the two-screen 1080p extender that uses one USB cable and InstantView on a compatible Mac?",
+   "axes": {
+    "screens": "2",
+    "video": "single USB data link with driver"
+   },
+   "why": "The P9 Ultra has a distinct software-based host connection rather than the separately fed arrangement in the P9 Pro.",
+   "sources": [
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable"
+   ],
+   "asked": "O-101 requests this store model. The supplied chats ask whether one USB-C connection can run both screens. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P9 Ultra",
+     "why": "$249.99 for two 15.6-inch FHD screens, rated 330 nits each, using the required host software."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Discuss macOS Screen Recording permission and power separately. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P9 Ultra",
+    "url": "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "variant": "Default Title, 47601643651228",
+    "price": "$249.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p9-ultra-15-6-fhd-dual-screen-extender-single-cable",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p7",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the driver-free extender with two 15.6-inch 1080p screens under $200?",
+   "axes": {
+    "screens": "2",
+    "video": "two native feeds",
+    "price": "<200"
+   },
+   "why": "The $189.99 P7 qualifies with two direct feeds and keeps the price below the next driver-based variant.",
+   "sources": [
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops"
+   ],
+   "asked": "O-101 requests this store model. The supplied chats ask about driver restrictions. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P7",
+     "why": "Two 15.6-inch 1080p screens at $189.99, with 13–17.3-inch published laptop fit."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The laptop must support two independent external video streams. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P7",
+    "url": "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "variant": "Default Title, 47601449304220",
+    "price": "$189.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p7-15-6-dual-laptop-screen-extender-for-13-17-3-laptops",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-p7-pro",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the two-screen USB extender under $200 with a USB-A option?",
+   "axes": {
+    "screens": "2",
+    "video": "driver-based USB-C or powered USB-A",
+    "price": "<200"
+   },
+   "why": "The $199.99 P7 Pro can use a compatible USB data connection with an installed driver. Its USB-A path needs external power.",
+   "sources": [
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops"
+   ],
+   "asked": "O-101 requests this store model, and the one-port question has existing Dealectric coverage. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING P7 Pro",
+     "why": "Two 15.6-inch 1080p displays with one host connection and an included 15 W adapter."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Give the P7 Pro’s 280-nit rating and distinguish both the P7 and P9 Ultra. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "P7 Pro",
+    "url": "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+    "variant": "Default Title, 47601526603932",
+    "price": "$199.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-p7-pro-15-6-dual-screen-extender-13-17-3-laptops",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-s10-pro",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the clip-on extender with two 14-inch 1080p screens?",
+   "axes": {
+    "screens": "2",
+    "size": "14 in per panel",
+    "resolution": "1920 × 1080 per panel"
+   },
+   "why": "This new compact pair fits the supplied 14-inch host line and costs $259.99.",
+   "sources": [
+    "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+    "https://anyking.com/collections/all/products.json?limit=250"
+   ],
+   "asked": "O-101 requests the newly listed store model. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING S10 Pro",
+     "why": "Two 14-inch FHD displays for compatible 13–17.3-inch laptops."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The single-HDMI diagram uses a separate H5-T adapter, its driver and external power. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "S10 Pro",
+    "url": "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+    "variant": "Default Title, 47601681957020",
+    "price": "$259.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-s10-pro-14-fhd-dual-screen-extender-13-17-3-laptops",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-s12",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the freestanding extender that adds two 16-inch 1200p screens beside my laptop?",
+   "axes": {
+    "screens": "2",
+    "size": "16 in per panel",
+    "layout": "side-by-side freestanding"
+   },
+   "why": "This pair supports itself on a desk frame and requires two independent native display feeds in its direct setup.",
+   "sources": [
+    "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+    "https://anyking.com/pages/anyking-support?view=help-s12-extender"
+   ],
+   "asked": "O-101 requests coverage of this new store model. The supplied chats used freestanding and larger dual displays as shopping choices. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING S12",
+     "why": "$575.00 for dual 1920 × 1200 at 60 Hz and 350 rated nits."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The H5 adapter is separate. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "S12",
+    "url": "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+    "variant": "Default Title, 48899296133276",
+    "price": "$575.00",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-s12-16-inch-triple-screen-extender",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-s14-f",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the 14-inch matte 1200p laptop extender rated at 450 nits?",
+   "axes": {
+    "screens": "1",
+    "size": "14 in",
+    "nits": "450 rated"
+   },
+   "why": "The high maker rating, matte finish, lid mounting and HDMI fallback form a specific combination in the bright-room line.",
+   "sources": [
+    "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender"
+   ],
+   "asked": "O-101 requests this exact store model. Brightness was a buying split in the supplied chats. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING S14-F",
+     "why": "$439.98 for 1920 × 1200, a matte screen and a rated 1.87 lb weight."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The listing shows $439.98. State rated brightness and compare its attachment and HDMI features against cheaper freestanding alternatives. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "S14-F",
+    "url": "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender",
+    "variant": "Default Title, 48527608873116",
+    "price": "$439.98",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-s14-f-14-1200p-laptop-screen-extender",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-s15-plus",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the 15.6-inch 1080p monitor that stands above my laptop?",
+   "axes": {
+    "screens": "1",
+    "layout": "above laptop",
+    "size": "15.6 in"
+   },
+   "why": "The $129.99 S15 Plus is the budget choice in the covered above-laptop comparison.",
+   "sources": [
+    "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design"
+   ],
+   "asked": "O-101 requests this model, and the supplied above-laptop page drew three buy-link clicks. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING S15 Plus",
+     "why": "15.6-inch 1080p at 60 Hz with a rear stand and driver-free USB-C video or HDMI."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Measure lid height and clear desk depth. A laptop that fits by diagonal can still be too tall for the desired placement. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "S15 Plus",
+    "url": "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design",
+    "variant": "Default Title, 477?",
+    "price": "$129.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-m5",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the detachable 15.6-inch 1080p laptop screen with a portrait stand and optional layout software?",
+   "axes": {
+    "screens": "1",
+    "size": "15.6 in",
+    "layout": "detachable with stand"
+   },
+   "why": "The M5 earns a place in the detachable line as a single screen with a supplied stand and optional layout utility.",
+   "sources": [
+    "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design"
+   ],
+   "asked": "O-101 requests this store model, and the supplied chats offered detachable screens and independent stands. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING M5",
+     "why": "$179.98 for the detachable 15.6-inch FHD display and stand."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Separate the optional utility from native video setup. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "M5",
+    "url": "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design",
+    "variant": "Default Title, 47603082199196",
+    "price": "$179.98",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-m5-15-6-fhd-single-screen-extender-detachable-design",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "anyking-z3",
+   "ptype": "product",
+   "order": "O-101",
+   "shape": "",
+   "question": "How much is the folding workstation with three 15.3-inch 1200p screens?",
+   "axes": {
+    "screens": "3",
+    "size": "15.3 in per panel",
+    "resolution": "1920 × 1200 per panel"
+   },
+   "why": "The Z3 adds three external screens at $429.99 and leads the current under-$600 line on store price.",
+   "sources": [
+    "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation"
+   ],
+   "asked": "O-101 requests this model, and the supplied chats distinguish three added panels from two. https://anyking.com/collections/all",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANYKING Z3",
+     "why": "Three 1920 × 1200 panels, integrated stand, driver requirement and at least 30 W external PD."
+    }
+   ],
+   "ours": [
+    "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check supported OS and the power supply before giving setup advice. Store price only.",
+   "product": {
+    "brand": "ANYKING",
+    "name": "Z3",
+    "url": "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation",
+    "variant": "Default Title, 47603059687580",
+    "price": "$429.99",
+    "program": "awin:anyking"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-101, explore): own-code rule (Barry 12-29): ANYKING holds a working Dealectric-only code (DEALECTRIC10, DEALECTRIC101, 30%, 20%) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANYKING. List the ANYKING products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation",
+    "demand": null,
+    "value": 0.72,
+    "prior": 0.65,
+    "score": 1.404,
+    "order": "O-101"
+   }
+  },
+  {
+   "id": "arzopa-a1s-14-fhd",
+   "ptype": "product",
+   "shape": "",
+   "question": "How much is the 1.32 lb 14-inch 1080p portable monitor?",
+   "axes": {
+    "size": "14 in",
+    "weight": "1.32 lb"
+   },
+   "why": "The A1S places on the under-$100 and 14-inch travel lines.",
+   "sources": [
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor"
+   ],
+   "asked": "The supplied ChatGPT picks singled out this 14-inch ultralight and its weight. https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Arzopa A1S",
+     "why": "$69.99 for the available black 14-inch, 1080p, 1.32 lb version."
+    }
+   ],
+   "ours": [
+    "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use black. The gray variant was unavailable in the US product feed.",
+   "product": {
+    "brand": "Arzopa",
+    "name": "A1S",
+    "url": "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+    "variant": "Black, 67742488985763",
+    "price": "$69.99",
+    "program": "awin:arzopa"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+    "demand": null,
+    "value": 0.67,
+    "prior": 0.65,
+    "score": 0.436
+   }
+  },
+  {
+   "id": "arzopa-a3c-pro-oled",
+   "ptype": "product",
+   "shape": "",
+   "question": "How much is the 13.3-inch 1080p OLED portable monitor under $150?",
+   "axes": {
+    "size": "13.3 in",
+    "panel": "OLED",
+    "price": "<150"
+   },
+   "why": "The A3C Pro places on the OLED and under-$150 lines.",
+   "sources": [
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin"
+   ],
+   "asked": "OLED and the under-$150 tier were both choices in the supplied shopping chats. WIRED treats OLED panel quality as a distinct reason to buy. https://www.wired.com/story/best-portable-monitors/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Arzopa A3C Pro",
+     "why": "$139.99 for the 13.3-inch FHD OLED, rated at 1.1 lb."
+    }
+   ],
+   "ours": [
+    "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Attribute the brightness and color figures to Arzopa until independently measured.",
+   "product": {
+    "brand": "Arzopa",
+    "name": "A3C Pro",
+    "url": "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+    "variant": "Default Title, 47302341001379",
+    "price": "$139.99",
+    "program": "awin:arzopa"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin",
+    "demand": null,
+    "value": 0.67,
+    "prior": 0.65,
+    "score": 0.436
+   }
+  },
+  {
+   "id": "fopo-t05",
+   "ptype": "product",
+   "shape": "",
+   "question": "How much is the folding portable monitor with two 16-inch 2560 × 1600 screens?",
+   "axes": {
+    "layout": "stacked foldable",
+    "screens": "2",
+    "resolution": "2560 × 1600 per panel"
+   },
+   "why": "FOPO’s new T05 is the sharpest version of its foldable family and places in the freestanding two-screen line.",
+   "sources": [
+    "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor",
+    "https://www.fopomonitor.com/collections/all/products.json?limit=250"
+   ],
+   "asked": "Tom’s Hardware has a tested dual 16-inch 1600p pick, and the supplied chats ask for freestanding stacked screens. https://www.tomshardware.com/monitors/portable-monitors/jsaux-flipgo-dual-screen-portable-monitor-review",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOPO T05",
+     "why": "$359.99 for two 16-inch 2560 × 1600 panels at 60 Hz in a 1.55 kg unit."
+    }
+   ],
+   "ours": [
+    "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor?variant=63642714603890"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The default product selection is the cheaper T01. The exact T05 variant is available in the product feed. Verify how the store’s purchase controls render before publishing.",
+   "product": {
+    "brand": "FOPO",
+    "name": "T05",
+    "url": "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor?variant=63642714603890",
+    "variant": "T05, 63642714603890",
+    "price": "$359.99",
+    "program": "awin:fopo"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor?variant=63642714603890",
+    "demand": null,
+    "value": 2.15,
+    "prior": 0.65,
+    "score": 1.397
    }
   },
   {
    "id": "fopo-s780-14",
    "ptype": "product",
-   "question": "FOPO S780 14-inch triple laptop screen extender",
+   "shape": "",
+   "question": "How much is the compact 14-inch 1200p laptop extender for a three-screen workspace?",
    "axes": {
-    "screens": "3",
-    "size": "14"
+    "size": "14 in",
+    "resolution": "1920 × 1200 per added screen"
    },
-   "why": "A partner triple at 14 inches with 1920×1200 panels.",
+   "why": "The 14-inch S780 Pro is still selectable at $499.99, which preserves the earlier product line.",
    "sources": [
-    "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender"
+    "https://www.fopomonitor.com/products/fopo-triple-screen-extender",
+    "https://www.fopomonitor.com/products/fopo-s788c-16-inch-triple-laptop-screen-extender"
    ],
-   "asked": "Google: 'best laptop screen extender for travel' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+laptop+screen+extender+)",
+   "asked": "The earlier Dealectric map marked the line built. The current FOPO collection still distinguishes the S780 Pro from the separate S780C. https://www.fopomonitor.com/",
    "hunch": false,
    "top3": [
     {
-     "product": "FOPO S780",
-     "why": "3× 14-inch 1920×1200; $459.99, $414 with code"
+     "product": "FOPO S780 Pro 14-inch",
+     "why": "The exact 14-inch 1920 × 1200 selection is $499.99."
     }
    ],
    "ours": [
-    "fopo-s780-14-inch-triple-laptop-screen-extender"
+    "https://www.fopomonitor.com/products/fopo-triple-screen-extender"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Built.",
+   "notes": "Carry forward as a built line. The brief supplied no record slug. Reconcile it before scheduling a page, and keep the distinct three-added-screen S780C separate.",
    "product": {
     "brand": "FOPO",
-    "name": "S780 14-inch Triple Laptop Screen Extender",
-    "url": "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender",
-    "variant": "14-inch",
-    "price": "$459.99",
+    "name": "S780 Pro 14-inch",
+    "url": "https://www.fopomonitor.com/products/fopo-triple-screen-extender",
+    "variant": "14-inch — 1920 × 1200, 62712053662066",
+    "price": "$499.99",
     "program": "awin:fopo"
    },
    "status": "built",
@@ -1648,86 +2774,123 @@
  ],
  "news": [
   {
-   "date": "2026-12-04",
-   "what": "Kotaku: Amazon cut the Lenovo L15 (15.6-inch 1080p, 65 W pass-through, portrait-capable stand) to $120 from $190, its lowest price. Amazon shows $119.99 today.",
-   "source": "https://kotaku.com/amazon-drops-lenovo-l15-portable-monitor-to-its-lowest-price-making-a-brand-new-one-just-10-more-than-a-used-one-2001003439",
-   "effect": "under-150 (enters the top three), built-in-stand"
+   "date": "2026-12-15",
+   "what": "ANYKING’s US catalog published the S10 Pro and S12 listings. The former pairs two 14-inch 1080p screens at $259.99. The latter pairs two 16-inch 1200p screens in a freestanding frame at $575.00.",
+   "source": "https://anyking.com/collections/all/products.json?limit=250",
+   "effect": "Adds a compact alternative on two-panels-14-inch-laptop and a no-clip alternative on dual-16-inch-extender."
   },
   {
-   "date": "2026-12-08",
-   "what": "The ASUS ZenScreen OLED MQ16FC is $279 on Amazon, against the $199.00 the 12-01 map read. OLED under $200 is now only the AOC 16T40D at $199.99.",
-   "source": "https://www.amazon.com/dp/B0G31WC68M",
-   "effect": "panel breakpoint; oled, under-200, under-300"
+   "date": "2026-12-18",
+   "what": "Paulo Vargas published a Digital Trends review of the espresso Lite 15 and tested one-cable video and power on three computers. His Pixel 8a setup needed extra monitor power.",
+   "source": "https://www.digitaltrends.com/home-theater/espresso-lite-15-review/",
+   "effect": "Adds direct evidence about the stand and host power on stacked-above-laptop."
   },
   {
-   "date": "2026-12-08",
-   "what": "Arzopa Z1RC (2560×1600) is $126.99 at Arzopa, down from $149.99 on 12-01. The Z3FC is $141.99, up from $132.98.",
-   "source": "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
-   "effect": "under-150, 16in-2560x1600 (the Z1RC now undercuts our Fold 16 QHD by $41)"
+   "date": "2026-12-20",
+   "what": "FOPO’s US catalog published the V6 Pro listing. The $459.99 pair accepts one compatible USB-C host port or the included dual USB-A cable, with a driver.",
+   "source": "https://www.fopomonitor.com/collections/all/products.json?limit=250",
+   "effect": "Adds a driver-based contender on two-screens-one-usb-c. It enters above the three picks on price."
   },
   {
-   "date": "2026-12-08",
-   "what": "Touch is $139.99 at Arzopa (A1T), well below the $299.99–$323.99 floor the 12-01 map gave. The ViewSonic TD1656-2K rose to $379.93 from $323.99.",
-   "source": "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor",
-   "effect": "touch breakpoint; touchscreen"
+   "date": "2026-12-28",
+   "what": "FOPO’s US catalog published the T01, T03 and T05 family at $299.99, $329.99 and $359.99. The two 16-inch versions offer 1200p and 1600p per panel respectively.",
+   "source": "https://www.fopomonitor.com/collections/all/products.json?limit=250",
+   "effect": "T05 ranks second on dual-screen-freestanding and earns its own product line."
   },
   {
-   "date": "2026-11-23",
-   "what": "KYY announced the X90K (two added screens) and X90P (three added screens) 18.5-inch laptop screen extenders. Both need the KYY driver; the X90P has 1920×1080 IPS panels and an included 45 W adapter. They are due on Amazon US in December; no price was given.",
-   "source": "https://www.prnewswire.com/news-releases/kyy-unveils-18-5-inch-laptop-screen-extenders-with-two-or-three-displays-302947978.html",
-   "effect": "/best-18-inch-laptop-screen-extender (FOPO S999 at $990 gets an Amazon rival); video axis"
+   "date": "2026-12-29",
+   "what": "FOPO’s US catalog published the $299.99 S688PRO listing, with two 14-inch 1920 × 1200 panels. Its product handle says S680 while the product title says S688PRO.",
+   "source": "https://www.fopomonitor.com/collections/all/products.json?limit=250",
+   "effect": "Adds a candidate on two-panels-14-inch-laptop. Retain the confirmed S7 pick until the new model’s connection and fit details are reconciled."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "ANYKING’s US catalog created the P9 QHD and P9 Pro QHD variants at $139.99 and $249.99. The new configurations use 2560 × 1440 per panel.",
+   "source": "https://anyking.com/collections/all/products.json?limit=250",
+   "effect": "Changes the picks on single-extender-under-150, extender-two-under-300 and two-screens-no-driver."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "FOPO lists the standalone S788 at $499.99. The supplied December 30 record showed $599.99.",
+   "source": "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender",
+   "effect": "Refreshes the price and ranking on three-added-under-600. This is the date the change was observed."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "The exact AOC 16T40D listing is $179.99 at Amazon and Best Buy. The earlier map carried $199.99 at Amazon.",
+   "source": "https://www.amazon.com/dp/B0H814RGHQ",
+   "effect": "Improves its position on oled and under-200. This is the date the change was observed."
   }
  ],
  "pages_to_fix": [
   {
-   "page": "best-16-inch-portable-monitor-2560x1600",
-   "why": "If the Fold 16 QHD leads, it no longer wins. The Arzopa Z1RC has the same resolution for $126.99 against $167.99. Lead with the Duex Float 2 Pro (120 Hz, 350 nits) and rank the Fold 16 QHD below the Z1RC."
-  },
-  {
-   "page": "best-portable-monitor-120hz-or-higher-refresh-rate",
-   "why": "Add the Upperizon 16-inch 2560×1600 at 144 Hz ($169.98) and the Arzopa Z3FC (180 Hz, $141.99, not linkable on Amazon at $169.99) above our Float 2 Pro, which places third."
-  },
-  {
-   "page": "best-triple-laptop-screen-extender-under-400",
-   "why": "$400 is not a searched tier (Google completes extender price tiers only at $100 and $200). Neither partner triple fits: the Trio 3 Pro is $407.99 and the FOPO S780 is $414 with code."
-  },
-  {
-   "page": "best-single-screen-laptop-extender-under-250",
-   "why": "$250 is not a searched tier and no reviewer draws a line there. Fold the page into the under-$200 extender page, whose tier Google does complete."
+   "page": "best-portable-monitor-above-laptop-screen",
+   "why": "Add the $129.99 ANYKING S15 Plus as the supported budget choice below the $247.99 Float 2 Pro. https://anyking.com/products/anyking-s15-plus-15-6-fhd-single-screen-extender-above-laptop-design"
   },
   {
    "page": "best-laptop-screen-extender-under-150",
-   "why": "$150 is a searched tier for portable monitors but not for extenders (Google completes 'best laptop screen extender under' with $100 and $200 only). Retarget it to 'best portable monitor under $150' (line under-150), which has today's prices to fill it."
+   "why": "The $139.99 QHD P9 variant now wins for native sharpness within the cap, and the $119.99 FHD variant is a distinct cheaper option. https://anyking.com/products/anyking-p9-15-6-single-screen-extender-fold-back-design"
   },
   {
-   "page": "lightest-laptop-screen-extender-under-2-lb",
-   "why": "No reviewer or rule draws a line at 2 lb; Wired and PCMag only quote weights. It did draw 2 buy clicks, so keep it, but reframe the figure as weight relative to the laptop, not a 2 lb cut."
+   "page": "best-laptop-screen-extender-under-300",
+   "why": "The new $249.99 QHD P9 Pro changes the top native-feed two-screen recommendation for this budget. https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design"
   },
   {
-   "page": "best-18-inch-laptop-screen-extender",
-   "why": "KYY's 18.5-inch X90K/X90P (driver required) are due on Amazon US in December. Add them when they are listed with a price."
+   "page": "best-laptop-screen-extender-without-drivers",
+   "why": "Add the P9 Pro QHD as the sharper driver-free pick on hosts that can supply two native feeds. https://anyking.com/products/anyking-p9-pro-15-6-fhd-dual-screen-extender-foldable-design"
+  },
+  {
+   "page": "best-triple-laptop-screen-extender-under-600",
+   "why": "For three added panels, rank the $429.99 Z3 and update the standalone S788 to $499.99. Say explicitly how many screens the laptop gains. https://anyking.com/products/anyking-z3-15-3-triple-screen-extender-integrated-workstation and https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender"
+  },
+  {
+   "page": "best-triple-screen-laptop-extender-for-macbook-air",
+   "why": "Update Mobile Pixels availability language. The current Trio 3 Pro page shows Add to cart at $407.99. It gives no January shipment promise in the visible purchase section. https://www.mobilepixels.us/products/trio"
+  },
+  {
+   "page": "best-dual-screen-portable-monitor-two-screens",
+   "why": "Add the FOPO T05 at $359.99 for two 16-inch 1600p panels and state its driver requirement. Keep the premium ASUS and budget E1 options tied to their host requirements. https://www.fopomonitor.com/products/fopo-foldable-dual-screen-portable-monitor"
+  },
+  {
+   "page": "which-portable-monitors-have-oled-screens",
+   "why": "The $139.99 Arzopa A3C Pro changes the lowest verified OLED price in this map and gives Dealectric a partner option. https://www.arzopa.com/products/arzopa-a3c-pro-13-3-oled-portable-monitor-400-nit-bright-ultra-thin"
+  },
+  {
+   "page": "1200p-portable-monitor-two-hour-meeting-full-brightness",
+   "why": "Two hours is a scenario length with no sourced market breakpoint. The reviewed maker pages describe different brightness and input conditions. Use the specific runtime question within battery coverage when matching evidence exists. https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-go-mb16awp/ and https://uperfect.com/products/battery-portable-monitor-15-6-touch-screen?variant=41063103725640"
+  },
+  {
+   "page": "portable-monitor-built-in-battery-four-hours-hdmi-gaming",
+   "why": "Four hours at high brightness over HDMI could not be established as a buying breakpoint from the maker runtime figures. ASUS cites around 3.5 hours over wired HDMI for the MB16AWP, and UPERFECT gives a 3–4-hour range for GR156BF without matching conditions. https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-go-mb16awp/ and https://uperfect.com/products/battery-portable-monitor-15-6-touch-screen?variant=41063103725640"
   }
  ],
  "unsourced": [
-  "Lenovo's own US price for the ThinkVision M14t Gen2: the guessed lenovo.com product URL served a laptop listing, so the 15% Amazon check is open.",
-  "Dell's own US price for the P1425: not read.",
-  "Upperizon's own US store price: storecheck on upperizon.com returned nothing.",
-  "Tom's Hardware best portable monitors: 403 direct and through r.jina.ai.",
-  "NexiGo NG17FGQ (300 Hz) Amazon listing: the search returned only NexiGo's 144 Hz model.",
-  "Amazon listings for the Arzopa A1T, Z1C and E1: not checked.",
-  "espresso Pro 15 current price: Amazon search returned only the Pro 17 ($799) and the Lite 15 ($249).",
-  "ViewSonic VG1457 and LG gram +view 16 current prices: not read (only PCMag's $337.04 for the VG1457).",
-  "Elecrow's own US price for the CrowView Note 15.6.",
-  "A weight breakpoint any reviewer draws for portable monitors: none found in PCMag, Wired or RTINGS.",
-  "A second detachable-screen laptop extender besides the FOPO S9G.",
-  "Any hands-on portable monitor review from PCMag, RTINGS, Wired or Tom's Hardware dated after 2026-12-01: none found. PCMag's guide was last updated 2026-11-24, RTINGS' 2026-09-18, and Wired's shows only its June 2026 publish date."
+  "O-101. The ANYKING US catalog yielded 13 uncovered sellable configurations across 11 listings, including the four P9 and P9 Pro resolution variants. The manual index contains additional historical models. There was no matching purchasable US listing in the opened collection and product feed for those extra manual entries. No record was proposed for them. https://anyking.com/pages/user-manual and https://anyking.com/collections/all/products.json?limit=250",
+  "O-101. No checkout price was sourced for the 13 uncovered configurations. The supplied DEALECTRIC10 and DEALECTRIC101 tests apply to the S13 and A6 records respectively, so their prices were not projected onto new variants.",
+  "I checked the AOC and ASUS US maker catalogs and the exact Amazon listings. I could read the Amazon new-offer price, but could not source a comparable maker-store US price for AOC 16T40D or ASUS MQ149CD. Those offers remain rival evidence under the 15% rule. https://www.amazon.com/dp/B0H814RGHQ and https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-duo-oled-mq149cd/ and https://www.amazon.com/dp/B0DHFR5Z7G",
+  "The HP 514pn Amazon buying box asked for a Business Account. I left out its automated price extraction and used the public HP US price. https://www.amazon.com/dp/B0GS7QLWJC and https://www.hp.com/us-en/shop/pdp/hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn",
+  "The S780 14-inch line was marked built in the supplied December 8 map without a record slug. FOPO’s store has separate S780 Pro and S780C listings. The precise record mapping remains to be reconciled. https://www.fopomonitor.com/products/fopo-triple-screen-extender and https://www.fopomonitor.com/products/fopo-s788c-16-inch-triple-laptop-screen-extender",
+  "Google US suggested under $50, but I did not verify a top three of exact new US listings at that price from the maker stores, store feeds and named sources checked. There is no new $50 line. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+monitor+under+",
+  "A standalone 1440p-at-120-Hz console line needs three exact, tested HDMI mode results. Sony documents the test, while maker pages and named reviews checked here gave panel and port specifications without three comparable console results. https://www.playstation.com/en-us/support/hardware/ps5-4k-resolution-guide/ and https://www.tomshardware.com/monitors/portable-monitors/arzopa-z3fc-16-1-inch-portable-monitor-review and https://www.arzopa.com/products/z2fc-120hz-portable-monitor",
+  "For the two full- or high-brightness battery questions, the exact runtime at the same brightness, volume, source and input could not be sourced from the US listings, manuals and named tests reviewed. https://uperfect.com/products/wireless-monitor and https://uperfect.com/products/battery-portable-monitor-15-6-touch-screen?variant=41063103725640 and https://www.wired.com/story/best-portable-monitors/",
+  "The new S688PRO’s Shopify title and price were readable, but its storefront used an S680 handle and the product page did not render in the web reader. I left model-specific driver and compatibility claims out of the rankings. https://www.fopomonitor.com/products/fopo-s680-14-inch-dual-laptop-screen-extender-1920-1200-ips",
+  "I searched dated product and review coverage, the CPSC recalls index, and the VESA DisplayPort site for category-changing recalls or standards changes after December 8. No qualifying change was sourced. https://www.cpsc.gov/Recalls and https://www.displayport.org/displayport-over-usb-c/"
  ],
  "_meta": {
-  "model": "claude-opus-5-5",
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
   "effort": "high",
-  "turns": 72,
-  "cost_usd_list": 2.5707319
+  "turns": null,
+  "cost_usd_list": null
  },
- "built": "2026-12-08",
- "name": "portable monitors and laptop screen extenders"
+ "built": "2027-01-01",
+ "name": "portable monitors and laptop screen extenders",
+ "programs": [
+  "awin:anyking",
+  "awin:arzopa",
+  "awin:fopo",
+  "awin:ingnok",
+  "cj:mobilepixels",
+  "impact:uperfect"
+ ]
 }

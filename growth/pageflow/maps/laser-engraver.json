@@ -1,0 +1,1883 @@
+{
+ "cluster": "laser-engraver",
+ "summary": "Shoppers start with the material and the result they want, then use enclosure class, usable work area and total setup cost to narrow the field (https://3dprinting.com/laser-engravers/best-laser-engravers/, https://www.tomshardware.com/best-picks/best-laser-cutters-and-engravers). The Aliencell E1 adds a $499.99 enclosed 10W option with LightBurn, and LightBurn 2.2.02 adds official support for all three Falcon A1C modules (https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter, https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281). The Falcon T1C and LaserPecker U1 expand the portable infrared and desktop UV choices on preorder, respectively, and all sources cited in this map were read on 2027-01-01 unless a field explicitly gives another date (https://www.crealityfalcon.com/products/creality-falcon-t1c-5-5w-ir-15w-diode-compact-dual-laser, https://us.laserpecker.net/products/laserpecker-u1-uv-laser-engraver).",
+ "axes": [
+  {
+   "id": "material",
+   "label": "Material and what the laser needs to do to it",
+   "kind": "fit",
+   "unit": "",
+   "rank": 1,
+   "why": "Denise Bertacchi and Anj Bryant at Tom's Hardware separate diode, CO₂, fiber and UV picks by the work each does. Material and laser type each came up in all six supplied shopper chats.",
+   "sources": [
+    "https://www.tomshardware.com/best-picks/best-laser-cutters-and-engravers",
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Cut clear acrylic",
+     "why": "Clear sheet moves the shopper from a conventional blue diode to a CO₂ cutter. A diode's opaque-acrylic rating does not transfer to clear sheet.",
+     "source": "https://3dprinting.com/laser-engravers/best-laser-engravers/"
+    },
+    {
+     "value": "Mark bare metal versus remove metal",
+     "why": "A small 1064 nm IR module is useful for surface marking. Depth, relief and thin-metal cutting warrant their own fiber comparisons and tests.",
+     "source": "https://www.tomshardware.com/maker-stem/laserpecker-lp5-review"
+    },
+    {
+     "value": "Engrave inside clear crystal",
+     "why": "Subsurface work requires a machine and optics specified for internal engraving. Surface marking on glass is a separate capability.",
+     "source": "https://www.xtool.com/products/xtool-f2-ultra-uv-5w-uv-laser-engraver"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "label": "Enclosure class and a workable path for fumes",
+   "kind": "feature",
+   "unit": "",
+   "rank": 2,
+   "why": "Alastair Jennings prioritizes a full enclosure. Illinois Research Safety and CU Boulder treat beam containment and fume extraction as separate requirements. Each came up in four of the six supplied chats.",
+   "sources": [
+    "https://www.techradar.com/pro/xtool-m2-laser-cutter-and-engraver-review",
+    "https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters",
+    "https://www.colorado.edu/ehs/laboratory-research-safety/laser-safety/laser-cutters",
+    "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments"
+   ],
+   "breakpoints": [
+    {
+     "value": "Class 1 as sold",
+     "why": "A complete interlocked configuration limits access to the beam. An optional enclosure, a partial shield or a different model number can change the classification of the setup being priced.",
+     "source": "https://support.xtool.com/article/1366"
+    },
+    {
+     "value": "Outdoor exhaust or compatible filtration",
+     "why": "The installation needs a dedicated exhaust path or suitable filtration for the machine and materials. The optical enclosure class does not establish fume containment.",
+     "source": "https://www.colorado.edu/ehs/laboratory-research-safety/laser-safety/laser-cutters"
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "label": "Machine price and cost to start using it",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "3DPrinting.com prices the machine and discusses the cost of the working setup separately. The supplied chats repeatedly offered $300, $500 and $3,000 breakpoints.",
+   "sources": [
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://www.reddit.com/r/lasercutting/comments/1p4f7a1/",
+    "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+    "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter"
+   ],
+   "breakpoints": [
+    {
+     "value": "Under $300",
+     "why": "A shopper explicitly asked for a closed-frame machine near $300. The current tier includes compact enclosed machines with appreciably different bed sizes, optics and positioning tools.",
+     "source": "https://www.reddit.com/r/lasercutting/comments/1p4f7a1/"
+    },
+    {
+     "value": "Under $500",
+     "why": "The $466 Falcon A1 and $499 M2 bring enclosed 10W diode cutting with camera positioning into the same price tier.",
+     "source": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+    },
+    {
+     "value": "Under $3,000",
+     "why": "The $2,999 P2S just fits the cap for buyers who need a wide desktop CO₂ bed. The machine budget leaves a separate question about extraction and accessories.",
+     "source": "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter"
+    }
+   ]
+  },
+  {
+   "id": "watts",
+   "label": "Optical power of each installed laser",
+   "kind": "number",
+   "unit": "W",
+   "rank": 4,
+   "why": "Bertacchi and Bryant separate hobby diodes, stronger wood cutters and fiber machines for metal. The supplied chats repeatedly split blue diodes at 5–10W, 20W and 40W.",
+   "sources": [
+    "https://www.tomshardware.com/best-picks/best-laser-cutters-and-engravers",
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://www.reddit.com/r/Laserengraving/comments/1knl1lr/"
+   ],
+   "breakpoints": [
+    {
+     "value": "5–10W blue diode",
+     "why": "This is the first-machine tier for engraving and light cutting. The current store choices include both compact gift machines and full-size camera-equipped models.",
+     "source": "https://3dprinting.com/laser-engravers/best-laser-engravers/"
+    },
+    {
+     "value": "20W blue diode",
+     "why": "This is the next optical module tier on shared platforms such as the M2 and LX2, for buyers who expect to cut more often.",
+     "source": "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter"
+    },
+    {
+     "value": "40W blue diode",
+     "why": "This is a dedicated heavier-cutting tier. Alastair Jennings cut 20 mm basswood in multiple passes on the 40W LX2. That result establishes the pass-count distinction buyers need.",
+     "source": "https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review"
+    },
+    {
+     "value": "30W fiber",
+     "why": "A shopper explicitly compared 20W, 30W and 50W for metal work. The 30W tier has several conventional fiber options below $2,000.",
+     "source": "https://www.reddit.com/r/Laserengraving/comments/1knl1lr/"
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "label": "Largest workpiece or pattern that fits in one setup",
+   "kind": "number",
+   "unit": "mm",
+   "rank": 5,
+   "why": "3DPrinting.com separates the compact A1C from larger enclosed cutters. Jennings uses the 500 × 305 mm LX2 bed to distinguish it from compact galvos and discusses the optional conveyor separately.",
+   "sources": [
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "150 × 150 mm",
+     "why": "This is the A1C's active engraving limit. A design larger than either dimension needs another machine or multiple placements.",
+     "source": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera"
+    },
+    {
+     "value": "305 × 305 mm",
+     "why": "A nominal 12-inch square becomes a one-placement job on the E1. A wider bed such as the Vista can still miss this fit on its shorter side.",
+     "source": "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter"
+    },
+    {
+     "value": "500 mm active width",
+     "why": "A 500 mm sign or sheet needs this much travel in at least one direction before allowing for fixtures and edge clearance. Bed dimensions and pass-through capacity are separate.",
+     "source": "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter"
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "label": "LightBurn support and positioning workflow",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "A shopper comparing the M2 and Falcon A1 brought up LightBurn. Jennings uses camera placement and setup in his M2 evaluation, and LightBurn's December release changed the A1C comparison.",
+   "sources": [
+    "https://www.reddit.com/r/Laserengraving/comments/1yeslem/trying_to_choose_my_first_laser_xtool_m2_or/",
+    "https://www.techradar.com/pro/xtool-m2-laser-cutter-and-engraver-review",
+    "https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281",
+    "https://support.xtool.com/article/3324"
+   ],
+   "breakpoints": [
+    {
+     "value": "LightBurn 2.2.02 on the Falcon A1C",
+     "why": "The developer explicitly added support for the 5W, 10W and 1.2W IR modules. Older forum reports predate that release.",
+     "source": "https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281"
+    },
+    {
+     "value": "Built-in camera placement",
+     "why": "A camera helps align designs to pieces already on the bed. Verify which software exposes the camera and whether a camera is included in the priced variant.",
+     "source": "https://www.techradar.com/pro/xtool-m2-laser-cutter-and-engraver-review"
+    }
+   ]
+  }
+ ],
+ "rules": "Researchers start with the material and the intended result. Surface marking, relief engraving, through-cutting and subsurface crystal engraving require separate evidence. For wood or acrylic cuts, record the exact stock, thickness, pass count, air assist and settings from a named test. A successful cut establishes a result for that setup. Optical output belongs to the installed head. Record its wavelength and power separately from electrical draw or the wattage of a second head. Compare usable travel on both axes, then check object height with the tray, rotary or riser installed. Treat advertised galvo scan speed and gantry travel speed as different measurements. Use the maker's manual and exact bundle to establish laser class, lid interlocks and included extraction. Price the machine and required accessories separately, including replacement filters where applicable. For LightBurn, check the developer's release notes and test the camera, focus and rotary controls individually. Price the exact in-stock US variant and date the read. Sources for these checks include https://www.tomshardware.com/best-picks/best-laser-cutters-and-engravers, https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters and https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281.",
+ "field": [
+  {
+   "product": "Creality Falcon A1C 5W AI Camera",
+   "brand": "Creality",
+   "ours": "creality-falcon-a1c",
+   "link": "program",
+   "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+   "price": "$299.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Wood, paper and other compatible craft stock",
+    "watts": "5W blue diode",
+    "bed": "150 × 150 mm",
+    "safety": "Class 1 enclosure",
+    "control": "AI camera and autofocus. LightBurn 2.2.02 support per https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281"
+   },
+   "tested_by": [
+    "Alastair Jennings used the A1C with the 10W head for small projects, including wood and paper. Those results belong to the 10W setup. https://www.techradar.com/pro/creality-falcon-a1c-laser-engraver-review"
+   ]
+  },
+  {
+   "product": "Carverall A1 Pro 12W",
+   "brand": "Carverall",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+   "price": "$289.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "12W blue diode in US-plug Standard Set",
+    "bed": "110 × 110 mm",
+    "safety": "Class 1 enclosed design in Carverall's product data",
+    "control": "Camera included. LightBurn listed by Carverall"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LONGER Ray5 miniS 2.5W",
+   "brand": "LONGER",
+   "ours": "longer-ray5-minis",
+   "link": "program",
+   "url": "https://www.longer.net/products/longer-ray5-minis-laser-engraver",
+   "price": "$129.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "2.5W blue diode, Basic",
+    "bed": "130 × 140 mm",
+    "safety": "Class 1 per LONGER"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "xTool M2 10W Standalone",
+   "brand": "xTool",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?variant=49565373661423",
+   "price": "$499.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode",
+    "bed": "426 × 320 mm",
+    "safety": "Class 1",
+    "control": "Dual cameras and autofocus in xTool Studio. xTool's FAQ excludes LightBurn at https://support.xtool.com/article/3324"
+   },
+   "tested_by": [
+    "Alastair Jennings used the M2 for several months and tested the camera-assisted workflow and outputs with the 10W module. https://www.techradar.com/pro/xtool-m2-laser-cutter-and-engraver-review"
+   ]
+  },
+  {
+   "product": "Creality Falcon A1 10W",
+   "brand": "Creality",
+   "ours": "creality-falcon-a1-10w",
+   "link": "program",
+   "url": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+   "price": "$466.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode",
+    "bed": "381 × 305 mm",
+    "safety": "Class 1 enclosure",
+    "control": "Built-in camera and LightBurn support"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WeCreat Vista 10W",
+   "brand": "WeCreat",
+   "ours": "wecreat-vista-10w",
+   "link": "program",
+   "url": "https://wecreat.com/products/wecreat-vista-the-better-crafter-laser",
+   "price": "$490.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode, Basic Pack White",
+    "bed": "16.3 × 11.4 in",
+    "safety": "Class 1 enclosure",
+    "control": "Lid camera"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aliencell E1 10W",
+   "brand": "Aliencell",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+   "price": "$499.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode, machine only",
+    "bed": "305 × 305 mm",
+    "safety": "Class 1 enclosure",
+    "control": "Camera, built-in air assist and maker-listed LightBurn 2.2 or later"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Creality CR-Falcon 10W",
+   "brand": "Creality",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+   "price": "$184.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode",
+    "bed": "400 × 415 mm",
+    "safety": "Open frame, Class 4 per https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "control": "LightBurn and manual focus"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Carverall K15 Pro 12W",
+   "brand": "Carverall",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.carverall.com/products/k15-pro-laser-engraver",
+   "price": "$193.19",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "12W blue diode, US plug, bare machine",
+    "bed": "300 × 200 mm",
+    "safety": "Open base configuration, separate enclosure bundle",
+    "control": "LightBurn listed by Carverall"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LONGER Ray5 10W",
+   "brand": "LONGER",
+   "ours": "longer-ray5-10w",
+   "link": "program",
+   "url": "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w",
+   "price": "$239.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "10W blue diode, Basic Set",
+    "bed": "400 × 400 mm stock",
+    "safety": "Open frame"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aliencell X1 Lite 40W",
+   "brand": "Aliencell",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+   "price": "$1,199.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "40W blue diode with Air Assist Pro",
+    "bed": "610 × 465 mm for this head",
+    "safety": "Class 1 per Aliencell"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LaserPecker LX2 40W",
+   "brand": "LaserPecker",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+   "price": "$1,849.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "40W blue diode, Standard Bundle without 2W IR",
+    "bed": "500 × 305 mm",
+    "safety": "Class 1 per LaserPecker",
+    "control": "12MP positioning camera. LaserPecker Design Space and LightBurn"
+   },
+   "tested_by": [
+    "Alastair Jennings cut 20 mm basswood in multiple passes using air assist and tested the 40W diode and optional 2W IR heads. https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review"
+   ]
+  },
+  {
+   "product": "WeCreat Vision Pro 45W",
+   "brand": "WeCreat",
+   "ours": "wecreat-vision-pro-45w",
+   "link": "program",
+   "url": "https://wecreat.com/products/wecreat-vision-pro",
+   "price": "$1,850.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "watts": "45W blue diode, Basic Pack",
+    "bed": "500 × 320 mm with auto-lifting enclosure advertised up to 140 mm",
+    "control": "Built-in camera and autofocus"
+   },
+   "tested_by": [
+    "Andrew Sink ran identical test swatches on birch and walnut plywood and documented different engraving responses. https://www.tomshardware.com/maker-stem/wecreat-vision-pro-45-watt-review"
+   ]
+  },
+  {
+   "product": "Carverall C1 45W CO₂",
+   "brand": "Carverall",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.carverall.com/products/carverall-c1-laser-engraver",
+   "price": "$1,688.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Clear acrylic cutting",
+    "watts": "45W CO₂, 110V",
+    "bed": "640 × 350 mm",
+    "control": "CutLabX and LightBurn listed by Carverall"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "xTool P2S 55W",
+   "brand": "xTool",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
+   "price": "$2,999.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Clear acrylic cutting",
+    "watts": "55W CO₂, P2S Standalone",
+    "bed": "600 × 305 mm",
+    "control": "Dual 16MP cameras and autofocus"
+   },
+   "tested_by": [
+    "The Gadgeteer tested the P2S as a dedicated cutter and engraver. https://the-gadgeteer.com/2025/01/05/xtool-p2s-55w-desktop-co2-laser-cutter-review-a-laser-cutting-and-engraving-dream-machine/"
+   ]
+  },
+  {
+   "product": "OMTech Polar Lite 55W",
+   "brand": "OMTech",
+   "ours": "",
+   "link": "none",
+   "url": "https://omtechlaser.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
+   "price": "$2,199.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Clear acrylic cutting",
+    "watts": "55W CO₂, Machine Only",
+    "bed": "500 × 300 mm",
+    "control": "Camera, autofocus and LightBurn"
+   },
+   "tested_by": [
+    "Kathleen Chapman cut 6 mm clear acrylic in two passes in her final test at 70% power. https://the-gadgeteer.com/2025/08/25/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter-review/"
+   ]
+  },
+  {
+   "product": "Carverall Z12 30W MAX",
+   "brand": "Carverall",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+   "price": "$1,580.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal marking and engraving",
+    "watts": "30W standard MAX fiber, 110V",
+    "bed": "Up to 200 × 200 mm depending on lens",
+    "control": "Electric Z lift with red-light focusing assistance. EZCAD and LightBurn listed"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ComMarker B4 30W",
+   "brand": "ComMarker",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.commarker.com/products/b4-fiber-laser-engraver",
+   "price": "$1,599.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal marking and engraving",
+    "watts": "30W standard fiber, 110V, without rotary"
+   },
+   "tested_by": [
+    "Alastair Jennings evaluated the B4 platform for fast, accurate short production runs. https://www.techradar.com/pro/best-laser-engravers-in-year"
+   ]
+  },
+  {
+   "product": "ComMarker B6 30W",
+   "brand": "ComMarker",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.commarker.com/products/b6-metal-fiber-laser-engraver",
+   "price": "$1,799.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal marking and engraving",
+    "watts": "30W standard fiber, B6 Basic Bundle"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "xTool F2",
+   "brand": "xTool",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+   "price": "$1,299.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Wood engraving and bare-metal marking",
+    "watts": "15W blue diode + 5W IR, Standalone",
+    "bed": "115 × 115 mm",
+    "control": "Camera positioning and autofocus",
+    "safety": "Class 4 per https://3dprinting.com/laser-engravers/best-laser-engravers/"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WeCreat Lumos 10W + 3W IR",
+   "brand": "WeCreat",
+   "ours": "wecreat-lumos-10w-diode-ir",
+   "link": "program",
+   "url": "https://wecreat.com/products/wecreat-lumos",
+   "price": "$990.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Wood engraving and bare-metal marking",
+    "watts": "10W blue diode + 3W IR, Essential",
+    "bed": "116 × 116 mm",
+    "control": "50MP camera and autofocus"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LaserPecker LP4",
+   "brand": "LaserPecker",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353",
+   "price": "$1,149.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Wood engraving and bare-metal marking",
+    "watts": "10W blue diode + 2W IR, Standard Bundle",
+    "bed": "160 × 120 mm",
+    "safety": "Class 4 in the tested configuration",
+    "control": "Adjustable head and LightBurn"
+   },
+   "tested_by": [
+    "Denise Bertacchi tested metal and wood and documented gaps in the standard protective shield. https://www.tomshardware.com/reviews/laserpecker-lp4-review"
+   ]
+  },
+  {
+   "product": "xTool F1 Ultra",
+   "brand": "xTool",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+   "price": "$2,399.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal engraving and wood engraving",
+    "watts": "20W fiber + 20W blue diode, Standalone",
+    "bed": "220 × 220 mm",
+    "safety": "Separate Class 1 and Class 4 model numbers at https://support.xtool.com/article/1366"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LaserPecker LP5",
+   "brand": "LaserPecker",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+   "price": "$2,499.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal engraving, thin-metal cutting and wood engraving",
+    "watts": "20W fiber + 20W blue diode, Standard Bundle",
+    "bed": "160 × 120 mm oval or 100 × 100 mm square",
+    "safety": "Separate Class 1 safety enclosure. The enclosure also adds the camera"
+   },
+   "tested_by": [
+    "Denise Bertacchi cut 0.007-inch painted aluminum card in one pass in under a minute and reported about four hours for the supplied coin-relief job. https://www.tomshardware.com/maker-stem/laserpecker-lp5-review"
+   ]
+  },
+  {
+   "product": "WeCreat Lumos Flex",
+   "brand": "WeCreat",
+   "ours": "wecreat-lumos-flex",
+   "link": "program",
+   "url": "https://wecreat.com/products/wecreat-lumos-flex-15w-fiber-diode-dual-laser-engraver",
+   "price": "$1,790.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "material": "Bare-metal engraving and wood engraving",
+    "watts": "15W fiber + 15W blue diode, Essential",
+    "bed": "116 × 116 mm",
+    "control": "50MP camera and autofocus"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "class1-under-300",
+   "ptype": "numbered",
+   "order": "O-135",
+   "shape": "",
+   "question": "What's the best enclosed laser engraver under $300 for small crafts?",
+   "axes": {
+    "budget": "<$300 machine only",
+    "safety": "Class 1 enclosed configuration"
+   },
+   "why": "At this budget, buyers can choose a factory enclosure, but give up the working area of a full-size craft laser. The picks prioritize usable area, positioning and price for gifts and tags.",
+   "sources": [
+    "https://www.reddit.com/r/lasercutting/comments/1p4f7a1/",
+    "https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters",
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+    "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+    "https://www.longer.net/products/longer-ray5-minis-laser-engraver"
+   ],
+   "asked": "A shopper asked for a closed-frame engraver around $300. The supplied chats also offered an under-$300 starter tier. https://www.reddit.com/r/lasercutting/comments/1p4f7a1/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality Falcon A1C 5W AI Camera",
+     "why": "$299, 150 × 150 mm, camera and autofocus. Best fit here for mixed small crafts and easier placement."
+    },
+    {
+     "product": "Carverall A1 Pro 12W",
+     "why": "$289, camera and a stronger 12W diode for suitable thin stock. The 110 × 110 mm bed limits project size."
+    },
+    {
+     "product": "LONGER Ray5 miniS 2.5W",
+     "why": "$129.99, 130 × 140 mm and the lowest entry cost. Best suited to shoppers starting with engraving."
+    }
+   ],
+   "ours": [
+    "creality-falcon-a1c",
+    "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+    "longer-ray5-minis"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the $299 5W camera model. Creality's 10W camera selection is $399. Carverall's exact US-plug Standard Set resolved as available in its variant feed. Recheck live availability before publication because the rendered package selector also exposes sold-out copy.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "creality-falcon-a1c, https://www.carverall.com/products/carverall-a1pro-laser-engraver, longer-ray5-minis",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 0.74,
+    "score": 3.33,
+    "order": "O-135"
+   },
+   "status": "building",
+   "run": "2027-01-01-pf-13"
+  },
+  {
+   "id": "10w-enclosed-under-500",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What's the best enclosed 10W laser engraver under $500?",
+   "axes": {
+    "watts": "10W blue diode",
+    "budget": "<$500 machine only",
+    "safety": "Enclosed"
+   },
+   "why": "At $500 there are several full-size camera-equipped options. The practical differences are sheet fit, focus and software, even when optical power is identical.",
+   "sources": [
+    "https://www.techradar.com/pro/xtool-m2-laser-cutter-and-engraver-review",
+    "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?variant=49565373661423",
+    "https://www.amazon.com/dp/B0GSVLTBH4",
+    "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+    "https://wecreat.com/products/wecreat-vista-the-better-crafter-laser",
+    "https://www.tomshardware.com/3d-printing/wecreat-vista-10-watt-review",
+    "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter"
+   ],
+   "asked": "A first-time buyer compared these two leading workflows directly. The supplied chats used $500 and an enclosed 10W diode as the beginner tier. https://www.reddit.com/r/Laserengraving/comments/1yeslem/trying_to_choose_my_first_laser_xtool_m2_or/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool M2 10W Standalone",
+     "why": "$499, 426 × 320 mm, two cameras and autofocus. Strongest placement and bed combination for a first-time user."
+    },
+    {
+     "product": "Creality Falcon A1 10W",
+     "why": "$466, 381 × 305 mm, built-in camera and LightBurn. The lowest machine price of the three."
+    },
+    {
+     "product": "WeCreat Vista 10W",
+     "why": "$490, 16.3 × 11.4 inches and a lid camera. The width is useful for long craft pieces within the shallower bed."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0GSVLTBH4",
+    "creality-falcon-a1-10w",
+    "wecreat-vista-10w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Amazon's exact 10W standalone ASIN returned $499 through amzcheck, equal to xTool US. The $499.99 E1 is the alternate for a 12-inch square or for LightBurn. The Vista's shorter dimension is 11.4 inches.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0GSVLTBH4, creality-falcon-a1-10w, wecreat-vista-10w",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 0.74,
+    "score": 1.11
+   }
+  },
+  {
+   "id": "open-diode-under-300",
+   "ptype": "numbered",
+   "order": "O-135",
+   "shape": "",
+   "question": "What's the best 10W or higher open-frame laser engraver under $300 for a workshop?",
+   "axes": {
+    "watts": "≥10W blue diode",
+    "budget": "<$300 machine only",
+    "safety": "Open frame in a controlled workspace"
+   },
+   "why": "The $300 tier buys substantially more work area in an open frame than in a factory-enclosed starter. Rank fit and machine price first for shoppers who already have a suitable workspace.",
+   "sources": [
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters",
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "https://www.carverall.com/products/k15-pro-laser-engraver",
+    "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w"
+   ],
+   "asked": "3DPrinting.com has a budget-workshop section for the CR-Falcon 10W, and the supplied chats separated cheap open frames, 10W starters and the under-$300 budget. https://3dprinting.com/laser-engravers/best-laser-engravers/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality CR-Falcon 10W",
+     "why": "$184 and 400 × 415 mm. Largest stock field and lowest machine price among these three."
+    },
+    {
+     "product": "LONGER Ray5 10W",
+     "why": "$239.99 for a 400 × 400 mm stock field. A larger surface than the K15 Pro for signs and batches."
+    },
+    {
+     "product": "Carverall K15 Pro 12W",
+     "why": "$193.19 for the 12W US-plug model. Useful for tighter benches and smaller 300 × 200 mm jobs."
+    }
+   ],
+   "ours": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "longer-ray5-10w",
+    "https://www.carverall.com/products/k15-pro-laser-engraver"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The K15 Pro's US 12W enclosure bundle is $257.59. Compare that bundle separately and verify the assembled configuration's class before applying an enclosure-class filter.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "longer-ray5-10w, https://www.carverall.com/products/k15-pro-laser-engraver",
+    "demand": 0.0,
+    "value": 0.85,
+    "prior": 0.74,
+    "score": 0.944,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "40w-500mm-wood",
+   "ptype": "numbered",
+   "order": "O-73",
+   "shape": "",
+   "question": "What's the best 40W or higher diode laser for a 500 mm-wide wood sign?",
+   "axes": {
+    "watts": "≥40W blue diode",
+    "bed": "≥500 mm active travel on one axis",
+    "material": "Wood"
+   },
+   "why": "The width is a physical fit threshold. Rank the usable bed, cutting evidence and price, with clearance for clamps and framing called out on machines with exactly 500 mm of travel.",
+   "sources": [
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://wiki.aliencell.com/docs/x1l-series/specifications/",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review",
+    "https://wecreat.com/products/wecreat-vision-pro",
+    "https://www.tomshardware.com/maker-stem/wecreat-vision-pro-45-watt-review"
+   ],
+   "asked": "The supplied chats raised maximum project dimensions and 40W for frequent wood cutting. A shopper asked about moving up from a small field to engrave large boards. The exact 500 mm crossover is a fit-based inference. https://www.reddit.com/r/Laserengraving/comments/qcxxog/",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Aliencell X1 Lite 40W",
+     "why": "$1,199.99, 610 × 465 mm. It gives a 500 mm design more placement room than the two 500 mm beds."
+    },
+    {
+     "product": "LaserPecker LX2 40W",
+     "why": "$1,849, 500 × 305 mm. Jennings documented a clean 20 mm basswood cut using multiple passes."
+    },
+    {
+     "product": "WeCreat Vision Pro 45W",
+     "why": "$1,850, 500 × 320 mm. Its auto-lifting enclosure is useful when the workpiece is tall."
+    }
+   ],
+   "ours": [
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "wecreat-vision-pro-45w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This is a width and workload decision. Keane's 8 mm single-pass test and Jennings's 20 mm multipass test answer separate questions. Recheck the Impact US destination for the LX2 before publication.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver, wecreat-vision-pro-45w",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 0.74,
+    "score": 2.331,
+    "order": "O-73"
+   },
+   "status": "building",
+   "run": "2027-01-01-pf-20"
+  },
+  {
+   "id": "clear-acrylic-500mm-under-3000",
+   "ptype": "numbered",
+   "order": "O-135",
+   "shape": "",
+   "question": "What's the best desktop laser cutter under $3,000 for 500 mm-wide clear acrylic?",
+   "axes": {
+    "budget": "<$3,000 machine only",
+    "bed": "≥500 mm active travel on one axis",
+    "material": "Through-cut clear acrylic"
+   },
+   "why": "Clear acrylic makes CO₂ the relevant class, and 500 mm of active travel eliminates compact CO₂ beds. These three give buyers a real choice among tested workflow, usable width and price.",
+   "sources": [
+    "https://www.reddit.com/r/lasercutting/comments/1ssje7g/",
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
+    "https://www.carverall.com/products/carverall-c1-laser-engraver",
+    "https://omtechlaser.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
+    "https://the-gadgeteer.com/2025/08/25/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter-review/"
+   ],
+   "asked": "A shopper asked for a desktop CO₂ machine for all colors of acrylic, including clear. The supplied chats offered $3,000 and asked for maximum project dimensions. https://www.reddit.com/r/lasercutting/comments/1ssje7g/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool P2S 55W",
+     "why": "$2,999, 600 × 305 mm, dual cameras and autofocus. Best documented wide-bed workflow of this group."
+    },
+    {
+     "product": "Carverall C1 45W CO₂",
+     "why": "$1,688, 640 × 350 mm. It has the widest maker-rated field and lowest price of the three. Its cutting performance still needs a comparable hands-on test."
+    },
+    {
+     "product": "OMTech Polar Lite 55W",
+     "why": "$2,199, 500 × 300 mm. Chapman demonstrated a two-pass cut on 6 mm clear acrylic. Allow for limited width margin on a full-size design."
+    }
+   ],
+   "ours": [
+    "https://www.carverall.com/products/carverall-c1-laser-engraver"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Use the C1 110V product listing. Carverall's comparison table agrees with the product page's 45W and 640 × 350 mm, while its FAQ lists 40W and 620 × 350 mm. Confirm the delivered configuration and cooling equipment before publication. https://www.carverall.com/pages/machine-comparison, https://www.carverall.com/pages/faqs",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.carverall.com/products/carverall-c1-laser-engraver",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.74,
+    "score": 0.444,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "30w-fiber-under-2000",
+   "ptype": "numbered",
+   "order": "O-135",
+   "shape": "",
+   "question": "What's the best 30W fiber laser engraver under $2,000 for bare metal?",
+   "axes": {
+    "watts": "30W standard fiber",
+    "budget": "<$2,000 machine only",
+    "material": "Bare-metal marking and engraving"
+   },
+   "why": "30W is a real step in the fiber product ladders shoppers compare for bare metal. The shortlist uses the standard 30W sources and prioritizes evidence, focusing workflow and base price.",
+   "sources": [
+    "https://www.reddit.com/r/Laserengraving/comments/1knl1lr/",
+    "https://www.techradar.com/pro/best-laser-engravers-in-year",
+    "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+    "https://store.commarker.com/products/b4-fiber-laser-engraver",
+    "https://store.commarker.com/products/b6-metal-fiber-laser-engraver"
+   ],
+   "asked": "A fiber shopper asked directly how to choose among 20W, 30W and 50W. The supplied chats also split entry and business budgets at $2,000. https://www.reddit.com/r/Laserengraving/comments/1knl1lr/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ComMarker B4 30W",
+     "why": "$1,599 for 110V without rotary. Jennings tested the B4 platform for accurate smaller production runs. His test does not establish a same-alloy depth ranking for these exact variants."
+    },
+    {
+     "product": "Carverall Z12 30W MAX",
+     "why": "$1,580 for 110V. Electric Z lift, red-light focus assistance and up to a 200 × 200 mm field with the appropriate lens."
+    },
+    {
+     "product": "ComMarker B6 30W",
+     "why": "$1,799 for the standard fiber Basic Bundle. An alternative with the same rated optical power, at a higher entry price."
+    }
+   ],
+   "ours": [
+    "https://www.carverall.com/products/z12-fiber-laser-engraving-machine"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The Z12 page name mentions MOPA. The $1,580 selection is the 30W MAX standard fiber. Its 110V 60W JPT MOPA selection is $2,850. Check the delivered lens, guarding and software controller for each quote.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.74,
+    "score": 0.444,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "portable-wood-and-bare-metal",
+   "ptype": "finder",
+   "order": "O-73",
+   "shape": "",
+   "question": "Which portable laser engravers can engrave wood and mark bare metal with two built-in lasers?",
+   "axes": {
+    "material": "Wood engraving and bare-metal marking",
+    "control": "Two installed heads in a portable galvo"
+   },
+   "why": "A built-in blue diode plus IR gives a mobile maker two material workflows without buying or swapping a module. Rank marking power, placement and useful field.",
+   "sources": [
+    "https://www.reddit.com/r/lasercutting/comments/1oz8uff/xtool_f2_vs_laser_pecker_lp4_vs_wecreat_lumos/",
+    "https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+    "https://wecreat.com/products/wecreat-lumos",
+    "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353",
+    "https://www.tomshardware.com/reviews/laserpecker-lp4-review"
+   ],
+   "asked": "A shopper directly compared these three products for this decision. https://www.reddit.com/r/lasercutting/comments/1oz8uff/xtool_f2_vs_laser_pecker_lp4_vs_wecreat_lumos/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool F2",
+     "why": "$1,299, 15W diode and 5W IR, with camera and autofocus. Highest optical power on both sources among the three shipping picks."
+    },
+    {
+     "product": "WeCreat Lumos 10W + 3W IR",
+     "why": "$990, 10W diode and 3W IR, with camera and autofocus. Lowest entry price of the three."
+    },
+    {
+     "product": "LaserPecker LP4",
+     "why": "$1,149, 10W diode and 2W IR. The 160 × 120 mm stock field and tilting head give it a distinct fit advantage on long tags or awkward objects."
+    }
+   ],
+   "ours": [
+    "wecreat-lumos-10w-diode-ir",
+    "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "For open or partially shielded configurations, establish a controlled work area and suitable extraction. The Falcon T1C US listing is a preorder as of the read date. The LaserPecker Global LP4 page restricts shipping to Australia, so use the US listing and verify the Impact destination.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "wecreat-lumos-10w-diode-ir",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 0.68,
+    "score": 2.448,
+    "order": "O-73"
+   },
+   "status": "building",
+   "run": "2027-01-01-pf-17"
+  },
+  {
+   "id": "dual-fiber-diode",
+   "ptype": "finder",
+   "order": "O-73",
+   "shape": "",
+   "question": "Which desktop laser engravers have both a fiber laser for bare metal and a diode for wood?",
+   "axes": {
+    "material": "Bare-metal engraving and wood engraving",
+    "control": "Fiber and blue diode built into one machine"
+   },
+   "why": "Shoppers who need actual metal engraving and organic-material work in the same small machine can compare installed fiber power and usable field. The 1064 nm wavelength alone does not establish the depth capability.",
+   "sources": [
+    "https://www.tomshardware.com/maker-stem/laserpecker-lp5-review",
+    "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+    "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+    "https://wecreat.com/products/wecreat-lumos-flex-15w-fiber-diode-dual-laser-engraver"
+   ],
+   "asked": "The supplied chats separated surface marking from engraving bare metal and wanted mixed-material machines. Bertacchi's LP5 review tests the dual-source format on both wood and metal. https://www.tomshardware.com/maker-stem/laserpecker-lp5-review",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool F1 Ultra",
+     "why": "$2,399, 20W fiber and 20W diode with a 220 × 220 mm stock field. Broadest field of these three compact models."
+    },
+    {
+     "product": "LaserPecker LP5",
+     "why": "$2,499, 20W fiber and 20W diode. Bertacchi demonstrated one-pass cutting of a 0.007-inch painted aluminum card and a separate coin-relief job. The stock field is smaller."
+    },
+    {
+     "product": "WeCreat Lumos Flex",
+     "why": "$1,790, 15W fiber and 15W diode with a 116 × 116 mm field. Lowest entry price of the three."
+    }
+   ],
+   "ours": [
+    "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+    "wecreat-lumos-flex"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Compare the LP5's $2,499 Standard Bundle with the $3,397 Safety Bundle when an interlocked enclosure and positioning camera are required. The F1 Ultra safety manual lists distinct Class 1 and Class 4 model numbers. https://support.xtool.com/article/1366",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "wecreat-lumos-flex",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 0.68,
+    "score": 2.448,
+    "order": "O-73"
+   },
+   "status": "building",
+   "run": "2027-01-01-pf-18"
+  },
+  {
+   "id": "lightburn-enclosed",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which enclosed desktop laser engravers work with LightBurn?",
+   "axes": {
+    "control": "Current LightBurn support",
+    "safety": "Factory-enclosed configurations"
+   },
+   "why": "Version 2.2.02 changed the A1C answer for all three heads. Rank the enclosed craft options on supported workflow, usable bed and entry price, and verify peripheral features by model.",
+   "sources": [
+    "https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281",
+    "https://support.xtool.com/article/3324",
+    "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+    "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera"
+   ],
+   "asked": "A buyer explicitly cited LightBurn when comparing the M2 and Falcon A1. The developer forum has a dedicated A1C support thread. https://www.reddit.com/r/Laserengraving/comments/1yeslem/trying_to_choose_my_first_laser_xtool_m2_or/, https://forum.lightburnsoftware.com/t/creality-falcon-a1c-support/192852",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality Falcon A1 10W",
+     "why": "$466, 381 × 305 mm and maker-listed LightBurn. Strongest large-bed starter for the price."
+    },
+    {
+     "product": "Aliencell E1 10W",
+     "why": "$499.99, 305 × 305 mm, built-in air assist and Aliencell-listed LightBurn 2.2 or later."
+    },
+    {
+     "product": "Creality Falcon A1C 5W AI Camera",
+     "why": "$299, 150 × 150 mm and explicitly supported by LightBurn 2.2.02. Lowest machine price in this shortlist."
+    }
+   ],
+   "ours": [
+    "creality-falcon-a1-10w",
+    "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+    "creality-falcon-a1c"
+   ],
+   "ours_rank": 1,
+   "covered_by": "which-laser-engravers-work-with-lightburn",
+   "notes": "Refresh the existing answer. Keep a capability matrix for connection, framing, camera overlay, autofocus and rotary. The xTool M2 FAQ expressly excludes LightBurn.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /which-laser-engravers-work-with-lightburn"
+   }
+  },
+  {
+   "id": "product-carverall-a1-pro",
+   "ptype": "product",
+   "order": "O-135",
+   "shape": "",
+   "question": "Is a $289 enclosed 12W laser engraver with a camera enough for small gifts?",
+   "axes": {
+    "watts": "12W blue diode",
+    "bed": "110 × 110 mm",
+    "budget": "$289"
+   },
+   "why": "The 110 × 110 mm active bed decides whether a compact camera-equipped 12W machine works for the intended gifts. The A1 Pro places second on the under-$300 enclosed line.",
+   "sources": [
+    "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+    "https://www.longer.net/products/longer-ray5-minis-laser-engraver",
+    "https://www.reddit.com/r/lasercutting/comments/1p4f7a1/"
+   ],
+   "asked": "The under-$300 closed-frame shopper thread supplies demand. O-135 supplies the partner coverage lead. https://www.reddit.com/r/lasercutting/comments/1p4f7a1/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality Falcon A1C 5W AI Camera",
+     "why": "$299 and a larger 150 × 150 mm field with autofocus."
+    },
+    {
+     "product": "Carverall A1 Pro 12W",
+     "why": "$289 with the 12W diode and camera included. Best fit for pieces that stay within 110 × 110 mm and benefit from the extra optical power."
+    },
+    {
+     "product": "LONGER Ray5 miniS 2.5W",
+     "why": "$129.99 for entry engraving at 130 × 140 mm."
+    }
+   ],
+   "ours": [
+    "creality-falcon-a1c",
+    "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+    "longer-ray5-minis"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Price the US-plug Standard Set. The 1W IR head is optional. Verify current stock and camera functions in LightBurn on the shipping kit.",
+   "product": {
+    "brand": "Carverall",
+    "name": "A1 Pro Mini Laser Engraver",
+    "url": "https://www.carverall.com/products/carverall-a1pro-laser-engraver",
+    "variant": "12W diode / US Plug / Standard Set",
+    "price": "$289.00",
+    "program": "awin:carverall"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "creality-falcon-a1c, https://www.carverall.com/products/carverall-a1pro-laser-engraver, longer-ray5-minis",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 3.42,
+    "order": "O-135"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-12",
+   "page": "carverall-a1-pro"
+  },
+  {
+   "id": "product-carverall-k15-pro",
+   "ptype": "product",
+   "order": "O-135",
+   "shape": "",
+   "question": "Is a $193 open-frame 12W laser engraver big enough for small wood signs?",
+   "axes": {
+    "watts": "12W blue diode",
+    "bed": "300 × 200 mm",
+    "budget": "$193.19"
+   },
+   "why": "This product trades bed area for a low price and a 12W head. It places third on the under-$300 workshop line.",
+   "sources": [
+    "https://www.carverall.com/products/k15-pro-laser-engraver",
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w",
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/"
+   ],
+   "asked": "The budget-workshop buying-guide section and the supplied 10W and under-$300 choices establish the comparison. O-135 supplies the coverage lead. https://3dprinting.com/laser-engravers/best-laser-engravers/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality CR-Falcon 10W",
+     "why": "$184 and 400 × 415 mm for wider signs and batches."
+    },
+    {
+     "product": "LONGER Ray5 10W",
+     "why": "$239.99 and 400 × 400 mm."
+    },
+    {
+     "product": "Carverall K15 Pro 12W",
+     "why": "$193.19 and 300 × 200 mm for a compact bench."
+    }
+   ],
+   "ours": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "longer-ray5-10w",
+    "https://www.carverall.com/products/k15-pro-laser-engraver"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Apply the 12W US-plug price. The $165.59 headline belongs to 7W. The selected $193.19 variant is the bare machine.",
+   "product": {
+    "brand": "Carverall",
+    "name": "K15 Pro Mini Portable Laser Engraver",
+    "url": "https://www.carverall.com/products/k15-pro-laser-engraver",
+    "variant": "K15Pro / 12W Diode Laser / US Plug",
+    "price": "$193.19",
+    "program": "awin:carverall"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "longer-ray5-10w, https://www.carverall.com/products/k15-pro-laser-engraver",
+    "demand": null,
+    "value": 0.85,
+    "prior": 0.38,
+    "score": 0.969,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "product-carverall-c1",
+   "ptype": "product",
+   "order": "O-135",
+   "shape": "",
+   "question": "Is a $1,688 desktop CO₂ laser a good buy for cutting wide clear acrylic sheets?",
+   "axes": {
+    "watts": "45W CO₂",
+    "bed": "640 × 350 mm",
+    "budget": "$1,688",
+    "material": "Clear acrylic"
+   },
+   "why": "The C1 places second on the wide clear-acrylic line because its 110V listing has the largest nominal bed and lowest price of the three, with less independent test evidence.",
+   "sources": [
+    "https://www.carverall.com/products/carverall-c1-laser-engraver",
+    "https://www.carverall.com/pages/machine-comparison",
+    "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
+    "https://omtechlaser.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
+    "https://www.reddit.com/r/lasercutting/comments/1ssje7g/"
+   ],
+   "asked": "A shopper specifically requested a desktop CO₂ cutter for clear and colored acrylic. O-135 asks for Carverall's current CO₂ coverage. https://www.reddit.com/r/lasercutting/comments/1ssje7g/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool P2S 55W",
+     "why": "$2,999, 600 × 305 mm and a dual-camera autofocus workflow."
+    },
+    {
+     "product": "Carverall C1 45W CO₂",
+     "why": "$1,688 and the product listing's 640 × 350 mm active field."
+    },
+    {
+     "product": "OMTech Polar Lite 55W",
+     "why": "$2,199, 500 × 300 mm and independently demonstrated 6 mm acrylic cutting."
+    }
+   ],
+   "ours": [
+    "https://www.carverall.com/products/carverall-c1-laser-engraver"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The current product listing and comparison table agree on 45W and 640 × 350 mm. The FAQ gives lower figures. Obtain written confirmation for the 110V package and check cooling and extraction costs. https://www.carverall.com/pages/faqs",
+   "product": {
+    "brand": "Carverall",
+    "name": "C1 CO₂ Laser Cutting Machine",
+    "url": "https://www.carverall.com/products/carverall-c1-laser-engraver",
+    "variant": "110V / 45W",
+    "price": "$1,688.00",
+    "program": "awin:carverall"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.carverall.com/products/carverall-c1-laser-engraver",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.38,
+    "score": 0.456,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "product-carverall-z12",
+   "ptype": "product",
+   "order": "O-135",
+   "shape": "",
+   "question": "What can a $1,580 30W fiber laser engrave on bare metal?",
+   "axes": {
+    "watts": "30W MAX fiber",
+    "budget": "$1,580",
+    "material": "Bare metal"
+   },
+   "why": "The Z12 places second on the 30W fiber price line. The exact selection determines the source, lens and controls available to the shopper.",
+   "sources": [
+    "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+    "https://store.commarker.com/products/b4-fiber-laser-engraver",
+    "https://store.commarker.com/products/b6-metal-fiber-laser-engraver",
+    "https://www.reddit.com/r/Laserengraving/comments/1knl1lr/"
+   ],
+   "asked": "A fiber shopper compared the 30W tier with 20W and 50W. O-135 asks for the fiber models that place. https://www.reddit.com/r/Laserengraving/comments/1knl1lr/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ComMarker B4 30W",
+     "why": "$1,599 with independent coverage of the B4 platform."
+    },
+    {
+     "product": "Carverall Z12 30W MAX",
+     "why": "$1,580 with electric height adjustment and red-light focus assistance."
+    },
+    {
+     "product": "ComMarker B6 30W",
+     "why": "$1,799 for the same nominal power in the standard-fiber B6 package."
+    }
+   ],
+   "ours": [
+    "https://www.carverall.com/products/z12-fiber-laser-engraving-machine"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Verify alloy, finish, lens and passes for any depth claim. Keep the 60W JPT MOPA and 50W 3D packages out of the 30W price and performance figures.",
+   "product": {
+    "brand": "Carverall",
+    "name": "Z12 Fiber Laser Engraver",
+    "url": "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+    "variant": "110V / 30W MAX standard fiber",
+    "price": "$1,580.00",
+    "program": "awin:carverall"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-135, explore): inbox 2027-01-01: joined program, 0 product records (approvals.py needs_records) Leads: Carverall. We joined Carverall on Awin (10-13%, carverall.com) but list none of its products. Look at the diode, CO2 and fiber laser engravers that store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.carverall.com/products/z12-fiber-laser-engraving-machine",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.38,
+    "score": 0.456,
+    "order": "O-135"
+   }
+  },
+  {
+   "id": "product-laserpecker-lx2",
+   "ptype": "product",
+   "order": "O-73",
+   "shape": "",
+   "question": "Is a 40W enclosed laser engraver with a 500 mm bed enough for wood signs?",
+   "axes": {
+    "watts": "40W diode",
+    "bed": "500 × 305 mm",
+    "material": "Wood"
+   },
+   "why": "The LX2 places second for a 500 mm-wide sign and has a named 40W test that reports its pass count.",
+   "sources": [
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review",
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://wecreat.com/products/wecreat-vision-pro",
+    "https://www.reddit.com/r/Laserengraving/comments/qcxxog/"
+   ],
+   "asked": "The large-board shopper thread and Jennings's hands-on coverage support the decision. O-73 supplies the coverage lead. https://www.reddit.com/r/Laserengraving/comments/qcxxog/",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Aliencell X1 Lite 40W",
+     "why": "$1,199.99 and 610 × 465 mm for more margin around the design."
+    },
+    {
+     "product": "LaserPecker LX2 40W",
+     "why": "$1,849 and 500 × 305 mm. Jennings documented 20 mm basswood in multiple passes."
+    },
+    {
+     "product": "WeCreat Vision Pro 45W",
+     "why": "$1,850 and 500 × 320 mm, with an auto-lifting enclosure."
+    }
+   ],
+   "ours": [
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "wecreat-vision-pro-45w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select 40W, No Add and Standard Bundle. The $1,399 entry variant is 20W. Verify the Impact destination for the US store before publication.",
+   "product": {
+    "brand": "LaserPecker",
+    "name": "LX2 Enclosed Laser Cutter & Engraver",
+    "url": "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "variant": "40W / No Add / Standard Bundle",
+    "price": "$1,849.00",
+    "program": "impact:laserpecker"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver, wecreat-vision-pro-45w",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 2.394,
+    "order": "O-73"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-19",
+   "page": "laserpecker-lx2-40w"
+  },
+  {
+   "id": "product-laserpecker-lp4",
+   "ptype": "product",
+   "order": "O-73",
+   "shape": "",
+   "question": "Is a portable 10W diode and 2W infrared laser enough for wood gifts and bare-metal tags?",
+   "axes": {
+    "watts": "10W diode + 2W IR",
+    "bed": "160 × 120 mm",
+    "material": "Wood engraving and bare-metal marking"
+   },
+   "why": "The LP4 places third on the portable dual-source line. Its stock field and adjustable head are the reasons to consider it against stronger IR alternatives.",
+   "sources": [
+    "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353",
+    "https://www.tomshardware.com/reviews/laserpecker-lp4-review",
+    "https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+    "https://wecreat.com/products/wecreat-lumos",
+    "https://www.reddit.com/r/lasercutting/comments/1oz8uff/xtool_f2_vs_laser_pecker_lp4_vs_wecreat_lumos/"
+   ],
+   "asked": "The portable comparison thread names the LP4 alongside the two alternatives. O-73 asks for US store coverage. https://www.reddit.com/r/lasercutting/comments/1oz8uff/xtool_f2_vs_laser_pecker_lp4_vs_wecreat_lumos/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool F2",
+     "why": "$1,299, 15W diode and 5W IR, with camera positioning."
+    },
+    {
+     "product": "WeCreat Lumos 10W + 3W IR",
+     "why": "$990, 10W diode and 3W IR, with autofocus."
+    },
+    {
+     "product": "LaserPecker LP4",
+     "why": "$1,149, 10W diode and 2W IR, with a 160 × 120 mm stock field."
+    }
+   ],
+   "ours": [
+    "wecreat-lumos-10w-diode-ir",
+    "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Use US Standard Bundle availability and price. The Australia-only notice is on the Global product page. Verify the Impact destination and the enclosure required for the intended setup. https://global.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser",
+   "product": {
+    "brand": "LaserPecker",
+    "name": "LP4 Portable Dual-Laser Engraver",
+    "url": "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser?variant=49512780333353",
+    "variant": "LP4 Standard Bundle",
+    "price": "$1,149.00",
+    "program": "impact:laserpecker"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "wecreat-lumos-10w-diode-ir",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 2.736,
+    "order": "O-73"
+   },
+   "status": "skipped:research",
+   "run": "2027-01-01-pf-15",
+   "reason": "The US LP4 Standard Bundle was in stock on 2027-01-01, but the approved Impact campaign did not open the US listing. Its working LP4 link opened the Global store, where LaserPecker listed the Standard Bundle for delivery to Australia only."
+  },
+  {
+   "id": "product-laserpecker-lp5",
+   "ptype": "product",
+   "order": "O-73",
+   "shape": "",
+   "question": "Can a desktop 20W fiber and 20W diode engraver do both metal relief and wood gifts?",
+   "axes": {
+    "watts": "20W fiber + 20W diode",
+    "material": "Metal relief and wood engraving"
+   },
+   "why": "The LP5 places second among dual fiber-and-diode models. Its independently demonstrated metal results support a focused product page with honest limits on bed size and setup.",
+   "sources": [
+    "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+    "https://www.tomshardware.com/maker-stem/laserpecker-lp5-review",
+    "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+    "https://wecreat.com/products/wecreat-lumos-flex-15w-fiber-diode-dual-laser-engraver"
+   ],
+   "asked": "The supplied chats separated shallow marking, deep engraving and mixed-material work. Bertacchi tested those capabilities on the LP5. https://www.tomshardware.com/maker-stem/laserpecker-lp5-review",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "xTool F1 Ultra",
+     "why": "$2,399, dual 20W heads and a 220 × 220 mm stock field."
+    },
+    {
+     "product": "LaserPecker LP5",
+     "why": "$2,499, dual 20W heads and a demonstrated coin-relief job. The base camera and enclosure requirements affect the setup price."
+    },
+    {
+     "product": "WeCreat Lumos Flex",
+     "why": "$1,790 for dual 15W heads and a 116 × 116 mm field."
+    }
+   ],
+   "ours": [
+    "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+    "wecreat-lumos-flex"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The $2,499 price is for the Standard Bundle. Price the $3,397 Safety Bundle separately. The optional enclosure contains the camera and is the Class 1 configuration described by the maker. Verify the Impact US destination.",
+   "product": {
+    "brand": "LaserPecker",
+    "name": "LP5 20W Fiber + 20W Diode Laser Engraver",
+    "url": "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver?variant=49512783675689",
+    "variant": "LP5 Standard Bundle",
+    "price": "$2,499.00",
+    "program": "impact:laserpecker"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-73, explore): inbox 2026-12-29: linked 12-28, 0 LaserPecker records (needs_records) Leads: LaserPecker. We hold LaserPecker on Impact (global.laserpecker.net) but list none of its products. Look at the engravers that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "wecreat-lumos-flex",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 2.736,
+    "order": "O-73"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-16",
+   "page": "laserpecker-lp5-20w-fiber-diode"
+  },
+  {
+   "id": "product-aliencell-e1",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a $500 enclosed 10W laser engraver with LightBurn and a 12-inch square bed a good starter?",
+   "axes": {
+    "watts": "10W diode",
+    "bed": "305 × 305 mm",
+    "budget": "$499.99",
+    "control": "LightBurn"
+   },
+   "why": "The E1 places second in the enclosed LightBurn comparison. A square 12-inch project, an interlocked enclosure and the preferred software all fit in the base configuration according to Aliencell.",
+   "sources": [
+    "https://shop.aliencell.com/blogs/news/meet-aliencell-e1",
+    "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+    "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+    "https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281"
+   ],
+   "asked": "Buyers explicitly weighed LightBurn when choosing a first enclosed diode. The maker introduced the E1 in November. https://www.reddit.com/r/Laserengraving/comments/1yeslem/trying_to_choose_my_first_laser_xtool_m2_or/, https://shop.aliencell.com/blogs/news/meet-aliencell-e1",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality Falcon A1 10W",
+     "why": "$466 and a wider 381 × 305 mm field with LightBurn support."
+    },
+    {
+     "product": "Aliencell E1 10W",
+     "why": "$499.99 and 305 × 305 mm with built-in air assist and maker-listed LightBurn compatibility."
+    },
+    {
+     "product": "Creality Falcon A1C 5W AI Camera",
+     "why": "$299 and confirmed LightBurn 2.2.02 support for smaller 150 × 150 mm projects."
+    }
+   ],
+   "ours": [
+    "creality-falcon-a1-10w",
+    "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+    "creality-falcon-a1c"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check which camera functions are exposed in LightBurn and which are specific to Aliencell Space. The base price excludes the rotary.",
+   "product": {
+    "brand": "Aliencell",
+    "name": "E1 Diode Laser Cutter and Engraver",
+    "url": "https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter",
+    "variant": "10W / E1 laser engraver only",
+    "price": "$499.99",
+    "program": "awin:aliencell"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "creality-falcon-a1-10w, https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter, creality-falcon-a1c",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 1.14
+   }
+  },
+  {
+   "id": "product-aliencell-x1-lite-40w",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a 40W enclosed laser with a 610 mm bed a good buy for wide wood signs?",
+   "axes": {
+    "watts": "40W diode",
+    "bed": "610 × 465 mm",
+    "material": "Wood"
+   },
+   "why": "The 40W X1 Lite wins the wide wood-sign line on fit and machine price. Its configuration has enough nominal travel to accommodate a 500 mm design with placement margin.",
+   "sources": [
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://wiki.aliencell.com/docs/x1l-series/specifications/",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "https://wecreat.com/products/wecreat-vision-pro",
+    "https://www.reddit.com/r/Laserengraving/comments/qcxxog/"
+   ],
+   "asked": "The wide-workpiece shopper thread supports the fit question. The exact model and width crossover follow from the maker's configuration table. https://www.reddit.com/r/Laserengraving/comments/qcxxog/",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Aliencell X1 Lite 40W",
+     "why": "$1,199.99 and 610 × 465 mm."
+    },
+    {
+     "product": "LaserPecker LX2 40W",
+     "why": "$1,849 and 500 × 305 mm, with an independently tested 40W head."
+    },
+    {
+     "product": "WeCreat Vision Pro 45W",
+     "why": "$1,850 and 500 × 320 mm, with an auto-lifting enclosure."
+    }
+   ],
+   "ours": [
+    "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "https://us.laserpecker.net/products/laserpecker-lx2-laser-cutter",
+    "wecreat-vision-pro-45w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Aliencell gives 595 × 455 mm for the 60W version. Preserve the 40W bed and price on this product record. Use a named cutting test before assigning a thickness limit.",
+   "product": {
+    "brand": "Aliencell",
+    "name": "X1 Lite Diode Laser Cutter and Engraver",
+    "url": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver",
+    "variant": "40W / X1 Lite & Air Assist Pro",
+    "price": "$1,199.99",
+    "program": "awin:aliencell"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://shop.aliencell.com/products/aliencell-x1-lite-diode-laser-engraver, wecreat-vision-pro-45w",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.38,
+    "score": 0.798
+   }
+  },
+  {
+   "id": "product-creality-cr-falcon-10w",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a $184 open-frame 10W laser with a 400 mm bed a good workshop starter?",
+   "axes": {
+    "watts": "10W diode",
+    "bed": "400 × 415 mm",
+    "budget": "$184"
+   },
+   "why": "The CR-Falcon wins the open-frame workshop line on stock bed and price. The cost of containing the beam and handling fumes is part of the purchase decision.",
+   "sources": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "https://www.carverall.com/products/k15-pro-laser-engraver",
+    "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w",
+    "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+    "https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters"
+   ],
+   "asked": "3DPrinting.com names the CR-Falcon 10W as its budget pick for a workshop, and the supplied chats split open-frame workshop machines from enclosed starters. https://3dprinting.com/laser-engravers/best-laser-engravers/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality CR-Falcon 10W",
+     "why": "$184, 400 × 415 mm."
+    },
+    {
+     "product": "LONGER Ray5 10W",
+     "why": "$239.99, 400 × 400 mm."
+    },
+    {
+     "product": "Carverall K15 Pro 12W",
+     "why": "$193.19, 300 × 200 mm."
+    }
+   ],
+   "ours": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "longer-ray5-10w",
+    "https://www.carverall.com/products/k15-pro-laser-engraver"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Creality's official US laser store is now CrealityFalcon. Verify the CJ deep link against the migrated product page. https://store.creality.com/blogs/news/creality-store-laser-engraver-category-migration-to-creality-falcon",
+   "product": {
+    "brand": "Creality",
+    "name": "Falcon 10W CR-Laser Engraver and Cutter",
+    "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "variant": "10W standard machine",
+    "price": "$184.00",
+    "program": "cj:creality"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "longer-ray5-10w, https://www.carverall.com/products/k15-pro-laser-engraver",
+    "demand": null,
+    "value": 0.85,
+    "prior": 0.38,
+    "score": 0.323
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-28",
+   "what": "Tinker Signal documented LaserPecker's U1 reservation and launch listings. The current US store lists 5W at $3,999 and 10W at $5,999 as preorders, with current estimated US shipping at the end of January and February 2027, respectively.",
+   "source": "https://www.tinkersignal.com/upcoming-printers/",
+   "effect": "Adds a future UV internal-crystal and glass-processing candidate for O-73. Use current shipping estimates from https://us.laserpecker.net/products/laserpecker-u1-uv-laser-engraver."
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Alastair Jennings updated TechRadar's tested buying guide, including the ComMarker B4 for small production runs and the xTool X1 for mixed work.",
+   "source": "https://www.techradar.com/pro/best-laser-engravers-in-year",
+   "effect": "Supports the B4 as a rival on the 30W fiber line. Platform testing should stay separate from exact 30W variant performance."
+  },
+  {
+   "date": "2026-12-17",
+   "what": "3DPrinting.com reviewed the category and identified the enclosed LONGER Ray7S as its budget full-size alternative and the CR-Falcon 10W as its open-frame budget pick.",
+   "source": "https://3dprinting.com/laser-engravers/best-laser-engravers/",
+   "effect": "The $184 CR-Falcon leads the open-frame line. The Ray7S is a lead for a separate power or fit question. The $319.99 entry configuration is 7.5W, and its 20W configuration is $589.99 at https://www.longer.net/products/longer-ray7s-class-1-laser-engraver."
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Paul Hatton published a hands-on Falcon T1C review after trying wood, metal and stone.",
+   "source": "https://www.creativebloq.com/reviews/i-engraved-wood-metal-and-stone-with-the-creality-falcon-t1c-its-one-of-the-most-accurate-engravers-ive-used",
+   "effect": "The 15W diode plus 5.5W IR T1C is a challenger for the portable dual-source line. Creality US still labels it a preorder at https://www.crealityfalcon.com/products/creality-falcon-t1c-5-5w-ir-15w-diode-compact-dual-laser."
+  },
+  {
+   "date": "2026-12-01",
+   "what": "LightBurn 2.2.02 added Falcon A1C support for 5W blue, 10W blue and 1.2W IR, alongside camera and F-series improvements for supported xTool devices.",
+   "source": "https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281",
+   "effect": "The A1C now places on the existing LightBurn line. The M2 remains excluded by its own FAQ at https://support.xtool.com/article/3324."
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Aliencell introduced the E1, now listed in a $499.99 10W machine-only configuration with a 305 × 305 mm bed, Class 1 enclosure and maker-listed LightBurn support.",
+   "source": "https://shop.aliencell.com/blogs/news/meet-aliencell-e1",
+   "effect": "Adds a full-square alternative at the under-$500 cutoff and a top-three option on the enclosed LightBurn line. https://shop.aliencell.com/products/aliencell-e1-smart-laser-engraver-cutter"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "The official US Falcon A1C AI Camera listing shows $299 for 5W and $399 for 10W. The December 17 guide recorded $269 and $339 for those camera variants.",
+   "source": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+   "effect": "The 5W camera model now fits the under-$300 line by $1 at the displayed US store price. Prior check: https://3dprinting.com/laser-engravers/best-laser-engravers/."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "which-laser-engravers-work-with-lightburn",
+   "why": "Replace any present-tense claim that the A1C lacks official support with the December 1 LightBurn 2.2.02 support list. Retain the older report as dated context and verify camera, focus and rotary separately. Keep the M2's explicit exclusion. https://forum.lightburnsoftware.com/t/lightburn-2-2-02-patch-release/194281, https://forum.lightburnsoftware.com/t/creality-falcon-a1c-support/192852, https://support.xtool.com/article/3324"
+  },
+  {
+   "page": "how-thick-wood-can-40w-laser-cut-one-pass",
+   "why": "Keep the 40W and single-pass question. Attribute 8 mm to Phillip Keane's Snapmaker Artisan Premium test and treat it as a result for that setup. The 5.2 mm basswood test used specified settings, while the LX2's 20 mm example took multiple passes. The sources support individual observations rather than a category-wide maximum. https://3dprinting.com/reviews/snapmaker-artisan-premium-3-in-1-combo/, https://3dprintingindustry.com/news/review-can-one-machine-do-it-all-snapmaker-artisan-premium-3d-printer-cnc-laser-242053/, https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review"
+  }
+ ],
+ "unsourced": [
+  "Exact US autocomplete completions for “best desktop laser engraver …”. Google, Bing and DuckDuckGo suggestion endpoints did not return readable results through the available browser tool. Demand evidence in the lines comes from the supplied chats, opened shopper threads and buying-guide sections. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20desktop%20laser%20engraver, https://api.bing.com/osjson.aspx?query=best%20desktop%20laser%20engraver, https://duckduckgo.com/ac/?q=best%20desktop%20laser%20engraver&type=list",
+  "O-73. Three shipping LaserPecker models place. The U1 is a preorder and the LP1 Plus, LP2 and LP2 Plus did not place on a sourced question in this map. The Global store directs US visitors to a separate storefront, and the public US affiliate page advertises Awin. The brief establishes Dealectric's Impact approval, but US destination attribution could not be verified from public pages. https://global.laserpecker.net/, https://us.laserpecker.net/, https://us.laserpecker.net/pages/affiliate-program, https://us.laserpecker.net/products/laserpecker-u1-uv-laser-engraver",
+  "O-135. Four Carverall variants place. The X1 Pro's exact US-plug variant was sold out in its store data. The Xmax and UV models were checked, but the available evidence did not establish another winning question. A comparable independent C1 clear-acrylic test and Z12 bare-metal depth test were sought in maker support and review coverage. The C1's 110V listing and comparison table agree, but delivered tube power and usable area warrant clarification because the FAQ gives different figures. https://www.carverall.com/collections/laser-machines, https://www.carverall.com/products/x1pro-laser-engraver, https://www.carverall.com/products/carverall-xmax-laser-engraver, https://www.carverall.com/products/uv-laser-engraver-g2, https://www.carverall.com/products/carverall-c1-laser-engraver, https://www.carverall.com/products/z12-fiber-laser-engraving-machine, https://www.carverall.com/pages/faqs",
+  "Other partner-store coverage checked. TwoTrees' TTS-20 Pro was $399 in its bare US selection and its TS2 20W was $499. LONGER's Ray7S had separate 7.5W, 15W, 20W and 40W selections. WeCreat's $3,699 Lumos Ultra base option was 6W UV only. These did not earn an additional ranked line. https://twotrees3d.com/products/tts-20-20w-laser-engraver-machine, https://twotrees3d.com/products/twotrees-ts2-20w-laser-engraver, https://www.longer.net/products/longer-ray7s-class-1-laser-engraver, https://wecreat.com/products/lumos-ultra-6w-uv-60w-100w-mopa-laser-engraver",
+  "Amazon eligibility beyond the xTool M2 10W. Searches for exact xTool F1 Ultra, F2, P2S, OMTech Polar Lite and ComMarker variants returned no usable ASIN and current offer pair through amzcheck. Their field prices are maker US prices and they carry no Amazon rank credit. https://www.amazon.com/dp/B0GSVLTBH4",
+  "Single-pass 40W wood rankings and a purifier-only comparison. Independent tests used different stock and pass counts, and the reviewed purifier sources did not supply comparable filtration outcomes across the shortlisted setups. https://3dprinting.com/reviews/snapmaker-artisan-premium-3-in-1-combo/, https://3dprintingindustry.com/news/review-can-one-machine-do-it-all-snapmaker-artisan-premium-3d-printer-cnc-laser-242053/, https://www.techradar.com/pro/laserpecker-lx2-laser-cutter-and-engraver-review, https://drs.illinois.edu/Page/SafetyLibrary/LaserCutters",
+  "A US desktop-engraver recall or product-classification change in the 60-day window that changes a ranked line. Searched CPSC and FDA notices and checked the IEC product-classification listing. The IEC 60825 series bundle dated 2026 was published in July, outside this window. https://www.cpsc.gov/Recalls, https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments, https://webstore.iec.ch/en/publication/3587, https://webstore.iec.ch/en/publication/62424"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ },
+ "built": "2027-01-01",
+ "name": "desktop laser engravers",
+ "programs": [
+  "awin:aliencell",
+  "awin:carverall",
+  "awin:longer",
+  "awin:twotrees",
+  "awin:wecreat",
+  "cj:creality",
+  "impact:laserpecker"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that the Plus5's bed, which QIDI's US store calls \"Even-Heating\", measured up to 8.6 °C off its 60 °C setpoint and up to 17 °C off at 90 °C in China-Gadgets' test, while the same tester found a maximum of 3.4 °C at 60 °C on the Plus4, which costs $50 less at QIDI US ($649 against $699 before any code, read 2026-12-31).",
+ "standout": 2,
+ "standout_why": "New and useful, but it does not answer the code or price question, so it is a 2 and not a 3. Compared against: QIDI's US Plus5 listing, read through the store data only (\"120°C Even-Heating Heatbed\", no measured figure in the text returned); QIDI's Christmas and Black Friday sale pages and the Plus5 Reserve page (prices, codes and maker specs only); and Dealhack (codes only). Limits: the full Plus5 product page returned HTTP 429 on every try, both 3druck deal pages returned HTTP 403, and the body of Tom's Hardware's best-printers page was cut off. I could not confirm that those four pages lack test figures. The gap sentence rests on the pages I could read.",
+ "decides": "It does not change the code or price answer. It tells the shopper what the money buys. For PLA and general large parts, Smartzone rated the Plus5 very reliable and called its 6 °C bed spread acceptable. For large, flat ASA or ABS parts, bed evenness is the thing to check: China-Gadgets says uneven heat most likely caused its warping on a large ASA print. The Plus4 is the cheaper QIDI with the better bed reading from the same tester, but its build volume is smaller (305 × 305 × 280 mm against 320 × 320 × 300 mm). Suggested use: one short 'before you use the code' note under the price answer, not the lead.",
+ "candidates": [
+  "QIDI Plus5",
+  "QIDI Plus4",
+  "Creality K2 Pro Combo",
+  "Bambu Lab P2S"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus5",
+   "label": "Bed temperature error at a 60 °C setting (China-Gadgets)",
+   "value": "up to 8.6 °C from the setpoint",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "Qidi Plus5 im Test (China-Gadgets, Thommy, 2026-08-29)",
+   "read": "2026-12-31",
+   "note": "Measured after 15 minutes. Instrument not named in the text. Standalone Plus5. One unit."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Bed temperature error at a 90 °C setting (China-Gadgets)",
+   "value": "up to 17 °C from the setpoint",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "Qidi Plus5 im Test (China-Gadgets, Thommy, 2026-08-29)",
+   "read": "2026-12-31",
+   "note": "The reviewer says this uneven heat most likely explains the warping in their large ASA test print. That is the reviewer's inference, not a proven cause."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Bed temperature error at a 60 °C setting (China-Gadgets, same author)",
+   "value": "up to 3.4 °C from the setpoint",
+   "source": "https://www.china-gadgets.de/qidi-plus4-3d-drucker-test/",
+   "source_title": "QIDI Plus4 3D-Drucker Test (China-Gadgets, Thommy, 2025-04-20)",
+   "read": "2026-12-31",
+   "note": "Same site and author as the Plus5 test, so this is the closest like-for-like pair. The Plus4 article gives no wait time and no 90 °C reading, so compare the 60 °C figures only."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Bed temperature spread at a 50 °C setting (Smartzone)",
+   "value": "about 6 °C (about 52 °C near the center, about 46 °C at the edges)",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "QIDI Plus 5 3D-Drucker im ausführlichen Test (Smartzone, Holger Becker, 2026-08-25)",
+   "read": "2026-12-31",
+   "note": "Repeated several times with similar results. Smartzone calls it acceptable. This is a spread between zones, not an error from the setpoint, so do not subtract it from China-Gadgets' figures."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Bed temperature spread at 120 °C (smarthomeyourself)",
+   "value": "about 10 °C between areas of the plate",
+   "source": "https://www.smarthomeyourself.de/blog/qidi-plus-5-im-praxistest-grosser-corexy-3d-drucker-mit-beheizter-druckkammer",
+   "source_title": "QIDI Plus 5 im Praxistest (smarthomeyourself, Felix Frehn, 2026-08-05)",
+   "read": "2026-12-31",
+   "note": "Thermal camera on the textured PEI plate. The author warns that reflections mean it is not an exact lab measurement, and found 60 and 80 °C unremarkable."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber warm-up to 65 °C (smarthomeyourself)",
+   "value": "about 35 minutes, from about 34 °C",
+   "source": "https://www.smarthomeyourself.de/blog/qidi-plus-5-im-praxistest-grosser-corexy-3d-drucker-mit-beheizter-druckkammer",
+   "source_title": "QIDI Plus 5 im Praxistest (smarthomeyourself, Felix Frehn, 2026-08-05)",
+   "read": "2026-12-31",
+   "note": "The chamber reached its rated 65 °C. The article does not say whether the bed was heating at the same time or where the temperature was read."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise, door closed, at about 40 cm (Smartzone)",
+   "value": "61 dB(A)",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "QIDI Plus 5 3D-Drucker im ausführlichen Test (Smartzone, Holger Becker, 2026-08-25)",
+   "read": "2026-12-31",
+   "note": "76 dB(A) with the door open. This is the only Plus5 noise reading found with a stated distance."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise, average (China-Gadgets)",
+   "value": "61 dB",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "Qidi Plus5 im Test (China-Gadgets, Thommy, 2026-08-29)",
+   "read": "2026-12-31",
+   "note": "No distance or mode given. The article's own spec table says an average of 60 dB."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise in normal use (AndroidPCTV)",
+   "value": "48 dB",
+   "source": "https://androidpctv.com/qidi-plus5-review/",
+   "source_title": "QIDI Plus5, Review (AndroidPCTV, Kim)",
+   "read": "2026-12-31",
+   "note": "No distance given. The page shows two dates run together (09/01/2026 and 08/05/2026). It conflicts with the 61 dB readings, so do not average them."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise at full load (3DWork)",
+   "value": "around 45-55 dB",
+   "source": "https://3dwork.io/en/qidi-plus-5-review/",
+   "source_title": "QIDI Plus 5 + Polar Cooler + QIDI Box: Review 2026 (3DWork, JJR, 2026-08-05)",
+   "read": "2026-12-31",
+   "note": "Base printer, before the Polar Cooler and QIDI Box were fitted. No distance given. 3DWork discloses that it earns commission."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Noise, average (China-Gadgets)",
+   "value": "60 dB",
+   "source": "https://www.china-gadgets.de/qidi-plus4-3d-drucker-test/",
+   "source_title": "QIDI Plus4 3D-Drucker Test (China-Gadgets, Thommy, 2025-04-20)",
+   "read": "2026-12-31",
+   "note": "Same author as the 61 dB Plus5 figure, so there is no meaningful noise difference between the two in that test."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Power while printing PLA (China-Gadgets)",
+   "value": "201.8 W average",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "Qidi Plus5 im Test (China-Gadgets, Thommy, 2026-08-29)",
+   "read": "2026-12-31",
+   "note": "At the wall. The reviewer calls it somewhat high for a CoreXY printer."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Power while printing PLA (Smartzone)",
+   "value": "about 180 W",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "QIDI Plus 5 3D-Drucker im ausführlichen Test (Smartzone, Holger Becker, 2026-08-25)",
+   "read": "2026-12-31",
+   "note": "Brief peak of 875 W with nozzle, bed and chamber all heating. German tests, so on European mains voltage."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Power while printing (China-Gadgets)",
+   "value": "about 185.5 W, or 332.7 W average with the chamber heater on",
+   "source": "https://www.china-gadgets.de/qidi-plus4-3d-drucker-test/",
+   "source_title": "QIDI Plus4 3D-Drucker Test (China-Gadgets, Thommy, 2025-04-20)",
+   "read": "2026-12-31",
+   "note": "Same author as the 201.8 W Plus5 figure."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "PLA Benchy print time (AndroidPCTV)",
+   "value": "17 minutes",
+   "source": "https://androidpctv.com/qidi-plus5-review/",
+   "source_title": "QIDI Plus5, Review (AndroidPCTV, Kim)",
+   "read": "2026-12-31",
+   "note": "Settings not given. Technix AM reports about 20 minutes on its own unit."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "PLA Benchy print time (Technix AM)",
+   "value": "about 20 minutes",
+   "source": "https://technixam.com/en/blog/review-qidi-plus-5",
+   "source_title": "QIDI PLUS 5 review (Technix AM, Vinh Dinh, 2026-09-27)",
+   "read": "2026-12-31",
+   "note": "The reviewer reports more than 600 hours of printing and calls the Plus5 noticeably louder than Bambu Lab printers such as the H2S, without a dB figure."
+  },
+  {
+   "product": "Creality K2 Pro Combo",
+   "label": "Chamber temperature reached with a 60 °C target (Igor's Lab)",
+   "value": "45 °C after 30 minutes on the chamber heater alone; 57 °C after 45 minutes with the bed at 100 °C",
+   "source": "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/",
+   "source_title": "Creality K2 Pro Combo review (Igor's Lab, Tim Kutzner, 2026-08-03)",
+   "read": "2026-12-31",
+   "note": "Started at 20 °C. A different tester and start temperature from the Plus5's 35-minute figure (which started at about 34 °C), so the two times do not rank the printers."
+  },
+  {
+   "product": "Creality K2 Pro Combo",
+   "label": "Noise while printing and PLA power (Igor's Lab)",
+   "value": "54.8 dB(A); 151 W",
+   "source": "https://www.igorslab.de/en/creality-k2-pro-combo-3d-printer-review/",
+   "source_title": "Creality K2 Pro Combo review (Igor's Lab, Tim Kutzner, 2026-08-03)",
+   "read": "2026-12-31",
+   "note": "33.9 dB(A) at idle. Noise distance not stated. PLA at 225/55 °C."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Noise and PLA power (3DHeaven)",
+   "value": "about 49 dB; about 83 W",
+   "source": "https://www.3dheaven.de/testberichte/bambu-lab-p2s-test",
+   "source_title": "Bambu Lab P2S Test (3DHeaven, Manuel Strauß)",
+   "read": "2026-12-31",
+   "note": "Method, distance and date not stated. Makers101 lists 146 W average for the same printer, so treat the wattage as disputed."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Maker's bed claim",
+   "value": "\"120°C Even-Heating Heatbed\"",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read through the store data tool, not the rendered page. This is the claim the bed measurements test."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US store price, Plus5 / Standard, no code",
+   "value": "$699.00 ($749.00 crossed out), available",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Variant 52704701088064. Read through the store data tool."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US store price, no code",
+   "value": "$649.00 ($949.00 crossed out), available",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read through the store data tool. $699 - $649 = $50 less than the Plus5 before any code. Build size on the listing: 305 × 305 × 280 mm."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's public sale codes",
+   "value": "30FOR700: $30 off orders over $700; 50FOR1000: $50 off orders over $1000",
+   "source": "https://us.qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026 – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The page lists the Plus5 at $699, which is $1 under the $700 threshold. No end date for the codes was readable. I did not test either code in a cart."
+  }
+ ],
+ "unsourced": [
+  "Tom's Hardware's own Plus5 figures: the review page opened, but only its navigation text loaded at every position tried. Search summaries mentioned a 32-minute Benchy and a 56 °C chamber reading; I left both out because I could not read them on the page.",
+  "Any noise, chamber warm-up or bed-uniformity figure on QIDI's rendered US product page: it returned HTTP 429 on every try, so only the store data tool's text was read.",
+  "Whether 3druck's Black Friday and Cyber Monday pages mention the Plus5: both returned HTTP 403.",
+  "A Plus5 measurement from RTINGS or Notebookcheck: Notebookcheck's Plus5 article is a launch news piece with maker specs only, and no RTINGS page came up.",
+  "derStandard's Plus5 test: only the teaser was readable, with the rest behind a consent or subscription wall.",
+  "An independent measurement of the Plus5's sustained chamber temperature during a long print, or its power draw while printing ABS or ASA.",
+  "A bed reading above 60 °C for the Plus4 from China-Gadgets, so the 17 °C Plus5 figure at 90 °C has no like-for-like partner.",
+  "Amazon's price for the Plus5: the Amazon search tool returned nothing, so no Amazon price is reported.",
+  "Process note: I opened dealectric.com/qidi-discount-codes once by mistake, against the job's rule. Nothing from that page is used in these findings."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 66,
+  "cost_usd_list": 2.6816813
+ }
+}

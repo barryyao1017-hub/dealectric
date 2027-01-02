@@ -1,0 +1,197 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got that I could read states how long a QIDI Box color change takes: China-Gadgets timed 3 min 36 s for one brown-to-green change on the QIDI Max4, the same feeder type that the Plus5 Combo adds for $150.",
+ "standout": 2,
+ "standout_why": "I compared against these pages:\n- Dealectric QIDI codes page: codes, prices and cart-test dates only, no measurements.\n- Dealectric all-brands codes page: only the first 100,000 of 454,720 characters were read. That part has no measured figure and mentions the Plus5 only for its specs.\n- QIDI Christmas sale, US Black Friday (text truncated) and Black Friday blog pages: prices, codes and maker specs.\n- Dealhack, 3dp.sale and ai2gomatch: codes and prices only.\n\nLimits:\n- The cited QIDI US product page returned HTTP 429 to the page reader every time. I read only its variants, prices and short description through the store tool, and saw no measurement there.\n- QIDI's US tech-specs page lists maker power figures, but no noise figure, chamber warm-up time or color-change time.\n- Dealectric's Cyber Monday page was not opened.\n\nThis scores 2 and not 3 because the timing comes from the Max4, not the Plus5, and because it does not change which code or store is cheapest.",
+ "decides": "It does not change the code answer. It helps decide whether the Combo is the right variant to use the code on. The Combo costs $150 more than the printer alone at store price ($849 vs $699), or $142.50 more using the supplied DEALCTRIC5 prices ($806.55 vs $664.05). At the 3 min 36 s China-Gadgets timed on a Max4, 100 color changes would add about 6 hours. A buyer who prints one color or large functional parts can take the $664.05 Plus5. A buyer who wants four spools should take the Combo now, because the Box bought separately is $228, which makes $892.05 in total, or $85.50 more than the Combo with the code.",
+ "candidates": [
+  "QIDI Plus5 Combo",
+  "QIDI Plus5",
+  "QIDI Q2 Combo",
+  "QIDI Max4 Combo",
+  "Bambu Lab H2S"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Max4 with QIDI Box",
+   "label": "Time for one color change, timed by China-Gadgets",
+   "value": "3 min 36 s (brown to green)",
+   "source": "https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/",
+   "source_title": "Qidi X-MAX 4 Test: XXL-3D-Drucker-Spezialist für die Werkstatt",
+   "read": "2026-12-31",
+   "note": "By Thommy, dated 2026-10-21, using the revised QIDI Box. This is a Max4 result, not a Plus5 result, so the page must say so. Arithmetic: 216 s x 100 changes = 21,600 s = 6 hours."
+  },
+  {
+   "product": "QIDI Max4 with QIDI Box",
+   "label": "Four-color print, slicer estimate against the time shown during printing",
+   "value": "Slicer estimate 2 days 8 hours; the time jumped to 4 days 11 hours during the print",
+   "source": "https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/",
+   "source_title": "Qidi X-MAX 4 Test: XXL-3D-Drucker-Spezialist für die Werkstatt",
+   "read": "2026-12-31",
+   "note": "Four colors, 0.12 mm layers, tree supports. The tester stopped the print and made the parts separately, so 4 days 11 hours is a displayed time, not a completed print. Arithmetic: 107 h vs 56 h, about 1.9 times."
+  },
+  {
+   "product": "QIDI Q2 with QIDI Box",
+   "label": "Color-change time reported by 3DWork",
+   "value": "2 to 3 minutes per change",
+   "source": "https://3dwork.io/en/qidi-q2-review/",
+   "source_title": "QIDI Q2 Review: Análisis Completo con QIDI Box (2026)",
+   "read": "2026-12-31",
+   "note": "By JJR, dated 2026-04-07. The article does not say how the time was taken. The remark follows its comments on the updated Box. This is a Q2 result, not a Plus5 result."
+  },
+  {
+   "product": "QIDI Plus5 with QIDI Box",
+   "label": "Filament purged at the start of every print",
+   "value": "About 200 mm of filament, even when the same spool is already loaded",
+   "source": "https://github.com/mihaits/qidi-smart-purge",
+   "source_title": "mihaits/qidi-smart-purge (GitHub)",
+   "read": "2026-12-31",
+   "note": "From a Plus5 and QIDI Box user's project, based on the stock start command (G1 E200), not a weighed test. Tested with one original USB QIDI Box on firmware 01.01.01.07 and 01.01.02.01. My arithmetic: 200 mm of 1.75 mm filament is about 481 mm³, or about 0.6 g of PLA at 1.24 g/cm³. The unofficial mod cuts it to a 25 mm prime when the slot and spool have not changed."
+  },
+  {
+   "product": "QIDI Q2 with QIDI Box",
+   "label": "Two-color print waste, weighed by Zelpio",
+   "value": "26 g model, 36 g priming tower and purge, 62 g total",
+   "source": "https://www.zelpio.com/blog/qidi-q2-multimaterial-3d-printer-review/",
+   "source_title": "Qidi Q2 3D Printer Review: Solid Entry-Level Performance with Multimaterial Complexity",
+   "read": "2026-12-31",
+   "note": "CaliDragon model at 200% scale, red and green. Dated 2026-06-28, with no named author. The total rose to 64 g after flushing was increased. This is a Q2 result and must not be compared with waste from other models or settings."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Chamber warm-up time, measured by Felix Frehn (smarthomeyourself.de)",
+   "value": "About 35 minutes from about 34 °C to 65 °C",
+   "source": "https://www.smarthomeyourself.de/blog/qidi-plus-5-im-praxistest-grosser-corexy-3d-drucker-mit-beheizter-druckkammer",
+   "source_title": "QIDI Plus 5 im Praxistest: großer CoreXY-3D-Drucker mit beheizter Druckkammer",
+   "read": "2026-12-31",
+   "note": "Dated 2026-08-05. The article does not say whether the bed was on, or which sensor gave the reading. It applies to the Combo only as far as the printer is the same."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise at about 40 cm, measured by Smartzone",
+   "value": "61 dB(A) with the door closed, 76 dB(A) with the door open",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "QIDI Plus 5 3D-Drucker im ausführlichen Test",
+   "read": "2026-12-31",
+   "note": "By Holger Becker, dated 2026-08-25. The QIDI Box was not connected."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Wall power, measured by Smartzone",
+   "value": "About 180 W while printing PLA; up to 875 W briefly with nozzle, bed and chamber heating together",
+   "source": "https://www.smartzone.de/qidi-plus-5-3d-drucker-test/",
+   "source_title": "QIDI Plus 5 3D-Drucker im ausführlichen Test",
+   "read": "2026-12-31",
+   "note": "Measured at the outlet, without the QIDI Box. Also 474 W while heating the nozzle and 657 W while heating nozzle and bed."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Average power and noise, measured by China-Gadgets",
+   "value": "201.8 W printing PLA; 61 dB in the text, 60 dB in the spec table",
+   "source": "https://www.china-gadgets.de/qidi-plus5-grossformat-3d-drucker-test/",
+   "source_title": "Qidi Plus5 im Test: Ist dieser 38-Kilo-Koloss Qidis Krönung der Plus-Reihe?",
+   "read": "2026-12-31",
+   "note": "By Thommy, dated 2026-08-29. Standalone printer, no QIDI Box. The distance is not stated, and the article gives two noise figures."
+  },
+  {
+   "product": "QIDI Q2 Combo",
+   "label": "Average power and noise, measured by China-Gadgets",
+   "value": "185.6 W while heating and printing; 60 dB printing, 50 dB in standby",
+   "source": "https://www.china-gadgets.de/qidi-q2-combo-test/",
+   "source_title": "Qidi Q2 Combo im Test - 3D-Drucker mit Multicolorsystem für 549€",
+   "read": "2026-12-31",
+   "note": "By Thommy, page dated 2026-07-17. The noise distance is not stated. The power figure includes heating, so it does not match the Plus5's PLA figure exactly."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Average power and noise, measured by China-Gadgets",
+   "value": "244.1 W printing PLA; 59 dB with the enclosure closed, 63 dB with the Polar Cooler running",
+   "source": "https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/",
+   "source_title": "Qidi X-MAX 4 Test: XXL-3D-Drucker-Spezialist für die Werkstatt",
+   "read": "2026-12-31",
+   "note": "By Thommy, dated 2026-10-21. The noise distance is not stated."
+  },
+  {
+   "product": "Bambu Lab H2S",
+   "label": "Power and noise, measured by China-Gadgets",
+   "value": "About 191 W printing; 58 dB average at 1 m with the door closed",
+   "source": "https://www.china-gadgets.de/bambu-lab-h2s-3d-drucker-test/",
+   "source_title": "Bambu Lab H2S im Test: Der größere & schnellere X1C, auf den alle gewartet haben?",
+   "read": "2026-12-31",
+   "note": "By Thommy, dated 2025-10-09. The Plus5 test does not state its distance, so the noise figures are not a strict comparison."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise reported by 3DWork",
+   "value": "Around 45 to 55 dB at full load",
+   "source": "https://3dwork.io/en/qidi-plus-5-review/",
+   "source_title": "QIDI Plus 5 + Polar Cooler + QIDI Box: Review 2026",
+   "read": "2026-12-31",
+   "note": "By JJR, dated 2026-08-05. QIDI supplied the machine. Measured on the base printer before the Box and Polar Cooler were fitted. The distance is not stated."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Noise and Benchy time reported by androidpctv",
+   "value": "48 dB in normal use; PLA Benchy in 17 minutes",
+   "source": "https://androidpctv.com/qidi-plus5-review/",
+   "source_title": "QIDI Plus5, Review: CoreXY 3D Printer with Good Performance",
+   "read": "2026-12-31",
+   "note": "By Kim. The page shows both 09/01/2026 and 08/05/2026 as dates. The noise distance and mode are not stated."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Steady power, maker's figure",
+   "value": "190 W for PLA, 500 W for ABS",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs",
+   "read": "2026-12-31",
+   "note": "QIDI's own figures at 25 °C ambient. Use them only beside the testers' 180 W and 201.8 W for PLA."
+  },
+  {
+   "product": "QIDI Plus5 Combo",
+   "label": "US store price, Plus5 Combo / Standard",
+   "value": "$849, with $899 crossed out, in stock",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701120832",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-31",
+   "note": "Read with the store tool, variant 52704701120832. Plus5 / Standard is $699, so the Combo is $150 more. The $806.55 and $664.05 prices with DEALCTRIC5 come from the job's cart-test table; I did not run a cart test."
+  },
+  {
+   "product": "QIDI Box (Plus5 version)",
+   "label": "US store price when bought separately",
+   "value": "$228, in stock",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box",
+   "read": "2026-12-31",
+   "note": "Variant 53011328729408, Plus5 / In Stock. Arithmetic: $699 + $228 = $927, which is $78 more than the $849 Combo. With the code on the printer only: $664.05 + $228 = $892.05, which is $85.50 more than $806.55. The job's table says no code applies to the Box, but ai2gomatch lists SMD3 taking it to $221.16, which I did not test."
+  },
+  {
+   "product": "general",
+   "label": "QIDI Christmas sale dates",
+   "value": "December 7 to December 27, 2026",
+   "source": "https://qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026 – Qidi Tech Online Store",
+   "read": "2026-12-31",
+   "note": "This is QIDI's global store page. The US store still showed the Combo at $849 on 2026-12-31, after that end date. I found no US end date for the current price."
+  }
+ ],
+ "unsourced": [
+  "A color-change time measured on the Plus5 itself with the QIDI Box. The timings found are from the Max4 and Q2.",
+  "Weighed purge waste from the Plus5 with the QIDI Box. The only weighed figure found is Zelpio's, on a Q2.",
+  "Noise or power of the full Plus5 Combo with the Box running. China-Gadgets, Smartzone and 3DWork all measured the printer without the Box.",
+  "Tom's Hardware's Plus5 review: the page opened, but the reader returned only navigation text. Its reported criticism of the QIDI Box's reliability was seen only second-hand (SimplyPrint), so it is not a finding.",
+  "NikkTech's Plus5 noise, power and print-time results: they are published only as chart images that I could not read. Its method is a decibel meter at about 30 cm.",
+  "Les Imprimantes 3D's Plus5 test and forum thread, which cover the QIDI Box: both returned HTTP 403.",
+  "Aurora Tech and ModBot video reviews of the Plus5: seen only as SimplyPrint summaries, with no measured figures.",
+  "Any RTINGS measurement, or a Notebookcheck lab test, of the Plus5: none appeared in the searches.",
+  "A sale end date, ship date or footnotes from the QIDI US Plus5 page: it returned HTTP 429 on each attempt.",
+  "Whether DEALCTRIC5 stacks with 30FOR700, and Amazon's price for the Combo: not tested or read for this angle."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 83,
+  "cost_usd_list": 2.992581
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got states that a US reseller, 3D Printers Depot, lists the standard Plus5 in stock at $699 and advertises a 7% code (3DSALE, ends January 3). On paper that is $650.07, or $13.98 less than QIDI with DEALCTRIC5 ($664.05). The code has not been cart-tested, and the store takes no returns on QIDI printers.",
+ "standout": 3,
+ "standout_why": "Compared with the readable results. QIDI's US Christmas, New Year and Black Friday pages show $699 plus 30FOR700 and 50FOR1000. Dealhack lists 15 codes, gives no Plus5 price and says codes generally exclude the Plus5. Our qidi-discount-codes page covers only QIDI's own store. None names another US seller or a second Plus5 code, and ChatGPT told the shopper it found no cheaper third-party listing. Not compared: both 3druck pages returned HTTP 403, and Tom's Hardware's best-picks page returned only navigation text. The QIDI product page body returned HTTP 429, so only its variant prices were read, through the store checker.",
+ "decides": "It changes how the answer must be worded, not the main pick. QIDI US with DEALCTRIC5 at $664.05 is the lowest price here that a cart test supports, and QIDI takes returns within 14 days. It cannot be called the lowest price outright, because 3DSALE works out to $650.07 on paper at a store that refuses QIDI returns. Cart-test 3DSALE on the standard Plus5 before publishing: if it passes, the page must say the reseller is $13.98 cheaper and name the return trade-off. If it fails, say so. QIDI's own codes never beat DEALCTRIC5 on a Plus5 or Plus5 Combo order.",
+ "candidates": [
+  "QIDI Plus5 (QIDI US with DEALCTRIC5)",
+  "QIDI Plus5 (3D Printers Depot with 3DSALE)",
+  "QIDI Plus5 (Amazon)",
+  "QIDI Plus5 Combo",
+  "QIDI Plus4",
+  "QIDI Q2",
+  "QIDI Max4",
+  "Creality K2 Pro",
+  "Creality K2 Plus",
+  "Bambu Lab X2D",
+  "Bambu Lab H2S",
+  "Flashforge Creator 5 Pro",
+  "Snapmaker U1"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus5",
+   "label": "QIDI US store price, standard variant",
+   "value": "$699 ($749 crossed out), available",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701088064",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py, variant 'Plus5 / Standard'. Other variants today: Plus5 Polar Cooler Bundle $799, Combo $849, Combo Polar Cooler Bundle $949."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Price with DEALCTRIC5 at QIDI US",
+   "value": "$664.05",
+   "source": "https://dealectric.com/qidi-discount-codes",
+   "source_title": "QIDI coupon code December 2026 · Dealectric",
+   "read": "2026-12-31",
+   "note": "Our own cart-test log: $699 less $34.95 (5%), last passed on the Plus5 on 2026-12-30. The page gives the code's expiry as 2027-02-18. No cart test was run in this job."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US reseller price before code",
+   "value": "$699, standard variant, available",
+   "source": "https://3dprintersdepot.com/products/qidi-plus5-3d-printer",
+   "source_title": "QIDI Plus5 3D Printer - 3D Printers Depot",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The Combo ($849) and both Polar Cooler bundles are sold out there. The store calls itself 'an exclusive QiDi Technology Premium Reseller in the USA'; that is its own claim."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US reseller price with its advertised code",
+   "value": "$650.07 with 3DSALE (calculated, not cart-tested)",
+   "source": "https://3dprintersdepot.com/products/qidi-plus5-3d-printer",
+   "source_title": "QIDI Plus5 3D Printer - 3D Printers Depot",
+   "read": "2026-12-31",
+   "note": "The listing says 'Get Extra 7% Off + Free Fast Shipping + No Sales Tax, Use Code 3DSALE'. $699 × 0.93 = $650.07, which is $13.98 under $664.05."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "End date and limits of 3DSALE",
+   "value": "Ends January 3, 11:59 PM PT; orders of $100 or more in selected collections",
+   "source": "https://3dprintersdepot.com/",
+   "source_title": "3D Printers Depot home page",
+   "read": "2026-12-31",
+   "note": "The home page also advertises free shipping and no sales tax on US orders, 'exclusions apply'. The excluded cases were not readable."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Why the reseller loses: returns",
+   "value": "QIDI products are not eligible for return or exchange; canceled and returned orders carry a 15% administration fee",
+   "source": "https://3dprintersdepot.com/policies/refund-policy",
+   "source_title": "Refund policy - 3D Printers Depot",
+   "read": "2026-12-31",
+   "note": "The policy lists QiDi Technology among the excluded brands. 15% of $650.07 is $97.51."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Reseller's Trustpilot score",
+   "value": "2.6 out of 5 from 9 reviews",
+   "source": "https://www.trustpilot.com/review/3dprintersdepot.com",
+   "source_title": "3D Printers Depot Reviews - Trustpilot",
+   "read": "2026-12-31",
+   "note": "Small sample. One reviewer says a refund was refused on an unopened QIDI printer."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "QIDI US return terms",
+   "value": "Return within 14 days of receipt; the buyer pays return shipping unless QIDI or the carrier is at fault",
+   "source": "https://us.qidi3d.com/pages/return-refund-policy",
+   "source_title": "Return & Refund Policy – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "QIDI's other US policy page (us.qidi3d.com/policies/refund-policy) says 30 days for printers. The two conflict, so quote the shorter one."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Amazon price",
+   "value": "$699",
+   "source": "https://www.amazon.com/dp/B0H5BMC2JQ",
+   "source_title": "QIDI Plus5 3D Printer, 320×320×300mm, 370℃ Nozzle, 65℃ Chamber Heating",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py. It loses by $34.95 to QIDI with DEALCTRIC5. Seller, stock and any on-page coupon could not be read (HTTP 503)."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Amazon listing to ignore",
+   "value": "A second listing titled 'QIDI Plus5 3D Printer' shows $219.99",
+   "source": "https://www.amazon.com/dp/B0HN3ZM9B5",
+   "source_title": "QIDI Plus5 3D Printer (ASIN B0HN3ZM9B5)",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py. What it sells and who sells it could not be read (HTTP 503). Do not quote it as a Plus5 price; use B0H5BMC2JQ."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "QIDI's own code on the printer alone",
+   "value": "30FOR700 does not apply to a $699 cart",
+   "source": "https://qidi3d.com/blogs/news/qidi-black-friday-cyber-monday-2026",
+   "source_title": "QIDI Black Friday & Cyber Monday 2026: 3D Printer Deals",
+   "read": "2026-12-31",
+   "note": "QIDI: 'The printer alone does not qualify for the $30 discount.' Written for Black Friday; the US New Year page still shows the same code and $700 minimum."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Adding a cheap item to reach $700",
+   "value": "$672.99 with a $3.99 add-on and 30FOR700, still $8.94 more than $664.05",
+   "source": "https://us.qidi3d.com/products/smart5-hotend-silicone-sock-protector-5pcs",
+   "source_title": "Smart5 Hotend Silicone Sock Protector (5pcs) – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "$699 + $3.99 − $30 = $672.99. The part fits the Smart5 and is used only as a low-priced filler. Even an exact $700 cart would be $670. Calculated, not cart-tested."
+  },
+  {
+   "product": "general",
+   "label": "When QIDI's public codes beat 5%",
+   "value": "Never, on carts where DEALCTRIC5 covers everything",
+   "source": "https://us.qidi3d.com/pages/new-year-sale",
+   "source_title": "NEW YEAR SALE – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "The page shows 30FOR700 ($30 off over $700) and 50FOR1000 ($50 off over $1,000). 5% is $35 at $700 and $50 at $1,000, and grows from there."
+  },
+  {
+   "product": "general",
+   "label": "Can QIDI's codes be combined",
+   "value": "Only one order-discount tier per order",
+   "source": "https://qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "Christmas-Sale-2026 – Qidi Tech Online Store",
+   "read": "2026-12-31",
+   "note": "Terms: 'Each order is eligible for only one order-discount tier.' Additional codes are 'subject to the applicable discount combination settings'. These are the Christmas terms on the global store."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Current sale and its end date",
+   "value": "QIDI New Year Sale, December 28, 2026 to January 17, 2027",
+   "source": "https://qidi3d.com/pages/new-years-day-sales",
+   "source_title": "QIDI Tech New Year sales page",
+   "read": "2026-12-31",
+   "note": "Dates are from QIDI's global page, and KeenGamer's guide dated 2026-12-29 repeats them. The US page lists the Plus5 at $699 (was $749), but its own end date was not readable. The Christmas sale ended December 27."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Price if the sale ends and $749 returns",
+   "value": "$711.55 with DEALCTRIC5, or $719 with 30FOR700",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701088064",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Arithmetic on the $749 crossed-out price: × 0.95 = $711.55; − $30 = $719. An if, not a forecast; assumes both codes still work then."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Another QIDI code in circulation",
+   "value": "ANTON3, 3% off, $678",
+   "source": "https://www.3dp.sale/3d-printers/qidi/plus5",
+   "source_title": "QIDI Plus5: $678 With Code - 3dp.sale",
+   "read": "2026-12-31",
+   "note": "Reported by the tracker, whose last logged change is December 13. Not cart-tested here. It is $13.95 more than DEALCTRIC5."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "What Dealhack says about Plus5 codes",
+   "value": "Promo codes generally exclude newly launched flagships 'such as the QIDI Plus5'",
+   "source": "https://dealhack.com/coupons/qidi-tech",
+   "source_title": "QIDI Tech Promo Codes - Dealhack",
+   "read": "2026-12-31",
+   "note": "Our cart log contradicts this for DEALCTRIC5. Dealhack also lists 40FOR700, which ChatGPT's answer marked expired."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Shipping from QIDI US",
+   "value": "Free to the contiguous 48 states, 3-10 business days",
+   "source": "https://us.qidi3d.com/policies/shipping-policy",
+   "source_title": "Shipping policy – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Alaska, Hawaii and US territories carry printer surcharges. The Plus5's own surcharge was not in the text read."
+  },
+  {
+   "product": "QIDI Plus5 Combo",
+   "label": "Price today",
+   "value": "$849 at QIDI US, $806.55 with DEALCTRIC5, $819 with 30FOR700; $849 on Amazon",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701120832",
+   "source_title": "QIDI Plus5 3D Printer, Plus5 Combo – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "DEALCTRIC5 last passed on the Combo 2026-12-31 (our log). $819 is QIDI's own figure from its Black Friday post. Amazon is ASIN B0H5BSHSP6. It loses here because the shopper asked about the printer, and the Box adds $142.50 after the code."
+  },
+  {
+   "product": "QIDI Plus5 Combo",
+   "label": "Lowest past deal found",
+   "value": "$531.75 on AliExpress, November 11, 2026 (expired)",
+   "source": "https://slickdeals.net/f/20288937-qidi-plus5-combo-3d-printer-520-free-s-h-or-less-w-pp",
+   "source_title": "QIDI Plus5 Combo 3D Printer + Bonus 1KG ABS Filament - Slickdeals",
+   "read": "2026-12-31",
+   "note": "QIDI 3D Overseas Store on AliExpress, US warehouse, code USFC130. Several commenters could not get that price. A November 28 post at $546 is also expired."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Price today and why it loses",
+   "value": "$649, or $616.55 with DEALCTRIC5; 305 × 305 × 280 mm",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Includes one filament spool. It is $47.50 less than the Plus5 after the code, but it is the older model; QIDI claims 18% more build volume for the Plus5. After-code figure from the job's cart test, 2026-12-28."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Price today and why it loses",
+   "value": "$449, or $426.55 with DEALCTRIC5; 270 × 270 × 256 mm",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Wins on price for smaller parts: $237.50 less, with the same maker-rated 370 °C nozzle and 65 °C active chamber. Loses on part size. Amazon also shows $449 (B0FDWK8JD6)."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Price today and why it loses",
+   "value": "$1,049, or $996.55 with DEALCTRIC5; 390 × 390 × 340 mm",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer – QIDI US Store",
+   "read": "2026-12-31",
+   "note": "Costs $332.50 more than the Plus5 after the code. 50FOR1000 would give $999."
+  },
+  {
+   "product": "Creality K2 Pro",
+   "label": "Price today and why it loses",
+   "value": "$599 without CFS; 300 × 300 × 300 mm; chamber up to 60 °C; nozzle up to 300 °C",
+   "source": "https://store.creality.com/products/k2-pro-combo-3d-printer",
+   "source_title": "Creality K2 Pro Combo 3D Printer",
+   "read": "2026-12-31",
+   "note": "Cheaper than the Plus5, but its nozzle limit is 70 °C lower and its build is smaller. The page showed an estimated ship date of December 29-31, while the job's record says January 27, 2027; recheck."
+  },
+  {
+   "product": "Creality K2 Plus",
+   "label": "Price today and why it loses",
+   "value": "$899 without CFS",
+   "source": "https://store.creality.com/products/creality-k2-plus-3d-printer",
+   "source_title": "Creality K2 Plus 3D Printer",
+   "read": "2026-12-31",
+   "note": "$200 more than the Plus5 before codes. The Combo with one CFS is $1,099 on Creality's separate Combo page."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Last price a named site read",
+   "value": "$599 on December 6, 2026 (not today's price)",
+   "source": "https://nozzlenotes.com/articles/printers/bambu-lab-holiday-sale-2026",
+   "source_title": "Bambu Lab Holiday Sale 2026 - Nozzle Notes",
+   "read": "2026-12-31",
+   "note": "Nozzle Notes gives the sale end as January 5, 2027, 3 AM ET. Bambu's US store returned HTTP 402, so re-read it before use. Loses on part size: the job's map lists 256 × 256 × 260 mm."
+  },
+  {
+   "product": "Bambu Lab H2S",
+   "label": "Last price a named site read",
+   "value": "$1,099 on December 6, 2026 (not today's price)",
+   "source": "https://nozzlenotes.com/articles/printers/bambu-lab-holiday-sale-2026",
+   "source_title": "Bambu Lab Holiday Sale 2026 - Nozzle Notes",
+   "read": "2026-12-31",
+   "note": "Loses on price: $400 above the Plus5's store price. Re-read Bambu's store before use."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Amazon price and why it loses",
+   "value": "$649",
+   "source": "https://www.amazon.com/dp/B0GST2MH14",
+   "source_title": "FLASHFORGE Creator 5 Pro 3D Printer, 4-Toolhead Multi-Color, Enclosed",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py. An enclosed four-toolhead color printer, so it answers a different need. Its specs were not checked."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Amazon price and why it loses",
+   "value": "$749",
+   "source": "https://www.amazon.com/dp/B0GYP89RTN",
+   "source_title": "Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger",
+   "read": "2026-12-31",
+   "note": "Read with amzcheck.py. $50 more than the Plus5's store price. The job's record lists it as open frame."
+  }
+ ],
+ "unsourced": [
+  "Whether 3DSALE works on the Plus5 in 3D Printers Depot's cart, whether it stacks with the $699 price, and which states are charged sales tax: only the store's own claims were readable.",
+  "Whether QIDI recognizes 3D Printers Depot as an authorized reseller: no QIDI reseller list turned up.",
+  "Today's AliExpress price for the Plus5 from QIDI's overseas store: the listing redirected through AliExpress login pages, so I stopped there.",
+  "Today's Best Buy price and stock for the Plus5: both product-page attempts timed out and the search page showed no Plus5.",
+  "Today's Bambu Lab US prices (X2D, H2S, P2S): the US store returned HTTP 402.",
+  "The sale end date on QIDI's own US New Year page, and any US price-protection window: the terms section was cut off in every read.",
+  "Codes, dispatch note and warranty text on the live QIDI US Plus5 page: HTTP 429 on every attempt.",
+  "What Amazon listing B0HN3ZM9B5 ($219.99) actually sells: the page returned HTTP 503.",
+  "Tom's Hardware's Plus5 review and best-picks text, and both 3druck deal pages: Tom's returned only navigation text and 3druck returned HTTP 403.",
+  "A measured chamber air temperature for the Plus5: the two reviews opened (3D Printer World, 3DWork) give only the 65 °C maker rating."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 136,
+  "cost_usd_list": 3.799312100000001
+ }
+}

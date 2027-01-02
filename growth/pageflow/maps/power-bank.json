@@ -1,6 +1,6 @@
 {
  "cluster": "power-bank",
- "summary": "Start with what needs charging and the power it can take from one port, then choose how much battery to carry and whether a cable, magnet, or wall plug matters. Google’s US suggestions surface phone fit, travel, handheld gaming, and prices under $30, $50, and $100, while Engadget and Macworld show why actual phone charges and laptop performance differ from the label (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+ https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+ https://www.engadget.com/computing/accessories/best-power-bank-143048526.html https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html). Since December 8, Macworld measured a new slimness leader among its 10,000 mAh magnetic picks, TechRadar added December buying evidence, and UGREEN advertised a lower code price for its liquid-cooled Qi2 25 W bank (https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html https://www.techradar.com/news/top-portable-chargers https://us.ugreen.com/products/magflow-pro-qi2-25w-magnetic-power-bank-10000mah).",
+ "summary": "Shoppers start with the device they need to charge, then choose capacity, price, and whether the cable or magnetic charger should stay attached. The December 27 Les Numériques test gives the leading sub-$30 20,000 mAh pick a usable-energy figure of 67.5 Wh at 5 V, and Techtest’s December 19 update identifies a SHARGE hardware revision that fast-charges the iPhone 18 Pro Max over AVS. IATA’s 100 Wh ceiling for passenger power banks took effect January 1, and Japan Airlines and Singapore Airlines now state that ceiling on their own sites.",
  "axes": [
   {
    "id": "watts",
@@ -8,75 +8,105 @@
    "kind": "number",
    "unit": "W",
    "rank": 1,
-   "why": "The supplied shopper chats started with device fit. TechRadar and Macworld distinguish phone top-ups, light laptops, and full-speed charging for larger laptops.",
+   "why": "The supplied shopping chats start with the device. TechRadar tests portable chargers by output tier, and Apple gives explicit laptop fast-charge tiers.",
    "sources": [
     "https://www.techradar.com/news/top-portable-chargers",
-    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
+    "https://support.apple.com/en-us/102378"
    ],
    "breakpoints": [
     {
      "value": "20–30",
-     "why": "A practical phone tier in the supplied chats. For handheld gaming, 30 W is a shopping floor and the 15 V profile matters.",
+     "why": "A practical phone tier. For Switch 2 handheld shopping, 30 W is a useful floor if the port offers 15 V over USB PD.",
      "source": "https://www.anker.com/uk/blogs/power-banks/switch-2-battery-pack"
     },
     {
      "value": "45",
-     "why": "A handheld gaming bank offering 15 V at 3 A has more headroom. This also reaches the power tier of Samsung’s 45 W phone adapter when the PPS profile fits.",
-     "source": "https://app.anker.com/uk/blogs/power-banks/switch-2-power-bank"
+     "why": "At 15 V/3 A this is the Steam Deck charger tier. The voltage profile matters as much as the headline wattage.",
+     "source": "https://www.steamdeck.com/en/tech"
     },
     {
      "value": "65",
-     "why": "A practical light-laptop tier. TechRadar tested the 65 W single-output Anker A1383 as a compact laptop and phone option.",
+     "why": "A common light-laptop class that TechRadar tests separately, with the power available from one connector.",
      "source": "https://www.techradar.com/news/top-portable-chargers"
     },
     {
      "value": "67–70",
-     "why": "Apple lists 67 W for some 13.6-inch MacBook Air models and 70 W for the broader 2022-or-later fast-charge group.",
+     "why": "Apple lists 67 W for specified 13.6-inch MacBook Air models and 70 W for the broader fast-charge group.",
      "source": "https://support.apple.com/en-us/102378"
     },
     {
-     "value": "100",
-     "why": "The common full-speed laptop tier around Apple’s 96 W fast-charge option for the 14-inch MacBook Pro.",
+     "value": "96–100",
+     "why": "Apple specifies a 96 W adapter for 14-inch MacBook Pro fast charging. A 100 W USB-C port covers that power class with the appropriate cable.",
      "source": "https://support.apple.com/en-us/102378"
     },
     {
      "value": "140",
-     "why": "The 16-inch MacBook Pro fast-charge tier. Apple lists MagSafe 3 for supported models and a 240 W USB-C cable from the November 2023 model onward.",
+     "why": "Apple’s 16-inch MacBook Pro fast-charge tier. Its direct USB-C fast-charge option starts with the November 2023 model. Check Apple’s cable list for the exact Mac.",
      "source": "https://support.apple.com/en-us/102378"
     }
    ]
   },
   {
    "id": "capacity",
-   "label": "How many top-ups the bank can carry",
+   "label": "Size of the battery in the bank",
    "kind": "number",
    "unit": "mAh",
    "rank": 2,
-   "why": "Amy Skorheim’s Engadget tests move from a pocket top-up to multiple phone charges and then to meaningful laptop backup. The supplied shoppers made the same everyday-versus-trip distinction.",
+   "why": "Engadget compares phone top-ups and Macworld measures laptop recharge. Both show why a capacity class helps narrow the choice before looking at delivered energy.",
    "sources": [
     "https://www.engadget.com/computing/accessories/best-power-bank-143048526.html",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
     "https://www.cleverhiker.com/backpacking/best-power-banks/"
    ],
    "breakpoints": [
     {
      "value": "5000",
-     "why": "The pocket top-up class. A full charge on a large phone can require a larger bank.",
-     "source": "https://www.techradar.com/news/top-portable-chargers"
-    },
-    {
-     "value": "10000",
-     "why": "The everyday class. Engadget measured about 1.6–1.9 iPhone 15 charges across its 10K picks.",
+     "why": "Pocket top-up class. Engadget treats slim magnetic phone banks as a separate choice from larger travel chargers.",
      "source": "https://www.engadget.com/computing/accessories/best-power-bank-143048526.html"
     },
     {
+     "value": "10000",
+     "why": "Everyday phone and short-trip class. CleverHiker also uses it as a basis for comparing pack weight.",
+     "source": "https://www.cleverhiker.com/backpacking/best-power-banks/"
+    },
+    {
      "value": "20000",
-     "why": "The multi-charge and longer-trip class. CleverHiker gives 20K a separate backpacking pick.",
+     "why": "Multi-charge class. CleverHiker separates 20K choices for longer trips from lighter everyday 10K picks.",
      "source": "https://www.cleverhiker.com/backpacking/best-power-banks/"
     },
     {
      "value": "25000",
-     "why": "A laptop-oriented capacity class. Macworld compares multiple 25K packs and measures real laptop recharge.",
+     "why": "A common laptop-bank class with meaningful differences in measured recharge and the power available from each port.",
      "source": "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "US purchase price before tax and shipping",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "US-English Google autocomplete returned 50, 100 and 30 for ‘best power bank under ’. All three also appeared as budget choices in the supplied chats. The 20K under-$50 page leads the supplied cluster traffic.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
+    "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack"
+   ],
+   "breakpoints": [
+    {
+     "value": "30",
+     "why": "The search tier includes a 20K bank with a fixed 45 W cable and a cheaper 20K phone bank.",
+     "source": "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah"
+    },
+    {
+     "value": "50",
+     "why": "This tier reaches 65 W on an in-stock 20K bank.",
+     "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w"
+    },
+    {
+     "value": "100",
+     "why": "This tier includes several banks with a 140 W USB-C output, including 25K models.",
+     "source": "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop"
     }
    ]
   },
@@ -85,59 +115,57 @@
    "label": "Fast-charge mode the phone actually accepts",
    "kind": "fit",
    "unit": "",
-   "rank": 3,
-   "why": "Google suggestions name specific phone models. Samsung specifies a 45 W adapter and 5 A cable, while Apple specifies AVS for its fastest wired mode on the iPhone 18 Pro.",
+   "rank": 4,
+   "why": "ChargerLAB measures phone-side negotiation. Techtest found that an advertised AVS mode alone could give different results across banks and even across outputs on the same bank.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+for+samsung+",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+for+iphone+18+",
-    "https://www.samsung.com/us/business/mobile-accessories/45w-pd-power-adapter-with-5a-usb-c-cable-black-sku-ep-t4511xbegus/",
-    "https://www.apple.com/iphone-18-pro/specs/"
+    "https://www.chargerlab.com/45w-compatibility-test-of-samsung-galaxy-s24-ultra/",
+    "https://techtest.org/iphone-18-pro-max-ladeanalyse-bis-zu-52-w-mit-avs-welches-ladegeraet-brauchst-du/"
    ],
    "breakpoints": [
     {
      "value": "45 W PPS",
-     "why": "Samsung’s 45 W tier requires a compatible phone, the right PPS current at the phone’s voltage, and a suitable cable.",
+     "why": "Samsung’s 45 W charging class needs a compatible phone and PPS voltage and current. Its reference adapter ships with a 5 A cable.",
      "source": "https://www.samsung.com/us/business/mobile-accessories/45w-pd-power-adapter-with-5a-usb-c-cable-black-sku-ep-t4511xbegus/"
     },
     {
-     "value": "40 W on iPhone 17",
-     "why": "Anker rates the A1638’s compatible iPhone 17 output at 40 W on its USB-C port or reel cable.",
-     "source": "https://www.anker.com/products/a1638-10k-45w-power-bank"
+     "value": "40 W adapter class",
+     "why": "Anker rates the A1638 at up to 40 W for compatible iPhone 17 models. Use a phone-side result for a claim about a specific model’s draw.",
+     "source": "https://www.anker.com/ca/products/a1638-10k-power-bank-45w"
     },
     {
-     "value": "60 W-capable AVS",
-     "why": "Apple specifies an AVS adapter of this class for about 50% in 15 minutes on the iPhone 18 Pro. ChargerLAB observed an 18 V AVS negotiation with a TALIX bank.",
-     "source": "https://www.apple.com/iphone-18-pro/specs/"
+     "value": "60 W-class AVS source",
+     "why": "Apple specifies an adapter in this class for its 15-minute iPhone 18 Pro fast-charge claim. ChargerLAB measured 52–54 W at 18 V on the Pro Max with a TALIX bank.",
+     "source": "https://www.chargerlab.com/talix-zeta-240w-power-bank-debuts-with-pd32-avs-support/"
     }
    ]
   },
   {
    "id": "wh",
-   "label": "Battery watt-hours for flying",
+   "label": "Pack energy for carry-on rules",
    "kind": "number",
    "unit": "Wh",
-   "rank": 4,
-   "why": "International travel appears in US autocomplete. FAA guidance and the airline’s own rules determine whether a pack can travel.",
+   "rank": 5,
+   "why": "Google completed the base query with travel and international travel. The battery label and the operating carrier’s rules decide eligibility.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20",
     "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
-    "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/restricted-items.html"
+    "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf"
    ],
    "breakpoints": [
     {
      "value": "100",
-     "why": "FAA’s inclusive ceiling for the standard carry-on allowance. Use the printed pack rating and check the carrier.",
-     "source": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries"
-    },
-    {
-     "value": "over 100 through 160",
-     "why": "The US approval band where a carrier allows this kind of spare battery. IATA edition 68 bars power banks over 100 Wh from January 1, 2027.",
+     "why": "Inclusive ceiling in IATA edition 68 for lithium-ion power banks carried by passengers. Allowed packs go in carry-on baggage.",
      "source": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf"
     },
     {
+     "value": "over 100 through 160",
+     "why": "FAA guidance discusses carrier approval for larger spare batteries. IATA edition 68 forbids power banks over 100 Wh. Singapore Airlines explicitly keeps the larger-battery approval route for qualifying spare batteries.",
+     "source": "https://www.singaporeair.com/en_UK/se/travel-info/baggage/baggage-restrictions/"
+    },
+    {
      "value": "2 power banks",
-     "why": "The ICAO addendum effective March 27, 2026 limits carriage to two per person and prohibits recharging the banks on board.",
-     "source": "https://www.icao.int/filebrowser/download/92841?fid=92841"
+     "why": "IATA edition 68 caps personal carriage at two power banks. Singapore Airlines publishes the same cap.",
+     "source": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf"
     }
    ]
   },
@@ -146,85 +174,56 @@
    "label": "Magnetic wireless charging speed",
    "kind": "number",
    "unit": "W",
-   "rank": 5,
-   "why": "Wired versus magnetic was a choice in all six supplied chats. TechRadar and Macworld compare wireless speed with weight, heat, and actual phone recharge.",
+   "rank": 6,
+   "why": "TechRadar tests Qi2 banks as a distinct choice. The supplied 25 W magnetic comparison is the cluster’s second-most visited page.",
    "sources": [
     "https://www.techradar.com/news/top-portable-chargers",
-    "https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html",
     "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/"
    ],
    "breakpoints": [
     {
      "value": "15",
-     "why": "The original Qi2 magnetic charging tier.",
+     "why": "Original Qi2 certified wireless power tier.",
      "source": "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/"
     },
     {
      "value": "25",
-     "why": "The Qi2 25W tier raises the ceiling for compatible phones. The receiver and firmware still determine the speed.",
+     "why": "Qi2 25W raises the ceiling for compatible receivers. Verify the phone and exact bank before quoting a speed.",
      "source": "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/"
     }
    ]
   },
   {
    "id": "cable",
-   "label": "Cable attached to the bank",
+   "label": "USB-C cable that stays with the bank",
    "kind": "feature",
    "unit": "",
-   "rank": 6,
-   "why": "Cable convenience came up in four supplied chats. Google returns both built-in and retractable USB-C suggestions.",
+   "rank": 7,
+   "why": "TechRadar’s Jacob Krol cites the attached cable as the reason he keeps carrying the Zolo. His publication tested a retractable Anker separately.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+retract"
+    "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack",
+    "https://www.techradar.com/phones/phone-accessories/anker-nano-power-bank-10k-45w-built-in-retractable-usb-c-cable-review"
    ],
    "breakpoints": [
     {
-     "value": "built-in",
-     "why": "A working USB-C cable stays attached to the bank. INIU sells a detachable variant under the same product title, so variation matters.",
+     "value": "fixed",
+     "why": "The cable stays attached. INIU sells both a fixed and an attached, detachable cable variant on one page.",
      "source": "https://iniushop.com/products/iniu-carry-p55l-e2-power-bank-45w-10000mah"
     },
     {
      "value": "retractable",
-     "why": "The cable stows in a reel. Reach matters independently of output and capacity.",
+     "why": "A reel takes up the cable slack. Reach and the reel’s own wattage affect how well it works.",
      "source": "https://sharge.com/products/hypertower-45"
     }
    ]
   },
   {
-   "id": "price",
-   "label": "Purchase price before tax and shipping",
-   "kind": "price",
-   "unit": "$",
-   "rank": 7,
-   "why": "These are the first three US Google price completions. The supplied site traffic also puts the 20K-under-$50 page first in this cluster.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+"
-   ],
-   "breakpoints": [
-    {
-     "value": "30",
-     "why": "The entry tier. The INIU P51L-E2 clears it at $29.69.",
-     "source": "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah"
-    },
-    {
-     "value": "50",
-     "why": "The leading price completion. It buys a verified 20K bank reaching 65 W at one output.",
-     "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w"
-    },
-    {
-     "value": "100",
-     "why": "The second price completion. It buys multiple 25K models with a 140 W output.",
-     "source": "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop"
-    }
-   ]
-  },
-  {
    "id": "ports_together",
-   "label": "Power to each device when several are plugged in",
+   "label": "Power each connected device gets at the same time",
    "kind": "number",
-   "unit": "W per device",
+   "unit": "W per port",
    "rank": 8,
-   "why": "The supplied chats distinguished one laptop from several devices. Macworld documents what the two USB-C outputs can deliver together.",
+   "why": "Macworld checks two-port allocations independently of total output. A second laptop can materially change what each connector delivers.",
    "sources": [
     "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
     "https://www.anker.com/collections/high-wattage-power-bank"
@@ -232,89 +231,115 @@
    "breakpoints": [
     {
      "value": "100 + 100",
-     "why": "Two laptops can each receive the 100 W class at the same time. ReelPro is a documented example.",
+     "why": "Two laptops can each draw in the 100 W class, as Macworld documents for the ReelPro.",
      "source": "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
     },
     {
      "value": "140 + 140",
-     "why": "Both laptops can negotiate the 140 W tier at the same time on the Anker A110A by the maker’s allocation.",
-     "source": "https://www.anker.com/collections/high-wattage-power-bank"
+     "why": "Two devices can negotiate 28 V/5 A at once with suitable cables. Anker and SHARGE publish that split.",
+     "source": "https://sharge.com/products/shargeek-300"
     }
    ]
   },
   {
    "id": "wall_plug",
-   "label": "Folding plug that lets the bank recharge from a wall socket",
+   "label": "Built-in mains plug for recharging from an outlet",
    "kind": "feature",
    "unit": "",
    "rank": 9,
-   "why": "Google completes the feature directly. The supplied travel chats described replacing a wall brick and separate cable.",
+   "why": "The supplied wall-plug finder drew seven visits. Anker publishes an explicit 30 W rating for both mains and battery mode on the 10K Fusion.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
+    "https://www.anker.com/products/a1637",
     "https://sharge.com/products/discho-hybrid-power-bank"
    ],
    "breakpoints": [
     {
-     "value": "yes",
-     "why": "The US plug is built into the bank. Check watts in wall and battery modes independently.",
+     "value": "folding US plug",
+     "why": "The bank plugs directly into a US wall socket. SHARGE limits the foldable plug to the US Discho version.",
      "source": "https://sharge.com/products/discho-hybrid-power-bank"
+    },
+    {
+     "value": "interchangeable mains plugs",
+     "why": "A travel hybrid can fit different socket types with its supplied plug heads. Check the battery-mode output separately.",
+     "source": "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life"
     }
    ]
   },
   {
    "id": "weight",
-   "label": "Weight in a hiking or everyday kit",
+   "label": "Weight of the bank and the cable the shopper carries",
    "kind": "number",
    "unit": "oz",
    "rank": 10,
-   "why": "CleverHiker weighs its backpacking picks and measures efficiency per gram. Google has a 10K backpacking completion.",
+   "why": "CleverHiker weighs banks and tests efficiency separately. Battery size and carried accessories matter when the target is a light kit.",
    "sources": [
-    "https://www.cleverhiker.com/backpacking/best-power-banks/",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+10000mah+power+bank+"
+    "https://www.cleverhiker.com/backpacking/best-power-banks/"
    ],
    "breakpoints": [
     {
-     "value": "about 5",
-     "why": "CleverHiker weighed two full 10K options at 5.0 and 5.2 oz. This is a useful weight class, with enough overlap to make the test method decisive.",
+     "value": "about 5 at 10,000 mAh",
+     "why": "CleverHiker measured 5.0 oz for FLEXTAIL Zero Power and 5.2 oz for Nitecore Gen4. Treat this as an ultralight class with an explicit weighing method.",
      "source": "https://www.cleverhiker.com/backpacking/best-power-banks/"
     }
    ]
   },
   {
    "id": "delivered",
-   "label": "Energy that reaches the device",
+   "label": "Energy reaching the USB port or the device",
    "kind": "number",
    "unit": "Wh",
    "rank": 11,
-   "why": "Engadget counts complete phone charges and ChargerLAB measures energy at fixed loads. Both measures show what a shopper can actually run.",
+   "why": "Les Numériques measures USB discharge at 5 V. Macworld measures recharge on an actual laptop. Each answers a different question.",
    "sources": [
-    "https://www.engadget.com/computing/accessories/best-power-bank-143048526.html",
-    "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2"
+    "https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
    ],
    "breakpoints": [
     {
-     "value": "one full charge",
-     "why": "The useful threshold is the target battery’s energy or a full recharge measured on that device. It varies with device, load, and charging method.",
+     "value": "one full target-device charge",
+     "why": "Use a measured full recharge or the device’s battery energy and a separately sourced conversion allowance. The threshold changes with the device and how it is used.",
      "source": "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
     }
    ]
   },
   {
-   "id": "ccc",
-   "label": "Readable 3C mark for domestic flights in mainland China",
+   "id": "water",
+   "label": "Water and dust protection",
    "kind": "feature",
    "unit": "",
    "rank": 12,
-   "why": "A current traveler thread asks which units clear screening. The Beijing notice sets the requirement, and BMX’s US page makes a model-specific claim.",
+   "why": "CleverHiker scores durability. Techtest’s December 25 Marstek review examines whether a rugged bank’s water protection holds up.",
    "sources": [
-    "https://www.reddit.com/r/chinatravel/comments/1yizs3z/ccc_china_approved_battery_pack_for_internal/",
-    "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html",
-    "https://heybmx.com/products/solidsafe-air-10k-magnetic-power-bank?variant=48272986669301"
+    "https://www.cleverhiker.com/backpacking/best-power-banks/",
+    "https://techtest.org/marstek-p327d-im-test-wie-gut-ist-der-wasserschutz-der-65-w-powerbank/"
    ],
    "breakpoints": [
     {
-     "value": "readable CCC mark",
-     "why": "Screening requires the physical mark and excludes recalled units. Market and production revisions can differ.",
+     "value": "IPX7",
+     "why": "Immersion protection with dust protection unspecified by the rating.",
+     "source": "https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank"
+    },
+    {
+     "value": "IP67",
+     "why": "Adds a dust-tight rating to the immersion class. Follow the maker’s test and port-cover conditions.",
+     "source": "https://iniushop.com/pages/iniu-outdoor-rugged-series"
+    }
+   ]
+  },
+  {
+   "id": "ccc",
+   "label": "Readable 3C mark for domestic air travel in mainland China",
+   "kind": "feature",
+   "unit": "",
+   "rank": 13,
+   "why": "Beijing’s official notice makes the physical certification mark and recall status part of domestic screening.",
+   "sources": [
+    "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "readable CCC mark on the exact unit",
+     "why": "The screening rule applies to the unit presented. Verify marking for the actual market version and production lot.",
      "source": "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html"
     }
    ]
@@ -324,346 +349,335 @@
    "label": "AC outlet for a device with a regular plug",
    "kind": "feature",
    "unit": "",
-   "rank": 13,
-   "why": "AC outlet appears in Google suggestions. Goal Zero and Omnicharge specify separate AC and USB-C limits.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
-    "https://goalzero.com/collections/prime-day-deals-2026/products/new-sherpa-100ac-wireless-power-bank",
-    "https://www.omnicharge.co/products/omni-20/"
-   ],
-   "breakpoints": [
-    {
-     "value": "yes",
-     "why": "An AC inverter can feed a regular plug. The inverter’s power and waveform determine device fit.",
-     "source": "https://goalzero.com/collections/prime-day-deals-2026/products/new-sherpa-100ac-wireless-power-bank"
-    }
-   ]
-  },
-  {
-   "id": "water",
-   "label": "Water and dust protection",
-   "kind": "feature",
-   "unit": "",
    "rank": 14,
-   "why": "CleverHiker separates durable packs from ultralight ones, and the supplied chats called out IPX7 for hiking.",
+   "why": "Goal Zero and Omnicharge document an inverter and a separate USB-C output. Shoppers with a mains-only device need the inverter’s continuous rating and waveform.",
    "sources": [
-    "https://www.cleverhiker.com/backpacking/best-power-banks/",
-    "https://iniushop.com/pages/iniu-outdoor-rugged-series"
+    "https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+    "https://www.omnicharge.co/products/omni-20"
    ],
    "breakpoints": [
     {
-     "value": "IPX7",
-     "why": "An immersion rating useful on wet trips. The X leaves dust protection unspecified.",
-     "source": "https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank"
-    },
-    {
-     "value": "IP67",
-     "why": "A dust rating alongside the immersion rating. INIU publishes it for its Outdoor Rugged series.",
-     "source": "https://iniushop.com/pages/iniu-outdoor-rugged-series"
+     "value": "100 W continuous AC in a bank at or below 100 Wh",
+     "why": "The inverter supports some small plug-in loads while keeping pack energy within the IATA ceiling. Starting draw and waveform still matter.",
+     "source": "https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank"
     }
    ]
   },
   {
    "id": "input",
-   "label": "Time and power needed to refill the bank",
+   "label": "Power and time needed to refill the bank",
    "kind": "number",
    "unit": "W",
    "rank": 15,
-   "why": "Joe Shields’ Tom’s Hardware tests show large differences in time back to full, and the supplied chats singled out recharge speed.",
+   "why": "CleverHiker records timed refills. Macworld lists input separately from how much power a bank can send to a laptop.",
    "sources": [
-    "https://www.tomshardware.com/peripherals/usb/we-tested-13-power-banks-to-help-you-choose-the-best-one-from-10-25k-mah-and-20-220w"
+    "https://www.cleverhiker.com/backpacking/best-power-banks/",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
    ],
    "breakpoints": [
     {
      "value": "30",
-     "why": "A 10K bank such as the Baseus AM52 can refill in about 1.5 hours at its rated 30 W input, per Baseus.",
+     "why": "Baseus specifies this input for the 10K AM52. Report actual full-charge time separately.",
      "source": "https://www.baseus.com/products/picogo-am52-qi2-2-magnetic-power-bank-10000mah-45w"
     },
     {
      "value": "65",
-     "why": "A practical refill tier for a 25K laptop bank. UGREEN specifies it for the three-port 145 W model.",
+     "why": "A common single-port refill class for bigger banks such as UGREEN’s 25K 145 W model.",
      "source": "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop"
     }
    ]
   },
   {
    "id": "cell",
-   "label": "Battery chemistry and construction",
+   "label": "Battery cell construction",
    "kind": "feature",
    "unit": "",
    "rank": 16,
-   "why": "Macworld compares semi-solid-state packs for pocket use and reviews a high-capacity LiFePO4 option for ground use. The research gives this less general buying weight than fit, capacity, or price.",
+   "why": "BMX and UGREEN sell different cell constructions. The available tests and shopper evidence support checking the construction after fit, energy, and size.",
    "sources": [
-    "https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html",
-    "https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html"
+    "https://www.heybmx.com/products/solidsafe-air-10k-magnetic-power-bank",
+    "https://www.androidcentral.com/accessories/ugreen-300w-48000mah-power-bank-review"
    ],
    "breakpoints": [
     {
      "value": "semi-solid-state",
-     "why": "A cell construction offered in slim packs. It still calls for exact-model certification and recall checks.",
-     "source": "https://heybmx.com/products/solidsafe-air-10k-magnetic-power-bank?variant=48272986669301"
+     "why": "BMX offers this construction in a slim magnetic pack. Compare the exact product’s approvals and measured performance.",
+     "source": "https://www.heybmx.com/products/solidsafe-air-10k-magnetic-power-bank"
     },
     {
      "value": "LiFePO4",
-     "why": "The chemistry used in UGREEN’s 153.6 Wh ground-use pack. Its nominal cell voltage makes direct mAh comparisons misleading.",
-     "source": "https://us.ugreen.com/products/ugreen-300w-48000mah-portable-charger-power-bank?variant=41047674323006"
+     "why": "UGREEN uses it in its large ground-use pack. Compare watt-hours across different nominal cell voltages.",
+     "source": "https://www.androidcentral.com/accessories/ugreen-300w-48000mah-power-bank-review"
     }
    ]
   }
  ],
- "rules": "External sources in this map were read on 2026-12-13. Researchers start with the receiving device, then verify single-port voltage, current, and protocol in the maker’s US specifications or manual. A combined rating describes shared output. A second device can change the allocation, and a peak rating can fall as the pack warms or empties. Samsung PPS and Apple AVS require their respective profiles and a suitable cable. A named bench test should provide load, elapsed time, and delivered watt-hours. Cell-side mAh, rated output mAh, and phone charge counts describe different measurements. Watt-hours support energy comparisons, with voltage and test conditions recorded. For flying, the printed Wh, FAA guidance, applicable ICAO or IATA rules, and the operating carrier govern eligibility. China domestic screening also requires a readable mark on the exact unit. Wireless rankings use the exact WPC profile and a compatible phone. Current prices use the exact US variant before tax and shipping. Advertised codes are identified separately. An Amazon route requires a verified new offer and a price within 15% of the maker’s current US price.",
+ "rules": "All cited URLs were read on 2027-01-01. Internal traffic, assisted-chat choices and affiliate records come from the supplied brief. Field prices are the displayed US price for the stated variant before tax and shipping. Keep maker-advertised coupons and dated affiliate cart results separate. Specify the target device, charging mode, cable, single-port output and simultaneous split. Verify fixed USB PD voltage and current, the PPS range or actual AVS negotiation. A peak figure needs a timed test before it can support a sustained-output claim. Compare labeled pack Wh, rated USB output and measured delivered Wh separately. For discharge tests give load and voltage, and name the reviewer. For wireless picks, verify the exact Qi2 tier, receiver and firmware before claiming charge speed. For flights, use pack-label Wh and the operating carrier’s current baggage rules. Verify recall status by exact model and applicable serial range. Resolve variant traps using the maker’s US page, then its manual, then a named reviewer. Amazon eligibility needs a new, exact variant within 15% of the maker’s US price.",
  "field": [
   {
-   "product": "INIU Carry P51L-E2 20K 45W",
+   "product": "INIU Carry P51L-E2",
    "brand": "INIU",
    "ours": "iniu-carry-20k-45w-p51l-e2",
    "link": "program",
    "url": "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah",
    "price": "$29.69",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "20,000",
-    "watts": "45, 15 V/3 A",
-    "cable": "built-in USB-C",
-    "input": "27"
+    "capacity": "20,000 mAh",
+    "watts": "45 W on one USB-C output",
+    "cable": "fixed USB-C",
+    "ports_together": "15 W shared",
+    "delivered": "67.5 Wh at 5 V in Les Numériques’ test"
    },
    "tested_by": [
-    "Techtest measured 330 g, 5–11 V/4.5 A PPS on the port versus 3 A on the cable, and about 17 W into a laptop after about 30 minutes. https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
+    "Les Numériques measured 13,500 mAh at 5 V, equivalent to 67.5 Wh and about 91% of the 74 Wh nominal pack. https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html",
+    "Techtest observed a drop to 17 W on a laptop after about 30 minutes. https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
    ]
   },
   {
-   "product": "INIU Carry P512 20K 22.5W",
+   "product": "INIU Carry P512",
    "brand": "INIU",
    "ours": "iniu-carry-20k-22-5w-p512",
    "link": "program",
    "url": "https://iniushop.com/products/iniu-carry-p512-power-bank-22-5w-smallest-20000mah",
-   "price": "$32.99",
-   "price_read": "2026-12-13",
+   "price": "$26.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "20,000"
+    "capacity": "20,000 mAh",
+    "watts": "22.5 W product maximum"
    },
-   "tested_by": [
-    "CleverHiker weighed it at 12.2 oz and timed a full recharge at 5 h 52 min. https://www.cleverhiker.com/backpacking/best-power-banks/"
-   ]
+   "tested_by": []
   },
   {
-   "product": "INIU Cougar P62-E1 20K 65W",
+   "product": "onn 20,000 mAh 20 W, black",
+   "brand": "onn",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.walmart.com/ip/14816903566?classType=VARIANT",
+   "price": "$18.88",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "20,000 mAh",
+    "watts": "20 W",
+    "cable": "separate 1 ft USB-C cable"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "INIU Cougar P62-E1",
    "brand": "INIU",
    "ours": "iniu-cougar-20k-65w-p62-e1",
    "link": "program",
    "url": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
    "price": "$42.29",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "20,000",
-    "watts": "65, 20 V/3.25 A",
-    "input": "45",
-    "cable": "detachable USB-C",
-    "ports_together": "65 W total on the two USB-C outputs"
+    "capacity": "20,000 mAh",
+    "watts": "65 W",
+    "cable": "detachable USB-C GoCord"
    },
-   "tested_by": [
-    "Macworld compared this model in its laptop recharge guide. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
-   ]
+   "tested_by": []
   },
   {
-   "product": "Baseus EnerFill FC11 20K 45W",
+   "product": "Baseus EnerFill FC11 20K",
    "brand": "Baseus",
    "ours": "baseus-enerfill-fc11-20000mah-45w",
    "link": "program",
    "url": "https://www.baseus.com/products/enerfill-fc11-power-bank-with-dual-built-in-usb-c-cables-20000mah-45w",
    "price": "$39.99",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "20,000",
-    "watts": "45",
-    "cable": "two built-in USB-C cables"
+    "capacity": "20,000 mAh",
+    "watts": "45 W on one USB-C output",
+    "cable": "two fixed USB-C cables",
+    "input": "30 W"
    },
    "tested_by": []
   },
   {
-   "product": "INIU Carry P55L-E2 10K 45W, built-in cable",
-   "brand": "INIU",
-   "ours": "iniu-carry-10000mah-45w-p55l-e2",
-   "link": "program",
-   "url": "https://iniushop.com/products/iniu-carry-p55l-e2-power-bank-45w-10000mah",
-   "price": "$26.99",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "10,000",
-    "watts": "45",
-    "cable": "Built-in USB-C Cable / Black / US, variant 45444386324658"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "SHARGE HyperTower 45",
-   "brand": "SHARGE",
+   "product": "RAVPower PD Pioneer RP-PB208Pro",
+   "brand": "RAVPower",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://sharge.com/products/hypertower-45",
-   "price": "$33.10",
-   "price_read": "2026-12-13",
+   "url": "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank",
+   "price": "$74.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "watts": "45, including 15 V/3 A",
-    "cable": "60 cm retractable USB-C, Power Bank variant 49119306121467"
+    "capacity": "20,000 mAh",
+    "wh": "73 Wh",
+    "watts": "70 W USB-C PD, 20 V/3.5 A",
+    "ports_together": "35 W + 30 W over two USB-C ports. Two USB-A ports are also present."
    },
    "tested_by": []
   },
   {
-   "product": "Anker Nano A1638 10K 45W",
-   "brand": "Anker",
-   "ours": "anker-nano-power-bank-10k-45w-a1638",
-   "link": "none",
-   "url": "https://www.anker.com/products/a1638-10k-45w-power-bank",
-   "price": "$52.99",
-   "price_read": "2026-12-13",
+   "product": "Baseus EnerFill FC41 20K 100 W, White",
+   "brand": "Baseus",
+   "ours": "baseus-enerfill-fc41-20000mah-100w",
+   "link": "program",
+   "url": "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+   "price": "$59.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "watts": "45",
-    "cable": "2.3 ft retractable USB-C",
-    "phone_fast": "Samsung Super Fast Charging 2.0 and up to 40 W on the iPhone 17 series"
+    "capacity": "20,000 mAh",
+    "watts": "100 W on one USB-C connection",
+    "cable": "two fixed USB-C cables",
+    "input": "65 W"
    },
-   "tested_by": [
-    "TechRadar tested compatible Samsung fast charging. The price is from Anker’s US portable-charger collection. https://www.techradar.com/news/top-portable-chargers https://www.anker.com/collections/portable-chargers"
-   ]
+   "tested_by": []
   },
   {
-   "product": "UGREEN 145W 25K three-port",
+   "product": "UGREEN 145W 25K 3-Port",
    "brand": "UGREEN",
    "ours": "ugreen-145w-25000mah-3-port-power-bank",
    "link": "program",
    "url": "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop",
-   "price": "$63.99",
-   "price_read": "2026-12-13",
+   "price": "$67.19",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "25,000",
-    "wh": "90",
-    "watts": "140 from USB-C1, 145 combined",
-    "input": "65"
+    "capacity": "25,000 mAh",
+    "wh": "90 Wh",
+    "watts": "140 W single-port on the linked US listing",
+    "input": "65 W"
    },
-   "tested_by": [
-    "CleverHiker weighed it at 1 lb 1.8 oz and timed a full refill at 2 h 5 min. https://www.cleverhiker.com/backpacking/best-power-banks/"
-   ]
+   "tested_by": []
   },
   {
-   "product": "Baseus EnerFill FC41 25K 145W",
+   "product": "Baseus EnerFill FC41 25K 145 W",
    "brand": "Baseus",
    "ours": "baseus-enerfill-fc41-25000mah-145w",
    "link": "program",
    "url": "https://www.baseus.com/products/enerfill-fc41-power-bank-with-cables-25000mah-145w",
    "price": "$79.99",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "25,000",
-    "watts": "140 from the primary built-in cable",
-    "cable": "two built-in USB-C cables"
+    "capacity": "25,000 mAh",
+    "wh": "91.25 Wh",
+    "watts": "140 W from USB-C1, 145 W combined",
+    "cable": "two fixed USB-C cables",
+    "input": "65 W"
    },
    "tested_by": []
   },
   {
-   "product": "UGREEN Nexode 25K 200W with smart display",
-   "brand": "UGREEN",
-   "ours": "ugreen-nexode-25000mah-200w-power-bank",
+   "product": "INIU Cougar P63-E1",
+   "brand": "INIU",
+   "ours": "iniu-cougar-p63-25000mah-100w",
    "link": "program",
-   "url": "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display",
-   "price": "$84.99",
-   "price_read": "2026-12-13",
+   "url": "https://iniushop.com/products/iniu-p63-e1-power-bank-smallest-100w-25000mah",
+   "price": "$66.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "25,000",
-    "wh": "90",
-    "watts": "140 from USB-C1, 200 combined",
-    "input": "65"
+    "capacity": "25,000 mAh",
+    "watts": "100 W",
+    "cable": "detachable GoCord"
    },
    "tested_by": []
   },
   {
-   "product": "AOHi Future Starship 240W 27.6K",
-   "brand": "AOHi",
-   "ours": "aohi-future-starship-240w-27600mah",
-   "link": "program",
-   "url": "https://www.iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
-   "price": "$119.00",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "27,600",
-    "wh": "99.36",
-    "watts": "140 per USB-C port used alone"
-   },
-   "tested_by": [
-    "ChargerLAB measured 133.47 W into a 16-inch MacBook Pro and 118.7 W plus 94.2 W in its two-device test. https://www.chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011/"
-   ]
-  },
-  {
-   "product": "AOHi Future Starship Pro 310W 20K",
+   "product": "AOHi Future Starship Pro 210W AOC-P014",
    "brand": "AOHi",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
-   "price": "$119.99",
-   "price_read": "2026-12-13",
+   "url": "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+   "price": "$79.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "20,000",
-    "watts": "140",
-    "ports_together": "140 + 140, maker rating",
-    "input": "180, maker rating"
+    "capacity": "10,000 mAh",
+    "wh": "36 Wh",
+    "watts": "140 W from either USB-C port used alone",
+    "ports_together": "210 W total",
+    "input": "90 W",
+    "weight": "0.70 lb"
    },
    "tested_by": []
   },
   {
-   "product": "ReelCharge ReelPro RC-PB200WB",
-   "brand": "ReelCharge",
+   "product": "AOHi Future Starship Pro 310W",
+   "brand": "AOHi",
+   "ours": "aohi-future-starship-pro-310w-20000mah",
+   "link": "program",
+   "url": "https://iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
+   "price": "$119.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "20,000 mAh",
+    "wh": "74 Wh",
+    "watts": "140 W from either USB-C port",
+    "ports_together": "140 W + 140 W over USB-C by maker allocation",
+    "input": "180 W combined input under stated conditions"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker Prime A110A 26K 300 W",
+   "brand": "Anker",
+   "ours": "anker-prime-power-bank-26k-300w-a110a",
+   "link": "program",
+   "url": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank?variant=46383111110806",
+   "price": "$229.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "26,250 mAh",
+    "wh": "99.75 Wh",
+    "watts": "140 W single-port",
+    "ports_together": "140 W + 140 W + 20 W by maker allocation"
+   },
+   "tested_by": [
+    "Smartzone measured 35 minutes at 140 W before a drop to 60 W, and about 13 minutes at a 280 W load before the first drop. https://www.smartzone.de/anker-prime-300w-powerbank-test/"
+   ]
+  },
+  {
+   "product": "SHARGE Shargeek 300",
+   "brand": "SHARGE",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://sharge.com/products/shargeek-300",
+   "price": "$179.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "24,000 mAh",
+    "wh": "88.8 Wh",
+    "watts": "140 W USB-C",
+    "ports_together": "140 W + 140 W + 20 W by maker allocation",
+    "ac_outlet": "Adjustable 5–28 V DC output"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AOHi Future Starship 240W AOC-P011",
+   "brand": "AOHi",
+   "ours": "aohi-future-starship-240w-27600mah",
+   "link": "program",
+   "url": "https://iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
+   "price": "$129.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "27,600 mAh",
+    "wh": "99.36 Wh",
+    "watts": "140 W single-port",
+    "ports_together": "140 W + 100 W maker allocation"
+   },
+   "tested_by": [
+    "ChargerLAB verified charging and dual-port output on the AOC-P011. https://www.chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011/"
+   ]
+  },
+  {
+   "product": "ZOUPW Power K1S JYD-100WX",
+   "brand": "ZOUPW",
    "ours": "",
    "link": "none",
-   "url": "https://reelcharge.com/products/200w-27-000-mah-power-bank-pro",
-   "price": "$119.99",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "27,000",
-    "wh": "99.9 in Macworld’s spec table",
-    "watts": "140 on built-in cable",
-    "ports_together": "100 + 100, per Macworld"
-   },
-   "tested_by": [
-    "Macworld scored it at 124% of a recharge on its MacBook test. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
-   ]
-  },
-  {
-   "product": "UGREEN 48K 300W",
-   "brand": "UGREEN",
-   "ours": "ugreen-48000mah-300w-power-bank",
-   "link": "program",
-   "url": "https://us.ugreen.com/products/ugreen-300w-48000mah-portable-charger-power-bank?variant=41047674323006",
+   "url": "https://zoupw.com/collections/new-year-solar-panel-collection-2026-start-the-year-with-clean-energy/products/zoupw-97-2wh-faa-compliant-27000mah-power-station",
    "price": "$129.99",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "48,000",
-    "wh": "153.6, per Macworld",
-    "watts": "140",
-    "cell": "LiFePO4",
-    "ports_together": "100 + 100 + 100 on three USB-C outputs, per Macworld"
+    "capacity": "27,000 mAh",
+    "wh": "99.9 Wh on current product page",
+    "watts": "140 W USB-C1",
+    "ac_outlet": "100 W continuous",
+    "weight": "1.83 lb"
    },
-   "tested_by": [
-    "Macworld tested laptop recharge and reported about 1.5 hours to refill the bank. https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html"
-   ]
-  },
-  {
-   "product": "AOHi Starship 40K 140W",
-   "brand": "AOHi",
-   "ours": "aohi-starship-40000mah-140w",
-   "link": "program",
-   "url": "https://www.iaohi.com/products/starship-140w-40-000mah-power-bank",
-   "price": "$179.00",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "40,000",
-    "wh": "146",
-    "watts": "140",
-    "delivered": "121.6 at a nominal 100 W test load"
-   },
-   "tested_by": [
-    "ChargerLAB measured 121.6 Wh in its 100 W run and 116.52 Wh in its 140 W run. https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2"
-   ]
+   "tested_by": []
   },
   {
    "product": "Baseus PicoGo AM52 10K",
@@ -672,85 +686,110 @@
    "link": "program",
    "url": "https://www.baseus.com/products/picogo-am52-qi2-2-magnetic-power-bank-10000mah-45w",
    "price": "$59.99",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wireless": "25 Qi2.2 on compatible phones",
-    "watts": "45",
-    "input": "30"
+    "capacity": "10,000 mAh",
+    "wireless": "Qi2 25 W",
+    "watts": "45 W USB-C",
+    "input": "30 W"
    },
    "tested_by": []
   },
   {
-   "product": "INIU SnapGo Compact P771 10K",
+   "product": "INIU SnapGo Compact P771, Cyan",
    "brand": "INIU",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
+   "url": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah?variant=47586094874802",
    "price": "$39.99",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wireless": "25 Qi2.2",
-    "weight": "6.7 oz as listed"
+    "capacity": "10,000 mAh",
+    "wireless": "Qi2 25 W"
    },
    "tested_by": []
   },
   {
-   "product": "UGREEN MagFlow 10K Qi2 25W",
-   "brand": "UGREEN",
+   "product": "SHARGE ICEMAG 3",
+   "brand": "SHARGE",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://us.ugreen.com/products/ugreen-25w-magnetic-power-bank-10000mah",
-   "price": "$56.99",
-   "price_read": "2026-12-13",
+   "url": "https://sharge.com/products/icemag-3",
+   "price": "$67.90",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wireless": "25 Qi2",
-    "cable": "built-in USB-C"
+    "capacity": "10,000 mAh",
+    "wireless": "Qi2 25 W with fan",
+    "watts": "35 W wired",
+    "weight": "7.76 oz"
    },
-   "tested_by": [
-    "TechRadar reported a full Galaxy S25 Ultra charge in just under three hours and listed 254 g. https://www.techradar.com/news/top-portable-chargers"
-   ]
+   "tested_by": []
   },
   {
-   "product": "UGREEN MagFlow Pro 10K with liquid cooling",
-   "brand": "UGREEN",
-   "ours": "ugreen-magflow-pro-10000mah-qi2-25w-magnetic-power-bank",
+   "product": "SHARGE HyperTower 45",
+   "brand": "SHARGE",
+   "ours": "sharge-hypertower-45-power-bank",
    "link": "program",
-   "url": "https://us.ugreen.com/products/magflow-pro-qi2-25w-magnetic-power-bank-10000mah",
-   "price": "$149.99",
-   "price_read": "2026-12-13",
+   "url": "https://sharge.com/products/hypertower-45",
+   "price": "$33.10",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wireless": "25 Qi2",
-    "watts": "45",
-    "input": "30",
-    "price": "$94.99 advertised with ULPB793"
+    "capacity": "10,000 mAh",
+    "watts": "45 W USB-C",
+    "cable": "60 cm retractable USB-C"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "SHARGE HyperTower 170 X6",
+   "brand": "SHARGE",
+   "ours": "sharge-hypertower-170-power-bank-170w-25k",
+   "link": "program",
+   "url": "https://sharge.com/products/hypertower-170w-power-bank?variant=48263807107323",
+   "price": "$79.90",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "25,000 mAh",
+    "watts": "100 W single-port class",
+    "ports_together": "170 W total",
+    "cable": "short fixed USB-C cable and retractable USB-C cable"
    },
    "tested_by": [
-    "Simon Jary at Macworld reported 208% in its wireless recharge test. https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html"
+    "Techtest confirmed full-speed iPhone 18 Pro Max AVS on the short side cable of the tested revision. https://techtest.org/iphone-18-pro-max-ladeanalyse-bis-zu-52-w-mit-avs-welches-ladegeraet-brauchst-du/"
    ]
   },
   {
-   "product": "BMX SolidSafe Air 10K",
-   "brand": "BMX",
-   "ours": "",
-   "link": "none",
-   "url": "https://heybmx.com/products/solidsafe-air-10k-magnetic-power-bank?variant=48272986669301",
-   "price": "$79.99",
-   "price_read": "2026-12-13",
+   "product": "Anker Zolo A1688",
+   "brand": "Anker",
+   "ours": "anker-zolo-power-bank-10k-30w-a1688",
+   "link": "program",
+   "url": "https://www.anker.com/products/a1688?variant=46336176423062",
+   "price": "$29.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wh": "38.5",
-    "watts": "30",
-    "wireless": "25 Qi2.2",
-    "ccc": "CCC claimed on the US product page",
-    "cell": "semi-solid-state"
+    "capacity": "10,000 mAh",
+    "watts": "30 W",
+    "cable": "fixed USB-C"
    },
    "tested_by": [
-    "Simon Jary at Macworld reported 13 mm, 191 g, and 1.73 iPhone 16 Pro charges. https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html"
+    "TechRadar’s Jacob Krol used it with phones and a Switch 2 and found the attached cable short enough for one-handed use with the phone. https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack"
    ]
+  },
+  {
+   "product": "SHARGE Discho Hybrid 10K, US",
+   "brand": "SHARGE",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://sharge.com/products/discho-hybrid-power-bank",
+   "price": "$39.90",
+   "price_read": "2027-01-01",
+   "figures": {
+    "capacity": "10,000 mAh",
+    "watts": "30 W wall charger rating",
+    "wall_plug": "folding US plug",
+    "cable": "2.3 ft retractable USB-C"
+   },
+   "tested_by": []
   },
   {
    "product": "Nitecore NB10000 Gen4",
@@ -759,119 +798,75 @@
    "link": "program",
    "url": "https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank",
    "price": "$83.95",
-   "price_read": "2026-12-13",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wh": "39",
-    "weight": "143 g nominal",
-    "water": "IPX7",
-    "watts": "22.5"
+    "capacity": "10,000 mAh",
+    "wh": "39 Wh",
+    "watts": "22.5 W max on either USB-C",
+    "weight": "143 g ±5 g maker rating",
+    "water": "IPX7"
    },
    "tested_by": [
-    "CleverHiker weighed it at 5.2 oz and made it the overall backpacking pick. https://www.cleverhiker.com/backpacking/best-power-banks/"
+    "CleverHiker measured 5.2 oz. https://www.cleverhiker.com/backpacking/best-power-banks/"
    ]
   },
   {
-   "product": "FLEXTAIL Zero Power 10000C",
-   "brand": "FLEXTAIL",
-   "ours": "",
-   "link": "none",
-   "url": "https://www.flextail.com/products/zero-power-the-worlds-lightest-thinnest-10-000mah-power-bank",
-   "price": "$59.99",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "10,000",
-    "weight": "145 g nominal",
-    "watts": "22.5"
-   },
-   "tested_by": [
-    "CleverHiker weighed it at 5.0 oz and timed a refill at 3 h 8 min. https://www.cleverhiker.com/backpacking/flextail-zero-power-10000-review/"
-   ]
-  },
-  {
-   "product": "SHARGE Discho Hybrid US P7U",
-   "brand": "SHARGE",
+   "product": "RAVPower RP-PB1243 Power Bank & Charger Combo",
+   "brand": "RAVPower",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://sharge.com/products/discho-hybrid-power-bank",
-   "price": "$39.90",
-   "price_read": "2026-12-13",
+   "url": "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life",
+   "price": "$169.99",
+   "price_read": "2027-01-01",
    "figures": {
-    "capacity": "10,000",
-    "wh": "36",
-    "watts": "30 in wall or battery mode",
-    "wall_plug": "folding US AC",
-    "cable": "2.3 ft retractable USB-C",
-    "ports_together": "15 W total"
+    "watts": "140 W USB-C1 advertised for the combo",
+    "wall_plug": "interchangeable US/EU/UK/JP plug heads",
+    "ports_together": "two USB-C plus one USB-A. Read mode-specific limits before comparison."
    },
    "tested_by": []
-  },
-  {
-   "product": "TORRAS EasyGo Pro 10K 45W US",
-   "brand": "TORRAS",
-   "ours": "torras-easygo-power-bank-10k",
-   "link": "program",
-   "url": "https://torraslife.com/products/easygo-power-bank-10k-mah?variant=44898717794346",
-   "price": "$99.99",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "10,000",
-    "watts": "45 maker-rated",
-    "wall_plug": "folding US AC",
-    "cable": "3.3 ft retractable USB-C"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "UGREEN Nexode 20K 165W retractable",
-   "brand": "UGREEN",
-   "ours": "ugreen-nexode-20000mah-165w-retractable-cable",
-   "link": "program",
-   "url": "https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah",
-   "price": "$74.99",
-   "price_read": "2026-12-13",
-   "figures": {
-    "capacity": "20,000",
-    "wh": "72, per Macworld",
-    "watts": "100 from the reel cable",
-    "cable": "0.65 m retractable USB-C",
-    "price": "$67.49 advertised with UL55987"
-   },
-   "tested_by": [
-    "Macworld picked it as a mid-range laptop bank and listed 100 W input and 100 W single-device output. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
-   ]
   }
  ],
  "lines": [
   {
    "id": "20000mah-under-30",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 20,000 mAh power bank under $30?",
    "axes": {
-    "capacity": "20000",
-    "price": "<30"
+    "capacity": "20,000 mAh",
+    "price": "under $30"
    },
-   "why": "$30 is a Google price tier, and a 20K pack buys multiple phone top-ups. The P51L-E2 clears both with a 45 W peak.",
+   "why": "$30 is an autocomplete price tier. Today it buys either a 45 W bank with a fixed USB-C cable or a lower-priced 20 W phone bank.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
     "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah",
-    "https://www.engadget.com/computing/accessories/best-power-bank-143048526.html",
-    "https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
+    "https://iniushop.com/products/iniu-carry-p512-power-bank-22-5w-smallest-20000mah",
+    "https://www.walmart.com/ip/14816903566?classType=VARIANT",
+    "https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html"
    ],
-   "asked": "Google completes best power bank under 30. The supplied page drew four assistant referrals. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
+   "asked": "Google suggests ‘best power bank under 30’. The existing exact-capacity page drew five visits in the supplied traffic.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU Carry P51L-E2 20K 45W",
-     "why": "$29.69, 20K, 45 W single output and integrated cable. Techtest saw thermal throttling on longer laptop loads."
+     "product": "INIU Carry P51L-E2",
+     "why": "$29.69, 45 W rated and 67.5 Wh measured at 5 V. Best all-around fit."
+    },
+    {
+     "product": "onn 20,000 mAh 20 W, black",
+     "why": "$18.88 and two USB-C ports. Best price for phone charging."
+    },
+    {
+     "product": "INIU Carry P512",
+     "why": "$26.99, up to 22.5 W and a built-in flashlight."
     }
    ],
    "ours": [
-    "iniu-carry-20k-45w-p51l-e2"
+    "iniu-carry-20k-45w-p51l-e2",
+    "iniu-carry-20k-22-5w-p512"
    ],
    "ours_rank": 1,
    "covered_by": "best-20000mah-power-bank-under-30",
-   "notes": "One verified qualifier. The P512 is $32.99, and the FC11 is $39.99 before any code. The $30 ceiling is strict.",
+   "notes": "Give the onn its place on price. Check the P512’s USB-C profile before using the 22.5 W headline as a PD figure.",
    "product": {
     "brand": "",
     "name": "",
@@ -888,44 +883,45 @@
   {
    "id": "20000mah-under-50",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 20,000 mAh power bank under $50?",
    "axes": {
-    "capacity": "20000",
-    "price": "<50"
+    "capacity": "20,000 mAh",
+    "price": "under $50"
    },
-   "why": "$50 is the leading Google price completion. This tier buys a choice between 65 W laptop support, a lower price, and two cables already attached.",
+   "why": "The $50 tier adds a 65 W laptop choice and a two-cable 45 W choice. Their shared-load behavior determines which is useful.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
-    "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
     "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah",
+    "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
     "https://www.baseus.com/products/enerfill-fc11-power-bank-with-dual-built-in-usb-c-cables-20000mah-45w",
-    "https://us.ecoflow.com/collections/power-for-phones/products/ecoflow-rapid-power-bank-20k-45w-built-in-cable",
-    "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
+    "https://www.notebookcheck.net/Baseus-releasing-new-20K-45W-portable-power-bank-globally.1229345.0.html",
+    "https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html"
    ],
-   "asked": "Google completes best power bank under 50. The supplied page drew 16 assistant visits, the cluster’s highest count. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
+   "asked": "Google suggests ‘best power bank under 50’. This exact comparison leads the supplied cluster traffic with 18 visits.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU Cougar P62-E1 20K 65W",
-     "why": "$42.29, 65 W out and 45 W in, the most flexible of these for mixed phone and light laptop use."
+     "product": "INIU Carry P51L-E2",
+     "why": "$29.69, measured 67.5 Wh at 5 V and a fixed 45 W cable. Leads for price and general use."
     },
     {
-     "product": "INIU Carry P51L-E2 20K 45W",
-     "why": "$29.69 with 45 W peak and an attached cable. Better value for one phone."
+     "product": "INIU Cougar P62-E1",
+     "why": "$42.29 and 65 W to one device. Best fit of the three for a 65 W laptop."
     },
     {
-     "product": "Baseus EnerFill FC11 20K 45W",
-     "why": "$39.99 and two built-in cables. Best fit here when two attached leads matter."
+     "product": "Baseus EnerFill FC11 20K",
+     "why": "$39.99 and two attached USB-C cables rated 45 W individually."
     }
    ],
    "ours": [
-    "iniu-cougar-20k-65w-p62-e1",
     "iniu-carry-20k-45w-p51l-e2",
+    "iniu-cougar-20k-65w-p62-e1",
     "baseus-enerfill-fc11-20000mah-45w"
    ],
    "ours_rank": 1,
    "covered_by": "best-20000mah-power-bank-under-50",
-   "notes": "EcoFlow’s $47.99 RAPID 20K 45W was sold out in its US store. Check CPSC serial eligibility before treating A1689 stock as a live alternative.",
+   "notes": "Compare 5 V discharge separately from sustained laptop loads. The P51L-E2 shares 15 W with multiple outputs active. Notebookcheck reported FC11 specifications.",
    "product": {
     "brand": "",
     "name": "",
@@ -936,7 +932,7 @@
    },
    "first_seen": "2026-12-01",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-20000mah-power-bank-under-50"
@@ -945,24 +941,26 @@
   {
    "id": "65w-under-50",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 65 W power bank under $50 for my laptop?",
    "axes": {
-    "watts": ">=65",
-    "price": "<50"
+    "watts": "at least 65 W from one USB-C port",
+    "price": "under $50"
    },
-   "why": "65 W is a practical light-laptop threshold. Check the laptop’s charger rating and verify 65 W from one USB-C output.",
+   "why": "TechRadar uses 65 W as a light-laptop class. A $50 cap leaves one verified in-stock US choice in this comparison.",
    "sources": [
+    "https://www.techradar.com/news/top-portable-chargers",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
     "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
-    "https://www.iaohi.com/products/aohi-the-black-warrior-10-000mah-65w-pd3-0-led-display-power-bank-with-240w-c-c-cable",
-    "https://www.anker.com/collections/portable-chargers",
-    "https://www.reddit.com/r/powerbanks/comments/1y38qk2/power_bank_recommendation/"
+    "https://www.baseus.com/products/blade2-smart-power-bank-65w-12000mah",
+    "https://www.baseus.com/products/elf-power-bank-65w-20000mah?variant=40029710712909"
    ],
-   "asked": "A power-bank recommendation thread asks for a basic laptop pack and discusses the 20K, 65 W class. ChatGPT supplied the same 65 W starting point. https://www.reddit.com/r/powerbanks/comments/1y38qk2/power_bank_recommendation/",
+   "asked": "TechRadar has a dedicated 65 W pick and Google completes the $50 price tier. The supplied chats ask for a laptop device and a budget.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU Cougar P62-E1 20K 65W",
-     "why": "$42.29, 20K, 20 V/3.25 A on USB-C1 and 45 W refill."
+     "product": "INIU Cougar P62-E1",
+     "why": "20,000 mAh, 65 W on one port and $42.29 in stock."
     }
    ],
    "ours": [
@@ -970,7 +968,7 @@
    ],
    "ours_rank": 1,
    "covered_by": "best-65w-power-bank-under-50-for-laptop",
-   "notes": "AOHi Black Warrior 10K lists at $59.99. The supplied $48 checkout result was read December 12. Anker’s A1383 is $59.99 direct. Neither entered the strict current base-price ranking.",
+   "notes": "The $49.99 blue Baseus Blade 2 variant sold out. Baseus Elf 20K was above the cap and sold out. Apple’s distinct 67–70 W fast-charge requirements are on https://support.apple.com/en-us/102378.",
    "product": {
     "brand": "",
     "name": "",
@@ -987,44 +985,47 @@
   {
    "id": "140w-under-100",
    "ptype": "numbered",
+   "order": "O-102",
+   "shape": "",
    "question": "What’s the best power bank under $100 that sends 140 W to one laptop?",
    "axes": {
-    "watts": "140 from one output",
-    "price": "<100"
+    "watts": "140 W from one USB-C port",
+    "price": "under $100"
    },
-   "why": "Apple’s 16-inch fast-charge tier needs a single 28 V/5 A path with the appropriate cable. USB-C-to-USB-C fast charging is documented from its November 2023 model onward.",
+   "why": "Apple specifies 140 W for fast charging a 16-inch MacBook Pro. There are three verified in-stock choices below $100 at their displayed prices.",
    "sources": [
     "https://support.apple.com/en-us/102378",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+140w+power+bank+",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
     "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop",
-    "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display",
     "https://www.baseus.com/products/enerfill-fc41-power-bank-with-cables-25000mah-145w",
-    "https://www.notebookcheck.net/High-capacity-Baseus-power-bank-launches-with-145W-fast-charging-and-dual-built-in-USB-C-cables.1438688.0.html"
+    "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+    "https://iniushop.com/products/iniu-p64-e1-power-bank-fastest-140w-compact-25000mah"
    ],
-   "asked": "Google completes best 140w power bank, and Macworld has a value 140 W laptop category. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+140w+power+bank+ https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
+   "asked": "Macworld compares 140 W laptop banks, the supplied chats pick out 140 W for high-powered laptops, and Google suggests the $100 budget.",
    "hunch": false,
    "top3": [
     {
-     "product": "UGREEN 145W 25K three-port",
-     "why": "$63.99 for 140 W at a free USB-C port and 90 Wh."
+     "product": "UGREEN 145W 25K 3-Port",
+     "why": "$67.19, 90 Wh and 140 W on the current US listing."
     },
     {
-     "product": "UGREEN Nexode 25K 200W with smart display",
-     "why": "$84.99 for 140 W at a free USB-C port, 90 Wh and more shared output."
+     "product": "Baseus EnerFill FC41 25K 145 W",
+     "why": "$79.99, 91.25 Wh, 140 W from USB-C1 and two built-in cables."
     },
     {
-     "product": "Baseus EnerFill FC41 25K 145W",
-     "why": "$79.99 for 140 W on the attached USB-C1 cable. Notebookcheck lists the separate USB-C port at 100 W."
+     "product": "AOHi Future Starship Pro 210W AOC-P014",
+     "why": "$79.99, 140 W from either USB-C used alone and a smaller 36 Wh pack for short bursts."
     }
    ],
    "ours": [
     "ugreen-145w-25000mah-3-port-power-bank",
-    "ugreen-nexode-25000mah-200w-power-bank",
-    "baseus-enerfill-fc41-25000mah-145w"
+    "baseus-enerfill-fc41-25000mah-145w",
+    "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "The existing 25K-under-$100 page addresses a capacity and price question. This line turns on the 140 W output path, cable generation, and sustained wattage. It can also admit smaller-capacity packs that meet those conditions.",
+   "notes": "The earlier map marked the line built without a slug, and the supplied page list has no exact match. INIU P64-E1 was sold out at its US maker page. AOHi advertises a $20 public coupon on the 310 W 20K that could put it at $99.99 before tax and shipping. Verify the checkout and link terms before including it on that basis.",
    "product": {
     "brand": "",
     "name": "",
@@ -1033,60 +1034,53 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-13",
-    "passed": true,
-    "ours": "ugreen-145w-25000mah-3-port-power-bank, ugreen-nexode-25000mah-200w-power-bank, baseus-enerfill-fc41-25000mah-145w",
-    "demand": 0.0,
-    "value": 0.35,
-    "prior": 3.19,
-    "score": 0.558
-   },
    "status": "built",
+   "page": "tell-145w-power-bank-140w-or-100w-version",
    "run": "2026-12-13-pf-28",
-   "page": "tell-145w-power-bank-140w-or-100w-version"
+   "first_seen": "2026-11-27",
+   "order_brief": "Ordered by the learning loop (O-102, explore): own-code rule (Barry 12-29): AOHi holds a working Dealectric-only code (DEALECTRIC15, DEALECTRIC20, 15%, 20%) on 9 records and 23 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AOHi. List the AOHi products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC15 is cart-tested by the store check; state the price after it only where the record carries the code."
   },
   {
    "id": "25000mah-under-100",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 25,000 mAh power bank under $100?",
    "axes": {
-    "capacity": "25000",
-    "price": "<100"
+    "capacity": "25,000 mAh",
+    "price": "under $100"
    },
-   "why": "25K is a laptop battery class in Macworld’s guide, and $100 is an observed shopping ceiling.",
+   "why": "At this budget a 25K buyer can choose 140 W for compatible laptops or a smaller 100 W bank.",
    "sources": [
     "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20power%20bank%20under%20",
     "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop",
-    "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display",
-    "https://www.baseus.com/products/enerfill-fc41-power-bank-with-cables-25000mah-145w"
+    "https://www.baseus.com/products/enerfill-fc41-power-bank-with-cables-25000mah-145w",
+    "https://iniushop.com/products/iniu-p63-e1-power-bank-smallest-100w-25000mah"
    ],
-   "asked": "The supplied 25K-under-$100 page received an assistant referral. Macworld compares the 25K class and Google completes under 100. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+under+",
+   "asked": "Macworld compares 25K banks on laptop recharge. The supplied chats offer 25K and $100 as shopping choices.",
    "hunch": false,
    "top3": [
     {
-     "product": "UGREEN 145W 25K three-port",
-     "why": "$63.99 for 90 Wh and 140 W single output."
+     "product": "UGREEN 145W 25K 3-Port",
+     "why": "$67.19 and 140 W USB-C1 at 90 Wh."
     },
     {
-     "product": "Baseus EnerFill FC41 25K 145W",
-     "why": "$79.99 with two built-in USB-C cables and 140 W via the primary cable."
+     "product": "Baseus EnerFill FC41 25K 145 W",
+     "why": "$79.99, 140 W USB-C1 and two attached cables."
     },
     {
-     "product": "UGREEN Nexode 25K 200W with smart display",
-     "why": "$84.99 for 90 Wh, 140 W single output, and 200 W combined."
+     "product": "INIU Cougar P63-E1",
+     "why": "$66.99, 100 W and a detachable GoCord for a compact carry."
     }
    ],
    "ours": [
     "ugreen-145w-25000mah-3-port-power-bank",
     "baseus-enerfill-fc41-25000mah-145w",
-    "ugreen-nexode-25000mah-200w-power-bank"
+    "iniu-cougar-p63-25000mah-100w"
    ],
    "ours_rank": 1,
    "covered_by": "best-25000mah-power-bank-under-100",
-   "notes": "Compare printed Wh and delivered energy at the same load when available. Rank by value at the requested capacity, with cables and shared output as meaningful upgrades.",
+   "notes": "An INIU link discount appears in the supplied December 31 cart result. Recheck it before changing the price ranking.",
    "product": {
     "brand": "",
     "name": "",
@@ -1097,7 +1091,7 @@
    },
    "first_seen": "2026-12-13",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-25000mah-power-bank-under-100"
@@ -1106,40 +1100,43 @@
   {
    "id": "100wh-biggest-carry-on",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the biggest power bank I can take in my carry-on without approval, up to 100 Wh?",
    "axes": {
-    "wh": "<=100"
+    "wh": "100 Wh or less, ranked by labeled energy"
    },
-   "why": "FAA uses an inclusive 100 Wh limit. Rank by the printed battery rating, with carrier-specific rules stated separately.",
+   "why": "IATA edition 68 allows power banks up to 100 Wh under its passenger rules. Use the labeled battery energy and the operating carrier’s restrictions.",
    "sources": [
+    "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf",
     "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
-    "https://reelcharge.com/products/200w-27-000-mah-power-bank-pro",
-    "https://sandberg.world/en-us/support/survivor-powerbank-27000-pd65w?from=helpdesk",
-    "https://m.media-amazon.com/images/I/61vgPMGTQcL.pdf#page=1",
-    "https://www.anker.com/products/a1340-250w-power-bank?Sort_by=Recommended&collections_camping-power-bank=&variant=43739694465174",
-    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
-    "https://us.ecoflow.com/collections/3c-1/products/ecoflow-rapid-pro-power-bank-27650mah-300w-140w-built-in-cable"
+    "https://zoupw.com/collections/new-year-solar-panel-collection-2026-start-the-year-with-clean-energy/products/zoupw-97-2wh-faa-compliant-27000mah-power-station",
+    "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank?variant=46383111110806",
+    "https://iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
+    "https://us.ecoflow.com/products/ecoflow-rapid-pro-power-bank-27650mah-300w-140w-built-in-cable"
    ],
-   "asked": "Google completes best power bank for international travel. The supplied biggest-bank and flying pages already get referrals. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+",
+   "asked": "Google completes the category query with ‘for international travel’. The existing biggest-allowed page drew a visit in the supplied log.",
    "hunch": false,
    "top3": [
     {
-     "product": "ReelCharge ReelPro RC-PB200WB",
-     "why": "99.9 Wh in Macworld’s spec table, $119.99 direct and available. Wins the 99.9 Wh tie on documented US purchase availability and 140 W output."
+     "product": "ZOUPW Power K1S JYD-100WX",
+     "why": "99.9 Wh on the current maker page, $129.99."
     },
     {
-     "product": "Sandberg Survivor 27000 PD65W 420-99",
-     "why": "99.9 Wh per Sandberg and 65 W USB-C. The US support page gives an SRP of $103.99."
+     "product": "Anker Prime A110A 26K 300 W",
+     "why": "99.75 Wh, $229.99 and 140 W USB-C."
     },
     {
-     "product": "Anker Prime A1340 27K 250W",
-     "why": "99.54 Wh in Anker’s FAQ and $179.99 in stock direct."
+     "product": "AOHi Future Starship 240W AOC-P011",
+     "why": "99.36 Wh, $129.99 and 140 W USB-C."
     }
    ],
-   "ours": [],
-   "ours_rank": 0,
+   "ours": [
+    "anker-prime-power-bank-26k-300w-a110a",
+    "aohi-future-starship-240w-27600mah"
+   ],
+   "ours_rank": 2,
    "covered_by": "best-power-bank-allowed-on-plane",
-   "notes": "Ranked the highest documented Wh down to two decimals and used a viable purchase route for near ties. EcoFlow’s 99.54 Wh RAPID Pro was sold out direct at $175.99. Anker’s 99.75 Wh A110A was sold out direct and its Amazon offer did not expose a price. AOHi’s 99.36 Wh Starship remains a program-linked value alternative at $119, separate from the capacity ranking.",
+   "notes": "This ranks nameplate energy. The ZOUPW page still has 97.2 Wh in its URL, so confirm the JYD-100WX pack label before publishing. EcoFlow RAPID Pro’s US standalone variant was sold out. Check the airline, count limit and onboard-use rules.",
    "product": {
     "brand": "",
     "name": "",
@@ -1150,53 +1147,34 @@
    },
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": false,
-    "failed": "ours",
-    "reason": "none of the top three can be linked, Amazon included"
+    "failed": "uncovered",
+    "reason": "covered by /best-power-bank-allowed-on-plane"
    }
   },
   {
    "id": "160wh-with-approval",
    "ptype": "numbered",
+   "shape": "",
    "question": "Can I take a power bank up to 160 Wh on a flight with airline approval?",
    "axes": {
-    "wh": ">100 to 160, only where the operating airline permits"
+    "wh": "over 100 through 160 Wh"
    },
-   "why": "The FAA describes this approval band. IATA edition 68 removes it for power banks beginning January 1, 2027. The carrier’s rules decide any current exception.",
+   "why": "IATA edition 68 bars power banks over 100 Wh. FAA guidance discusses approval for larger spare batteries and directs travelers to the carrier, whose limits may be stricter.",
    "sources": [
-    "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
     "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf",
-    "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/restricted-items.html",
-    "https://us.ugreen.com/products/ugreen-300w-48000mah-portable-charger-power-bank?variant=41047674323006",
-    "https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html",
-    "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2",
-    "https://www.iaohi.com/products/starship-140w-40-000mah-power-bank",
-    "https://www.omnicharge.co/collections/all-products/products/omni-40"
+    "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
+    "https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice",
+    "https://www.singaporeair.com/en_UK/se/travel-info/baggage/baggage-restrictions/"
    ],
-   "asked": "The FAA passenger FAQ and Macworld address the approval band directly. https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html",
+   "asked": "The supplied page inventory already contains this question and carrier-specific versions. The carrier pages explicitly address the distinction.",
    "hunch": false,
-   "top3": [
-    {
-     "product": "UGREEN 48K 300W",
-     "why": "153.6 Wh and $129.99. Highest rated energy of these conditional examples."
-    },
-    {
-     "product": "AOHi Starship 40K 140W",
-     "why": "146 Wh and $179.00."
-    },
-    {
-     "product": "Omnicharge Omni 40+",
-     "why": "142 Wh and $399.00."
-    }
-   ],
-   "ours": [
-    "ugreen-48000mah-300w-power-bank",
-    "aohi-starship-40000mah-140w"
-   ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Keep the ID for the existing map question. Use the ranking only as examples for a carrier that explicitly approves them. The supplied laptop page serves ground-use shoppers and the existing flying guide is where to explain the approval sunset. Delta caps each power bank at 100 Wh.",
+   "top3": [],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "power-bank-160-wh-airline-approval",
+   "notes": "Update the existing answer as a rules explainer. The qualifying product set for over-100 Wh power banks under IATA edition 68 is empty.",
    "product": {
     "brand": "",
     "name": "",
@@ -1205,58 +1183,51 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-13",
-    "passed": true,
-    "ours": "ugreen-48000mah-300w-power-bank, aohi-starship-40000mah-140w",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 3.19,
-    "score": 0.797
-   },
    "status": "built",
+   "page": "power-bank-160-wh-airline-approval",
    "run": "2026-12-13-pf-24",
-   "page": "power-bank-160-wh-airline-approval"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "two-100w-ports",
    "ptype": "numbered",
+   "shape": "",
    "question": "Which power bank can charge two laptops at 100 W each at the same time?",
    "axes": {
-    "ports_together": ">=100 + >=100"
+    "ports_together": "at least 100 W + 100 W"
    },
-   "why": "Two 100 W devices need at least 200 W allocated to the two USB-C outputs. Separate single-port ratings do not establish this split.",
+   "why": "Macworld shows why both USB-C outputs must be checked together. A bank with a 200 W headline can allocate its output in different ways.",
    "sources": [
-    "https://www.anker.com/collections/high-wattage-power-bank",
-    "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
-    "https://reelcharge.com/products/200w-27-000-mah-power-bank-pro",
     "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
-    "https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html"
+    "https://iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
+    "https://iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
+    "https://www.anker.com/collections/high-wattage-power-bank",
+    "https://www.smartzone.de/anker-prime-300w-powerbank-test/"
    ],
-   "asked": "Macworld’s ReelPro section explicitly discusses charging two laptops at 100 W each. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
+   "asked": "Macworld explicitly calls out the ability to charge two laptops at 100 W each. The supplied chats ask about multiple devices and high-output laptop banks.",
    "hunch": false,
    "top3": [
     {
-     "product": "AOHi Future Starship Pro 310W 20K",
-     "why": "$119.99 for a maker-stated 140 W + 140 W in a portable 20K pack."
+     "product": "AOHi Future Starship 240W AOC-P011",
+     "why": "Maker allocation of 140 W + 100 W with 99.36 Wh at $129.99. Leads on price and labeled energy among the near-100 Wh picks here."
     },
     {
-     "product": "ReelCharge ReelPro RC-PB200WB",
-     "why": "$119.99, 100 W + 100 W per Macworld, and more rated energy than a 20K pack."
+     "product": "AOHi Future Starship Pro 310W",
+     "why": "140 W + 140 W claimed, 74 Wh and $119.99. Lower price and smaller battery."
     },
     {
-     "product": "UGREEN 48K 300W",
-     "why": "$129.99, three USB-C ports at 100 W each per Macworld, and 153.6 Wh for substantial ground-use runtime."
+     "product": "Anker Prime A110A 26K 300 W",
+     "why": "140 W + 140 W claimed, 99.75 Wh and $229.99. Smartzone documents the high-load throttling."
     }
    ],
    "ours": [
-    "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
-    "ugreen-48000mah-300w-power-bank"
+    "aohi-future-starship-240w-27600mah",
+    "aohi-future-starship-pro-310w-20000mah",
+    "anker-prime-power-bank-26k-300w-a110a"
    ],
    "ours_rank": 1,
    "covered_by": "power-bank-two-laptops-100w-each",
-   "notes": "Ranked portable options ahead of the larger ground-use model. Keep the A110A as a 140 + 140 benchmark while its current new offer is unreadable. Load-test the AOHi Pro before making any runtime claim. ChargerLAB’s older Starship 240W result is a different model.",
+   "notes": "This is a comparison of port allocations. For a guaranteed sustained 100 W on each connection, get comparable two-load traces. ChargerLAB’s AOC-P011 test is at https://www.chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011/.",
    "product": {
     "brand": "",
     "name": "",
@@ -1271,30 +1242,94 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "iphone-18-pro-60w-avs",
+   "id": "two-140w-ports",
    "ptype": "numbered",
-   "question": "Which power bank supports 60 W AVS to fast-charge my phone?",
+   "shape": "",
+   "question": "Which power bank can send 140 W to each of two laptops at once?",
    "axes": {
-    "phone_fast": "60 W-capable AVS with compatible 18 V negotiation"
+    "ports_together": "140 W + 140 W"
    },
-   "why": "Apple specifies 60 W-capable AVS for the iPhone 18 Pro fast-charge claim. An EPR AVS entry or a higher USB-C wattage alone is incomplete evidence.",
+   "why": "A single 140 W port is useful for one compatible laptop. This line requires both USB-C ports to advertise 28 V/5 A simultaneously.",
    "sources": [
-    "https://www.apple.com/iphone-18-pro/specs/",
-    "https://www.chargerlab.com/talix-zeta-240w-power-bank-debuts-with-pd32-avs-support/",
-    "https://www.chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011/"
+    "https://support.apple.com/en-us/102378",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
+    "https://iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
+    "https://sharge.com/products/shargeek-300",
+    "https://www.anker.com/collections/high-wattage-power-bank",
+    "https://www.smartzone.de/anker-prime-300w-powerbank-test/"
    ],
-   "asked": "US autocomplete returns best power bank for iPhone 18 Pro and Pro Max. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+for+iphone+18+",
+   "asked": "The supplied chats offer the Prime for demanding laptops with two 140 W outputs, and Macworld covers charging two laptops together.",
    "hunch": false,
    "top3": [
     {
-     "product": "TALIX Zeta 240W PD3.2",
-     "why": "ChargerLAB observed 18 V/3 A AVS and roughly 52–54 W on an iPhone 18 Pro Max."
+     "product": "AOHi Future Starship Pro 310W",
+     "why": "140 W + 140 W maker allocation and the lowest displayed price here, $119.99."
+    },
+    {
+     "product": "SHARGE Shargeek 300",
+     "why": "140 W + 140 W + 20 W advertised and 88.8 Wh for $179.00."
+    },
+    {
+     "product": "Anker Prime A110A 26K 300 W",
+     "why": "140 W + 140 W + 20 W advertised and 99.75 Wh for $229.99. Smartzone measured the first drop at about 13 minutes at a 280 W load."
     }
    ],
-   "ours": [],
-   "ours_rank": 0,
+   "ours": [
+    "aohi-future-starship-pro-310w-20000mah",
+    "https://sharge.com/products/shargeek-300",
+    "anker-prime-power-bank-26k-300w-a110a"
+   ],
+   "ours_rank": 1,
    "covered_by": "",
-   "notes": "The bench result supports a compatibility lead. A current exact-model US offer is still needed. The AOHi 240W’s documented AVS support needs an actual 18 V phone negotiation test before it qualifies.",
+   "notes": "The 100 W page answers a lower power threshold. Treat this line as a secondary opportunity until comparable timed dual-port results are available. Read the applicable 5 A cable and device requirements.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "aohi-future-starship-pro-310w-20000mah, https://sharge.com/products/shargeek-300, anker-prime-power-bank-26k-300w-a110a",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.68,
+    "score": 0.42
+   }
+  },
+  {
+   "id": "iphone-18-pro-60w-avs",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "Which power bank supports 60 W-class AVS fast charging for my phone?",
+   "axes": {
+    "phone_fast": "phone-confirmed 60 W-class AVS source"
+   },
+   "why": "Apple specifies a 60 W-class AVS source for its 15-minute charge claim. The tested phone requests roughly 52 W, so use a successful phone-side negotiation as the qualifier.",
+   "sources": [
+    "https://www.apple.com/iphone-18-pro/specs/",
+    "https://techtest.org/iphone-18-pro-max-ladeanalyse-bis-zu-52-w-mit-avs-welches-ladegeraet-brauchst-du/",
+    "https://www.chargerlab.com/talix-zeta-240w-power-bank-debuts-with-pd32-avs-support/",
+    "https://sharge.com/products/hypertower-170w-power-bank?variant=48263807107323"
+   ],
+   "asked": "Techtest’s December 19 charging analysis specifically compares AVS sources for this phone generation.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "SHARGE HyperTower 170 X6",
+     "why": "$79.90. Techtest verified full-speed AVS on the short side cable of the tested revision."
+    }
+   ],
+   "ours": [
+    "sharge-hypertower-170-power-bank-170w-25k"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Require SHARGE to identify the US shipping revision before using a blanket offer. ChargerLAB measured 52–54 W on TALIX Zeta PBZT23240A. No qualifying US offer was verified for it. Techtest found inconsistent negotiation on Belkin 27K and fallback to fixed PD on CUKTECH 25 SE.",
    "product": {
     "brand": "",
     "name": "",
@@ -1307,54 +1342,56 @@
    "run": "2026-12-08-pf-04",
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-13",
-    "passed": false,
-    "failed": "ours",
-    "reason": "none of the top three can be linked, Amazon included"
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "sharge-hypertower-170-power-bank-170w-25k",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 1.68,
+    "score": 0.252
    }
   },
   {
    "id": "qi2-2-25w-10000",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 10,000 mAh magnetic power bank with 25 W Qi2 charging?",
    "axes": {
-    "wireless": "25",
-    "capacity": "10000"
+    "capacity": "10,000 mAh",
+    "wireless": "Qi2 25 W"
    },
-   "why": "Qi2 25W is a real standard tier. Pick for a compatible phone and compare actual charges, heat, and pocketability.",
+   "why": "Qi2 25W is a defined wireless tier. At the same capacity, price, wired power and cooling give shoppers different reasons to choose.",
    "sources": [
     "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/",
     "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
-    "https://us.ugreen.com/products/ugreen-25w-magnetic-power-bank-10000mah",
     "https://www.baseus.com/products/picogo-am52-qi2-2-magnetic-power-bank-10000mah-45w",
-    "https://www.techradar.com/news/top-portable-chargers",
-    "https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html",
-    "https://us.ugreen.com/products/magflow-pro-qi2-25w-magnetic-power-bank-10000mah"
+    "https://sharge.com/products/icemag-3",
+    "https://www.anker.com/products/a110r-qi2-maggo-2-pro-magnetic-power-bank?variant=46550444277910"
    ],
-   "asked": "TechRadar now has a compact fast magnetic pick. The supplied Qi2 25 W page received six assistant visits. https://www.techradar.com/news/top-portable-chargers",
+   "asked": "The supplied shopping chats offer 15 W versus 25 W Qi2, and the existing comparison drew 10 visits.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU SnapGo Compact P771 10K",
-     "why": "$39.99 in available colors, maker-listed 189 g and 25 W Qi2.2. Value-first pick."
-    },
-    {
-     "product": "UGREEN MagFlow 10K Qi2 25W",
-     "why": "$56.99 with integrated USB-C lead. TechRadar tested a full Galaxy S25 Ultra recharge in just under three hours."
+     "product": "INIU SnapGo Compact P771, Cyan",
+     "why": "$39.99 and 25 W Qi2 at 10,000 mAh. Best entry price of the verified 10K choices here."
     },
     {
      "product": "Baseus PicoGo AM52 10K",
-     "why": "$59.99, rated 45 W wired and 30 W input as well as Qi2 25 W."
+     "why": "$59.99 displayed, 25 W Qi2 and 45 W wired. Baseus advertises $9 off with AM52."
+    },
+    {
+     "product": "SHARGE ICEMAG 3",
+     "why": "$67.90, 25 W Qi2, 35 W wired and a cooling fan."
     }
    ],
    "ours": [
-    "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
-    "https://us.ugreen.com/products/ugreen-25w-magnetic-power-bank-10000mah",
-    "baseus-picogo-am52-qi2-2-10000mah-45w"
+    "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah?variant=47586094874802",
+    "baseus-picogo-am52-qi2-2-10000mah-45w",
+    "https://sharge.com/products/icemag-3"
    ],
    "ours_rank": 1,
    "covered_by": "best-qi2-2-25w-magnetic-power-bank",
-   "notes": "Ranked for general value. Macworld’s slimness leader is BMX at 13 mm, and its tested wireless runtime leader is the separate UGREEN MagFlow Pro at 208%. The Pro lists at $149.99 with $94.99 advertised using ULPB793. Keep non-Pro and Pro results tied to their exact models.",
+   "notes": "Order reflects listed value and features. Retain the measured-performance comparison and add same-phone, same-firmware traces for P771 and ICEMAG 3. Anker’s fan-cooled MagGo 2 Pro was $109.99.",
    "product": {
     "brand": "",
     "name": "",
@@ -1365,7 +1402,7 @@
    },
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-qi2-2-25w-magnetic-power-bank"
@@ -1374,43 +1411,44 @@
   {
    "id": "built-in-cable-10000",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best 10,000 mAh power bank with a built-in USB-C cable?",
    "axes": {
-    "capacity": "10000",
-    "cable": "built-in"
+    "capacity": "10,000 mAh",
+    "cable": "fixed or retractable USB-C"
    },
-   "why": "10K is the everyday pocket class. An attached working cable changes what the shopper has to carry.",
+   "why": "10K is an everyday capacity class. A permanently attached cable makes it possible to carry one piece.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
+    "https://www.engadget.com/computing/accessories/best-power-bank-143048526.html",
+    "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack",
     "https://iniushop.com/products/iniu-carry-p55l-e2-power-bank-45w-10000mah",
-    "https://sharge.com/products/hypertower-45",
-    "https://www.baseus.com/products/picogo-ac22-ultra-mini-power-bank-with-built-in-usb-c-cable-10000mah-45w",
-    "https://techxreviews.com/baseus-picogo-ac22-review/"
+    "https://www.anker.com/products/a1688?variant=46336176423062",
+    "https://sharge.com/products/hypertower-45"
    ],
-   "asked": "Google completes power bank with built in cable, and four of six supplied chats offered a cable choice. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
+   "asked": "The supplied chats recommend integrated cables for everyday charging. Jacob Krol highlights this as the reason he carries the Zolo.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU Carry P55L-E2 10K 45W, built-in cable",
-     "why": "$26.99 for the US built-in-cable variant and a 45 W peak."
+     "product": "INIU Carry P55L-E2, black US fixed-cable variant",
+     "why": "$26.99 and 45 W with the fixed cable."
+    },
+    {
+     "product": "Anker Zolo A1688",
+     "why": "$29.99 displayed, 30 W and an attached braided cable tested in everyday use by TechRadar."
     },
     {
      "product": "SHARGE HyperTower 45",
-     "why": "$33.10 for 45 W and a 60 cm reel cable."
-    },
-    {
-     "product": "Baseus PicoGo AC22 10K 45W",
-     "why": "$39.99 for the tested 10K with integrated cable. Moussa Obscur measured a full iPhone 16 Pro recharge in 1 h 45 min."
+     "why": "$33.10, 45 W and a 60 cm retractable cable."
     }
    ],
    "ours": [
     "iniu-carry-10000mah-45w-p55l-e2",
-    "https://sharge.com/products/hypertower-45",
-    "https://www.baseus.com/products/picogo-ac22-ultra-mini-power-bank-with-built-in-usb-c-cable-10000mah-45w"
+    "anker-zolo-power-bank-10k-30w-a1688",
+    "sharge-hypertower-45-power-bank"
    ],
    "ours_rank": 1,
    "covered_by": "best-10000mah-power-bank-with-built-in-cable",
-   "notes": "INIU’s $22.49 variant has a detachable cord. SHARGE’s $19.90 listing option is a charm. The Baseus test concerns the 10K AC22, while the maker also sells a 20K AC22.",
+   "notes": "INIU’s $22.49 attached-cable variant uses a detachable cord. The SHARGE $19.90 variant is the plush charm. Anker advertises $4 off on the A1688 page.",
    "product": {
     "brand": "",
     "name": "",
@@ -1421,7 +1459,7 @@
    },
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-10000mah-power-bank-with-built-in-cable"
@@ -1430,42 +1468,43 @@
   {
    "id": "retractable-cable",
    "ptype": "finder",
+   "shape": "",
    "question": "Which power bank has a retractable USB-C cable?",
    "axes": {
-    "cable": "retractable"
+    "cable": "built-in reel"
    },
-   "why": "A built-in reel packs away the working USB-C cable. Rank an everyday phone option first, then a wall hybrid and a laptop-capable option.",
+   "why": "Reel models differ in cable length and power. A useful finder gives a compact phone pick, a longer phone pick and a laptop pick.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+retract",
+    "https://www.techradar.com/phones/phone-accessories/anker-nano-power-bank-10k-45w-built-in-retractable-usb-c-cable-review",
     "https://sharge.com/products/hypertower-45",
-    "https://sharge.com/products/discho-hybrid-power-bank",
-    "https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah",
-    "https://www.anker.com/collections/portable-chargers"
+    "https://www.anker.com/ca/products/a1638-10k-power-bank-45w",
+    "https://www.anker.com/collections/power-banks",
+    "https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah"
    ],
-   "asked": "Google completes retractable USB-C cable and retractable cable and wall plug. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+retract",
+   "asked": "The supplied chats feature a retractable cable on both compact and laptop picks. TechRadar tested its everyday utility.",
    "hunch": false,
    "top3": [
     {
      "product": "SHARGE HyperTower 45",
-     "why": "$33.10 for a 60 cm reel and 45 W single-device output."
+     "why": "$33.10, 10K, 60 cm reel and 45 W."
     },
     {
-     "product": "SHARGE Discho Hybrid US P7U",
-     "why": "$39.90 for a 2.3 ft reel and an integrated folding plug, at 30 W in either mode."
+     "product": "Anker Nano A1638 10K",
+     "why": "$59.99 on Anker’s US collection, 45 W and a retractable cable. TechRadar tested the reel."
     },
     {
-     "product": "UGREEN Nexode 20K 165W retractable",
-     "why": "$74.99 for a 0.65 m reel rated 100 W. UGREEN advertises $67.49 with UL55987."
+     "product": "UGREEN Nexode 165W 20K with retractable cable",
+     "why": "$99.99 and 100 W from the 0.65 m reel for a laptop."
     }
    ],
    "ours": [
-    "https://sharge.com/products/hypertower-45",
-    "https://sharge.com/products/discho-hybrid-power-bank",
+    "sharge-hypertower-45-power-bank",
+    "anker-nano-power-bank-10k-45w-a1638",
     "ugreen-nexode-20000mah-165w-retractable-cable"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Anker Nano A1638 is a $52.99 direct rival with a 2.3 ft reel and stronger direct Samsung-fit evidence. Lead with the use cases above. This finder has direct autocomplete evidence despite the supplied finder traffic trailing the site-wide type average.",
+   "notes": "Check the Anker product title against model A1638. Its US detail page headline can read like a wall charger. Rank the UGREEN cable by its own 100 W limit.",
    "product": {
     "brand": "",
     "name": "",
@@ -1478,52 +1517,54 @@
    "run": "2026-11-29-pf-07",
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": true,
-    "ours": "https://sharge.com/products/hypertower-45, https://sharge.com/products/discho-hybrid-power-bank, ugreen-nexode-20000mah-165w-retractable-cable",
+    "ours": "sharge-hypertower-45-power-bank, anker-nano-power-bank-10k-45w-a1638, ugreen-nexode-20000mah-165w-retractable-cable",
     "demand": 0.0,
     "value": 0.35,
-    "prior": 1.43,
-    "score": 0.25
+    "prior": 1.49,
+    "score": 0.261
    }
   },
   {
    "id": "wall-plug",
    "ptype": "finder",
+   "shape": "",
    "question": "Which power bank has a built-in folding wall plug?",
    "axes": {
-    "wall_plug": "yes"
+    "wall_plug": "built-in folding US plug"
    },
-   "why": "The bank recharges directly at a socket and can replace a separate wall charger. Output in battery mode decides what it can power away from the wall.",
+   "why": "These models can recharge directly from an outlet. Their cable reach and wall and battery power determine the better fit.",
    "sources": [
     "https://sharge.com/products/discho-hybrid-power-bank",
-    "https://torraslife.com/products/easygo-power-bank-10k-mah?variant=44898717794346",
-    "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion?Sort_by=Recommended&collections_magnetic-power-bank-for-samsung=&variant=43931966210198",
-    "https://www.anker.com/collections/high-wattage-power-bank"
+    "https://www.anker.com/products/a1637",
+    "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion",
+    "https://torraslife.com/products/easygo-power-bank-10k-mah?variant=44898717794346"
    ],
-   "asked": "Google completes power bank with wall plug; the supplied travel chats asked for one item in place of a charger, cable, and bank. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
+   "asked": "The exact finder drew seven visits in the supplied traffic. Anker and SHARGE both market the combination as a way to carry one device.",
    "hunch": false,
    "top3": [
     {
-     "product": "SHARGE Discho Hybrid US P7U",
-     "why": "$39.90, folding US plug, 2.3 ft reel, and 30 W in either mode. Strong everyday value."
+     "product": "Anker Power Bank 10K Fusion A1637",
+     "why": "$52.99 displayed with $13 off advertised, 30 W in both modes and an attached cable."
     },
     {
-     "product": "Anker Prime A1339 Fusion",
-     "why": "$74.99 direct, 65 W for a light laptop and a folding plug."
+     "product": "SHARGE Discho Hybrid 10K, US",
+     "why": "$39.90 with a 2.3 ft reel and a 30 W wall charger rating."
     },
     {
-     "product": "TORRAS EasyGo Pro 10K 45W US",
-     "why": "$99.99 for 45 W and a longer 3.3 ft reel."
+     "product": "Anker Prime Fusion A1339",
+     "why": "$89.99, 9,600 mAh and 65 W for a compatible laptop."
     }
    ],
    "ours": [
+    "anker-power-bank-10k-fusion-built-in-cable-a1637",
     "https://sharge.com/products/discho-hybrid-power-bank",
-    "torras-easygo-power-bank-10k"
+    "anker-prime-power-bank-9-6k-65w-fusion"
    ],
    "ours_rank": 1,
    "covered_by": "power-bank-with-built-in-wall-plug",
-   "notes": "Use the US Discho. The $89.99 EasyGo variant is the 35 W, 2.3 ft option. Keep Anker in the comparison at its maker price while the Amazon offer is unreadable.",
+   "notes": "The $99.99 TORRAS EasyGo 45 W variant is an alternative for a longer retractable lead. Confirm its exact variant, as the adjacent 35 W option costs $89.99.",
    "product": {
     "brand": "",
     "name": "",
@@ -1540,34 +1581,40 @@
   {
    "id": "ac-outlet-under-100wh",
    "ptype": "finder",
+   "shape": "",
    "question": "Which power bank with an AC outlet can I pack in my carry-on?",
    "axes": {
     "ac_outlet": "yes",
-    "wh": "<=100"
+    "wh": "100 Wh or less"
    },
-   "why": "The built-in inverter lets the bank run a device with a regular plug. The printed battery rating and airline policy still determine carriage.",
+   "why": "A bank needs a suitable inverter and a label at or below the airline threshold. The inverter’s continuous power is the useful comparison figure.",
    "sources": [
-    "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
-    "https://goalzero.com/collections/prime-day-deals-2026/products/new-sherpa-100ac-wireless-power-bank",
-    "https://www.omnicharge.co/products/omni-20/",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+"
+    "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf",
+    "https://zoupw.com/collections/new-year-solar-panel-collection-2026-start-the-year-with-clean-energy/products/zoupw-97-2wh-faa-compliant-27000mah-power-station",
+    "https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+    "https://www.omnicharge.co/products/omni-20",
+    "https://www.amazon.com/dp/B0BFBTR94M"
    ],
-   "asked": "Google completes power bank with AC outlet, and travel appears in the broad power-bank suggestions. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+",
+   "asked": "The supplied inventory has this exact finder. Omnicharge answers the carry-on question in its product FAQ.",
    "hunch": false,
    "top3": [
     {
-     "product": "Goal Zero New Sherpa 100AC",
-     "why": "$249.95 direct, 94.7 Wh, 100 W inverter and 100 W USB-C."
+     "product": "ZOUPW Power K1S JYD-100WX",
+     "why": "99.9 Wh and 100 W continuous AC for $129.99. Verify the physical label because the old URL carries a different Wh figure."
+    },
+    {
+     "product": "Goal Zero Sherpa 100AC, 4th generation",
+     "why": "94.7 Wh and 100 W AC for $249.95 at the maker."
     },
     {
      "product": "Omnicharge Omni 20+",
-     "why": "$249.00 direct, 71 Wh, and a 100 W AC outlet."
+     "why": "71 Wh and 100 W AC for $299.00 at the maker."
     }
    ],
    "ours": [],
    "ours_rank": 0,
    "covered_by": "power-bank-with-ac-outlet-allowed-on-plane",
-   "notes": "Two current US maker buys cleared the evidence check. The Sherpa’s existing Amazon listing exposed its title only. Recheck a new offer before presenting it as a live buy through Dealectric. Verify inverter waveform and the intended appliance’s startup load.",
+   "notes": "The supplied Amazon ASIN returned a Sherpa 100PD listing. Replace the link only after opening an exact new 100AC or another qualifying top-three listing. Check inverter waveform and startup draw.",
    "product": {
     "brand": "",
     "name": "",
@@ -1582,87 +1629,44 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "3c-mark-china",
-   "ptype": "finder",
-   "question": "Which power bank has the 3C mark I need for a domestic flight in China?",
-   "axes": {
-    "ccc": "readable physical mark on exact variant"
-   },
-   "why": "China’s domestic screening requires a clear CCC mark and excludes recalled models. A certificate for a model family still leaves the US unit’s label to verify.",
-   "sources": [
-    "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html",
-    "https://heybmx.com/products/solidsafe-air-10k-magnetic-power-bank?variant=48272986669301",
-    "https://powerbanks.fyi/guides/ccc-power-banks-china",
-    "https://www.reddit.com/r/chinatravel/comments/1yizs3z/ccc_china_approved_battery_pack_for_internal/"
-   ],
-   "asked": "A December 13 traveler thread asks which banks meet the domestic screening requirement. https://www.reddit.com/r/chinatravel/comments/1yizs3z/ccc_china_approved_battery_pack_for_internal/",
-   "hunch": false,
-   "top3": [
-    {
-     "product": "BMX SolidSafe Air 10K",
-     "why": "BMX explicitly claims CCC on its US product page for this 38.5 Wh bank. The physical unit’s mark remains the screening evidence."
-    }
-   ],
-   "ours": [],
-   "ours_rank": 0,
-   "covered_by": "",
-   "notes": "Powerbanks.fyi gives certificate-number leads for Nitecore Gen4, Anker A1638, and other models. Obtain an exact US-label photo or maker guarantee before counting those variants. The BMX Amazon listing exposed a matching model title but no usable new-offer price.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-13",
-    "passed": false,
-    "failed": "ours",
-    "reason": "none of the top three can be linked, Amazon included"
-   }
-  },
-  {
    "id": "5oz-10000-backpacking",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the lightest 10,000 mAh power bank around 5 oz for backpacking?",
    "axes": {
-    "capacity": "10000",
+    "capacity": "10,000 mAh",
     "weight": "about 5 oz"
    },
-   "why": "CleverHiker weighed two 10K packs around 5 oz under the same guide’s method. Manufacturer nominal weights can overlap within their tolerances.",
+   "why": "CleverHiker weighed two 10K leaders within 0.2 oz. A method that includes the carried cable makes close comparisons useful.",
    "sources": [
     "https://www.cleverhiker.com/backpacking/best-power-banks/",
-    "https://www.cleverhiker.com/backpacking/flextail-zero-power-10000-review/",
     "https://www.flextail.com/products/zero-power-the-worlds-lightest-thinnest-10-000mah-power-bank",
     "https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank",
-    "https://nitecorestore.com/products/nb-plus-10000mah-lightweight-power-bank",
-    "https://www.nitecore.com/product/nbplus"
+    "https://nitecorestore.com/products/nitecore-nb10000-gen-2-qc-dual-port-10000mah-power-bank"
    ],
-   "asked": "Google completes best 10000mah power bank for backpacking. CleverHiker has an ultralight pick and an overall pick. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+10000mah+power+bank+ https://www.cleverhiker.com/backpacking/best-power-banks/",
+   "asked": "CleverHiker has separate ultralight picks with measured weights. The supplied chats name ultralight hiking and backpacking as choices.",
    "hunch": false,
    "top3": [
     {
      "product": "FLEXTAIL Zero Power 10000C",
-     "why": "CleverHiker weighed it at 5.0 oz. $59.99 maker price for the bank."
+     "why": "5.0 oz measured by CleverHiker, $59.99 at FLEXTAIL."
     },
     {
      "product": "Nitecore NB10000 Gen4",
-     "why": "CleverHiker weighed it at 5.2 oz and picked it overall. $83.95, 39 Wh and IPX7."
+     "why": "5.2 oz measured by CleverHiker, IPX7 and $83.95."
     },
     {
-     "product": "Nitecore NB Plus",
-     "why": "5.47 oz by Nitecore, IPX7 and $59.95. Close to the target with USB-A as well as USB-C."
+     "product": "Nitecore NB10000 Gen2",
+     "why": "5.29 oz by the store’s spec, USB-C plus USB-A and $59.95."
     }
    ],
    "ours": [
     "nitecore-nb10000-gen4",
-    "nitecore-nb-plus-10000mah"
+    "https://nitecorestore.com/products/nitecore-nb10000-gen-2-qc-dual-port-10000mah-power-bank"
    ],
    "ours_rank": 2,
    "covered_by": "lightest-10000mah-power-bank-backpacking-5-oz",
-   "notes": "Use measured weights for the first two, and label the NB Plus weight as a maker figure. Compare bare units with the same cable treatment. The FLEXTAIL variant with the $28.99 price is a cable-only listing.",
+   "notes": "An Amazon search returned a general FLEXTAIL 10K outdoor listing. Exact 10000C variant and sale condition were insufficiently documented for the link. Use tested weights for the first two and label the third as a maker figure.",
    "product": {
     "brand": "",
     "name": "",
@@ -1679,42 +1683,39 @@
   {
    "id": "samsung-45w",
    "ptype": "numbered",
+   "shape": "",
    "question": "Which power bank can give my phone 45 W PPS fast charging?",
    "axes": {
-    "phone_fast": "45 W PPS"
+    "phone_fast": "45 W PPS on a compatible phone"
    },
-   "why": "Samsung’s 45 W adapter ships with a 5 A cable. A compatible handset must accept the bank’s PPS range on the exact output used.",
+   "why": "A 45 W PD label and a PPS profile answer different questions. Samsung publishes a 45 W PPS reference adapter and supplies a 5 A cable.",
    "sources": [
     "https://www.samsung.com/us/business/mobile-accessories/45w-pd-power-adapter-with-5a-usb-c-cable-black-sku-ep-t4511xbegus/",
-    "https://www.anker.com/products/a1638-10k-45w-power-bank",
-    "https://www.techradar.com/news/top-portable-chargers",
-    "https://techtest.org/ugreen-nexode-power-bank-25000-mah-165w-im-test-viel-leistung-zum-fairen-preis/",
-    "https://us.ugreen.com/products/nexode-power-bank-25000mah-165w-built-in-cables?_fid=c486d0d3b&_pos=30&_ss=c",
-    "https://www.anker.com/products/a1340-250w-power-bank?Sort_by=Recommended&collections_camping-power-bank=&variant=43739694465174",
-    "https://www.bestbuy.com/product/anker-prime-power-bank-27650mah-power-bank-250w-black/JJ8586VPYK"
+    "https://www.chargerlab.com/45w-compatibility-test-of-samsung-galaxy-s24-ultra/",
+    "https://www.anker.com/ca/products/a1638-10k-power-bank-45w",
+    "https://www.anker.com/collections/power-banks",
+    "https://iaohi.com/products/aohi-the-black-warrior-10-000mah-65w-pd3-0-led-display-power-bank-with-240w-c-c-cable",
+    "https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
    ],
-   "asked": "Google names several Galaxy Ultra and Plus models, and Samsung fast charging was a specific choice in the supplied chats. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+for+samsung+",
+   "asked": "ChargerLAB has a dedicated 45 W Galaxy S24 Ultra compatibility test. The supplied chats split phone shopping by platform, including Galaxy.",
    "hunch": false,
    "top3": [
     {
-     "product": "Anker Nano A1638 10K 45W",
-     "why": "$52.99 on Anker’s US collection. Anker explicitly lists Samsung Super Fast Charging 2.0 on USB-C and the reel cable."
+     "product": "Anker Nano A1638 10K",
+     "why": "Anker quotes up to 45 W for Samsung from the cable or USB-C port used alone. $59.99 on Anker’s US collection."
     },
     {
-     "product": "UGREEN Nexode PB552 25K 165W with built-in cables",
-     "why": "$109.99 base. Techtest measured 5 A PPS profiles, including 5–11 V/5 A on the 65 W path."
-    },
-    {
-     "product": "Anker Prime A1340 27K 250W",
-     "why": "$179.99 direct. Anker lists up to 5 A PPS and its product material at Best Buy names Samsung Super Fast Charging 2.0."
+     "product": "AOHi Black Warrior 10K 65W",
+     "why": "AOHi explicitly claims up to 45 W with a Galaxy S24 Ultra via PPS. Displayed price $59.99. The published generic PPS table merits a phone-side check."
     }
    ],
    "ours": [
-    "ugreen-nexode-25000mah-165w-built-in-cables"
+    "anker-nano-power-bank-10k-45w-a1638",
+    "aohi-black-warrior-10000mah-65w"
    ],
-   "ours_rank": 2,
+   "ours_rank": 1,
    "covered_by": "",
-   "notes": "The general phone page is adjacent to this protocol-specific question. Keep the P51L-E2 as a budget test lead since Techtest measured 4.5 A PPS at the port and 3 A at the cable. The class rating alone cannot establish the same handset result.",
+   "notes": "Treat these as maker compatibility claims pending an exact-phone comparison. Techtest measured different PPS current limits on the P51L-E2 cable and port. Its fixed cable has a 3 A limit, so keep it out of a strict 45 W PPS ranking without a phone-side measurement.",
    "product": {
     "brand": "",
     "name": "",
@@ -1727,56 +1728,57 @@
    "run": "2026-11-29-pf-04",
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": true,
-    "ours": "ugreen-nexode-25000mah-165w-built-in-cables",
+    "ours": "anker-nano-power-bank-10k-45w-a1638, aohi-black-warrior-10000mah-65w",
     "demand": 0.0,
-    "value": 0.35,
-    "prior": 3.19,
-    "score": 0.447
+    "value": 0.5,
+    "prior": 1.68,
+    "score": 0.42
    }
   },
   {
    "id": "switch-2-30w",
    "ptype": "numbered",
+   "shape": "",
    "question": "What’s the best power bank with at least 30 W USB-C to charge my handheld while I play?",
    "axes": {
-    "watts": ">=30 with 15 V USB-C PD"
+    "watts": "at least 30 W at 15 V over USB PD in handheld use"
    },
-   "why": "Anker’s device guide gives a 30–45 W buying range and calls 15 V/3 A a practical 45 W target. ChargerLAB saw many handheld charging results around 16 W, which is a draw measurement under its conditions.",
+   "why": "The 15 V profile is useful for this handheld. A 30 W port is a shopping floor. Battery gain while playing depends on the console’s load.",
    "sources": [
     "https://www.anker.com/uk/blogs/power-banks/switch-2-battery-pack",
-    "https://app.anker.com/uk/blogs/power-banks/switch-2-power-bank",
     "https://www.chargerlab.com/compatibility-test-of-nintendo-switch-2",
     "https://iniushop.com/products/iniu-p51l-e2-power-bank-45w-20000mah",
-    "https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/",
-    "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
-    "https://sharge.com/products/hypertower-45"
+    "https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html",
+    "https://sharge.com/products/hypertower-45",
+    "https://www.anker.com/products/a1688?variant=46336176423062",
+    "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack"
    ],
-   "asked": "Best power bank for Switch 2 appears in Google’s broad power-bank suggestions. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+power+bank+",
+   "asked": "ChargerLAB tested handheld compatibility, and Jacob Krol specifically reports using the Zolo with a Switch 2.",
    "hunch": false,
    "top3": [
     {
-     "product": "INIU Carry P51L-E2 20K 45W",
-     "why": "$29.69 with 20K and 15 V/3 A on the cable and port in Techtest’s protocol check."
-    },
-    {
-     "product": "INIU Cougar P62-E1 20K 65W",
-     "why": "$42.29 with a documented 15 V/3 A profile and 45 W refill."
+     "product": "INIU Carry P51L-E2",
+     "why": "$29.69, 20K, a 15 V profile and 67.5 Wh measured separately at 5 V."
     },
     {
      "product": "SHARGE HyperTower 45",
-     "why": "$33.10 for a pocket-size 10K with 15 V/3 A on the reel cable or USB-C port."
+     "why": "$33.10, 15 V/3 A and a 60 cm reel in a smaller 10K unit."
+    },
+    {
+     "product": "Anker Zolo A1688",
+     "why": "$29.99 displayed, a 30 W class output and TechRadar’s direct experience with the handheld."
     }
    ],
    "ours": [
     "iniu-carry-20k-45w-p51l-e2",
-    "iniu-cougar-20k-65w-p62-e1",
-    "https://sharge.com/products/hypertower-45"
+    "sharge-hypertower-45-power-bank",
+    "anker-zolo-power-bank-10k-30w-a1688"
    ],
    "ours_rank": 1,
    "covered_by": "best-power-bank-switch-2-charges-while-playing-30w",
-   "notes": "This is a profile-based shortlist for handheld use. A play-and-charge claim needs logged battery gain over a named game, brightness, and starting charge. Dock mode is a separate test.",
+   "notes": "Keep handheld and docked requirements separate. A 5 V discharge result cannot establish handheld runtime. Track battery percentage during play before promising a gain.",
    "product": {
     "brand": "",
     "name": "",
@@ -1791,252 +1793,365 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "sharge-hypertower-45-10k",
-   "ptype": "product",
-   "question": "Is a 10,000 mAh power bank with a 45 W retractable cable worth $33?",
+   "id": "20k-70w-macbook-air",
+   "ptype": "numbered",
+   "order": "O-59",
+   "shape": "",
+   "question": "Which 20,000 mAh power bank can supply 70 W to fast-charge my laptop?",
    "axes": {
-    "capacity": "10000",
-    "watts": "45",
-    "cable": "retractable"
+    "capacity": "20,000 mAh",
+    "watts": "70 W or more on one USB-C output"
    },
-   "why": "The 45 W reel reaches 15 V/3 A and puts it among the compact reel options at a lower price than the comparable Anker Nano.",
+   "why": "Apple specifies 70 W for the broader MacBook Air fast-charge group. This comparison requires a single output that meets the tier.",
    "sources": [
-    "https://sharge.com/products/hypertower-45",
-    "https://www.anker.com/collections/portable-chargers",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+retract"
+    "https://support.apple.com/en-us/102378",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
+    "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+    "https://us.ugreen.com/products/ugreen-nexode-power-bank-20000mah-130w",
+    "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank"
    ],
-   "asked": "Google asks for a retractable USB-C cable. The exact $33 product question is an editorial angle based on first place for everyday value in that finder. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=power+bank+with+retract",
-   "hunch": true,
+   "asked": "Macworld explicitly compares MacBook power banks by capacity and per-port output. The supplied MacBook Air page already addresses this capacity class.",
+   "hunch": false,
    "top3": [
     {
-     "product": "SHARGE HyperTower 45",
-     "why": "$33.10 for the actual bank, with 10K, 45 W, and a 60 cm retractable cable."
+     "product": "Baseus EnerFill FC41 20K 100 W, White",
+     "why": "$59.99, 100 W on one USB-C output and two attached cables."
+    },
+    {
+     "product": "UGREEN Nexode 20K 130W",
+     "why": "$69.59, up to 100 W on USB-C1 and 30 W on USB-C2 with two devices."
+    },
+    {
+     "product": "RAVPower PD Pioneer RP-PB208Pro",
+     "why": "$74.99, 70 W at 20 V/3.5 A from either USB-C alone, with two additional USB-A ports."
     }
    ],
    "ours": [
-    "https://sharge.com/products/hypertower-45"
+    "baseus-enerfill-fc41-20000mah-100w",
+    "ugreen-nexode-20000mah-130w-power-bank",
+    "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-20000mah-power-bank-for-macbook-air",
+   "notes": "Use the existing page for this narrower answer. RAVPower’s two-C split is 35 W + 30 W. For the 70 W mode use a suitable 5 A cable and verify the laptop’s charge path.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-59, explore): inbox 2026-12-28: linked, 0 RAVPower records (needs_records) Leads: RAVPower. We hold RAVPower on Impact (ravpower.com) but list none of its products. Look at the power banks and chargers that store sells new in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-20000mah-power-bank-for-macbook-air"
+   }
+  },
+  {
+   "id": "ravpower-rp-pb208pro",
+   "ptype": "product",
+   "order": "O-59",
+   "shape": "",
+   "question": "Is a 20,000 mAh power bank with two USB-C ports and 70 W charging worth $75?",
+   "axes": {
+    "capacity": "20,000 mAh",
+    "watts": "70 W",
+    "ports_together": "35 W + 30 W on USB-C"
+   },
+   "why": "RAVPower’s in-stock four-port bank places on the 20K 70 W laptop line. Its extra USB-A connections matter for shoppers carrying older cables.",
+   "sources": [
+    "https://www.ravpower.com/collections/power-banks",
+    "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank",
+    "https://support.apple.com/en-us/102378",
+    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
+   ],
+   "asked": "Macworld compares 20K laptop banks and lists single-port allocation. O-59 asks for this approved store’s uncovered models.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "RAVPower PD Pioneer RP-PB208Pro",
+     "why": "Exact in-stock model for this product page. $74.99, 73 Wh, 70 W single-port and two USB-A ports. It places third on the 20K 70 W comparison."
+    }
+   ],
+   "ours": [
+    "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Qualifies by placing first on the reel finder. Prioritize the finder if only one page is added. Use the Power Bank variant and check the PPS profile before any 45 W phone-specific claim.",
+   "notes": "Open the mode table before writing graphics. The maker publishes 35 W + 30 W for two USB-C outputs.",
    "product": {
-    "brand": "SHARGE",
-    "name": "HyperTower 45 Power Bank",
-    "url": "https://sharge.com/products/hypertower-45",
-    "variant": "Power Bank, 49119306121467",
-    "price": "$33.10",
-    "program": "impact:sharge"
+    "brand": "RAVPower",
+    "name": "PD Pioneer RP-PB208Pro 20,000mAh 70W 4-Port Power Bank",
+    "url": "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank",
+    "variant": "Default US",
+    "price": "$74.99",
+    "program": "impact:ravpower"
    },
-   "first_seen": "2026-12-13",
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-59, explore): inbox 2026-12-28: linked, 0 RAVPower records (needs_records) Leads: RAVPower. We hold RAVPower on Impact (ravpower.com) but list none of its products. Look at the power banks and chargers that store sells new in the US now and add the ones that honestly place.",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": true,
-    "ours": "https://sharge.com/products/hypertower-45",
+    "ours": "https://www.ravpower.com/products/ravpower-pd-pioneer-20000mah-70w-4-port-power-bank",
     "demand": null,
-    "value": 0.3,
-    "prior": 0.24,
-    "score": 0.05
+    "value": 0.5,
+    "prior": 0.22,
+    "score": 0.33,
+    "order": "O-59"
+   }
+  },
+  {
+   "id": "ravpower-rp-pb1243",
+   "ptype": "product",
+   "order": "O-59",
+   "shape": "",
+   "question": "Can one power bank and wall charger cover US, EU, UK and Japanese outlets?",
+   "axes": {
+    "wall_plug": "interchangeable US/EU/UK/JP heads",
+    "watts": "140 W advertised for the combo"
    },
-   "status": "built",
-   "run": "2026-12-19-pf-42",
-   "reason": "run 2026-12-15 paused by Barry 2026-12-16; research kept in its folder",
-   "page": "sharge-hypertower-45-power-bank"
+   "why": "RAVPower’s available hybrid is specifically sold with four regional plug types. This feature is useful for a shopper seeking one charger and battery for several destinations.",
+   "sources": [
+    "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life",
+    "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion",
+    "https://sharge.com/products/discho-hybrid-power-bank"
+   ],
+   "asked": "The supplied wall-plug finder drew seven visits. The four-region version of the question is a coverage hunch from O-59.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "RAVPower RP-PB1243 Power Bank & Charger Combo",
+     "why": "$169.99 with USB-C1 advertised at up to 140 W and interchangeable US/EU/UK/JP plug heads."
+    }
+   ],
+   "ours": [
+    "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Limit the product claim to the hybrid and plug-head configuration until the battery-mode wattage, Wh label and voltage range are sourced. Those gaps keep this model out of the 140 W battery and flight comparisons.",
+   "product": {
+    "brand": "RAVPower",
+    "name": "RP-PB1243 140W USB-C Power Bank & Charger Combo",
+    "url": "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life",
+    "variant": "Default US combo with interchangeable plugs",
+    "price": "$169.99",
+    "program": "impact:ravpower"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-59, explore): inbox 2026-12-28: linked, 0 RAVPower records (needs_records) Leads: RAVPower. We hold RAVPower on Impact (ravpower.com) but list none of its products. Look at the power banks and chargers that store sells new in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.22,
+    "score": 0.231,
+    "order": "O-59"
+   }
+  },
+  {
+   "id": "aohi-future-starship-pro-210w-10k",
+   "ptype": "product",
+   "order": "O-102",
+   "shape": "",
+   "question": "Can a 10,000 mAh power bank give my laptop 140 W?",
+   "axes": {
+    "capacity": "10,000 mAh",
+    "watts": "140 W USB-C PD 3.1"
+   },
+   "why": "AOHi’s 36 Wh AOC-P014 gives either USB-C port 140 W when used alone. It places third on the 140 W under-$100 comparison.",
+   "sources": [
+    "https://iaohi.com/collections/portable-power",
+    "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+    "https://www.chargerlab.com/aohi-starship-pro-the-worlds-most-powerful-10000mah-power-bank-with-210w-output-and-140w-fast-charging/",
+    "https://support.apple.com/en-us/102378"
+   ],
+   "asked": "ChargerLAB covers this distinct compact 140 W model, and O-102 asks for AOHi store models missing from the supplied records.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AOHi Future Starship Pro 210W AOC-P014",
+     "why": "$79.99 for the standard US bundle, 36 Wh, 140 W on either USB-C independently and 210 W total."
+    }
+   ],
+   "ours": [
+    "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use AOC-P014 as the model key across alternate storefront titles. The included 240 W cable and the optional Adonis bundles are separate configurations of that bank. The supplied records carry no Dealectric code for this SKU.",
+   "product": {
+    "brand": "AOHi",
+    "name": "The Future Starship Pro PD 3.1 210W 10,000mAh AOC-P014",
+    "url": "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+    "variant": "10K POWER BANK with standard 240 W USB-C cable",
+    "price": "$79.99",
+    "program": "awin:aohi"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-102, explore): own-code rule (Barry 12-29): AOHi holds a working Dealectric-only code (DEALECTRIC15, DEALECTRIC20, 15%, 20%) on 9 records and 23 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AOHi. List the AOHi products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC15 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.22,
+    "score": 0.33,
+    "order": "O-102"
+   }
   },
   {
    "id": "iniu-snapgo-compact-p771",
    "ptype": "product",
+   "shape": "",
    "question": "Is a $40 magnetic power bank with 25 W Qi2 and 10,000 mAh a good buy?",
    "axes": {
-    "wireless": "25",
-    "capacity": "10000",
-    "price": "39.99"
+    "wireless": "Qi2 25 W",
+    "capacity": "10,000 mAh",
+    "price": "$39.99"
    },
-   "why": "This exact bank hits the Qi2 25W standard tier at an unusually low verified partner-store price among the ranked 10K options.",
+   "why": "The in-stock Cyan P771 leads the 10K 25 W comparison on price.",
    "sources": [
     "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
-    "https://us.ugreen.com/products/ugreen-25w-magnetic-power-bank-10000mah",
+    "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/",
     "https://www.baseus.com/products/picogo-am52-qi2-2-magnetic-power-bank-10000mah-45w",
-    "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/"
+    "https://sharge.com/products/icemag-3"
    ],
-   "asked": "The supplied chats consistently asked wired versus magnetic. The $40 exact-product question is based on this model leading the existing 10K Qi2 25 W line.",
-   "hunch": true,
+   "asked": "The existing 25 W comparison drew 10 visits and the supplied chats specifically ask about magnetic 25 W.",
+   "hunch": false,
    "top3": [
     {
-     "product": "INIU SnapGo Compact P771 10K",
-     "why": "$39.99 for 10K, 25 W Qi2.2 and maker-listed 189 g."
+     "product": "INIU SnapGo Compact P771, Cyan",
+     "why": "$39.99, 10K and Qi2 25 W. The Cyan SKU was available on the US storefront."
     }
    ],
    "ours": [
-    "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah"
+    "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah?variant=47586094874802"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "White, Cyan, and Beige were available in the US store check. Use an independent test on the P771 before borrowing any P781 SnapGo Air result.",
+   "notes": "Check Cyan stock when writing. TechRadar’s SnapGo Air test covers a different model.",
    "product": {
     "brand": "INIU",
     "name": "SnapGo Compact Magnetic Power Bank P771",
-    "url": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
-    "variant": "White, 47586094907570",
+    "url": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah?variant=47586094874802",
+    "variant": "Cyan",
     "price": "$39.99",
     "program": "awin:iniu"
    },
-   "first_seen": "2026-12-13",
-   "gate": {
-    "date": "2026-12-13",
-    "passed": true,
-    "ours": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah",
-    "demand": null,
-    "value": 0.3,
-    "prior": 0.24,
-    "score": 0.05
-   },
    "status": "skipped:research",
    "run": "2026-12-19-pf-43",
-   "reason": "INIU’s US store marked the White P771 (variant 47586094907570) sold out on 2026-12-19 and gave no restock or dispatch date."
-  },
-  {
-   "id": "aohi-future-starship-pro-310w-20k",
-   "ptype": "product",
-   "question": "Can a 20,000 mAh power bank charge two laptops at 140 W each?",
-   "axes": {
-    "capacity": "20000",
-    "ports_together": "140 + 140, maker rating"
-   },
-   "why": "AOHi publishes that two-port allocation for the Pro, a material step above two 100 W outputs. Its smaller energy reserve makes sustained dual-load runtime the decisive test.",
-   "sources": [
-    "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
-    "https://www.anker.com/collections/high-wattage-power-bank",
-    "https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
-   ],
-   "asked": "Macworld compares banks for two laptops. The exact 20K dual-140 W question follows from AOHi’s first place on the dual-100 W line and is an editorial judgment. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html",
-   "hunch": true,
-   "top3": [
-    {
-     "product": "AOHi Future Starship Pro 310W 20K",
-     "why": "$119.99, maker-rated 140 + 140 W output and 180 W input."
-    }
-   ],
-   "ours": [
-    "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable"
-   ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The standard USB-C cable variant was available at the stated price. Establish duration and lower-charge behavior before a recommendation built around sustained 280 W.",
-   "product": {
-    "brand": "AOHi",
-    "name": "Future Starship Pro PD3.1 310W 20,000mAh",
-    "url": "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
-    "variant": "Starship 20K with C-C Cable, 45651702710462",
-    "price": "$119.99",
-    "program": "awin:aohi"
-   },
    "first_seen": "2026-12-13",
    "gate": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "passed": true,
-    "ours": "https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable",
+    "ours": "https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah?variant=47586094874802",
     "demand": null,
-    "value": 0.5,
-    "prior": 0.24,
-    "score": 0.084
-   },
-   "status": "built",
-   "run": "2026-12-19-pf-39",
-   "reason": "run 2026-12-15 paused by Barry 2026-12-16; research kept in its folder",
-   "page": "aohi-future-starship-pro-310w-20000mah"
+    "value": 0.3,
+    "prior": 0.22,
+    "score": 0.066
+   }
   }
  ],
  "news": [
   {
-   "date": "2026-12-09",
-   "what": "TechRadar updated its tested guide with a compact Qi2 25 W pick and a 20K laptop-and-phone comparison at 65 W single output.",
-   "source": "https://www.techradar.com/news/top-portable-chargers",
-   "effect": "Adds tested evidence for qi2-2-25w-10000 and a $59.99 direct-price rival above the cutoff for 65w-under-50."
+   "date": "2026-12-19",
+   "what": "Techtest updated its iPhone 18 Pro Max comparison. It confirmed SPR AVS on the HyperTower 170’s short side cable on the tested revision and documented several banks that fell back to fixed PD.",
+   "source": "https://techtest.org/iphone-18-pro-max-ladeanalyse-bis-zu-52-w-mit-avs-welches-ladegeraet-brauchst-du/",
+   "effect": "iphone-18-pro-60w-avs now has a linkable qualifying model, with a revision check before publication."
   },
   {
-   "date": "2026-12-09",
-   "what": "Simon Jary at Macworld measured the BMX SolidSafe Air 10K at 13 mm and reported 173% of an iPhone 16 Pro recharge. The same article puts UGREEN’s liquid-cooled MagFlow Pro at 208% in its wireless test.",
-   "source": "https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html",
-   "effect": "Changes the slimness leader and adds a runtime comparison to qi2-2-25w-10000."
+   "date": "2026-12-25",
+   "what": "Techtest published a water-protection test of the Marstek P327D 65 W power bank.",
+   "source": "https://techtest.org/marstek-p327d-im-test-wie-gut-ist-der-wasserschutz-der-65-w-powerbank/",
+   "effect": "Adds a tested lead for the water axis. US offer and exact variant still need sourcing."
   },
   {
-   "date": "2026-12-09",
-   "what": "Notebookcheck reported wider overseas availability of Xiaomi’s 20,000 mAh 22.5 W bank. Xiaomi specifies 74 Wh.",
-   "source": "https://www.notebookcheck.net/Xiaomi-s-affordable-power-bank-now-available-with-74-Wh-battery-in-multiple-countries.1473084.0.html",
-   "effect": "A 20000mah-under-30 price watch for a US launch. The maker source opened was global. https://www.mi.com/global/product/xiaomi-power-bank-20000-22-5-w/"
+   "date": "2026-12-27",
+   "what": "Les Numériques tested the INIU P51L-E2 at 13,500 mAh at 5 V, or 67.5 Wh, and reported a 15 W total cap when multiple outputs are in use.",
+   "source": "https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html",
+   "effect": "Strengthens both 20K price lines and gives the real-capacity page a second named test to cite."
   },
   {
-   "date": "2026-12-10",
-   "what": "Moussa Obscur tested the Baseus PicoGo AC22 10K and reported 1 h 45 min for a full iPhone 16 Pro charge and about 2 h 20 min to refill the bank.",
-   "source": "https://techxreviews.com/baseus-picogo-ac22-review/",
-   "effect": "Gives built-in-cable-10000 a tested $39.99 option from a partner with no record for this variant. https://www.baseus.com/products/picogo-ac22-ultra-mini-power-bank-with-built-in-usb-c-cable-10000mah-45w"
+   "date": "2026-12-28",
+   "what": "CNA reported that Singapore Airlines and Scoot would bar power banks above 100 Wh from January 1. Singapore Airlines now publishes a two-bank maximum and the 100 Wh ceiling.",
+   "source": "https://www.channelnewsasia.com/singapore/power-banks-100wh-sia-scoot-flights-ban-6739206",
+   "effect": "Update the Singapore Airlines approval page. The official baggage table is at https://www.singaporeair.com/en_UK/se/travel-info/baggage/baggage-restrictions/."
   },
   {
-   "date": "2026-12-11",
-   "what": "Christian Zaguirre reported Anker’s A110W 20K Zolo with dual USB-C cables and 55 W output. Anker Japan lists the exact model.",
-   "source": "https://the-gadgeteer.com/2026/12/11/anker-zolo-power-bank-55w-a110w/",
-   "effect": "A 20000mah-under-50 and dual-cable watch item if a US release changes price or availability. https://www.ankerjapan.com/products/a110w?variant=49408322470049"
+   "date": "2026-12-29",
+   "what": "TechRadar’s Jacob Krol published a hands-on account of carrying the Anker Zolo A1688, with the fixed cable as the reason for choosing it and an advertised Amazon offer on that date.",
+   "source": "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack",
+   "effect": "Adds recent named use evidence to built-in-cable-10000 and switch-2-30w. Use the current Anker price in the field."
   },
   {
-   "date": "2026-12-12",
-   "what": "Notebookcheck reported the China launch of Belkin’s BPZ005 hybrid with a folding plug and locking detachable USB-C cable.",
-   "source": "https://www.notebookcheck.net/High-capacity-2-in-1-power-bank-launches-with-detachable-cable-integrated-display-and-65W-fast-charging.1475759.0.html",
-   "effect": "A future wall-plug challenger. Keep the US ranking tied to US offers and check its output in each mode if it launches here."
+   "date": "2026-12-31",
+   "what": "IT Home reported a Chinese preorder for SHARGE Mini3 T2, a 4,400 mAh, 22.5 W bank certified under China’s forthcoming GB 47372-2026 standard.",
+   "source": "https://www.ithome.com/1/050/650.htm",
+   "effect": "New lead for the CCC and pocket-capacity research. No US pack was verified for an offer."
   },
   {
-   "date": "2026-12-13",
-   "what": "UGREEN’s US pages advertised $67.49 with UL55987 for the 20K 165W retractable bank and $94.99 with ULPB793 for the MagFlow Pro 10K. Base variant prices were $74.99 and $149.99.",
-   "source": "https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah",
-   "effect": "Improves the value case on retractable-cable and the premium runtime option on qi2-2-25w-10000 if the public codes apply. Affiliate checkout was not tested. https://us.ugreen.com/products/magflow-pro-qi2-25w-magnetic-power-bank-10000mah"
+   "date": "2027-01-01",
+   "what": "IATA edition 68 took effect with a 100 Wh maximum and a two-power-bank limit. Japan Airlines applies a 100 Wh limit to flights departing from January 1 Japan time.",
+   "source": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf",
+   "effect": "Changes 160wh-with-approval and the JAL and Singapore Airlines pages. JAL’s notice is at https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "INIU displayed the Cougar P62-E1 at $42.29 in stock, down from the $46.99 in the supplied December 30 snapshot.",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "effect": "Refresh 65w-under-50 and 20000mah-under-50 with the lower store price."
   }
  ],
  "pages_to_fix": [
   {
-   "page": "best-40000mah-power-bank-for-laptop",
-   "why": "The 40,000 mAh label is a form-factor proxy. The actual decision is usable Wh at laptop loads and whether the bank is for ground use. Preserve the page’s laptop intent and compare the 146 Wh AOHi with the 153.6 Wh UGREEN on measured runtime where tests are comparable. The supplied page received two buy clicks, so this is a correction to the breakpoint. https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2 https://www.macworld.com/article/2400789/ugreen-48000mah-300w-portable-power-bank-review.html"
+   "page": "power-bank-160-wh-airline-approval",
+   "why": "Update the general answer for the IATA edition 68 ceiling and explain how the FAA and carrier rules fit together. https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries"
   },
   {
-   "page": "best-power-banks-for-flying",
-   "why": "Date the over-100 Wh approval guidance. FAA and carrier rules need separate treatment, and IATA edition 68 bars power banks over 100 Wh beginning January 1, 2027. https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf"
+   "page": "japan-airlines-40000-mah-power-bank-december-2026-january-2027",
+   "why": "JAL now caps power banks at 100 Wh on flights departing from January 1 Japan time. Lead with the current rule and use pack Wh for the model example. https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice"
   },
   {
-   "page": "best-power-bank-allowed-on-plane",
-   "why": "Use up to and including 100 Wh. The AOHi 99.36 Wh is a linked value option, while ReelCharge and Sandberg document a 99.9 Wh class. Keep rated capacity, measured runtime, and current availability visible. https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries https://sandberg.world/en-us/support/survivor-powerbank-27000-pd65w?from=helpdesk https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html"
+   "page": "singapore-airlines-power-bank-over-100-wh-approval",
+   "why": "Singapore Airlines now explicitly bars power banks over 100 Wh. Its approval paperwork applies to qualifying spare batteries. https://www.singaporeair.com/en_UK/se/travel-info/baggage/baggage-restrictions/"
   },
   {
-   "page": "lightest-10000mah-power-bank-backpacking-5-oz",
-   "why": "Update the measured-weight order. In CleverHiker’s same guide, FLEXTAIL is 5.0 oz and Nitecore Gen4 is 5.2 oz. The Gen4 can still lead for the overall mix of efficiency and IPX7. https://www.cleverhiker.com/backpacking/best-power-banks/ https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank"
-  },
-  {
-   "page": "best-qi2-2-25w-magnetic-power-bank",
-   "why": "Add the $39.99 P771 for value, and give separate credit to Macworld’s 13 mm BMX slimness leader and 208% UGREEN MagFlow Pro wireless recharge result. https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah https://www.macworld.com/article/3308954/bmx-solidsafe-air-10k-power-bank-review.html"
-  },
-  {
-   "page": "power-bank-with-built-in-wall-plug",
-   "why": "Add the $39.90 US Discho as the value pick. The spec table gives 30 W on one output in either mode and a 15 W combined limit. https://sharge.com/products/discho-hybrid-power-bank"
-  },
-  {
-   "page": "power-bank-two-laptops-100w-each",
-   "why": "Add the $119.99 AOHi 310W Pro and distinguish its rated 140 + 140 split from bench measurements of the older 240W Starship. Anker lists the standalone A110A as sold out direct, and the exact Amazon offer did not return a price. https://www.iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable https://www.chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011/ https://www.anker.com/collections/high-wattage-power-bank"
-  },
-  {
-   "page": "20000mah-power-bank-real-capacity",
-   "why": "Treat A1689 bench data as a historical comparison and add the CPSC recall’s serial check wherever readers might interpret it as a buying pick. Report the test voltage and Wh so cell-side and USB-side mAh are comparable. https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1 https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
+   "page": "is-48000mah-power-bank-under-160wh-for-flying",
+   "why": "Update the practical answer for the 100 Wh power-bank ceiling. Keep the exact pack Wh calculation as model-specific context. https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf https://www.androidcentral.com/accessories/ugreen-300w-48000mah-power-bank-review"
   },
   {
    "page": "power-bank-with-ac-outlet-allowed-on-plane",
-   "why": "The Goal Zero maker offer still exists at $249.95. Check the exact recorded Amazon new offer before relying on its buy link, and give the 71 Wh Omni 20+ its place in the comparison. https://goalzero.com/collections/prime-day-deals-2026/products/new-sherpa-100ac-wireless-power-bank https://www.omnicharge.co/products/omni-20/"
+   "why": "Remove the supplied 100AC purchase link from the comparison until it is corrected. Its ASIN resolves to a 100PD. Add the ZOUPW as a direct-store rival and verify its physical label. https://www.amazon.com/dp/B0BFBTR94M https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank https://zoupw.com/collections/new-year-solar-panel-collection-2026-start-the-year-with-clean-energy/products/zoupw-97-2wh-faa-compliant-27000mah-power-station"
+  },
+  {
+   "page": "best-40000mah-power-bank-for-laptop",
+   "why": "40,000 mAh is a product size without a verified device or policy breakpoint here. Reframe the buying question around measured laptop recharge or delivered Wh, with ground-use fit made explicit. https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html https://iaohi.com/products/starship-140w-40-000mah-power-bank"
+  },
+  {
+   "page": "20000mah-power-bank-real-capacity",
+   "why": "Add the new 67.5 Wh at 5 V result, report each test voltage and distinguish USB-delivered energy from cell-equivalent mAh before quoting a percentage. https://www.lesnumeriques.com/batterie-externe/iniu-carry-p51l-e2-45-w-p79224/test.html https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/"
+  },
+  {
+   "page": "best-qi2-2-25w-magnetic-power-bank",
+   "why": "Recheck the value order using the $39.99 in-stock Cyan P771 and the $67.90 fan-cooled ICEMAG 3. Add same-phone measurements before changing the measured winner. https://iniushop.com/products/iniu-p771-qi2-2-25w-magnetic-power-bank-10000mah https://sharge.com/products/icemag-3"
   }
  ],
  "unsourced": [
-  "Amazon US new-offer eligibility. The prescribed checker returned titles without usable prices for A110A B0F66LNB8D, A1340 B0BYP2F3SG, A1339 B0CZ9J3QMY, Sherpa B0BFBTR94M, BMX B0H4W32PPN, FLEXTAIL B0GBWR19SB, Anker A1383 B0CXDXP8VR and Anker 45W Zolo B0DSZKKJTK. The A1638 B0FKN5RCV7 result had ambiguous price formatting and no verified new offer. Omni 20+ B07S37GGC8 was blocked. No offer from those checks qualified for ours_rank.",
-  "UGREEN PB792 product line ugreen-nexode-pro-20000-45w-retractable needs an exact US store match. Notebookcheck names PB792 and 20,000 mAh. UGREEN US SKU 35947 is $90.99 and says 20,000 mAh in the title but 10,000 mAh in its spec table, with no PB792 identifier shown. The matching US manual or a definitive SKU-to-model statement would resolve it. https://www.notebookcheck.net/Ugreen-launches-safer-20-000mAh-power-bank-with-built-in-cables-and-45W-fast-charging-in-another-country.1470603.0.html https://us.ugreen.com/products/20000mah-45w-retractable-cable-power-bank",
-  "The earlier product IDs ugreen-nexode-20000-165w-retractable and aohi-black-warrior-10k-65w correspond to products already in the supplied record. The first appears on the reel finder. The second is a conditional price lead for the 65 W line. Neither qualifies as a new product line. https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah https://www.iaohi.com/products/aohi-the-black-warrior-10-000mah-65w-pd3-0-led-display-power-bank-with-240w-c-c-cable",
-  "Exact-US-variant label photos or maker guarantees for CCC on Nitecore NB10000 Gen4 and Anker A1638. The model-level directory was checked alongside the US pages and the Beijing notice. https://powerbanks.fyi/guides/ccc-power-banks-china https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank https://www.anker.com/products/a1638-10k-45w-power-bank https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html",
-  "A US store price and new Amazon offer for the exact TALIX Zeta 240W PD3.2 tested with the iPhone 18 Pro Max. A different TALIX power bank appeared in Amazon search. Actual 18 V AVS results for the exact AOHi and other partner bank variants remain a research gap. https://www.chargerlab.com/talix-zeta-240w-power-bank-debuts-with-pd32-avs-support/",
-  "A new US recall affecting the ranked field between December 9 and December 13. The CPSC category index and targeted date searches yielded older recalls, including Anker A1689 and INIU BI-B41. The CPSC page for BI-B41 gives December 5, 2025 as the recall date despite the year in its URL. https://www.cpsc.gov/Recall-Products/Telephones-or-Cell-Phones-and-Accessories https://www.cpsc.gov/Recalls/2026/INIU-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
-  "A third current US maker offer with both an AC socket and a documented battery rating of 100 Wh or less. The mophie Pro AC comparison was checked for specs. A current matching maker offer or exact eligible new Amazon offer did not surface. https://www.bhphotovideo.com/c/compare/GOAL%2BZERO_Sherpa%2B100AC_vs_omnicharge_Omni%2B20_vs_omnicharge_20%2B_vs_mophie_powerstation%2Bpro%2BAC/BHitems/1732243-REG_1478528-REG_1478529-REG_1786015-REG",
-  "The BigBlue POWAFREE3, Satechi Duo and RAVPower RP-PB1243 were checked in the partner stores. The BigBlue’s dedicated Starlink fit needs its own demand and comparison evidence. Satechi’s 10 W stand misses the Qi2 25 W line. The RAVPower combo needs separate battery-mode and wall-mode evidence before it enters the wall-plug ranking. https://bigblue-tech.com/products/bigblue-powafree3-portable-power-bank https://satechi.com/products/duo-wireless-charger-power-stand https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life"
+  "O-59. The RP-PB1243 US listing gives an overall 140 W figure and plug types. The US store and manual search did not yield battery-mode USB-C power, printed pack Wh or a named bench test. The available PB1221 and AF-PB010 two-pack lacked a documented comparison in which they placed. The 75 W RP-PC1043 and the desktop and car chargers checked are standalone chargers. https://www.ravpower.com/collections/power-banks https://www.ravpower.com/collections/chargers https://www.ravpower.com/products/ravpower-rp-pb1243-140w-charger-power-bank-combo-ultra-fast-charging-for-a-smarter-travel-life https://www.ravpower.com/products/ravpower-rp-pc1043-gan-75w-travel-adapter-6-port-pd-power-charger-with-1-ac-3-usb-c-and-2-usb-a-ports",
+  "O-102. The current AOHi portable catalog yielded one distinct missing bank with a ranked line. The other uncovered listings checked paired already represented banks with different wall chargers or cables. Separate shopper demand or a ranked bundle advantage was insufficient for additional lines. The 210 W model had no Dealectric-code record in the supplied brief. https://iaohi.com/collections/portable-power https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+  "3c-mark-china. The official screening rule and a China-market Mini3 launch were sourced. No three purchasable US variants could be tied to a readable physical CCC mark and current exact-model recall status. Carry this earlier line ID forward as a research gap. https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html https://www.ithome.com/1/050/650.htm",
+  "Exact Amazon eligibility. The supplied Sherpa ASIN returned the 100PD. Searches for the 100AC, ZOUPW K1S and Omni 20+ did not yield a verifiable same-variant, sold-new US offer within the maker-price limit. The returned FLEXTAIL and INIU 140 W listings lacked enough exact model and condition detail to promote. https://www.amazon.com/dp/B0BFBTR94M https://www.amazon.com/dp/B0GBWR19SB https://www.amazon.com/dp/B0F43KXGTR https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+  "Additional in-stock 65 W finalists below $50 and a third exact-phone 45 W PPS finalist. The relevant Baseus variants were unavailable or over budget, and the INIU 45 W label did not establish 45 W on the specified phone. https://www.baseus.com/products/blade2-smart-power-bank-65w-12000mah https://www.baseus.com/products/elf-power-bank-65w-20000mah?variant=40029710712909 https://techtest.org/iniu-p51l-e2-45w-20-000-mah-im-test-kompakt-stark-aber-temperatur-gedrosselt/",
+  "Further US AVS finalists. ChargerLAB measured the TALIX Zeta, but the US price, exact listing and availability were insufficiently documented. Techtest did not reproduce dependable AVS on the other portable banks it tested in the December update. https://www.chargerlab.com/talix-zeta-240w-power-bank-debuts-with-pd32-avs-support/ https://techtest.org/iphone-18-pro-max-ladeanalyse-bis-zu-52-w-mit-avs-welches-ladegeraet-brauchst-du/",
+  "A post-December-13 US recall changing the verified field. The CPSC search led to the December 10 HALO recall and earlier Anker actions. No later primary notice tied to a finalist was sourced in this check. https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
  ],
  "_meta": {
   "model": "gpt-6.2-sol",
@@ -2045,16 +2160,20 @@
   "turns": null,
   "cost_usd_list": null
  },
- "built": "2026-12-13",
+ "built": "2027-01-01",
  "name": "power banks",
  "programs": [
+  "amazon:us",
   "awin:aohi",
   "awin:baseus_us",
+  "awin:bmx",
+  "awin:easylonger",
   "awin:iniu",
   "awin:nitecore",
   "cj:torras",
   "cj:ugreen",
   "goaffpro:bigblue",
+  "impact:anker",
   "impact:ecoflow",
   "impact:ravpower",
   "impact:satechi",

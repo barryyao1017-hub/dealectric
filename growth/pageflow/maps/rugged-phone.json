@@ -1,0 +1,2085 @@
+{
+ "cluster": "rugged-phone",
+ "summary": "US shoppers first need a phone their carrier will activate, then choose how much battery and protection they can carry every day (https://www.t-mobile.com/resources/bring-your-own-phone, https://www.techradar.com/best/best-rugged-smartphones). Inspection buyers split on thermal detail, frame rate and software, while off-grid buyers trade weight and recharge time for capacity (https://www.reddit.com/r/RuggedPhones/comments/1vqq15y/thermal_phone_recommendations_real_use_experiences/, https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this). November testing sharpened the cases for the AGM X7 Pro and OUKITEL WP63, and Digital Camera World’s December Tank 5 review raised the bar for built-in projectors (https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review, https://www.techradar.com/pro/phone-communications/oukitel-wp63-rugged-phone-review, https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review).",
+ "axes": [
+  {
+   "id": "carrier",
+   "label": "Will it activate on my network?",
+   "kind": "fit",
+   "unit": "",
+   "rank": 1,
+   "why": "Carrier choice came up in four of the six supplied chats. T-Mobile provides an IMEI check, AGM sells regional variants, and FirstNet lists the Sonim XP Pro Thermal by name.",
+   "sources": [
+    "https://www.t-mobile.com/resources/bring-your-own-phone",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "https://tchosted.firstnet.com/devices/phones/sonim-xp-pro-thermal"
+   ],
+   "breakpoints": [
+    {
+     "value": "Exact US SKU passes carrier IMEI check",
+     "why": "This is the activation gate for a bring-your-own-device purchase.",
+     "source": "https://www.t-mobile.com/resources/bring-your-own-phone"
+    },
+    {
+     "value": "FirstNet listed",
+     "why": "FirstNet eligibility is a separate purchase requirement for buyers who use that service.",
+     "source": "https://tchosted.firstnet.com/devices/phones/sonim-xp-pro-thermal"
+    }
+   ]
+  },
+  {
+   "id": "battery",
+   "label": "Battery capacity",
+   "kind": "number",
+   "unit": "mAh",
+   "rank": 2,
+   "why": "Steve Clark’s TechRadar guide separates everyday carry from the big-battery pick. LTT Labs shows why time away from an outlet and time on a charger both matter.",
+   "sources": [
+    "https://www.techradar.com/best/best-rugged-smartphones",
+    "https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this"
+   ],
+   "breakpoints": [
+    {
+     "value": "10000",
+     "why": "An established capacity tier with slim-enough daily options and inexpensive 4G options. The AGM G3 Pro gives this tier a measured Wi-Fi runtime reference.",
+     "source": "https://www.notebookcheck.net/Rugged-survival-phone-AGM-G3-Pro-review.1301758.0.html"
+    },
+    {
+     "value": "20000",
+     "why": "The off-grid battery tier that separates models such as the Armor 29 Pro and WP63 from daily-carry picks. A 20,000 mAh phone merits a separate weight and recharge-time comparison.",
+     "source": "https://www.techradar.com/pro/phone-communications/oukitel-wp63-rugged-phone-review"
+    }
+   ]
+  },
+  {
+   "id": "protection",
+   "label": "Dust, immersion, jets and drops",
+   "kind": "feature",
+   "unit": "",
+   "rank": 3,
+   "why": "TechRadar compares ingress protection and drop height. Shoppers in four supplied chats asked which protection ratings to look for.",
+   "sources": [
+    "https://www.techradar.com/best/best-rugged-smartphones",
+    "https://webstore.iec.ch/en/publication/2452",
+    "https://www.iso.org/standard/76116.html",
+    "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=35978"
+   ],
+   "breakpoints": [
+    {
+     "value": "IP68",
+     "why": "Dust-tight construction and immersion under stated test conditions. Published depth and duration decide which claim fits the buyer’s use.",
+     "source": "https://webstore.iec.ch/en/publication/2452"
+    },
+    {
+     "value": "IPX9K",
+     "why": "A high-pressure, high-temperature water-jet test under ISO 20653. It answers a separate question from immersion.",
+     "source": "https://www.iso.org/standard/76116.html"
+    },
+    {
+     "value": "MIL-STD-810H method and conditions",
+     "why": "The specific test method and conditions determine what a drop or environmental claim covers.",
+     "source": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=35978"
+    }
+   ]
+  },
+  {
+   "id": "thermal",
+   "label": "Thermal sensor detail and video",
+   "kind": "number",
+   "unit": "pixels, fps, °C",
+   "rank": 4,
+   "why": "The supplied chats and a RuggedPhones buying thread distinguish sensor detail from enhanced output. Adam Juniper reports 256 × 192 on the WP61 Ultra, while AGM labels its 512 × 384 figure super-resolution.",
+   "sources": [
+    "https://www.reddit.com/r/RuggedPhones/comments/1vqq15y/thermal_phone_recommendations_real_use_experiences/",
+    "https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review",
+    "https://www.agmmobile.com/products/agm-g3-pro",
+    "https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "160 × 120",
+     "why": "A real sensor class used by the FLIR Lepton 3.5. The module and app matter to buyers who need the FLIR workflow.",
+     "source": "https://oem.flir.com/products/lepton/?model=500-0771-01&segment=oem&vertical=microcam"
+    },
+    {
+     "value": "256 × 192 sensor",
+     "why": "The higher sensor-detail class buyers asked for when inspecting small targets. Juniper reports this resolution for the WP61 Ultra.",
+     "source": "https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review"
+    },
+    {
+     "value": "25 fps",
+     "why": "A published thermal video mode that matters when panning or looking at moving equipment.",
+     "source": "https://www.agmmobile.com/products/agm-g3-pro"
+    },
+    {
+     "value": "550 °C",
+     "why": "The upper end of the AGM high-temperature measurement range. The published lower range has a different upper limit.",
+     "source": "https://www.techradar.com/pro/phone-communications/agm-g3-pro-rugged-phone-review"
+    }
+   ]
+  },
+  {
+   "id": "carry",
+   "label": "Weight and thickness in a pocket",
+   "kind": "number",
+   "unit": "g, mm",
+   "rank": 5,
+   "why": "Mark Pickavance compares the 365 g X7 Pro and 375 g G3 Pro. A buyer in the Ulefone discussion describes bulk as the reason for passing on the largest batteries.",
+   "sources": [
+    "https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review",
+    "https://www.reddit.com/r/ulefone/comments/1x4d1gn/hi_all_im_gotomarket_manager_of_ulefone_any/",
+    "https://www.techradar.com/pro/agm-h6-rugged-smartphone-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "Pocket carry versus bag or tool belt",
+     "why": "The usable limit depends on the buyer’s clothing and how they carry the phone. TechRadar illustrates the slim end with the 240 g, 10.75 mm H6.",
+     "source": "https://www.techradar.com/pro/agm-h6-rugged-smartphone-review"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "Price for a buyable US variant",
+   "kind": "price",
+   "unit": "$",
+   "rank": 6,
+   "why": "Android Central treats $200 as a phone-shopping tier, and Phonemax offers a rugged-phone collection at that cap. The supplied remote-work and budget questions also split on whether a large battery is affordable.",
+   "sources": [
+    "https://www.androidcentral.com/best-android-phones-under-200",
+    "https://phonemax.com/collections/rugged-phones-under-200",
+    "https://store.ulefone.com/products/armor-24-pro",
+    "https://oukitel.store/products/oukitel-wp63-rugged-phone"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "An explicit budget shopping tier with in-stock rugged 4G choices.",
+     "source": "https://phonemax.com/collections/rugged-phones-under-200"
+    },
+    {
+     "value": "400",
+     "why": "The observed shopping tier for an in-stock 20,000 mAh-class phone in this map, with a choice between cheaper 4G and a $389.99 5G option.",
+     "source": "https://oukitel.store/products/oukitel-wp63-rugged-phone"
+    }
+   ]
+  },
+  {
+   "id": "charging",
+   "label": "How it charges and what it can charge",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "LTT Labs encountered charger compatibility differences. Wireless input, wired recharge and reverse output answer different shopping needs.",
+   "sources": [
+    "https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this",
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://oukitel.store/products/oukitel-wp63-rugged-phone"
+   ],
+   "breakpoints": [
+    {
+     "value": "Wireless input",
+     "why": "Allows charging on a compatible pad without plugging into the handset.",
+     "source": "https://www.agmmobile.com/products/agm-g3"
+    },
+    {
+     "value": "Wired reverse output",
+     "why": "Allows a large-battery phone to recharge another device, subject to the output and cable limits.",
+     "source": "https://oukitel.store/products/oukitel-wp63-rugged-phone"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "label": "Built-in projector, hotspot or physical controls",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "Digital Camera World treats projection as a purchase reason in its own right. Keypad-phone shoppers also ask about hotspot sharing, and AGM sells rugged handsets with dedicated controls.",
+   "sources": [
+    "https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review",
+    "https://www.reddit.com/r/dumbphones/comments/1wmnrd6",
+    "https://www.agmmobile.com/collections/feature-phones"
+   ],
+   "breakpoints": [
+    {
+     "value": "Built-in projection",
+     "why": "Removes the need to carry a separate projector. Native projected resolution and runtime then distinguish the phones.",
+     "source": "https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review"
+    },
+    {
+     "value": "Physical SOS key",
+     "why": "A dedicated control can start a configured call without navigating a touchscreen.",
+     "source": "https://www.agmmobile.com/products/agm-m8-flip"
+    },
+    {
+     "value": "Wi-Fi hotspot on a keypad phone",
+     "why": "Lets the phone share its LTE connection with another device, subject to the carrier plan.",
+     "source": "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone"
+    }
+   ]
+  }
+ ],
+ "rules": "All source URLs were read on 2027-01-01. The supplied AGM coupon tests are dated 2026-12-30. Researchers use the exact in-stock US variant and check activation against the carrier’s IMEI tool or device list. A band list describes radio hardware. Prices come from the selected store variant. A displayed coupon price requires a test on that record. Battery comparisons use typical capacity, weight with battery and runtime from the same test protocol. Charging comparisons identify wired input, wireless input, reverse output and the charger used. Ingress comparisons name the standard, depth, duration and test medium. Drop claims need a surface and height. Thermal comparisons separate detector resolution, processed output, frame rate, temperature range and app. Mark Pickavance’s AGM detector estimates are attributed as estimates. Projector comparisons use projected resolution and attribute brightness and runtime separately. RAM listings count physical memory first. Product records follow distinct US model names, with color and dock options handled on the record. Amazon eligibility requires the exact variant, a new offer and the price ceiling.",
+ "field": [
+  {
+   "product": "OUKITEL WP63",
+   "brand": "OUKITEL",
+   "ours": "oukitel-wp63",
+   "link": "program",
+   "url": "https://oukitel.store/products/oukitel-wp63-rugged-phone",
+   "price": "$389.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "20000 mAh",
+    "carrier": "5G",
+    "carry": "629 g",
+    "charging": "33 W wired, 18 W reverse via built-in USB-C"
+   },
+   "tested_by": [
+    "LTT Labs: screen indicated 100% about 4 h 15 min into its charging test, with a low-power tail afterward, https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this"
+   ]
+  },
+  {
+   "product": "AGM X7 Pro",
+   "brand": "AGM",
+   "ours": "agm-x7-pro",
+   "link": "program",
+   "url": "https://www.agmmobile.com/products/agm-x7-pro-thermal-imaging-rugged-smartphone",
+   "price": "$529.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10000 mAh",
+    "carrier": "US T-Mobile-only 5G, eSIM",
+    "carry": "365 g per TechRadar",
+    "charging": "33 W wired, 15 W wireless",
+    "thermal": "512 × 384 super-resolution, 25 fps"
+   },
+   "tested_by": [
+    "Mark Pickavance, TechRadar: PCMark 3.0 score 15104 and side-by-side comparison with the G3 Pro, https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review"
+   ]
+  },
+  {
+   "product": "AGM G3 Pro",
+   "brand": "AGM",
+   "ours": "agm-g3-pro",
+   "link": "program",
+   "url": "https://www.agmmobile.com/products/agm-g3-pro",
+   "price": "$559.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10000 mAh",
+    "carrier": "US T-Mobile-only 5G",
+    "carry": "375 g",
+    "charging": "33 W wired, 18 W wireless",
+    "thermal": "512 × 384 super-resolution at 25 fps, two measurement ranges up to 550 °C"
+   },
+   "tested_by": [
+    "Notebookcheck: 40.9 h Wi-Fi web browsing and speaker output below the maker’s 116 dB(A) claim in its test, https://www.notebookcheck.net/Rugged-survival-phone-AGM-G3-Pro-review.1301758.0.html"
+   ]
+  },
+  {
+   "product": "OUKITEL WP100 Titan",
+   "brand": "OUKITEL",
+   "ours": "oukitel-wp100-titan",
+   "link": "program",
+   "url": "https://oukitel.store/products/oukitel-wp100-titan",
+   "price": "$599.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "33000 mAh",
+    "charging": "66 W wired, 18 W reverse",
+    "tools": "100-lumen advertised DLP, 854 × 480 projection per TechRadar"
+   },
+   "tested_by": [
+    "LTT Labs: projector operated for 14 h 36 min before the phone exited projection mode, https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this",
+    "TechRadar: checked built-in projection at 854 × 480, https://www.techradar.com/pro/this-swiss-army-knife-of-rugged-phones-has-the-largest-battery-ive-seen-on-a-mobile-device-and-the-built-in-projector-is-cool-too"
+   ]
+  },
+  {
+   "product": "AGM G3",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-g3",
+   "price": "$359.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10000 mAh",
+    "carrier": "US T-Mobile-only 5G",
+    "carry": "375 g",
+    "charging": "18 W wireless",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM X7",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+   "price": "$399.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10000 mAh",
+    "carrier": "US T-Mobile-only 5G, eSIM",
+    "carry": "370 g",
+    "charging": "Wireless input"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM H6 Pro",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-h6-pro",
+   "price": "$199.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "5000 mAh",
+    "carrier": "US T-Mobile-only",
+    "carry": "248 g, 12.73 mm maximum",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM H6",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+   "price": "$149.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "4900 mAh typical",
+    "carrier": "US T-Mobile version",
+    "carry": "240 g, 10.75 mm",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": [
+    "TechRadar: reviewed the 240 g, 10.75 mm H6 and found it unusually easy to carry for a rugged phone, https://www.techradar.com/pro/agm-h6-rugged-smartphone-review"
+   ]
+  },
+  {
+   "product": "AGM H6 Lite",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13",
+   "price": "$129.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "carrier": "US T-Mobile version",
+    "carry": "240 g, 10.75 mm",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM H Max",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-h-max",
+   "price": "$169.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10000 mAh",
+    "carrier": "Dual-SIM 4G",
+    "carry": "324 g",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM M11",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+   "price": "$79.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "4000 mAh removable",
+    "carrier": "US T-Mobile-only 4G",
+    "charging": "Wired reverse output",
+    "tools": "Physical keypad and LTE hotspot"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM M10",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+   "price": "$69.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "tools": "Physical keypad, SOS call key and LED alerts",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM M9",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+   "price": "$49.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "1000 mAh removable",
+    "carrier": "US T-Mobile 4G variant",
+    "tools": "Physical keypad and fast dial",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM M8 Flip",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/agm-m8-flip",
+   "price": "$79.00",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "1500 mAh removable",
+    "tools": "Physical keypad, clamshell and SOS side key",
+    "protection": "IP68 and IP69K per AGM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AGM M6",
+   "brand": "AGM",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.agmmobile.com/products/us-agm-m6",
+   "price": "$69.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "carrier": "AGM lists AT&T and T-Mobile for this US model",
+    "tools": "Physical keypad and 3.5 W speaker per AGM",
+    "protection": "AGM claims a 2 m concrete drop and 1.5 m immersion for 30 min"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "OUKITEL G7",
+   "brand": "OUKITEL",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oukitel.store/products/oukitel-g7-rugged-phone",
+   "price": "$159.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "10600 mAh",
+    "carrier": "4G",
+    "price": "In-stock 8 GB + 256 GB variant"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "OUKITEL WP53 S",
+   "brand": "OUKITEL",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oukitel.store/products/oukitel-wp53-s",
+   "price": "$199.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "11000 mAh",
+    "carrier": "4G",
+    "tools": "Camping light",
+    "price": "Black 4 GB + 128 GB variant marked available by storecheck"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "OUKITEL WP61 Ultra",
+   "brand": "OUKITEL",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+   "price": "$529.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "20000 mAh",
+    "carrier": "5G",
+    "thermal": "256 × 192 and −10 to 550 °C per Digital Camera World",
+    "carry": "651 g per Digital Camera World",
+    "charging": "45 W wired per Digital Camera World"
+   },
+   "tested_by": [
+    "Adam Juniper, Digital Camera World: hands-on thermal and night-camera testing, with 256 × 192 reported for thermal, https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review"
+   ]
+  },
+  {
+   "product": "Ulefone Armor 24 Pro",
+   "brand": "Ulefone",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.ulefone.com/products/armor-24-pro",
+   "price": "$359.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "22000 mAh",
+    "charging": "66 W maximum with original charger and cable",
+    "carrier": "4G, eSIM"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Ulefone RugKing 5 Pro",
+   "brand": "Ulefone",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.ulefone.com/products/rugking-5-pro",
+   "price": "$299.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "20000 mAh",
+    "charging": "33 W wired",
+    "carrier": "4G"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Ulefone Armor 29 Pro Thermal",
+   "brand": "Ulefone",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.ulefone.com/products/armor-29-pro-thermal",
+   "price": "$799.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "21200 mAh",
+    "charging": "120 W maximum with original charger and cable",
+    "thermal": "640 × 512 SharpenAI output at 25 Hz",
+    "protection": "Maker test at 2 m for up to 30 min"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Blackview XPLORE 1 Pro",
+   "brand": "Blackview",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.blackview.us/products/xplore-1-pro-price",
+   "price": "$469.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "20000 mAh",
+    "charging": "55 W wired",
+    "thermal": "FLIR Lepton 3.5",
+    "price": "Listed for 12 GB + 256 GB, sold out at the maker"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "8849 Tank 5",
+   "brand": "8849",
+   "ours": "",
+   "link": "none",
+   "url": "https://8849tech.com/products/tank-5-flagship-rugged-phone-2k-projector-esim",
+   "price": "$949.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "17600 mAh",
+    "charging": "120 W wired",
+    "tools": "2048 × 1080 DLP, 220 lumens advertised",
+    "price": "US 16 GB + 512 GB"
+   },
+   "tested_by": [
+    "Digital Camera World: timed a 93-minute empty-to-full charge and picked it for projection quality, https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review"
+   ]
+  },
+  {
+   "product": "8849 Tank X",
+   "brand": "8849",
+   "ours": "",
+   "link": "none",
+   "url": "https://8849tech.com/products/tank-x-worlds-first-rugged-projector-phone-with-1080p-projection-and-superior-performance",
+   "price": "$669.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "17600 mAh",
+    "charging": "120 W wired",
+    "tools": "1080p DLP, 220 lumens advertised",
+    "price": "US 16 GB + 512 GB"
+   },
+   "tested_by": [
+    "Mark Pickavance, TechRadar: tested the 1080p projection and found it practical, https://www.techradar.com/pro/phone-communications/8849-tank-x-rugged-phone-review"
+   ]
+  },
+  {
+   "product": "Sonim XP Pro Thermal",
+   "brand": "Sonim",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.att.com/buy/phones/sonim-xp-pro-thermal.html",
+   "price": "$649.99",
+   "price_read": "2027-01-01",
+   "figures": {
+    "battery": "5000 mAh",
+    "carrier": "AT&T and FirstNet-listed model",
+    "thermal": "Radiometric FLIR Lepton 3.5 with MSX"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "20000mah-under-400",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best rugged phone with at least 20,000 mAh under $400?",
+   "axes": {
+    "battery": "≥20000 mAh",
+    "price": "<$400"
+   },
+   "why": "The 20,000 mAh class is where the off-grid picks become much heavier. The $400 tier offers 22,000 mAh on 4G, a cheaper 20,000 mAh option, or 5G with a built-in reverse-charge cable.",
+   "sources": [
+    "https://www.techradar.com/pro/phone-communications/oukitel-wp63-rugged-phone-review",
+    "https://store.ulefone.com/products/armor-24-pro",
+    "https://store.ulefone.com/products/rugking-5-pro",
+    "https://oukitel.store/products/oukitel-wp63-rugged-phone"
+   ],
+   "asked": "The supplied chats asked for battery on a budget and extended time at remote sites. TechRadar’s WP63 review tests the trade-off at this capacity.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Ulefone Armor 24 Pro",
+     "why": "22,000 mAh and 66 W wired at $359.99, the capacity and recharge leader of these three."
+    },
+    {
+     "product": "OUKITEL WP63",
+     "why": "20,000 mAh, 5G and 18 W reverse output at $389.99. The 629 g body and slow full recharge are meaningful trade-offs."
+    },
+    {
+     "product": "Ulefone RugKing 5 Pro",
+     "why": "20,000 mAh at $299.99, the lowest maker price of the three, with 4G and 33 W charging."
+    }
+   ],
+   "ours": [
+    "oukitel-wp63"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Use the WP63 selected-variant price from storecheck. Compare recharge time with the supplied charger. Source: https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "oukitel-wp63",
+    "demand": 0.0,
+    "value": 1.65,
+    "prior": 0.89,
+    "score": 0.587
+   }
+  },
+  {
+   "id": "25fps-thermal-10000mah",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "Which rugged phone has a 25 fps thermal camera and at least 10,000 mAh?",
+   "axes": {
+    "thermal": "25 fps",
+    "battery": "≥10000 mAh"
+   },
+   "why": "A documented 25 fps mode matters when the operator pans the camera. A 10,000 mAh floor keeps the comparison focused on phones designed for longer shifts.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-g3-pro",
+    "https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review",
+    "https://www.notebookcheck.net/Rugged-survival-phone-AGM-G3-Pro-review.1301758.0.html",
+    "https://store.ulefone.com/products/armor-29-pro-thermal"
+   ],
+   "asked": "The supplied chats asked buyers to choose between everyday carry, thermal value and extended battery life. RuggedPhones readers also ask how much thermal detail they get in practice at https://www.reddit.com/r/RuggedPhones/comments/1vqq15y/thermal_phone_recommendations_real_use_experiences/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM G3 Pro",
+     "why": "Best balance for regular carry at $559.00, with 25 fps, 375 g, 512 GB and 40.9 h in Notebookcheck’s Wi-Fi test."
+    },
+    {
+     "product": "AGM X7 Pro",
+     "why": "$529.00, 25 fps and the same nominal capacity at 365 g in TechRadar’s comparison. Adds eSIM and gives up storage and some wireless charging power."
+    },
+    {
+     "product": "Ulefone Armor 29 Pro Thermal",
+     "why": "21,200 mAh and 25 Hz at $799.99. The extended-capacity pick, with 640 × 512 processed output."
+    }
+   ],
+   "ours": [
+    "agm-g3-pro",
+    "agm-x7-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The supplied December 30 cart tests yielded $549.00 for G3 Pro and $519.00 for X7 Pro with DEALECTRIC10. Keep detector pixels separate from output and compare AGM’s US T-Mobile variants.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "agm-g3-pro, agm-x7-pro",
+    "demand": 0.0,
+    "value": 2.72,
+    "prior": 0.89,
+    "score": 1.21
+   }
+  },
+  {
+   "id": "20000mah-thermal",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best rugged phone with thermal imaging and at least 20,000 mAh?",
+   "axes": {
+    "battery": "≥20000 mAh",
+    "thermal": "Integrated thermal camera"
+   },
+   "why": "The 20,000 mAh tier offers large reserves for remote work and adds substantial carry weight. Thermal detail, charging and price decide between the qualifying phones.",
+   "sources": [
+    "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+    "https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review",
+    "https://store.ulefone.com/products/armor-29-pro-thermal",
+    "https://www.blackview.us/products/xplore-1-pro-price",
+    "https://www.reddit.com/r/phones/comments/1srx7t5"
+   ],
+   "asked": "A shopper specifically called out the combination of thermal imaging and a large battery at https://www.reddit.com/r/phones/comments/1srx7t5. The supplied chats also asked for thermal and battery value.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OUKITEL WP61 Ultra",
+     "why": "20,000 mAh and a reviewer-reported 256 × 192 thermal camera at $529.99, the better value of the two verified buyable options."
+    },
+    {
+     "product": "Ulefone Armor 29 Pro Thermal",
+     "why": "21,200 mAh, up to 120 W wired and 25 Hz thermal output at $799.99. The additional spend mainly buys faster charging and the higher-capacity package."
+    }
+   ],
+   "ours": [
+    "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Blackview XPLORE 1 Pro would add a 20,000 mAh FLIR choice. Its maker’s US variants were sold out and the Amazon offer condition could not be read. The shortlist has two verified buyable models.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.89,
+    "score": 0.223
+   }
+  },
+  {
+   "id": "projector-phone",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which rugged phone has the best built-in projector for movies off-grid?",
+   "axes": {
+    "tools": "Built-in projector",
+    "battery": "Off-grid use"
+   },
+   "why": "Projected resolution separates the sharper movie picks. The best value at the long-runtime end can be a lower-resolution phone with a much bigger battery.",
+   "sources": [
+    "https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review",
+    "https://8849tech.com/products/tank-5-flagship-rugged-phone-2k-projector-esim",
+    "https://8849tech.com/products/tank-x-worlds-first-rugged-projector-phone-with-1080p-projection-and-superior-performance",
+    "https://www.techradar.com/pro/phone-communications/8849-tank-x-rugged-phone-review",
+    "https://oukitel.store/products/oukitel-wp100-titan",
+    "https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this"
+   ],
+   "asked": "Digital Camera World directly compares the phones for projected movie viewing at https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "8849 Tank 5",
+     "why": "2048 × 1080 and 220 claimed lumens, $949.99. Digital Camera World’s projection-quality pick."
+    },
+    {
+     "product": "8849 Tank X",
+     "why": "1080p and 220 claimed lumens at $669.99. The sharper midprice option."
+    },
+    {
+     "product": "OUKITEL WP100 Titan",
+     "why": "854 × 480 and 100 claimed lumens, $599.99. Its 33,000 mAh battery and 14 h 36 min in LTT Labs’ projection test earn the long-runtime slot."
+    }
+   ],
+   "ours": [
+    "oukitel-wp100-titan"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "For a buyer who wants thermal imaging as well, the Tank 5 Pro starts at $1,149.99 in the US and carries the same class of projector. Source: https://8849tech.com/products/tank-5-pro-thermal-imaging.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "oukitel-wp100-titan",
+    "demand": 0.0,
+    "value": 1.65,
+    "prior": 0.68,
+    "score": 0.337
+   }
+  },
+  {
+   "id": "pocket-rugged-under-200",
+   "ptype": "numbered",
+   "order": "O-99",
+   "shape": "",
+   "question": "What’s the best rugged smartphone under $200 that’s easy to carry in a pocket?",
+   "axes": {
+    "price": "<$200",
+    "carry": "Pocket carry"
+   },
+   "why": "Under $200 is a published shopping tier. Within it, thickness and weight are more useful to a pocket-carry buyer than a capacity maximum.",
+   "sources": [
+    "https://phonemax.com/collections/rugged-phones-under-200",
+    "https://www.techradar.com/pro/agm-h6-rugged-smartphone-review",
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13",
+    "https://store.oscal.hk/products/oscal-marine-3-price"
+   ],
+   "asked": "TechRadar’s H6 review specifically evaluates slim carry. Pocket carry and budget construction were also choices in the supplied chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM H6",
+     "why": "240 g and 10.75 mm with 8 GB physical RAM and 256 GB storage at $149.00."
+    },
+    {
+     "product": "AGM H6 Pro",
+     "why": "248 g and 12.73 mm maximum, with Android 16 and a 5,000 mAh battery at $199.00."
+    },
+    {
+     "product": "AGM H6 Lite",
+     "why": "Same quoted weight and thickness as the H6 at $129.99, with 4 GB physical RAM and 128 GB storage."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check the buyer’s network first. The similarly slim OSCAL Marine 3 had no in-stock maker variant in the US check.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158, https://www.agmmobile.com/products/agm-h6-pro, https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.89,
+    "score": 0.667,
+    "order": "O-99"
+   }
+  },
+  {
+   "id": "10000mah-under-200",
+   "ptype": "numbered",
+   "order": "O-99",
+   "shape": "",
+   "question": "What’s the best rugged phone with at least 10,000 mAh under $200?",
+   "axes": {
+    "battery": "≥10000 mAh",
+    "price": "<$200"
+   },
+   "why": "The $200 budget tier reaches 10,000 mAh in 4G phones. Price, physical memory, size and the buyer’s network matter more than a small capacity difference within this tier.",
+   "sources": [
+    "https://phonemax.com/collections/rugged-phones-under-200",
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-wp53-s",
+    "https://store.ulefone.com/products/rugking-4-pro"
+   ],
+   "asked": "The supplied chats asked for battery on a budget and budget construction options. Phonemax exposes the under-$200 rugged category at https://phonemax.com/collections/rugged-phones-under-200.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OUKITEL G7",
+     "why": "10,600 mAh and 8 GB + 256 GB at $159.99, the strongest capacity-per-dollar and storage combination of the three."
+    },
+    {
+     "product": "AGM H Max",
+     "why": "10,000 mAh, 8 GB + 256 GB and 324 g at $169.00. The AGM option with the full memory configuration currently available."
+    },
+    {
+     "product": "OUKITEL WP53 S",
+     "why": "11,000 mAh and a camping light at $199.99, with 4 GB + 128 GB. The capacity pick for a buyer who needs less memory."
+    }
+   ],
+   "ours": [
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-wp53-s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The G7’s $149.99 variant and H Max 4 GB + 128 GB variant were unavailable. WP53 S variant data showed availability while the storefront included sold-out text. Recheck its black variant before quoting it as buyable.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://oukitel.store/products/oukitel-g7-rugged-phone, https://www.agmmobile.com/products/agm-h-max, https://oukitel.store/products/oukitel-wp53-s",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.89,
+    "score": 0.667,
+    "order": "O-99"
+   }
+  },
+  {
+   "id": "10000mah-wireless-charging",
+   "ptype": "finder",
+   "order": "O-99",
+   "shape": "",
+   "question": "Which rugged phones with at least 10,000 mAh can charge on a wireless pad?",
+   "axes": {
+    "battery": "≥10000 mAh",
+    "charging": "Wireless input"
+   },
+   "why": "A built-in wireless receiver decides whether a pad can recharge the handset. Verified wireless input matters more than a reverse-charging claim.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "https://www.agmmobile.com/products/agm-g3-pro",
+    "https://www.reddit.com/r/RuggedPhones/comments/1r7f8e4"
+   ],
+   "asked": "A RuggedPhones thread cross-shops the G3 and G3 Pro at https://www.reddit.com/r/RuggedPhones/comments/1r7f8e4. Wireless charging was among the choices in the supplied comparisons.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM G3",
+     "why": "10,000 mAh and documented 18 W wireless input at $359.00, the strongest value when storage also matters."
+    },
+    {
+     "product": "AGM X7",
+     "why": "10,000 mAh, wireless input and eSIM at $399.00."
+    },
+    {
+     "product": "AGM G3 Pro",
+     "why": "10,000 mAh and 18 W wireless at $559.00, with thermal imaging and a measured 40.9 h Wi-Fi result from Notebookcheck."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "agm-g3-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "All three shortlist variants are marketed for T-Mobile in the US. Use AGM’s published wireless wattage only where the exact model specifies it. Runtime source: https://www.notebookcheck.net/Rugged-survival-phone-AGM-G3-Pro-review.1301758.0.html.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-g3, https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone, agm-g3-pro",
+    "demand": 0.0,
+    "value": 2.72,
+    "prior": 0.68,
+    "score": 2.774,
+    "order": "O-99"
+   },
+   "status": "building",
+   "run": "2027-01-01-pf-14"
+  },
+  {
+   "id": "rugged-keypad-phone",
+   "ptype": "finder",
+   "order": "O-99",
+   "shape": "",
+   "question": "Which rugged phone has a physical keypad for calls and texts?",
+   "axes": {
+    "tools": "Physical keypad"
+   },
+   "why": "A physical keypad is a purchase requirement for buyers choosing a basic handset. Among inexpensive bar phones, fast dial, audible ringing and an SOS key solve different needs.",
+   "sources": [
+    "https://www.vice.com/en/via/best-dumb-phones/",
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "asked": "VICE’s dumbphone guide covers the decision to buy a basic phone at https://www.vice.com/en/via/best-dumb-phones/. O-99 asked for coverage of AGM’s current phones.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM M9",
+     "why": "$49.00 for a weather-sealed keypad bar phone with fast dial and a removable battery."
+    },
+    {
+     "product": "AGM M6",
+     "why": "$69.99 adds the maker’s 3.5 W speaker and a specific 2 m concrete-drop claim for noisy or rough work."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00 adds a dedicated SOS key and LED alerts for buyers who need those controls."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This is a basic-calling shortlist. The M11 earns its own hotspot line, and the M8 Flip earns its own SOS line. Verify voice activation on the exact US carrier.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m9-rugged-4g, https://www.agmmobile.com/products/us-agm-m6, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speake",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.68,
+    "score": 0.51,
+    "order": "O-99"
+   }
+  },
+  {
+   "id": "rugged-keypad-hotspot",
+   "ptype": "finder",
+   "order": "O-99",
+   "shape": "",
+   "question": "Which rugged keypad phone can share a T-Mobile hotspot?",
+   "axes": {
+    "tools": "LTE Wi-Fi hotspot and physical keypad",
+    "carrier": "US T-Mobile"
+   },
+   "why": "Hotspot support on a basic voice handset decides whether a buyer can connect a second device. AGM’s US M11 specifically lists the function.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+    "https://www.agmmobile.com/products/agm-m11-4g-hotspot-phone",
+    "https://www.reddit.com/r/dumbphones/comments/1wmnrd6",
+    "https://www.t-mobile.com/resources/bring-your-own-phone"
+   ],
+   "asked": "A dumbphones shopper asks for a small T-Mobile phone with hotspot sharing at https://www.reddit.com/r/dumbphones/comments/1wmnrd6. The rugged keypad version of that question is an editorial extension.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M11",
+     "why": "$79.00 for the US T-Mobile version, with a stated LTE hotspot, keypad and removable 4,000 mAh battery."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "One exact match verified. AGM’s $89.00 Hotspot listing gives the same US network, key hardware and headline functions as the $79.00 Power Bank listing.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.68,
+    "score": 0.357,
+    "order": "O-99"
+   }
+  },
+  {
+   "id": "rugged-sos-key",
+   "ptype": "finder",
+   "order": "O-99",
+   "shape": "",
+   "question": "Which rugged basic phones have a dedicated SOS call button?",
+   "axes": {
+    "tools": "Dedicated SOS call key"
+   },
+   "why": "A dedicated button changes how quickly a user can start a configured SOS call. Flip and bar layouts give the two candidates distinct uses.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m8-flip",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "https://www.agmmobile.com/products/agm-m8-security"
+   ],
+   "asked": "O-99 requested AGM’s in-stock range. The two current product pages market their dedicated SOS buttons as purchase features.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M8 Flip",
+     "why": "$79.00, a dedicated side key, clamshell keypad protection and a removable 1,500 mAh battery."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00, a dedicated SOS call key and LED status alerts on a bar phone."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m8-flip",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Two exact in-stock AGM candidates. The Security+ is a distinct model and both of its US-store dock options were unavailable. Describe SOS setup using the exact model’s instructions.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m8-flip, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.68,
+    "score": 0.357,
+    "order": "O-99"
+   }
+  },
+  {
+   "id": "agm-g3-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the 512 GB rugged phone with a 10,000 mAh battery and 18 W wireless charging worth buying?",
+   "axes": {
+    "battery": "10000 mAh",
+    "charging": "18 W wireless"
+   },
+   "why": "The G3 leads the wireless-charging shortlist on price and storage.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "https://www.agmmobile.com/products/agm-g3-pro"
+   ],
+   "asked": "A named-model cross-shop is visible at https://www.reddit.com/r/RuggedPhones/comments/1r7f8e4.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM G3",
+     "why": "$359.00, 512 GB and 18 W wireless."
+    },
+    {
+     "product": "AGM X7",
+     "why": "$399.00, 256 GB and eSIM."
+    },
+    {
+     "product": "AGM G3 Pro",
+     "why": "$559.00, 512 GB, 18 W wireless and thermal imaging."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "agm-g3-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the US variant. The G3 Pro’s thermal and lab measurements belong to the Pro record.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM G3",
+    "url": "https://www.agmmobile.com/products/agm-g3",
+    "variant": "US T-Mobile-only, 12 GB + 512 GB",
+    "price": "$359.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-g3, https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone, agm-g3-pro",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-01",
+   "page": "agm-g3"
+  },
+  {
+   "id": "agm-x7-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the $399 rugged phone with eSIM, wireless charging and a 10,000 mAh battery worth buying?",
+   "axes": {
+    "battery": "10000 mAh",
+    "carrier": "US T-Mobile 5G and eSIM",
+    "charging": "Wireless input"
+   },
+   "why": "The X7 places second in the 10,000 mAh wireless shortlist and is the eSIM choice at $399.00.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-g3-pro"
+   ],
+   "asked": "O-99 requested base-model coverage. The supplied chats frequently asked about carrier fit and large batteries.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM G3",
+     "why": "$359.00 for 10,000 mAh, 512 GB and 18 W wireless."
+    },
+    {
+     "product": "AGM X7",
+     "why": "$399.00 for 10,000 mAh, wireless charging and eSIM."
+    },
+    {
+     "product": "AGM G3 Pro",
+     "why": "$559.00 for 10,000 mAh, 18 W wireless and thermal imaging."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-g3",
+    "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "agm-g3-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The X7’s detailed thermal row conflicts with its model presentation. Leave thermal out of the base-model record pending clarification.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM X7",
+    "url": "https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone",
+    "variant": "US T-Mobile-only, 6 GB + 256 GB",
+    "price": "$399.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-g3, https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone, agm-g3-pro",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 4.227,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-07",
+   "page": "agm-x7"
+  },
+  {
+   "id": "agm-h6-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the 240 g rugged phone with 256 GB of storage worth $149?",
+   "axes": {
+    "carry": "240 g, 10.75 mm",
+    "price": "<$200"
+   },
+   "why": "The base H6 leads the pocket-carry shortlist on the combination of price, weight and storage.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13",
+    "https://www.techradar.com/pro/agm-h6-rugged-smartphone-review"
+   ],
+   "asked": "TechRadar specifically reviews the H6 for slim rugged carry at https://www.techradar.com/pro/agm-h6-rugged-smartphone-review.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM H6",
+     "why": "240 g, 8 GB + 256 GB and $149.00."
+    },
+    {
+     "product": "AGM H6 Pro",
+     "why": "248 g and Android 16 at $199.00."
+    },
+    {
+     "product": "AGM H6 Lite",
+     "why": "240 g and 4 GB + 128 GB at $129.99."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The shared H6 listing surfaces the Lite’s lower price. Use the base US variant selection.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM H6",
+    "url": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "variant": "US T-Mobile, 8 GB + 256 GB",
+    "price": "$149.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158, https://www.agmmobile.com/products/agm-h6-pro, https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-02",
+   "page": "agm-h6"
+  },
+  {
+   "id": "agm-h6-lite-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the $130 slim rugged phone with 128 GB enough for calls and basic apps?",
+   "axes": {
+    "carry": "240 g, 10.75 mm",
+    "price": "<$200"
+   },
+   "why": "The Lite is the lowest-priced of the three pocket-carry picks. Its physical RAM and storage determine whether the savings make sense.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13",
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro"
+   ],
+   "asked": "O-99 requested distinct US versions. The Lite has a separate store product page and a separate named retailer listing at https://www.walmart.com/ip/19918259031?classType=REGULAR.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM H6",
+     "why": "240 g with more physical RAM and storage at $149.00."
+    },
+    {
+     "product": "AGM H6 Pro",
+     "why": "248 g with Android 16 at $199.00."
+    },
+    {
+     "product": "AGM H6 Lite",
+     "why": "240 g, 4 GB physical RAM and 128 GB at $129.99."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "AGM’s dedicated Lite page specifies 4 GB physical plus 4 GB virtual. The H6 variant selector combines those figures.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM H6 Lite",
+    "url": "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13",
+    "variant": "US T-Mobile, 4 GB physical + 128 GB",
+    "price": "$129.99",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158, https://www.agmmobile.com/products/agm-h6-pro, https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-03",
+   "page": "agm-h6-lite"
+  },
+  {
+   "id": "agm-h6-pro-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the $199 slim rugged phone with Android 16 and NFC a good buy?",
+   "axes": {
+    "price": "<$200",
+    "carry": "248 g"
+   },
+   "why": "The H6 Pro places in the pocket-carry shortlist with newer launch software and a 5,000 mAh battery.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13"
+   ],
+   "asked": "The supplied construction chats named the H6 Pro as a budget choice and asked about everyday carry.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM H6",
+     "why": "$149.00, 240 g and 256 GB."
+    },
+    {
+     "product": "AGM H6 Pro",
+     "why": "$199.00, 248 g, 5,000 mAh and Android 16."
+    },
+    {
+     "product": "AGM H6 Lite",
+     "why": "$129.99, 240 g and 128 GB."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-h6?variant=44212247036158",
+    "https://www.agmmobile.com/products/agm-h6-pro",
+    "https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display-8gb-ram-4-4-128gb-rom-android-13"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use $199.00 from the current US store in place of the $229 seen in the supplied chats. AGM’s spec table gives 6 GB + 128 GB.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM H6 Pro",
+    "url": "https://www.agmmobile.com/products/agm-h6-pro",
+    "variant": "US T-Mobile-only, 6 GB + 128 GB",
+    "price": "$199.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-h6?variant=44212247036158, https://www.agmmobile.com/products/agm-h6-pro, https://www.agmmobile.com/products/agm-h6-lite-ultra-thin-rugged-6-56-inch-90hz-display",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-04",
+   "page": "agm-h6-pro"
+  },
+  {
+   "id": "agm-h-max-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the $169 rugged phone with a 10,000 mAh battery and 256 GB a good buy?",
+   "axes": {
+    "battery": "10000 mAh",
+    "price": "<$200"
+   },
+   "why": "The H Max places in the big-battery budget shortlist with 8 GB physical RAM and 324 g of carry weight.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://oukitel.store/products/oukitel-wp53-s"
+   ],
+   "asked": "O-99 requested stock coverage, and the supplied chats asked for battery life on a construction budget.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OUKITEL G7",
+     "why": "10,600 mAh, 8 GB + 256 GB and $159.99."
+    },
+    {
+     "product": "AGM H Max",
+     "why": "10,000 mAh, 8 GB + 256 GB, 324 g and $169.00."
+    },
+    {
+     "product": "OUKITEL WP53 S",
+     "why": "11,000 mAh and 4 GB + 128 GB at $199.99, subject to the storefront stock recheck."
+    }
+   ],
+   "ours": [
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-wp53-s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the in-stock 8 GB + 256 GB version. Check US activation against the buyer’s carrier.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM H Max",
+    "url": "https://www.agmmobile.com/products/agm-h-max",
+    "variant": "4G, 8 GB + 256 GB",
+    "price": "$169.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://oukitel.store/products/oukitel-g7-rugged-phone, https://www.agmmobile.com/products/agm-h-max, https://oukitel.store/products/oukitel-wp53-s",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-05",
+   "page": "agm-h-max"
+  },
+  {
+   "id": "agm-m11-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the rugged keypad phone with hotspot sharing and a removable 4,000 mAh battery worth buying?",
+   "axes": {
+    "battery": "4000 mAh removable",
+    "tools": "Keypad and LTE hotspot"
+   },
+   "why": "The M11 is the verified fit for the rugged T-Mobile keypad-hotspot line.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+    "https://www.agmmobile.com/products/agm-m11-4g-hotspot-phone",
+    "https://www.reddit.com/r/dumbphones/comments/1wmnrd6"
+   ],
+   "asked": "T-Mobile hotspot demand appears at https://www.reddit.com/r/dumbphones/comments/1wmnrd6. O-99 supplies the reason to test the rugged keypad overlap.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M11",
+     "why": "$79.00 with hotspot sharing, a removable 4,000 mAh battery and wired reverse output."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use one M11 record for the matching $79.00 and $89.00 store listings unless AGM identifies a hardware or carrier difference.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM M11",
+    "url": "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+    "variant": "US T-Mobile-only, 4G",
+    "price": "$79.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 4.227,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-08",
+   "page": "agm-m11"
+  },
+  {
+   "id": "agm-m10-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the rugged bar phone with LED alerts and an SOS call key worth buying?",
+   "axes": {
+    "tools": "Keypad, LED alerts and SOS key"
+   },
+   "why": "The M10 earns the bar-phone spot on the dedicated-SOS shortlist.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "https://www.agmmobile.com/products/agm-m8-flip"
+   ],
+   "asked": "O-99 requested in-stock model coverage. AGM markets LED alerts and the SOS call key on the named M10 page.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M8 Flip",
+     "why": "$79.00 with a dedicated side key and flip shell."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00 with a dedicated call key and LED alerts in a bar layout."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m8-flip",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The $69.00 version is without the optional dock. Verify the intended US carrier before directing a buyer to the offer.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM M10",
+    "url": "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "variant": "Without charging dock",
+    "price": "$69.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m8-flip, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 4.227,
+    "order": "O-99"
+   },
+   "status": "skipped:research",
+   "run": "2027-01-01-pf-09",
+   "reason": "The dedicated-SOS shortlist calls for a bar phone. The AGM M10 is a clamshell flip phone."
+  },
+  {
+   "id": "agm-m9-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the $49 rugged keypad phone a good choice for basic calls?",
+   "axes": {
+    "price": "$49",
+    "tools": "Physical keypad and fast dial"
+   },
+   "why": "The M9 leads the basic-calling shortlist on cost and includes fast dial.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "https://www.vice.com/en/via/best-dumb-phones/"
+   ],
+   "asked": "VICE’s buying guide covers basic-phone shopping at https://www.vice.com/en/via/best-dumb-phones/. O-99 requested the exact AGM store range.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AGM M9",
+     "why": "$49.00 with 4G, fast dial and a removable 1,000 mAh battery."
+    },
+    {
+     "product": "AGM M6",
+     "why": "$69.99 with a 3.5 W speaker."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00 with LED alerts and an SOS key."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select the US T-Mobile version. The similarly priced international variant is a regional selection.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM M9",
+    "url": "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "variant": "US T-Mobile, 4G",
+    "price": "$49.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m9-rugged-4g, https://www.agmmobile.com/products/us-agm-m6, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speake",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 6.038,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-06",
+   "page": "agm-m9"
+  },
+  {
+   "id": "agm-m8-flip-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the rugged flip phone with an SOS side button worth buying?",
+   "axes": {
+    "tools": "Clamshell and dedicated SOS side key"
+   },
+   "why": "The M8 Flip leads the SOS shortlist for a buyer who wants the keypad covered when carrying the phone.",
+   "sources": [
+    "https://www.agmmobile.com/products/agm-m8-flip",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "https://www.agmmobile.com/products/agm-m8-security"
+   ],
+   "asked": "O-99 requested in-stock models. The official M8 page leads with the clamshell and side SOS key.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M8 Flip",
+     "why": "$79.00 for the dedicated side key, clamshell and removable battery."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00 for an SOS key on a bar phone with LED alerts."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m8-flip",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the regular Flip and the no-dock price. Verify the MIL-STD revision before quoting it because the page names both G and H.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM M8 Flip",
+    "url": "https://www.agmmobile.com/products/agm-m8-flip",
+    "variant": "US warehouse, without charging dock",
+    "price": "$79.00",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m8-flip, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 4.227,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-10",
+   "page": "agm-m8-flip"
+  },
+  {
+   "id": "agm-m6-product",
+   "ptype": "product",
+   "order": "O-99",
+   "shape": "",
+   "question": "Is the rugged keypad phone with a 3.5 W speaker good for a noisy workplace?",
+   "axes": {
+    "tools": "Physical keypad and 3.5 W speaker"
+   },
+   "why": "The M6 places in the keypad shortlist for buyers who want an audible ring and a stated concrete-drop test.",
+   "sources": [
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "asked": "The supplied construction chats asked about loud speakers. The keypad version is an O-99 coverage lead.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AGM M9",
+     "why": "$49.00 for basic calling at the lowest price."
+    },
+    {
+     "product": "AGM M6",
+     "why": "$69.99 with a 3.5 W speaker and a maker-claimed 2 m drop onto concrete."
+    },
+    {
+     "product": "AGM M10",
+     "why": "$69.00 with LED alerts and a dedicated SOS key."
+    }
+   ],
+   "ours": [
+    "https://www.agmmobile.com/products/agm-m9-rugged-4g",
+    "https://www.agmmobile.com/products/us-agm-m6",
+    "https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speaker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Attribute the claimed wattage to AGM. A comparable audibility ranking needs sound measurements with a common distance and signal.",
+   "product": {
+    "brand": "AGM",
+    "name": "AGM M6",
+    "url": "https://www.agmmobile.com/products/us-agm-m6",
+    "variant": "US warehouse, without charging dock",
+    "price": "$69.99",
+    "program": "awin:agm"
+   },
+   "first_seen": "2027-01-01",
+   "order_brief": "Ordered by the learning loop (O-99, explore): own-code rule (Barry 12-29): AGM holds a working Dealectric-only code (DEALECTRIC10, 10 USD) on 2 records and 0 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: AGM. List the AGM products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC10 is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://www.agmmobile.com/products/agm-m9-rugged-4g, https://www.agmmobile.com/products/us-agm-m6, https://www.agmmobile.com/products/agm-m10-smart-led-alerts-dual-sim-sos-call-key-high-decibel-speake",
+    "demand": null,
+    "value": 2.72,
+    "prior": 0.74,
+    "score": 4.227,
+    "order": "O-99"
+   },
+   "status": "built",
+   "run": "2027-01-01-pf-11",
+   "page": "agm-m6"
+  },
+  {
+   "id": "oukitel-wp61-ultra-product",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is the $530 rugged thermal phone with a 20,000 mAh battery worth carrying?",
+   "axes": {
+    "battery": "20000 mAh",
+    "thermal": "256 × 192 per Digital Camera World",
+    "carry": "651 g"
+   },
+   "why": "The WP61 Ultra leads the 20,000 mAh thermal shortlist on price and has an independently reported sensor-resolution figure.",
+   "sources": [
+    "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+    "https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review",
+    "https://store.ulefone.com/products/armor-29-pro-thermal",
+    "https://www.reddit.com/r/phones/comments/1srx7t5"
+   ],
+   "asked": "A shopper named the thermal camera and battery as reasons to consider it at https://www.reddit.com/r/phones/comments/1srx7t5.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OUKITEL WP61 Ultra",
+     "why": "$529.99, 20,000 mAh and 256 × 192 reported by Digital Camera World."
+    },
+    {
+     "product": "Ulefone Armor 29 Pro Thermal",
+     "why": "$799.99, 21,200 mAh and up to 120 W charging."
+    }
+   ],
+   "ours": [
+    "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the Ultra thermal listing. The 651 g carry weight belongs in the opening comparison.",
+   "product": {
+    "brand": "OUKITEL",
+    "name": "OUKITEL WP61 Ultra",
+    "url": "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+    "variant": "Thermal Imaging, 12 GB + 512 GB",
+    "price": "$529.99",
+    "program": "awin:oukitel"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone",
+    "demand": null,
+    "value": 1.65,
+    "prior": 0.74,
+    "score": 1.221
+   }
+  },
+  {
+   "id": "oukitel-g7-product",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is the $160 rugged 4G phone with a 10,600 mAh battery worth buying?",
+   "axes": {
+    "battery": "10600 mAh",
+    "price": "<$200"
+   },
+   "why": "The G7 leads the budget 10,000 mAh shortlist with 8 GB physical RAM and 256 GB at $159.99.",
+   "sources": [
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-wp53-s",
+    "https://phonemax.com/collections/rugged-phones-under-200"
+   ],
+   "asked": "The supplied chats asked for battery on a budget, and the under-$200 tier has a dedicated rugged storefront at https://phonemax.com/collections/rugged-phones-under-200. Demand for this exact model remains an editorial judgment.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "OUKITEL G7",
+     "why": "$159.99, 10,600 mAh and 8 GB + 256 GB."
+    },
+    {
+     "product": "AGM H Max",
+     "why": "$169.00, 10,000 mAh and 8 GB + 256 GB."
+    },
+    {
+     "product": "OUKITEL WP53 S",
+     "why": "$199.99, 11,000 mAh and 4 GB + 128 GB, subject to the storefront stock recheck."
+    }
+   ],
+   "ours": [
+    "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "https://www.agmmobile.com/products/agm-h-max",
+    "https://oukitel.store/products/oukitel-wp53-s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Select any in-stock 8 GB + 256 GB color. The lower 4 GB + 128 GB price is tied to a sold-out configuration.",
+   "product": {
+    "brand": "OUKITEL",
+    "name": "OUKITEL G7",
+    "url": "https://oukitel.store/products/oukitel-g7-rugged-phone",
+    "variant": "4G, 8 GB + 256 GB",
+    "price": "$159.99",
+    "program": "awin:oukitel"
+   },
+   "first_seen": "2027-01-01",
+   "gate": {
+    "date": "2027-01-01",
+    "passed": true,
+    "ours": "https://oukitel.store/products/oukitel-g7-rugged-phone, https://www.agmmobile.com/products/agm-h-max, https://oukitel.store/products/oukitel-wp53-s",
+    "demand": null,
+    "value": 1.65,
+    "prior": 0.74,
+    "score": 0.855
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-30",
+   "what": "Digital Camera World reviewed the 8849 Tank 5, picked it for projected image quality and timed a 93-minute recharge.",
+   "source": "https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review",
+   "effect": "projector-phone puts the Tank 5 first for picture quality. The WP100 Titan retains the verified long-runtime slot."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "Ulefone’s Armor 35 Pro global launch sale introduced a rugged phone with a maker-rated 1,200 m laser rangefinder.",
+   "source": "https://www.ulefone.com/pages/armor-35-pro-launch-event?promo_entry=buynow_armor35pro",
+   "effect": "Adds a laser-distance-measurement option on the tools axis. No comparison line is supported yet."
+  },
+  {
+   "date": "2026-11-24",
+   "what": "Mark Pickavance tested the AGM X7 Pro beside the G3 Pro and documented the carry-weight, memory and thermal-video differences.",
+   "source": "https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review",
+   "effect": "25fps-thermal-10000mah gains a lighter, cheaper alternative with eSIM."
+  },
+  {
+   "date": "2026-11-15",
+   "what": "TechRadar reported the announced US availability date of the 8849 Tank 5 Pro with thermal imaging and 2K projection.",
+   "source": "https://www.techradar.com/pro/phone-communications/8849-tank-5-pro-review-the-rugged-projector-phone-that-can-project-light-and-see-heat",
+   "effect": "projector-phone gains a premium option for shoppers who also need thermal imaging."
+  },
+  {
+   "date": "2026-11-09",
+   "what": "LTT Labs published its OUKITEL charging tests and reported 14 h 36 min of WP100 Titan projection before projection mode exited.",
+   "source": "https://www.lttlabs.com/articles/2026/11/09/let-me-ouki-tel-you-about-this",
+   "effect": "Supplies measured evidence for projector-phone and a recharge-time caveat for 20000mah-under-400."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "Mark Pickavance reviewed the 20,000 mAh OUKITEL WP63, covering its substantial carry weight and built-in reverse-charge cable.",
+   "source": "https://www.techradar.com/pro/phone-communications/oukitel-wp63-rugged-phone-review",
+   "effect": "Supports the 5G slot on 20000mah-under-400."
+  }
+ ],
+ "pages_to_fix": [],
+ "unsourced": [
+  "Live US search completions for best rugged phone, best rugged phone with, and best rugged phone under could not be retrieved. The Google Suggest and alternative autocomplete endpoints were inaccessible. Demand evidence in the map comes from the supplied chats, named guides, storefront categories and opened buyer threads.",
+  "Amazon US offer condition was inaccessible. The prescribed amzcheck opened regular product titles and prices for Armor 24 Pro B0HC2F4LFH, RugKing 5 Pro B0GKP6VYFS, Armor 29 Pro Thermal B0F4KH8HCM, XPLORE 1 Pro B0FZT35GS6 and Tank X B0GL87H1ZX. Direct product and new-offer views were walled, so none receives an Amazon rank. The Sonim candidate B0HP99CD67 explicitly says New but its title does not identify the exact AT&T/FirstNet SKU. Checked 2027-01-01.",
+  "Native detector grids for the AGM G3 Pro and X7 Pro were sought in the US pages, AGM’s parameter PDF and Mark Pickavance’s reviews. The published 512 × 384 figure is super-resolution, and Pickavance’s 256 × 192 figure is an estimate. The Armor 29 Pro Thermal’s US sales page and manual did not establish the native grid behind its 640 × 512 SharpenAI output. Sources: https://content.agmmobile.com/uploads/G3/G3_Pro/G3_Pro_Multi_language_params_table.pdf, https://www.techradar.com/pro/phone-communications/agm-g3-pro-rugged-phone-review, https://www.techradar.com/pro/phone-communications/agm-x7-pro-rugged-phone-review, https://manuals.plus/asin/B0F4KH8HCM.pdf, https://store.ulefone.com/products/armor-29-pro-thermal.",
+  "The WP61 Ultra’s thermal recording frame rate was sought on its store page and in Digital Camera World’s review. Neither provided a usable figure for the 25 fps line. The WP500 Ultra was also checked at $699.99 in the US store. Its 640 × 512 AI figure does not settle the native-detector comparison. Sources: https://oukitel.store/products/oukitel-wp61-ultra-5g-rugged-phone, https://www.digitalcameraworld.com/cameras/thermal-imaging-cameras/oukitel-wp61-ultra-review, https://oukitel.store/products/oukitel-wp500-ultra-rugged-phone, https://www.techradar.com/pro/phone-communications/oukitel-wp500-ultra-rugged-phone-review.",
+  "O-99: AGM’s M7 and M8 Flip Security+ were unavailable in every US-store option checked. H Max 4 GB + 128 GB was unavailable. Note N2 was offered, with a stated IP54 splash-protection rating, outside the immersion-rated shortlist. The two M11 listings specify matching headline hardware, camera, dimensions and US network, so one M11 record is proposed. Sources: https://www.agmmobile.com/collections/feature-phones, https://www.agmmobile.com/products/us-agm-m7, https://www.agmmobile.com/products/agm-m8-security, https://www.agmmobile.com/products/agm-h-max, https://www.agmmobile.com/products/agm-n2-compact-smartphone, https://www.agmmobile.com/products/agm-m11-4g-hotspot-phone, https://www.agmmobile.com/products/agm-m11-rugged-power-bank-phone.",
+  "O-99: The base X7 US page’s thermal spec row conflicts with its own model presentation. An exact base-model thermal demonstration or corrected US spec is needed before using it for a thermal line. Source: https://www.agmmobile.com/products/agm-x7-5g-rugged-smartphone.",
+  "WP53 S US inventory signals conflicted. Shopify product data marked the black variant available, while the storefront included sold-out text for it. Its ranking and price require another stock check before page publication. Source: https://oukitel.store/products/oukitel-wp53-s?variant=50803981680934.",
+  "No FirstNet-only page is ready. The exact carrier phone and its $649.99 full price were verified with FirstNet and AT&T, but a linkable matching offer could not be established. Sources: https://tchosted.firstnet.com/devices/phones/sonim-xp-pro-thermal, https://www.att.com/buy/phones/sonim-xp-pro-thermal.html.",
+  "The last-60-day search did not surface a qualifying US recall, standard revision or sourced before-and-after price move that changed a winning pick. Checked the CPSC recall index, IEC 60529, ISO 20653 and live store offers. Sources: https://www.cpsc.gov/Recalls, https://webstore.iec.ch/en/publication/2452, https://www.iso.org/standard/76116.html."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ },
+ "built": "2027-01-01",
+ "name": "rugged phones",
+ "programs": [
+  "awin:agm",
+  "awin:oukitel"
+ ]
+}
