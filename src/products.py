@@ -20312,6 +20312,24 @@ PRODUCTS = [
  "ship_notes": ['The Polar Cooler ships separately, within 1 month (QIDI US, read 2026-12-31).', 'In-stock printers ship from the US warehouse within 3 business days of processing (QIDI US, read 2026-12-31).'],
  "caveats": ['Vent the lid or turn chamber heating off for PLA, as 3D Tech Valley advises for the Q2.', 'The cooler needs its own power supply and space beside the printer.']},
 
+{"slug": 'agm-h6',
+ "brand": 'AGM',
+ "program": 'awin:agm',
+ "category": 'rugged-phone',
+ "name": 'AGM H6 Rugged Smartphone, US T-Mobile, 8 GB + 256 GB',
+ "model": 'H6',
+ "url": 'https://www.agmmobile.com/products/agm-h6?variant=44212247036158',
+ "price": 149.0,
+ "list_price": 249.0,
+ "verified": '2027-01-01',
+ "specs": [('US carrier', 'T-Mobile, 4G LTE'), ('Battery and charging', '4,900 mAh typical, built-in, 10 W USB-C charging (5 V/2 A)'), ('Dust and water', 'IP68 for dust and immersion, IP69K for high-pressure, high-temperature water jets'), ('Drop protection', 'MIL-STD-810H, with 1.8 m drop resistance claimed by AGM'), ('Weight and dimensions', '240 g, 171.9 × 79.6 × 10.75 mm'), ('Memory and storage', '8 GB RAM plus up to 8 GB virtual RAM, 256 GB storage, microSD up to 512 GB'), ('Cameras', '50 MP main, 2 MP macro, 8 MP front, no thermal camera or thermal video'), ('Display', '6.56-inch 720 × 1612, 90 Hz'), ('Software and processor', 'Android 13, octa-core Unisoc T606'), ('US store price', '$149.00 for the base 8 GB + 256 GB T-Mobile version, with a $249.00 compare-at price (2027-01-01)')],
+ "warranty": 'AGM provides a one-year limited hardware warranty from delivery, valid in the original country or region of purchase. It excludes damage from accidents, misuse or improper liquid exposure (2027-01-01).',
+ "returns": "AGM's Refund Policy gives buyers 15 calendar days from delivery to request a return for a manufacturing defect. AGM reimburses eligible return postage for manufacturing defects. Its Terms of Service also cover items that differ from the description and give a seven-day window for AGM-paid return shipping, so buyers should contact AGM promptly (2027-01-01).",
+ "summary": 'The $149 AGM H6 is a rugged 4G Android phone for T-Mobile that fits 256 GB of storage and a 4,900 mAh battery into a 240 g body just 10.75 mm thick. Smartzone reviewer Mathias measured 8 hours 40 minutes in a battery benchmark with the screen set to 90 Hz.',
+ "fit": 'The H6 suits T-Mobile shoppers who want a rugged phone light enough to carry in a pocket for calls, maps and work photos. Shoppers who need thermal imaging or a larger battery should choose the AGM X7 Pro, which has a 25 fps thermal camera and a 10,000 mAh battery.',
+ "ship_notes": ["AGM's store terms say orders ship within 7 days, excluding legal holidays (2027-01-01).", "AGM's Shipping Guide lists free US UPS shipping with an estimated transit time of 1–7 business days where offered. Some remote destinations fall outside that estimate (2027-01-01)."],
+ "caveats": ["AGM sells this US version for T-Mobile. Buyers can check the exact phone's IMEI with T-Mobile before transferring service.", "AGM's US store specifies two cards at a time, either two nano-SIMs or one nano-SIM and one microSD. Buyers who need both SIMs and expanded storage together should check the tray with AGM before ordering.", "AGM's quick-start guide calls for fully closing the USB and SIM tray seals before water exposure. The built-in battery is non-removable, and charging is wired only.", 'The box includes the phone, a 10 W wall charger, a USB-C cable, the manual, a SIM eject tool and stickers. Buyers supply their own SIM and optional microSD card.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
